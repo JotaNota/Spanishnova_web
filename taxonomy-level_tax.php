@@ -38,7 +38,7 @@ foreach ($level_slugs as $level_slug => $level_label) {
 
 $level_slug = $is_level_term ? $current_term->slug : '';
 $curricula = [];
-if (in_array($level_slug, ['starter', 'beginner'], true)) {
+if (in_array($level_slug, ['starter', 'beginner', 'intermediate'], true)) {
   require_once get_template_directory() . '/inc/level-route-curriculum.php';
   $curricula = spanishnova_level_curriculum();
 }

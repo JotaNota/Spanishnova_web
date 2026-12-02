@@ -57,100 +57,104 @@ route-099,,A1 · Starter,7,Questions and communication,,Lección,que hora es - p
 route-100,,A1 · Starter,7,Questions and communication,,Lección,meses days of the week (con fechas especiales para recordar mejor),Vocabulary,meses-dias,Por verificar
 route-060,,A1 · Starter,7,Questions and communication,Small talk,Unidad,,,,Agrupador
 route-061,,A1 · Starter,7,Questions and communication,,Lección,Small talk,Conversation,small-talk,Por verificar
-route-062,,A2 · Beginner,1,Present tense,Present tense,Unidad,,,,Agrupador
+route-174,,A2 · Beginner,1,Present tense,Present tense and actions in progress,Unidad,,,,Agrupador
 route-063,,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Por verificar
 route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Por verificar
 route-070,,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Por verificar
-route-065,,A2 · Beginner,1,Present tense,Present vs. progressive,Unidad,,,,Agrupador
 route-068,,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Por verificar
-route-071,,A2 · Beginner,2,Routines and reflexive verbs,Reflexive verbs - rutinas (obvious verbs),Unidad,,,,Agrupador
+route-175,,A2 · Beginner,2,Routines and reflexive verbs,Daily routines and reflexive verbs,Unidad,,,,Agrupador
 route-072,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Regular reflexive verbs for daily routines,Grammar,reflexivos-regulares-obvios,Por verificar
 route-075,29,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Irregular reflexive verbs for daily routines,Grammar,reflexivos-irregulares,
-route-074,,A2 · Beginner,2,Routines and reflexive verbs,Describing routines,Unidad,,,,Agrupador
 route-077,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Describing routines,Practice,describing-routines,Por verificar
 route-079,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,My weekly schedule,Conversation,my-weekly-schedule,Por verificar
 route-081,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Talk about your day,Conversation,talk-about-your-day,Por verificar
+route-176,,A2 · Beginner,3,Likes and reactions,"Likes, dislikes and reactions",Unidad,,,,Agrupador
+route-083,15,A2 · Beginner,3,Likes and reactions,,Lección,ENCANTAR / INTERESAR,Grammar,me-encanta-me-interesa,Por verificar
+route-085,,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Grammar,molestar-importar,Por verificar
+route-087,,A2 · Beginner,3,Likes and reactions,,Lección,Likes and dislikes,Practice,likes-and-dislikes,Por verificar
+route-089,,A2 · Beginner,3,Likes and reactions,,Lección,Discuss your interests,Conversation,discuss-your-interests,Por verificar
+route-177,,A2 · Beginner,4,Everyday situations,"Shopping, services and asking for help",Unidad,,,,Agrupador
+route-178,,A2 · Beginner,4,Everyday situations,,Lección,PODER + infinitive: making requests,Grammar,poder-infinitivo-peticiones,Por crear
+route-091,,A2 · Beginner,4,Everyday situations,,Lección,Shopping and services,Vocabulary,shopping-and-services,Por verificar
+route-093,,A2 · Beginner,4,Everyday situations,,Lección,Asking for help,Conversation,asking-for-help,Por verificar
+route-095,,A2 · Beginner,4,Everyday situations,,Lección,Solve an everyday situation,Practice,solve-everyday-situation,Por verificar
+route-179,,A2 · Beginner,4,Everyday situations,Health and pharmacy,Unidad,,,,Agrupador
+route-180,,A2 · Beginner,4,Everyday situations,,Lección,DOLER and TENER: describing symptoms,Grammar,doler-tener-sintomas,Por crear
+route-123,,A2 · Beginner,4,Everyday situations,,Lección,"Body, symptoms and health services",Vocabulary,body-symptoms-health-services,Por verificar
+route-124,,A2 · Beginner,4,Everyday situations,,Lección,At the pharmacy,Conversation,at-the-pharmacy,Por verificar
+route-181,,A2 · Beginner,5,Past experiences,Actions in progress in the past,Unidad,,,,Agrupador
+route-107,,A2 · Beginner,5,Past experiences,,Lección,Past progressive: estaba + gerundio,Grammar,pasado-progresivo,Por verificar
+route-108,,A2 · Beginner,5,Past experiences,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Por verificar
+route-182,,A2 · Beginner,5,Past experiences,Completed past events and experiences,Unidad,,,,Agrupador
+route-109,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past regulars,Grammar,preterito-indefinido-regular,Por verificar
+route-183,,A2 · Beginner,5,Past experiences,,Lección,Pretérito: HACER and IR,Grammar,preterito-hacer-ir,Por crear
+route-110,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past irregulars I,Grammar,preterito-indefinido-irregular,Por verificar
+route-114,,A2 · Beginner,5,Past experiences,,Lección,"Sequence events: primero, después, al final",Practice,sequence-events,Por verificar
+route-115,,A2 · Beginner,5,Past experiences,,Lección,Last week,Podcast,last-week,Por verificar
+route-112,,A2 · Beginner,5,Past experiences,,Lección,Talk about your holidays,Conversation,talk-about-your-holidays,Por verificar
+route-116,,A2 · Beginner,5,Past experiences,,Lección,Tell a past experience,Conversation,tell-a-past-experience,Por verificar
+route-117,,A2 · Beginner,5,Past experiences,,Lección,A memorable day,Conversation,a-memorable-day,Por verificar
+route-184,,A2 · Beginner,6,Objects and comparisons,"Describing, choosing and comparing objects",Unidad,,,,Agrupador
+route-119,,A2 · Beginner,6,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,pronombres-objeto-directo,Por verificar
+route-120,,A2 · Beginner,6,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Por verificar
+route-121,,A2 · Beginner,6,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Por verificar
+route-122,,A2 · Beginner,6,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Por verificar
 route-101,,A2 · Beginner,7,Real conditions and decisions,Real conditional: present + present,Unidad,,,,Agrupador
 route-102,,A2 · Beginner,7,Real conditions and decisions,,Lección,"Real conditional: si + present, present",Grammar,condicional-real-presente,Por verificar
 route-103,,A2 · Beginner,7,Real conditions and decisions,,Lección,Daily decisions and consequences,Practice,daily-decisions-consequences,Por verificar
 route-104,,A2 · Beginner,7,Real conditions and decisions,,Lección,If you need help...,Conversation,if-you-need-help,Por verificar
 route-105,,A2 · Beginner,7,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Por verificar
-route-082,,A2 · Beginner,3,Likes and reactions,Likes and dislikes,Unidad,,,,Agrupador
-route-083,15,A2 · Beginner,3,Likes and reactions,,Lección,ENCANTAR / INTERESAR,Grammar,me-encanta-me-interesa,Por verificar
-route-085,,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Grammar,molestar-importar,Por verificar
-route-087,,A2 · Beginner,3,Likes and reactions,,Lección,Likes and dislikes,Practice,likes-and-dislikes,Por verificar
-route-089,,A2 · Beginner,3,Likes and reactions,,Lección,Discuss your interests,Conversation,discuss-your-interests,Por verificar
-route-090,,A2 · Beginner,4,Everyday situations,Shopping and services,Unidad,,,,Agrupador
-route-091,,A2 · Beginner,4,Everyday situations,,Lección,Shopping and services,Vocabulary,shopping-and-services,Por verificar
-route-092,,A2 · Beginner,4,Everyday situations,Asking for help,Unidad,,,,Agrupador
-route-093,,A2 · Beginner,4,Everyday situations,,Lección,Asking for help,Conversation,asking-for-help,Por verificar
-route-094,,A2 · Beginner,4,Everyday situations,Solve an everyday situation,Unidad,,,,Agrupador
-route-095,,A2 · Beginner,4,Everyday situations,,Lección,Solve an everyday situation,Practice,solve-everyday-situation,Por verificar
-route-106,,A2 · Beginner,5,Past experiences,Talking about the past,Unidad,,,,Agrupador
-route-107,,A2 · Beginner,5,Past experiences,,Lección,Past progressive: estaba + gerundio,Grammar,pasado-progresivo,Por verificar
-route-108,,A2 · Beginner,5,Past experiences,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Por verificar
-route-109,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past regulars,Grammar,preterito-indefinido-regulares,Por verificar
-route-110,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past irregulars I,Grammar,preterito-indefinido-irregulares,Por verificar
-route-111,,A2 · Beginner,5,Past experiences,,Lección,Holidays,Vocabulary,holidays,Por verificar
-route-112,,A2 · Beginner,5,Past experiences,,Lección,Talk about your holidays,Conversation,talk-about-your-holidays,Por verificar
-route-113,,A2 · Beginner,5,Past experiences,Telling past events,Unidad,,,,Agrupador
-route-114,,A2 · Beginner,5,Past experiences,,Lección,"Sequence events: primero, después, al final",Practice,sequence-events,Por verificar
-route-115,,A2 · Beginner,5,Past experiences,,Lección,Last week,Podcast,last-week,Por verificar
-route-116,,A2 · Beginner,5,Past experiences,,Lección,Tell a past experience,Conversation,tell-a-past-experience,Por verificar
-route-117,,A2 · Beginner,5,Past experiences,,Lección,A memorable day,Conversation,a-memorable-day,Por verificar
-route-118,,A2 · Beginner,6,Objects and comparisons,"Comparing people, places and products",Unidad,,,,Agrupador
-route-119,,A2 · Beginner,6,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,pronombres-objeto-directo,Por verificar
-route-120,,A2 · Beginner,6,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Por verificar
-route-121,,A2 · Beginner,6,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Por verificar
-route-122,,A2 · Beginner,6,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Por verificar
-route-123,,A2 · Beginner,6,Objects and comparisons,,Lección,"Body, symptoms and health services",Vocabulary,body-symptoms-health-services,Por verificar
-route-124,,A2 · Beginner,6,Objects and comparisons,,Lección,At the pharmacy,Conversation,at-the-pharmacy,Por verificar
-route-125,,B1 · Intermediate,1,Past narratives,Describing and narrating the past,Unidad,,,,Agrupador
-route-126,,B1 · Intermediate,1,Past narratives,,Lección,Pretérito imperfecto: forms and uses,Grammar,preterito-imperfecto,Por verificar
+route-185,,B1 · Intermediate,1,Past narratives,Describing past habits and childhood,Unidad,,,,Agrupador
+route-126,,B1 · Intermediate,1,Past narratives,,Lección,Pretérito imperfecto,Grammar,preterito-imperfecto,Por verificar
 route-127,,B1 · Intermediate,1,Past narratives,,Lección,Childhood and past habits,Vocabulary,infancia-habitos-pasados,Por verificar
-route-128,,B1 · Intermediate,1,Past narratives,,Lección,Indefinido vs. imperfecto,Grammar,indefinido-vs-imperfecto,Por verificar
-route-129,,B1 · Intermediate,1,Past narratives,,Lección,Pretérito indefinido: irregular verbs II,Grammar,preterito-indefinido-irregulares-ii,Por verificar
 route-130,,B1 · Intermediate,1,Past narratives,,Lección,Tell a childhood memory,Conversation,childhood-memory,Por verificar
+route-186,,B1 · Intermediate,1,Past narratives,Narrating past events,Unidad,,,,Agrupador
+route-129,,B1 · Intermediate,1,Past narratives,,Lección,Pretérito indefinido: irregular verbs II,Grammar,preterito-indefinido-irregulares-ii,Por verificar
+route-128,,B1 · Intermediate,1,Past narratives,,Lección,Indefinido vs. imperfecto,Grammar,indefinido-vs-imperfecto,Por verificar
 route-131,,B1 · Intermediate,1,Past narratives,,Lección,A story from the past,Practice,past-story-practice,Por verificar
-route-132,,B1 · Intermediate,2,Life experiences and time,"Events, changes and timelines",Unidad,,,,Agrupador
-route-133,,B1 · Intermediate,2,Life experiences and time,,Lección,Pretérito perfecto vs. indefinido,Grammar,perfecto-vs-indefinido,Por verificar
-route-134,,B1 · Intermediate,2,Life experiences and time,,Lección,Pretérito pluscuamperfecto: introduction,Grammar,preterito-pluscuamperfecto,Por verificar
+route-187,,B1 · Intermediate,2,Life experiences and time,Experiences and changes over time,Unidad,,,,Agrupador
+route-133,,B1 · Intermediate,2,Life experiences and time,,Lección,Pretérito perfecto,Grammar,perfecto-vs-indefinido,Por verificar
+route-188,,B1 · Intermediate,2,Life experiences and time,,Lección,"Ya, todavía no",Grammar,,Por verificar
+route-189,,B1 · Intermediate,2,Life experiences and time,,Lección,"ya no, todavía",Grammar,,Por verificar
 route-135,,B1 · Intermediate,2,Life experiences and time,,Lección,Life changes and milestones,Vocabulary,life-changes-milestones,Por verificar
-route-136,,B1 · Intermediate,2,Life experiences and time,,Lección,Before and after: sequencing events,Practice,before-after-past,Por verificar
 route-137,,B1 · Intermediate,2,Life experiences and time,,Lección,How things have changed,Conversation,how-things-have-changed,Por verificar
+route-190,,B1 · Intermediate,2,Life experiences and time,Sequencing past events,Unidad,,,,Agrupador
+route-134,,B1 · Intermediate,2,Life experiences and time,,Lección,Pretérito pluscuamperfecto: introduction,Grammar,preterito-pluscuamperfecto,Por verificar
+route-136,,B1 · Intermediate,2,Life experiences and time,,Lección,Before and after: sequencing events,Practice,before-after-past,Por verificar
 route-138,,B1 · Intermediate,2,Life experiences and time,,Lección,An unexpected experience,Readings,unexpected-experience-reading,Por verificar
-route-139,,B1 · Intermediate,3,People and interactions,Pronouns and everyday communication,Unidad,,,,Agrupador
+route-191,,B1 · Intermediate,3,People and interactions,Object pronouns and everyday communication,Unidad,,,,Agrupador
 route-140,,B1 · Intermediate,3,People and interactions,,Lección,"Indirect object pronouns: me, te, le, nos, les",Grammar,pronombres-objeto-indirecto,Por verificar
 route-141,,B1 · Intermediate,3,People and interactions,,Lección,Direct and indirect object pronouns together,Grammar,pronombres-objeto-combinados,Por verificar
 route-142,,B1 · Intermediate,3,People and interactions,,Lección,"Giving, lending and sending things",Practice,giving-lending-sending,Por verificar
+route-192,,B1 · Intermediate,3,People and interactions,Describing relationships and interactions,Unidad,,,,Agrupador
+route-145,,B1 · Intermediate,3,People and interactions,,Lección,Relative clauses with que and donde,Grammar,oraciones-relativas-que-donde,Por verificar
 route-143,,B1 · Intermediate,3,People and interactions,,Lección,Relationships and social situations,Vocabulary,relationships-social-situations,Por verificar
 route-144,,B1 · Intermediate,3,People and interactions,,Lección,Explain a misunderstanding,Conversation,explain-misunderstanding,Por verificar
-route-145,,B1 · Intermediate,3,People and interactions,,Lección,Relative clauses with que and donde,Grammar,oraciones-relativas-que-donde,Por verificar
-route-146,,B1 · Intermediate,4,Plans and possibilities,"Future, predictions and hypotheses",Unidad,,,,Agrupador
+route-193,,B1 · Intermediate,4,Plans and possibilities,"Future plans, predictions and real conditions",Unidad,,,,Agrupador
 route-147,,B1 · Intermediate,4,Plans and possibilities,,Lección,Futuro simple: regular and irregular forms,Grammar,futuro-simple,Por verificar
+route-151,,B1 · Intermediate,4,Plans and possibilities,,Lección,"Real conditions: si + present, future",Grammar,condicional-real-presente-futuro,Por verificar
 route-148,,B1 · Intermediate,4,Plans and possibilities,,Lección,Predictions and future events,Practice,predictions-future-events,Por verificar
+route-152,,B1 · Intermediate,4,Plans and possibilities,,Lección,"Work, study and life plans",Vocabulary,work-study-life-plans,Por verificar
+route-194,,B1 · Intermediate,4,Plans and possibilities,Hypothetical situations and wishes,Unidad,,,,Agrupador
 route-149,,B1 · Intermediate,4,Plans and possibilities,,Lección,Condicional simple: forms and uses,Grammar,condicional-simple,Por verificar
 route-150,,B1 · Intermediate,4,Plans and possibilities,,Lección,Wishes and hypothetical situations,Conversation,wishes-hypothetical-situations,Por verificar
-route-151,,B1 · Intermediate,4,Plans and possibilities,,Lección,"Real conditions: si + present, future",Grammar,condicional-real-presente-futuro,Por verificar
-route-152,,B1 · Intermediate,4,Plans and possibilities,,Lección,"Work, study and life plans",Vocabulary,work-study-life-plans,Por verificar
-route-153,,B1 · Intermediate,5,Opinions and feelings,Introducing the present subjunctive,Unidad,,,,Agrupador
+route-195,,B1 · Intermediate,5,Opinions and feelings,"Present subjunctive: wishes, feelings and opinions",Unidad,,,,Agrupador
 route-154,,B1 · Intermediate,5,Opinions and feelings,,Lección,Presente de subjuntivo: regular verbs,Grammar,subjuntivo-presente-regulares,Por verificar
 route-155,,B1 · Intermediate,5,Opinions and feelings,,Lección,Presente de subjuntivo: common irregular verbs,Grammar,subjuntivo-presente-irregulares,Por verificar
 route-156,,B1 · Intermediate,5,Opinions and feelings,,Lección,"Querer que, esperar que and ojalá",Grammar,deseos-esperanzas-subjuntivo,Por verificar
 route-157,,B1 · Intermediate,5,Opinions and feelings,,Lección,Expressing emotions and reactions,Practice,emociones-subjuntivo,Por verificar
 route-158,,B1 · Intermediate,5,Opinions and feelings,,Lección,Opinions: creo que vs. no creo que,Grammar,opinion-indicativo-subjuntivo,Por verificar
 route-159,,B1 · Intermediate,5,Opinions and feelings,,Lección,Discuss a personal decision,Conversation,discuss-personal-decision,Por verificar
-route-160,,B1 · Intermediate,6,Advice and instructions,"Requests, recommendations and obligations",Unidad,,,,Agrupador
+route-196,,B1 · Intermediate,6,Advice and instructions,"Requests, advice and instructions",Unidad,,,,Agrupador
 route-161,,B1 · Intermediate,6,Advice and instructions,,Lección,Imperativo afirmativo and pronouns,Grammar,imperativo-afirmativo-pronombres,Por verificar
 route-162,,B1 · Intermediate,6,Advice and instructions,,Lección,Imperativo negativo,Grammar,imperativo-negativo,Por verificar
-route-163,,B1 · Intermediate,6,Advice and instructions,,Lección,Por vs. para: uses in context,Grammar,por-para,Por verificar
-route-164,,B1 · Intermediate,6,Advice and instructions,,Lección,Health and lifestyle advice,Vocabulary,health-lifestyle-advice,Por verificar
-route-165,,B1 · Intermediate,6,Advice and instructions,,Lección,Giving advice and making requests,Practice,giving-advice-requests,Por verificar
+route-164,,B1 · Intermediate,6,Advice and instructions,,Lección,receta de cocina,Vocabulary,health-lifestyle-advice,Por verificar
 route-166,,B1 · Intermediate,6,Advice and instructions,,Lección,Solve a problem with a service,Conversation,service-problem-conversation,Por verificar
-route-167,,B1 · Intermediate,7,Explaining and connecting ideas,"Cause, contrast and reported information",Unidad,,,,Agrupador
+route-197,,B1 · Intermediate,7,Explaining and connecting ideas,Connecting ideas and defending opinions,Unidad,,,,Agrupador
 route-168,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,"Connectors: causa, consecuencia y contraste",Grammar,conectores-causa-consecuencia-contraste,Por verificar
 route-169,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,"Aunque, sin embargo, por eso",Practice,aunque-sin-embargo-por-eso,Por verificar
+route-173,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,Explain and defend an opinion,Conversation,defend-an-opinion,Por verificar
+route-198,,B1 · Intermediate,7,Explaining and connecting ideas,Reporting news and information,Unidad,,,,Agrupador
 route-170,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,Reported speech: introduction,Grammar,estilo-indirecto-introduccion,Por verificar
 route-171,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,News and community events,Vocabulary,news-community-events,Por verificar
 route-172,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,Summarize an article,Readings,summarize-article,Por verificar
-route-173,,B1 · Intermediate,7,Explaining and connecting ideas,,Lección,Explain and defend an opinion,Conversation,defend-an-opinion,Por verificar
