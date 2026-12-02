@@ -2,6 +2,16 @@
 
 La ruta de aprendizaje es una selección ordenada de lecciones registradas en los roadmaps de sus respectivos CPT.
 
+## Flujo obligatorio de actualización de la ruta curricular
+
+1. Editar, limpiar y ordenar la secuencia en [Google Sheets — Level roadmap](https://docs.google.com/spreadsheets/d/14Ozhic2_rciUUpi-nW2LREw0NNdYtRuGahlAT3vGm6E/edit?gid=1902704007#gid=1902704007). Es la fuente de trabajo editorial.
+2. Cuando el usuario indique que la secuencia está lista o pida actualizar GitHub, trasladar los cambios al archivo existente `docs/content-system/route-plan/route-inventory.csv`, en la rama `work/repo-structure-cleanup`. Conservar el esquema, los identificadores existentes, las relaciones verificadas, los slugs y los niveles fuera del alcance. No inventar vínculos ni identificadores de publicaciones.
+3. Comprobar que `inc/level-route-curriculum.php` lee el nivel afectado y que `taxonomy-level_tax.php` utiliza esa ruta. Si falta soporte para el nivel, corregir únicamente lo necesario para que se muestre con el sistema de módulos, unidades y lecciones existente. No cambiar la secuencia aprobada durante la implementación.
+4. Entregar al usuario un único bloque Bash para ejecutar en la terminal de VS Code e incorporar los cambios de GitHub al repositorio local. En este flujo la dirección es GitHub → Local: no dar `git add`, `git commit` ni `git push` como sustituto. No sobrescribir cambios locales ni usar operaciones forzadas. Para una rama local al día y sin divergencia, usar `git pull --ff-only origin work/repo-structure-cleanup`; si Git detiene la operación, revisar el error antes de indicar otro comando.
+5. El resultado esperado es que, al abrir la página del nivel en WordPress Local, aparezcan los módulos, unidades y lecciones de la secuencia aprobada, incluidas las lecciones pendientes. No afirmar que se comprobó la visualización local si no se pudo acceder a ella.
+
+No duplicar la secuencia curricular en Markdown ni generar nuevos inventarios o documentos intermediarios. Este README registra el procedimiento, no el contenido de la ruta. Actualizar documentación, sin actualizar el CSV que consume la web, no completa la tarea.
+
 ## Archivos
 
 - `route-inventory.csv`: inventario de niveles, módulos, unidades y lecciones. Lo lee `inc/level-route-curriculum.php`.
