@@ -1,259 +1,86 @@
 # Beginner route skeleton
 
-This document records the working skeleton for the SpanishNova Beginner route.
+Editorial route for A2 · Beginner. Source: [Level roadmap](https://docs.google.com/spreadsheets/d/14Ozhic2_rciUUpi-nW2LREw0NNdYtRuGahlAT3vGm6E/edit?gid=1902704007).
 
-Beginner is a guided present-time path. It should not become every beginner post.
+Hierarchy: Level → Module → Unit → Lesson. Each unit includes grammar and an application activity. This is an editorial plan, not confirmation that posts exist or that WordPress implements the hierarchy.
 
-## Route limit
+`route_tax = beginner`
 
-```txt
-Beginner Path
-├─ 10 blocks maximum
-├─ 3 to 5 route items per block
-├─ 35 to 45 route items total when other content types are added
-├─ 2 to 3 grammar items per block in most blocks
-├─ vocabulary, conversation, reading, practice, or resource items can be added later
-└─ extra beginner content remains outside the route
-```
+## Module 1 · Present tense
 
-## Route model
+### Present tense and actions in progress
 
-```txt
-route_tax = beginner
-route_block = 1 / 2 / 3...
-route_step = 5 / 10 / 20...
-```
+- Regular present tense [Grammar] — `presente-indicativo-regulares`
+- Irregular present tense [Grammar] — `presente-indicativo-irregulares`
+- Frequency adverbs [Grammar] — `adverbios-frecuencia`
+- Present vs. progressive [Practice] — `presente-vs-progressive`
 
-`route_tax` identifies the guided route. `route_block` creates the visible route section. `route_step` orders items inside that section.
+## Module 2 · Routines and reflexive verbs
 
-## Block 1 · First sentences
+### Daily routines and reflexive verbs
 
-Function: create simple sentences.
+- Regular reflexive verbs for daily routines [Grammar] — `reflexivos-regulares-obvios`
+- Irregular reflexive verbs for daily routines [Grammar] — `reflexivos-irregulares`
+- Describing routines [Practice] — `describing-routines`
+- My weekly schedule [Conversation] — `my-weekly-schedule`
+- Talk about your day [Conversation] — `talk-about-your-day`
 
-Grammar route items:
+## Module 3 · Likes and reactions
 
-```txt
-5 sustantivos-basicos
-10 ser-presente
-20 estar-presente
-30 hay
-```
+### Likes, dislikes and reactions
 
-Future supporting content:
+- ENCANTAR / INTERESAR [Grammar] — `me-encanta-me-interesa`
+- MOLESTAR / IMPORTAR [Grammar] — `molestar-importar`
+- Likes and dislikes [Practice] — `likes-and-dislikes`
+- Discuss your interests [Conversation] — `discuss-your-interests`
 
-```txt
-Vocabulary: people, places, basic nouns
-Conversation: introducing yourself / describing where things are
-Practice: first sentence patterns
-```
+## Module 4 · Everyday situations
 
-## Block 2 · Needs and obligation
+### Shopping, services and asking for help
 
-Function: say what someone has, needs, or must do.
+- PODER + infinitive: making requests [Grammar] — `poder-infinitivo-peticiones` (to create)
+- Shopping and services [Vocabulary] — `shopping-and-services`
+- Asking for help [Conversation] — `asking-for-help`
+- Solve an everyday situation [Practice] — `solve-everyday-situation`
 
-Grammar route items:
+### Health and pharmacy
 
-```txt
-10 tener-presente
-20 hay-que
-30 tener-que-deber
-40 verbos-basicos-tener-que
-```
+- DOLER and TENER: describing symptoms [Grammar] — `doler-tener-sintomas` (to create)
+- Body, symptoms and health services [Vocabulary] — `body-symptoms-health-services`
+- At the pharmacy [Conversation] — `at-the-pharmacy`
 
-Future supporting content:
+## Module 5 · Past experiences
 
-```txt
-Vocabulary: objects, home, classroom
-Practice: needs and obligations
-Conversation: what do you need to do?
-```
+### Actions in progress in the past
 
-## Block 3 · Places and movement
+- Past progressive: estaba + gerundio [Grammar] — `pasado-progresivo`
+- ¿Qué estabas haciendo? [Practice] — `que-estabas-haciendo`
 
-Function: talk about places, movement, and plans.
+### Completed past events and experiences
 
-Grammar route items:
+- Pretérito - simple past regulars [Grammar] — `preterito-indefinido-regular`
+- Pretérito: HACER and IR [Grammar] — `preterito-hacer-ir` (to create)
+- Pretérito - simple past irregulars I [Grammar] — `preterito-indefinido-irregular`
+- Sequence events: primero, después, al final [Practice] — `sequence-events`
+- Last week [Podcast] — `last-week`
+- Talk about your holidays [Conversation] — `talk-about-your-holidays`
+- Tell a past experience [Conversation] — `tell-a-past-experience`
+- A memorable day [Conversation] — `a-memorable-day`
 
-```txt
-10 ir-presente
-20 ir-a-infinitivo
-30 adverbios-lugar
-```
+## Module 6 · Objects and comparisons
 
-Future supporting content:
+### Describing, choosing and comparing objects
 
-```txt
-Vocabulary: city, places, transportation
-Conversation: asking where someone is going
-Practice: places and movement
-```
+- Direct object pronouns: lo, la, los, las [Grammar] — `pronombres-objeto-directo`
+- Choosing and describing products [Practice] — `choosing-describing-products`
+- Comparatives: más que, menos que, tan como [Grammar] — `comparativos`
+- Compare people, places and products [Conversation] — `compare-people-places-products`
 
-## Block 4 · Present actions
+## Module 7 · Real conditions and decisions
 
-Function: talk about routines and what is happening now.
+### Real conditional: present + present
 
-Grammar route items:
-
-```txt
-10 hacer-presente
-20 presente-indicativo-regulares
-30 presente-indicativo-irregulares
-40 estar-gerundio
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: daily actions, common verbs
-Conversation: what are you doing today?
-Practice: present tense contrast
-```
-
-## Block 5 · People and description
-
-Function: describe people and things.
-
-Grammar route items:
-
-```txt
-10 adjetivos-posesivos
-20 demostrativos
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: family, appearance, personality, clothes
-Reading: describing a person
-Practice: description review
-```
-
-## Block 6 · Wants and needs
-
-Function: express wants, preferences, and needs.
-
-Grammar route items:
-
-```txt
-10 querer-preferir-necesitar
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: food, café, restaurant
-Conversation: ordering at a café
-Practice: wants and preferences
-```
-
-## Block 7 · Questions and routines
-
-Function: ask questions and describe routine frequency.
-
-Grammar route items:
-
-```txt
-10 pronombres-interrogativos
-20 adverbios-frecuencia
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: time, days, activities
-Conversation: small talk / making plans
-Practice: questions and answers
-```
-
-## Block 8 · Opinions and reactions
-
-Function: express likes, interests, reactions, and opinions in the present.
-
-Grammar route items:
-
-```txt
-10 gustar-encantar-interesar
-20 me-encanta-me-interesa
-30 me-molesta-fascina-importa
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: hobbies, media, daily preferences
-Conversation: talking about what you like
-Practice: reaction patterns
-```
-
-## Block 9 · Possession and reference
-
-Function: refer to things as mine, yours, this one, or that one.
-
-Grammar route items:
-
-```txt
-10 pronombres-posesivos
-20 pronombres-posesivos-demostrativos
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: personal objects, clothes, classroom objects
-Conversation: choosing and comparing objects
-Practice: possession and reference
-```
-
-## Block 10 · Reflexives: daily use
-
-Function: talk about daily actions where the subject acts on itself.
-
-Grammar route items:
-
-```txt
-10 reflexivos-regulares-obvios
-20 reflexivos-rutina-diaria
-30 reflexivos-irregulares
-```
-
-Future supporting content:
-
-```txt
-Vocabulary: morning routine, hygiene, daily schedule
-Conversation: daily routine
-Practice: routine sequence
-```
-
-## Boundary
-
-Beginner ends before the main past-tense route.
-
-The next route should begin with:
-
-```txt
-Intermediate 1 · Past: preterite base
-```
-
-## Working principle
-
-Grammar should support use.
-
-Avoid blocks that feel like:
-
-```txt
-Grammar -> Grammar -> Grammar -> Grammar
-```
-
-Prefer blocks that can become:
-
-```txt
-Grammar -> Vocabulary -> Conversation -> Practice
-```
-
-## Content outside the route
-
-Not all beginner content belongs to the route.
-
-Some posts can remain visible under additional beginner content on `/level/beginner/`.
-
-A post can be beginner without being part of the guided route.
+- Real conditional: si + present, present [Grammar] — `condicional-real-presente`
+- Daily decisions and consequences [Practice] — `daily-decisions-consequences`
+- If you need help... [Conversation] — `if-you-need-help`
+- Solve an everyday situation [Practice] — `solve-everyday-situation-conditions`
