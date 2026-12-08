@@ -20,6 +20,7 @@ SHEET_NAME = "Grammar Roadmap"
 REQUIRED_COLUMNS = [
     "Level",
     "Level Order",
+    "Global Order",
     "Module",
     "Existing Lesson ID",
 ]
@@ -248,6 +249,9 @@ def classify_rows(rows, posts_by_id, level_terms):
             invalid_reasons.append("Module is empty")
         if order is None:
             invalid_reasons.append("Level Order is not an integer")
+        global_order = parse_order(row.get("Global Order"))
+        if global_order is None or global_order < 0:
+            invalid_reasons.append("Global Order is not a nonnegative integer")
         if level and level.casefold() not in level_terms:
             invalid_reasons.append("Level term does not exist in level_tax")
 
@@ -259,7 +263,7 @@ def classify_rows(rows, posts_by_id, level_terms):
             "level": level,
             "module": module,
             "order": order,
-            "global_order": parse_order(row.get("Global Order")),
+            "global_order": global_order,
             "match_action": action,
             "reasons": invalid_reasons,
         }
@@ -301,6 +305,7 @@ def operation_for(item, level_terms):
     unchanged = (
         clean_text(current_meta.get("level_module")) == item["module"]
         and parse_order(current_meta.get("level_order")) == item["order"]
+        and parse_order(current_meta.get("level_global_order")) == item["global_order"]
         and clean_text(current_meta.get("level_roadmap_source")) == ROADMAP_SOURCE_MARKER
     )
     return "NO CHANGE" if unchanged else "UPDATE"
@@ -330,12 +335,12 @@ def print_report(valid, ignored, invalid, unmapped, level_terms, mode, source_pa
     print(f"Source: {source_path}")
     print()
     print("VALID")
-    print("Post ID | Current title | Level | Module | Level Order | Action")
-    for item in sorted(valid, key=lambda value: value["order"]):
+    print("Post ID | Current title | Level | Module | Level Order | Global Order | Action")
+    for item in sorted(valid, key=lambda value: value["global_order"]):
         operation = operation_for(item, level_terms)
         print(
             f"{item['post_id']} | {display_title(item['post'])} | {item['level']} | "
-            f"{item['module']} | {item['order']} | {operation} ({item['match_action']})"
+            f"{item['module']} | {item['order']} | {item['global_order']} | {operation} ({item['match_action']})"
         )
 
     print_items("IGNORED", sorted(ignored, key=lambda value: value[0]["_row_number"]))
@@ -353,7 +358,7 @@ def apply_updates(env, valid, level_terms):
     updated = 0
     unchanged = 0
 
-    for item in sorted(valid, key=lambda value: value["order"]):
+    for item in sorted(valid, key=lambda value: value["global_order"]):
         operation = operation_for(item, level_terms)
         if operation == "NO CHANGE":
             unchanged += 1
@@ -367,6 +372,7 @@ def apply_updates(env, valid, level_terms):
                 "meta": {
                     "level_module": item["module"],
                     "level_order": item["order"],
+                    "level_global_order": item["global_order"],
                     "level_roadmap_source": ROADMAP_SOURCE_MARKER,
                 },
             },
