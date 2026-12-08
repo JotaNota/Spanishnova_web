@@ -123,35 +123,37 @@ if (count($tax_query) > 1) {
 }
 $grammar_query = new WP_Query($query_args);
 
-// Follow the editorial order of Grammar lesson rows in the Level Roadmap CSV.
-// The row sequence already encodes module, unit, lesson and level progression.
+// Use the same curriculum and lesson resolution as the Level pages.
+require_once get_template_directory() . '/inc/level-route-curriculum.php';
 $sn_route_order = [];
-$sn_route_file = get_template_directory() . '/docs/content-system/content-plan/route-inventory.csv';
-if (is_readable($sn_route_file)) {
-  $sn_route_handle = fopen($sn_route_file, 'r');
-  if ($sn_route_handle !== false) {
-    $sn_route_header = fgetcsv($sn_route_handle);
-    if (is_array($sn_route_header)) {
-      $sn_route_header = array_map(static function ($column) {
-        return trim((string) $column, " \\t\\n\\r\\0\\x0B\\xEF\\xBB\\xBF");
-      }, $sn_route_header);
-      $sn_route_columns = array_flip($sn_route_header);
-      if (isset($sn_route_columns['Tipo'], $sn_route_columns['CPT'], $sn_route_columns['Slug'])) {
-        while (($sn_route_row = fgetcsv($sn_route_handle)) !== false) {
-          $sn_route_type = trim((string) ($sn_route_row[$sn_route_columns['Tipo']] ?? ''));
-          $sn_route_cpt = trim((string) ($sn_route_row[$sn_route_columns['CPT']] ?? ''));
-          $sn_route_slug = trim((string) ($sn_route_row[$sn_route_columns['Slug']] ?? ''));
-          if ($sn_route_type !== 'Lección' || strcasecmp($sn_route_cpt, 'grammar') !== 0 || $sn_route_slug === '') {
-            continue;
+$sn_posts_by_slug = [];
+$sn_posts_by_title = [];
+foreach ($grammar_query->posts as $sn_post) {
+  $sn_posts_by_slug[$sn_post->post_name] = $sn_post;
+  $sn_posts_by_title[sanitize_title(get_the_title($sn_post))][] = $sn_post;
+}
+foreach (spanishnova_level_curriculum() as $sn_level => $sn_modules) {
+  if ($level_slug !== '' && $sn_level !== $level_slug) continue;
+  foreach ($sn_modules as $sn_module) {
+    foreach ($sn_module['units'] as $sn_unit) {
+      foreach ($sn_unit['lessons'] as $sn_entry) {
+        if (strtolower(trim($sn_entry['type'] ?? '')) !== 'grammar') continue;
+        $sn_slug = trim((string) ($sn_entry['slug'] ?? ''));
+        $sn_match = null;
+        if ($sn_slug !== '') {
+          $sn_match = $sn_posts_by_slug[$sn_slug] ?? null;
+        } else {
+          $sn_generated = sanitize_title($sn_entry['title']);
+          $sn_match = $sn_posts_by_slug[$sn_generated] ?? null;
+          if (!$sn_match && count($sn_posts_by_title[$sn_generated] ?? []) === 1) {
+            $sn_match = $sn_posts_by_title[$sn_generated][0];
           }
-          $sn_route_slug = sanitize_title($sn_route_slug);
-          if (!isset($sn_route_order[$sn_route_slug])) {
-            $sn_route_order[$sn_route_slug] = count($sn_route_order);
-          }
+        }
+        if ($sn_match && !isset($sn_route_order[$sn_match->post_name])) {
+          $sn_route_order[$sn_match->post_name] = count($sn_route_order);
         }
       }
     }
-    fclose($sn_route_handle);
   }
 }
 
