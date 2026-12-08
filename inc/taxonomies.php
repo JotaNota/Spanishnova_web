@@ -172,6 +172,6 @@ add_filter('posts_orderby', function ($orderby, $query) {
     global $wpdb;
     $list = implode(',', array_map('absint', $ids));
     $rank = "FIELD({$wpdb->posts}.ID, $list)";
-    return "CASE WHEN $rank = 0 THEN 1 ELSE 0 END ASC, $rank ASC,
+    return "CASE WHEN $rank = 0 THEN 1 ELSE 0 END ASC, $rank DESC,
         {$wpdb->posts}.post_date DESC, {$wpdb->posts}.ID ASC";
 }, 10, 2);
