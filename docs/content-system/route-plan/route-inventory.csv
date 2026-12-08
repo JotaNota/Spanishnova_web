@@ -2,7 +2,7 @@ pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CP
 route-001,,A1 · Starter,1,First sentences,Basic vocabulary,Unidad,,,,Agrupador
 route-002,,A1 · Starter,1,First sentences,,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe (por vincular)
 route-003,,A1 · Starter,1,First sentences,,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe (por vincular)
-route-004,,A1 · Starter,1,First sentences,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Por verificar
+route-004,,A1 · Starter,1,First sentences,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe (por vincular)
 route-005,,A1 · Starter,1,First sentences,SER,Unidad,,,,Agrupador
 route-006,2,A1 · Starter,1,First sentences,,Lección,SER,Grammar,ser-presente,Existe (por vincular)
 route-007,,A1 · Starter,1,First sentences,,Lección,Describe people,Practice,practice-verb-ser,Existe (por vincular)
@@ -19,35 +19,38 @@ route-018,,A1 · Starter,2,Actions in progress,,Lección,¿Qué están haciendo?
 route-020,,A1 · Starter,3,Possession and descriptions,TENER — Possession and description,Unidad,,,,Agrupador
 route-021,7,A1 · Starter,3,Possession and descriptions,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe (por vincular)
 route-022,,A1 · Starter,3,Possession and descriptions,Possessive adjectives,Unidad,,,,Agrupador
-route-023,,A1 · Starter,3,Possession and descriptions,,Lección,Possessive adjectives,Grammar,adjetivos-posesivos,Por verificar
+route-023,,A1 · Starter,3,Possession and descriptions,,Lección,Possessive adjectives,Grammar,adjetivos-posesivos,Existe (por vincular)
+route-279,,A1 · Starter,3,Possession and descriptions,,Lección,"Pronombres posesivos: mío, tuyo, suyo",Grammar,pronombres-posesivos,Existe (por vincular)
 route-024,,A1 · Starter,3,Possession and descriptions,,Lección,Family members,Vocabulary,familia-family,Por verificar
 route-025,,A1 · Starter,3,Possession and descriptions,Demonstratives,Unidad,,,,Agrupador
-route-026,,A1 · Starter,3,Possession and descriptions,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Por verificar
+route-026,,A1 · Starter,3,Possession and descriptions,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe (por vincular)
+route-280,,A1 · Starter,3,Possession and descriptions,,Lección,Pronombres posesivos y demostrativos,Grammar,pronombres-posesivos-demostrativos,Existe (por vincular)
 route-027,,A1 · Starter,3,Possession and descriptions,HAY,Unidad,,,,Agrupador
 route-028,5,A1 · Starter,3,Possession and descriptions,,Lección,Hay - No hay,Grammar,hay,Existe (por vincular)
 route-029,,A1 · Starter,3,Possession and descriptions,,Lección,Describe a room,Practice,hay-habitacion,Por verificar
 route-030,,A1 · Starter,4,Needs and preferences,TENER QUE / DEBER,Unidad,,,,Agrupador
 route-031,8,A1 · Starter,4,Needs and preferences,,Lección,TENER QUE / DEBER,Grammar,tener-que-deber,Existe (por vincular)
+route-281,,A1 · Starter,4,Needs and preferences,,Lección,Hay que: general obligations,Grammar,hay-que,Existe (por vincular)
 route-032,,A1 · Starter,4,Needs and preferences,,Lección,Daily obligations,Practice,daily-obligations,Por verificar
 route-033,,A1 · Starter,4,Needs and preferences,QUERER / NECESITAR / PREFERIR,Unidad,,,,Agrupador
 route-034,13,A1 · Starter,4,Needs and preferences,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe (por vincular)
 route-035,,A1 · Starter,4,Needs and preferences,,Lección,Food and drinks,Vocabulary,food-drinks-comida-bebida,Por verificar
 route-036,,A1 · Starter,4,Needs and preferences,GUSTAR,Unidad,,,,Agrupador
-route-037,,A1 · Starter,4,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Por verificar
+route-037,,A1 · Starter,4,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Existe (por vincular)
 route-038,,A1 · Starter,4,Needs and preferences,Ordering food,Unidad,,,,Agrupador
 route-039,,A1 · Starter,4,Needs and preferences,,Lección,Ordering food,Conversation,ordering-food,Por verificar
 route-096,,A1 · Starter,5,Abilities,"Poder, hacer, saber",Unidad,,,,Agrupador
-route-041,,A1 · Starter,5,Abilities,,Lección,PODER,Grammar,poder-presente,Por verificar
+route-041,,A1 · Starter,5,Abilities,,Lección,PODER,Grammar,poder-presente,Existe (por vincular)
 route-043,9,A1 · Starter,5,Abilities,,Lección,HACER,Grammar,hacer-presente,Existe (por vincular)
-route-097,,A1 · Starter,5,Abilities,,Lección,Saber,Grammar,saber-presente,Por verificar
+route-097,,A1 · Starter,5,Abilities,,Lección,Saber,Grammar,saber-presente,Existe (por vincular)
 route-044,,A1 · Starter,5,Abilities,Using common verbs,Unidad,,,,Agrupador
 route-046,,A1 · Starter,6,Places and movement,Places in the city,Unidad,,,,Agrupador
 route-047,,A1 · Starter,6,Places and movement,,Lección,Places in the city,Vocabulary,ciudad-city,Existe (por vincular)
 route-048,,A1 · Starter,6,Places and movement,IR,Unidad,,,,Agrupador
-route-049,11,A1 · Starter,6,Places and movement,,Lección,IR,Grammar,ir-presente,Por verificar
-route-053,10,A1 · Starter,6,Places and movement,,Lección,IR A + infinitive,Grammar,ir-a-infinitivo,Por verificar
+route-049,,A1 · Starter,6,Places and movement,,Lección,IR + lugar,Grammar,ir-lugar,Existe (por vincular)
+route-053,,A1 · Starter,6,Places and movement,,Lección,IR A + infinitive,Grammar,ir-presente,Existe (por vincular)
 route-050,,A1 · Starter,6,Places and movement,Adverbs of place,Unidad,,,,Agrupador
-route-051,26,A1 · Starter,6,Places and movement,,Lección,Adverbs of place,Grammar,adverbios-lugar,Por verificar
+route-051,26,A1 · Starter,6,Places and movement,,Lección,Adverbs of place,Grammar,adverbios-lugar,Existe (por vincular)
 route-054,,A1 · Starter,6,Places and movement,Where are you going?,Unidad,,,,Agrupador
 route-055,,A1 · Starter,6,Places and movement,,Lección,Where are you going?,Conversation,where-are-you-going,Por verificar
 route-056,,A1 · Starter,7,Questions and communication,Question words,Unidad,,,,Agrupador
@@ -61,6 +64,7 @@ route-174,,A2 · Beginner,1,Present tense,Present tense and actions in progress,
 route-063,,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Por verificar
 route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Por verificar
 route-070,,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Por verificar
+route-282,,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Grammar,present-vs-progressive,Existe (por vincular)
 route-068,,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Por verificar
 route-175,,A2 · Beginner,2,Routines and reflexive verbs,Daily routines and reflexive verbs,Unidad,,,,Agrupador
 route-072,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Regular reflexive verbs for daily routines,Grammar,reflexivos-regulares-obvios,Por verificar
@@ -74,30 +78,32 @@ route-085,,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Gr
 route-087,,A2 · Beginner,3,Likes and reactions,,Lección,Likes and dislikes,Practice,likes-and-dislikes,Por verificar
 route-089,,A2 · Beginner,3,Likes and reactions,,Lección,Discuss your interests,Conversation,discuss-your-interests,Por verificar
 route-177,,A2 · Beginner,4,Everyday situations,"Shopping, services and asking for help",Unidad,,,,Agrupador
-route-178,,A2 · Beginner,4,Everyday situations,,Lección,PODER + infinitive: making requests,Grammar,poder-infinitivo-peticiones,Por crear
+route-283,,A2 · Beginner,4,Everyday situations,,Lección,PODER + infinitive: making requests,practice,poder-infinitivo-peticiones,Por crear
 route-091,,A2 · Beginner,4,Everyday situations,,Lección,Shopping and services,Vocabulary,shopping-and-services,Por verificar
 route-093,,A2 · Beginner,4,Everyday situations,,Lección,Asking for help,Conversation,asking-for-help,Por verificar
-route-095,,A2 · Beginner,4,Everyday situations,,Lección,Solve an everyday situation,Practice,solve-everyday-situation,Por verificar
 route-179,,A2 · Beginner,4,Everyday situations,Health and pharmacy,Unidad,,,,Agrupador
 route-180,,A2 · Beginner,4,Everyday situations,,Lección,DOLER and TENER: describing symptoms,Grammar,doler-tener-sintomas,Por crear
 route-123,,A2 · Beginner,4,Everyday situations,,Lección,"Body, symptoms and health services",Vocabulary,body-symptoms-health-services,Por verificar
 route-124,,A2 · Beginner,4,Everyday situations,,Lección,At the pharmacy,Conversation,at-the-pharmacy,Por verificar
 route-181,,A2 · Beginner,5,Past experiences,Actions in progress in the past,Unidad,,,,Agrupador
-route-107,,A2 · Beginner,5,Past experiences,,Lección,Past progressive: estaba + gerundio,Grammar,pasado-progresivo,Por verificar
+route-107,,A2 · Beginner,5,Past experiences,,Lección,Past progressive: estaba + gerundio,Grammar,pasado-progresivo,Existe (por vincular)
 route-108,,A2 · Beginner,5,Past experiences,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Por verificar
 route-182,,A2 · Beginner,5,Past experiences,Completed past events and experiences,Unidad,,,,Agrupador
-route-109,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past regulars,Grammar,preterito-indefinido-regular,Por verificar
-route-183,,A2 · Beginner,5,Past experiences,,Lección,Pretérito: HACER and IR,Grammar,preterito-hacer-ir,Por crear
-route-110,,A2 · Beginner,5,Past experiences,,Lección,Pretérito - simple past irregulars I,Grammar,preterito-indefinido-irregular,Por verificar
+route-109,,A2 · Beginner,5,Past experiences,,Lección,Pretérito: regular verbs,Grammar,preterito-indefinido-regulares,Existe (por vincular)
+route-183,,A2 · Beginner,5,Past experiences,,Lección,Pretérito: HACER and IR,Grammar,preterite-hacer-ir,Existe (por vincular)
+route-110,,A2 · Beginner,5,Past experiences,,Lección,"Pretérito: irregular verbs I (estar, poder, tener)",Grammar,preterito-irregular-raiz-u-1,Existe (por vincular)
+route-284,,A2 · Beginner,5,Past experiences,,Lección,Pretérito irregular II: querer and venir,Grammar,8278,Existe (por vincular)
+route-285,,A2 · Beginner,5,Past experiences,,Lección,Reflexive verbs in the preterite,Grammar,reflexivos-preterito,Existe (por vincular)
 route-114,,A2 · Beginner,5,Past experiences,,Lección,"Sequence events: primero, después, al final",Practice,sequence-events,Por verificar
 route-115,,A2 · Beginner,5,Past experiences,,Lección,Last week,Podcast,last-week,Por verificar
 route-112,,A2 · Beginner,5,Past experiences,,Lección,Talk about your holidays,Conversation,talk-about-your-holidays,Por verificar
 route-116,,A2 · Beginner,5,Past experiences,,Lección,Tell a past experience,Conversation,tell-a-past-experience,Por verificar
 route-117,,A2 · Beginner,5,Past experiences,,Lección,A memorable day,Conversation,a-memorable-day,Por verificar
 route-184,,A2 · Beginner,6,Objects and comparisons,"Describing, choosing and comparing objects",Unidad,,,,Agrupador
-route-119,,A2 · Beginner,6,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,objeto-directo,Por verificar
+route-119,,A2 · Beginner,6,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,objeto-directo,Existe (por vincular)
+route-286,,A2 · Beginner,6,Objects and comparisons,,Lección,Direct object pronouns with irregular verbs,Grammar,pronombres-objeto-directo-irregulares,Existe (por vincular)
 route-120,,A2 · Beginner,6,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Por verificar
-route-121,,A2 · Beginner,6,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Por verificar
+route-121,,A2 · Beginner,6,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Existe (por vincular)
 route-122,,A2 · Beginner,6,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Por verificar
 route-101,,A2 · Beginner,7,Real conditions and decisions,Real conditional: present + present,Unidad,,,,Agrupador
 route-102,,A2 · Beginner,7,Real conditions and decisions,,Lección,"Real conditional: si + present, present",Grammar,condicional-real-presente,Por verificar
@@ -105,56 +111,92 @@ route-103,,A2 · Beginner,7,Real conditions and decisions,,Lección,Daily decisi
 route-104,,A2 · Beginner,7,Real conditions and decisions,,Lección,If you need help...,Conversation,if-you-need-help,Por verificar
 route-105,,A2 · Beginner,7,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Por verificar
 route-185,,B1 · Intermediate,1,Past narratives,Describing past habits and childhood,Unidad,,,,Agrupador
-route-126,,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Por verificar
-route-199,,B1 · Intermediate,1,Past narratives,,Lección,"Imperfecto: ser, ir y ver",Grammar,imperfecto-ser-ir-ver,Por verificar
-route-200,,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: iba a + infinitivo,Grammar,imperfecto-iba-a-infinitivo,Por verificar
+route-126,,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Existe (por vincular)
+route-199,,B1 · Intermediate,1,Past narratives,,Lección,"Imperfecto: ser, ir y ver",Grammar,imperfecto-ser-ir-ver,Existe (por vincular)
+route-287,,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: state verbs,Grammar,imperfecto-verbos-estado,Existe (por vincular)
+route-288,,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: irregular action verbs,Grammar,imperfecto-irregular-verbos-accion,Existe (por vincular)
+route-200,,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: iba a + infinitivo,Grammar,imperfecto-iba-a-infinitivo,Existe (por vincular)
 route-130,,B1 · Intermediate,1,Past narratives,,Lección,Tell a childhood memory,Conversation,childhood-memory,Por verificar
 route-186,,B1 · Intermediate,1,Past narratives,Narrating past events,Unidad,,,,Agrupador
-route-128,,B1 · Intermediate,1,Past narratives,,Lección,pretérito vs. imperfecto,Grammar,perfecto-vs-indefinido,Por verificar
+route-128,,B1 · Intermediate,1,Past narratives,,Lección,pretérito vs. imperfecto,Grammar,perfecto-vs-indefinido,Existe (por vincular)
 route-131,,B1 · Intermediate,1,Past narratives,,Lección,A story from the past,Practice,past-story-practice,Por verificar
 route-191,,B1 · Intermediate,2,People and interactions,Object pronouns and everyday communication,Unidad,,,,Agrupador
-route-140,,B1 · Intermediate,2,People and interactions,,Lección,"Indirect object pronouns: me, te, le, nos, les",Grammar,pronombres-objeto-indirecto,Por verificar
+route-140,,B1 · Intermediate,2,People and interactions,,Lección,"Indirect object pronouns: me, te, le, nos, les",Grammar,pronombres-objeto-indirecto,Existe (por vincular)
+route-289,,B1 · Intermediate,2,People and interactions,,Lección,Direct object pronouns in the preterite,Grammar,pronombres-objeto-directo-preterito,Existe (por vincular)
+route-290,,B1 · Intermediate,2,People and interactions,,Lección,Indirect object pronouns: decir in the preterite,Grammar,pronombres-objeto-indirecto-decir-preterito,Existe (por vincular)
 route-141,,B1 · Intermediate,2,People and interactions,,Lección,Direct and indirect object pronouns together,Grammar,pronombres-objeto-combinados,Por verificar
 route-142,,B1 · Intermediate,2,People and interactions,,Lección,"Giving, lending and sending things",Practice,giving-lending-sending,Por verificar
 route-187,,B1 · Intermediate,3,Life experiences and time,Experiences and changes over time,Unidad,,,,Agrupador
-route-201,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito perfecto regulares participios,Grammar,preterito-perfecto-regulares,Por verificar
-route-202,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito perfecto irregulares,Grammar,preterito-perfecto-irregulares,Por verificar
+route-201,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito perfecto regulares participios,Grammar,preterito-perfecto-regulares,Existe (por vincular)
+route-202,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito perfecto irregulares,Grammar,preterito-perfecto-irregulares,Existe (por vincular)
+route-291,,B1 · Intermediate,3,Life experiences and time,,Lección,"Nunca, jamás and alguna vez",Grammar,nunca-jamas-alguna-vez,Existe (por vincular)
 route-203,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito perfecto reflexivos,Grammar,preterito-perfecto-reflexivos,Por verificar
-route-188,,B1 · Intermediate,3,Life experiences and time,,Lección,"Ya, todavía no",Grammar,ya-todavia-no,Por verificar
+route-188,,B1 · Intermediate,3,Life experiences and time,,Lección,"Ya, todavía no",Grammar,ya-todavia-no,Existe (por vincular)
 route-189,,B1 · Intermediate,3,Life experiences and time,,Lección,"ya no, todavía",Grammar,ya-no-todavia,Por verificar
 route-135,,B1 · Intermediate,3,Life experiences and time,,Lección,Life changes and milestones,Vocabulary,life-changes-milestones,Por verificar
 route-137,,B1 · Intermediate,3,Life experiences and time,,Lección,How things have changed,Conversation,how-things-have-changed,Por verificar
-route-190,,B1 · Intermediate,3,Life experiences and time,Sequencing past events,Unidad,,,,Agrupador
-route-134,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito pluscuamperfecto: introduction,Grammar,preterito-pluscuamperfecto,Por verificar
-route-136,,B1 · Intermediate,3,Life experiences and time,,Lección,Before and after: sequencing events,Practice,before-after-past,Por verificar
-route-138,,B1 · Intermediate,3,Life experiences and time,,Lección,An unexpected experience,Readings,unexpected-experience-reading,Por verificar
-route-197,,B1 · Intermediate,4,Explaining and connecting ideas,Connecting ideas and defending opinions,Unidad,,,,Agrupador
-route-168,,B1 · Intermediate,4,Explaining and connecting ideas,,Lección,"Connectors: causa, consecuencia y contraste",Grammar,conectores-causa-consecuencia-contraste,Por verificar
-route-169,,B1 · Intermediate,4,Explaining and connecting ideas,,Lección,"Aunque, sin embargo, por eso",Practice,aunque-sin-embargo-por-eso,Por verificar
-route-173,,B1 · Intermediate,4,Explaining and connecting ideas,,Lección,Explain and defend an opinion,Conversation,defend-an-opinion,Por verificar
+route-292,,B1 · Intermediate,4,Plans and possibilities,"Conditional: wishes, advice and possibilities",Unidad,,,,Agrupador
+route-293,,B1 · Intermediate,4,Plans and possibilities,,Lección,Condicional simple: regular verbs,Grammar,condicional-regular,Existe (por vincular)
+route-294,,B1 · Intermediate,4,Plans and possibilities,,Lección,Condicional simple: irregular verbs,Grammar,condicional-irregular,Existe (por vincular)
+route-295,,B1 · Intermediate,4,Plans and possibilities,,Lección,What would you do?,Conversation,what-would-you-do,Por verificar
+route-296,,B1 · Intermediate,4,Plans and possibilities,Future plans and predictions,Unidad,,,,Agrupador
+route-297,,B1 · Intermediate,4,Plans and possibilities,,Lección,Futuro simple: regular verbs,Grammar,simple-future,Existe (por vincular)
+route-298,,B1 · Intermediate,4,Plans and possibilities,,Lección,Futuro simple: irregular verbs,Grammar,futuro-simple-irregular,Existe (por vincular)
+route-299,,B1 · Intermediate,4,Plans and possibilities,,Lección,"Real conditions: si + present, future",Grammar,condicional-real-presente-futuro,Por verificar
+route-300,,B1 · Intermediate,4,Plans and possibilities,,Lección,Predictions and future events,Practice,predictions-future-events,Por verificar
+route-197,,B1 · Intermediate,5,Explaining and connecting ideas,Connecting ideas and defending opinions,Unidad,,,,Agrupador
+route-168,,B1 · Intermediate,5,Explaining and connecting ideas,,Lección,"Connectors: causa, consecuencia y contraste",Grammar,conectores-causa-consecuencia-contraste,Por verificar
+route-169,,B1 · Intermediate,5,Explaining and connecting ideas,,Lección,"Aunque, sin embargo, por eso",Practice,aunque-sin-embargo-por-eso,Por verificar
+route-173,,B1 · Intermediate,5,Explaining and connecting ideas,,Lección,Explain and defend an opinion,Conversation,defend-an-opinion,Por verificar
 route-192,,B2 · Upper Intermediate,1,People and interactions,Describing relationships and interactions,Unidad,,,,Agrupador
 route-145,,B2 · Upper Intermediate,1,People and interactions,,Lección,Relative clauses with que and donde,Grammar,oraciones-relativas-que-donde,Por verificar
+route-301,,B2 · Upper Intermediate,1,People and interactions,,Lección,Relative pronouns: quien and el que,Grammar,pronombres-relativos-quien-el-que,Por crear
 route-143,,B2 · Upper Intermediate,1,People and interactions,,Lección,Relationships and social situations,Vocabulary,relationships-social-situations,Por verificar
 route-144,,B2 · Upper Intermediate,1,People and interactions,,Lección,Explain a misunderstanding,Conversation,explain-misunderstanding,Por verificar
+route-302,,B2 · Upper Intermediate,1,People and interactions,Explaining causes and purposes,Unidad,,,,Agrupador
+route-303,,B2 · Upper Intermediate,1,People and interactions,,Lección,Por and para,Grammar,por-para,Por crear
+route-304,,B2 · Upper Intermediate,1,People and interactions,,Lección,Explain reasons and intentions,Practice,reasons-and-intentions,Por crear
 route-195,,B2 · Upper Intermediate,2,Opinions and feelings,"Present subjunctive: wishes, feelings and opinions",Unidad,,,,Agrupador
-route-154,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Presente de subjuntivo: regular verbs,Grammar,subjuntivo-presente-regulares,Por verificar
-route-155,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Presente de subjuntivo: common irregular verbs,Grammar,subjuntivo-presente-irregulares,Por verificar
-route-156,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,"Querer que, esperar que and ojalá",Grammar,deseos-esperanzas-subjuntivo,Por verificar
+route-154,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Presente de subjuntivo: regular verbs,Grammar,subjuntivo-subjuntive-present-regular-verbs,Existe (por vincular)
+route-155,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Presente de subjuntivo: regular and irregular forms,Grammar,subjuntivo-presente-regulares-irregulares,Existe (por vincular)
+route-156,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Querer que + subjunctive,Grammar,present-subjunctive-ii-quiero-que,Existe (por vincular)
+route-305,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Subjunctive with poder: wishes and recommendations,Grammar,subjuntivo-presente-poder,Existe (por vincular)
+route-306,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Emotions and reactions with the subjunctive,Grammar,subjuntivo-emociones-reacciones,Por crear
 route-157,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Expressing emotions and reactions,Practice,emociones-subjuntivo,Por verificar
+route-307,,B2 · Upper Intermediate,2,Opinions and feelings,"Opinions, doubt and evaluation",Unidad,,,,Agrupador
 route-158,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Opinions: creo que vs. no creo que,Grammar,opinion-indicativo-subjuntivo,Por verificar
+route-308,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Impersonal expressions and evaluation,Grammar,subjuntivo-expresiones-impersonales,Por crear
 route-159,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Discuss a personal decision,Conversation,discuss-personal-decision,Por verificar
+route-309,,B2 · Upper Intermediate,2,Opinions and feelings,Uncertainty and anticipated events,Unidad,,,,Agrupador
+route-310,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Subjunctive with unknown or nonexistent antecedents,Grammar,subjuntivo-antecedentes-desconocidos,Por crear
+route-311,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Time clauses with cuando and hasta que,Grammar,subjuntivo-oraciones-temporales,Por crear
+route-312,,B2 · Upper Intermediate,2,Opinions and feelings,,Lección,Finding the right person or place,Practice,finding-the-right-person-or-place,Por crear
 route-196,,B2 · Upper Intermediate,3,Advice and instructions,"Requests, advice and instructions",Unidad,,,,Agrupador
-route-161,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Imperativo afirmativo and pronouns,Grammar,imperativo-afirmativo-pronombres,Por verificar
+route-161,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Imperativo: regular forms,Grammar,imperativo-regular,Existe (por vincular)
+route-313,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Imperativo: common irregular forms,Grammar,imperativo-irregular,Existe (por vincular)
 route-162,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Imperativo negativo,Grammar,imperativo-negativo,Por verificar
+route-314,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Formal and plural commands,Grammar,imperativo-usted-ustedes-nosotros,Por verificar
 route-164,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,receta de cocina,Vocabulary,health-lifestyle-advice,Por verificar
+route-315,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Give instructions for a recipe,Practice,give-recipe-instructions,Por crear
 route-166,,B2 · Upper Intermediate,3,Advice and instructions,,Lección,Solve a problem with a service,Conversation,service-problem-conversation,Por verificar
 route-198,,B2 · Upper Intermediate,4,Explaining and connecting ideas,Reporting news and information,Unidad,,,,Agrupador
 route-170,,B2 · Upper Intermediate,4,Explaining and connecting ideas,,Lección,Reported speech: introduction,Grammar,estilo-indirecto-introduccion,Por verificar
+route-316,,B2 · Upper Intermediate,4,Explaining and connecting ideas,,Lección,Reported speech: tense and time changes,Grammar,estilo-indirecto-cambios-temporales,Por crear
 route-171,,B2 · Upper Intermediate,4,Explaining and connecting ideas,,Lección,News and community events,Vocabulary,news-community-events,Por verificar
 route-172,,B2 · Upper Intermediate,4,Explaining and connecting ideas,,Lección,Summarize an article,Readings,summarize-article,Por verificar
+route-317,,B2 · Upper Intermediate,4,Explaining and connecting ideas,,Lección,Report a conversation or interview,Conversation,report-a-conversation,Por crear
+route-318,,B2 · Upper Intermediate,5,Conditions and hypotheses,Hypothetical conditions,Unidad,,,,Agrupador
+route-319,,B2 · Upper Intermediate,5,Conditions and hypotheses,,Lección,Imperfecto de subjuntivo,Grammar,subjuntivo-imperfecto,Existe (por vincular)
+route-320,,B2 · Upper Intermediate,5,Conditions and hypotheses,,Lección,Hypothetical conditions: si + imperfect subjunctive + conditional,Grammar,condicional-subjuntivo-imperfecto,Existe (por vincular)
+route-321,,B2 · Upper Intermediate,5,Conditions and hypotheses,,Lección,Hypothetical situations and consequences,Practice,hypothetical-situations-consequences,Por crear
+route-322,,B2 · Upper Intermediate,5,Conditions and hypotheses,,Lección,Discuss an alternative outcome,Conversation,discuss-an-alternative-outcome,Por crear
+route-190,,B1 · Intermediate,3,Life experiences and time,Sequencing past events,Unidad,,,,Agrupador
+route-134,,B1 · Intermediate,3,Life experiences and time,,Lección,Pretérito pluscuamperfecto: introduction,Grammar,pluscuamperfecto-indicativo,Existe (por vincular)
+route-136,,B1 · Intermediate,3,Life experiences and time,,Lección,Before and after: sequencing events,Practice,before-after-past,Por verificar
+route-138,,B1 · Intermediate,3,Life experiences and time,,Lección,An unexpected experience,Readings,unexpected-experience-reading,Por verificar
 route-204,,C1 · Advanced,1,Time and past hypotheses,Completed actions in subjunctive contexts,Unidad,,,,Agrupador
-route-205,,C1 · Advanced,1,Time and past hypotheses,,Lección,Pretérito perfecto de subjuntivo,Grammar,subjuntivo-perfecto,Por verificar
-route-206,,C1 · Advanced,1,Time and past hypotheses,,Lección,Pretérito pluscuamperfecto de subjuntivo,Grammar,subjuntivo-pluscuamperfecto,Por verificar
+route-205,,C1 · Advanced,1,Time and past hypotheses,,Lección,Pretérito perfecto de subjuntivo,Grammar,subjuntivo-perfecto,Existe (por vincular)
+route-206,,C1 · Advanced,1,Time and past hypotheses,,Lección,Pretérito pluscuamperfecto de subjuntivo,Grammar,subjuntivo-pluscuamperfecto,Existe (por vincular)
 route-207,,C1 · Advanced,1,Time and past hypotheses,,Lección,Sequence of tenses in subjunctive clauses,Grammar,concordancia-temporal-subjuntivo,Por crear
 route-208,,C1 · Advanced,1,Time and past hypotheses,,Lección,Reconstruct events and reactions,Practice,reconstruct-events-reactions,Por crear
 route-209,,C1 · Advanced,1,Time and past hypotheses,Unreal past conditions and consequences,Unidad,,,,Agrupador
@@ -175,7 +217,8 @@ route-223,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Compare n
 route-224,,C1 · Advanced,3,Agency and pronominal structures,"Involvement, reciprocity and unintended events",Unidad,,,,Agrupador
 route-225,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Se accidental,Grammar,se-accidental,Por crear
 route-226,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Reciprocal and inherent pronominal verbs,Grammar,verbos-reciprocos-pronominales,Por verificar
-route-227,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Pronominal verbs and changes of meaning,Grammar,verbos-pronominales-cambio-significado,Por crear
+route-227,,C1 · Advanced,3,Agency and pronominal structures,,Lección,"Ponerse, volverse and quedarse: changes and states",Grammar,reflexivos-get,Existe (por vincular)
+route-323,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Reflexivos: personal involvement,Grammar,reflexivos-consumo-involucramiento,Existe (por vincular)
 route-228,,C1 · Advanced,3,Agency and pronominal structures,,Lección,Explain an incident and its consequences,Conversation,explain-an-incident,Por crear
 route-229,,C1 · Advanced,4,Complex sentences,"Concession, condition and purpose",Unidad,,,,Agrupador
 route-230,,C1 · Advanced,4,Complex sentences,,Lección,Indicative and subjunctive with aunque,Grammar,aunque-indicativo-subjuntivo,Por crear
