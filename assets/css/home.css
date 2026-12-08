@@ -21,7 +21,7 @@
 .sn-home .sn-home-section{margin-top:34px}
 .sn-home .sn-home-section h2{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.2;color:#1f1b18;margin:0 0 7px}
 .sn-home .sn-home-section-intro{color:#6b635b;margin:0 0 18px;font-size:14px}
-.sn-home .sn-home-levels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px}
+.sn-home .sn-home-levels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:11px}
 .sn-home .sn-home-level{display:flex;min-height:106px;flex-direction:column;gap:4px;padding:16px 15px;background:#fff;border:1px solid #e2d3c1;border-radius:11px;color:#1f1b18;text-decoration:none}
 .sn-home a.sn-home-level:hover{border-color:#f26b2f;background:#fff8f1}
 .sn-home .sn-home-level-code{font-size:25px;font-weight:800;line-height:1.1}

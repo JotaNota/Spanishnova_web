@@ -79,12 +79,15 @@ Architecture rule:
 
 - `level_tax` stays flat.
 
-Initial seeded structure:
+Seeded structure (A1–C2):
 
 ```txt
+starter
 beginner
 intermediate
+upper-intermediate
 advanced
+proficiency
 ```
 
 Rules:

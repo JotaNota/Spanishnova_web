@@ -3,7 +3,7 @@
 if (!defined('ABSPATH')) { exit; }
 function spanishnova_level_curriculum() {
   $file = get_template_directory() . '/docs/content-system/route-plan/route-inventory.csv';
-  $routes = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => []];
+  $routes = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => [], 'advanced' => [], 'proficiency' => []];
   if (!is_readable($file)) return $routes;
   $handle = fopen($file, 'r');
   if (!$handle) return $routes;
@@ -14,10 +14,10 @@ function spanishnova_level_curriculum() {
   foreach (['Nivel','Módulo','Nombre del módulo','Unidad','Tipo','Lección','CPT','Slug'] as $key) {
     if (!isset($cols[$key])) { fclose($handle); return $routes; }
   }
-  $current_unit = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => []];
+  $current_unit = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => [], 'advanced' => [], 'proficiency' => []];
   while (($row = fgetcsv($handle)) !== false) {
     $v = static function($k) use($row,$cols) { return trim((string)($row[$cols[$k]] ?? '')); };
-    $level_map = ['A1' => 'starter', 'A2' => 'beginner', 'B1' => 'intermediate', 'B2' => 'upper-intermediate'];
+    $level_map = ['A1' => 'starter', 'A2' => 'beginner', 'B1' => 'intermediate', 'B2' => 'upper-intermediate', 'C1' => 'advanced', 'C2' => 'proficiency'];
     $level = $level_map[substr($v('Nivel'), 0, 2)] ?? '';
     $num = (int)$v('Módulo');
     $module = $v('Nombre del módulo');

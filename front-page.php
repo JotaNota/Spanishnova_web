@@ -68,6 +68,7 @@ $sn_levels = [
   ['B1','Intermediate','intermediate'],
   ['B2','Upper-intermediate','upper-intermediate'],
   ['C1','Advanced','advanced'],
+  ['C2','Proficiency','proficiency'],
 ];
 $sn_skills = [
   ['Grammar','Structure','Verbs, tenses and sentence structures','Preterite, subjunctive, ser vs estar','grammar'],
@@ -130,9 +131,13 @@ $sn_skills = [
     <?php endif; ?>
   </section>
 
+  <?php
+    require_once get_template_directory() . '/inc/level-route-curriculum.php';
+    $sn_curricula = spanishnova_level_curriculum();
+  ?>
   <section class="sn-home-section" aria-labelledby="sn-level-heading">
     <h2 id="sn-level-heading">Learn by level</h2>
-    <p class="sn-home-section-intro">Browse available lessons by level.</p>
+    <p class="sn-home-section-intro">Browse learning routes by level.</p>
     <div class="sn-home-levels">
       <?php foreach ($sn_levels as $sn_level) : ?>
         <?php
@@ -140,8 +145,10 @@ $sn_skills = [
           $sn_term = get_term_by('slug', $sn_slug, 'level_tax');
           $sn_url = $sn_term && !is_wp_error($sn_term) ? get_term_link($sn_term) : null;
           $sn_level_available = false;
-          if ($sn_url && !is_wp_error($sn_url)) {
-            // Level routes currently display roadmap-tagged grammar posts only.
+          if ($sn_url && !is_wp_error($sn_url) && !empty($sn_curricula[$sn_slug])) {
+            $sn_level_available = true;
+          } elseif ($sn_url && !is_wp_error($sn_url)) {
+            // Fallback for levels without a CSV curriculum.
             $sn_check = new WP_Query([
               'post_type' => 'grammar',
               'post_status' => 'publish',
@@ -158,7 +165,7 @@ $sn_skills = [
           <a class="sn-home-level" href="<?php echo esc_url($sn_url); ?>">
             <span class="sn-home-level-code"><?php echo esc_html($sn_code); ?></span>
             <span class="sn-home-level-name"><?php echo esc_html($sn_name); ?></span>
-            <span class="sn-home-level-state">Browse lessons →</span>
+            <span class="sn-home-level-state">Browse route →</span>
           </a>
         <?php else : ?>
           <div class="sn-home-level sn-home-level--unavailable" aria-label="<?php echo esc_attr($sn_code . ' ' . $sn_name . ', coming soon'); ?>">

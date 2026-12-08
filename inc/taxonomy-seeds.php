@@ -8,6 +8,7 @@ function spanishnova_seed_taxonomy_terms() {
         ['name' => 'Intermediate', 'slug' => 'intermediate'],
         ['name' => 'Upper-Intermediate', 'slug' => 'upper-intermediate'],
         ['name' => 'Advanced', 'slug' => 'advanced'],
+        ['name' => 'Proficiency', 'slug' => 'proficiency'],
     ]);
 
     spanishnova_seed_hierarchical_taxonomy_terms('grammar_tax', [
@@ -108,6 +109,7 @@ function spanishnova_seed_taxonomy_terms() {
         ['name' => 'Intermediate', 'slug' => 'intermediate'],
         ['name' => 'Upper-Intermediate', 'slug' => 'upper-intermediate'],
         ['name' => 'Advanced', 'slug' => 'advanced'],
+        ['name' => 'Proficiency', 'slug' => 'proficiency'],
     ];
 
     spanishnova_seed_flat_taxonomy_terms('route_tax', $route_terms);

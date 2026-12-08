@@ -10,6 +10,7 @@ $level_slugs = [
   'intermediate' => 'Intermediate',
   'upper-intermediate' => 'Upper-Intermediate',
   'advanced' => 'Advanced',
+  'proficiency' => 'Proficiency',
 ];
 $level_links = [];
 $level_modules = [];
@@ -38,7 +39,7 @@ foreach ($level_slugs as $level_slug => $level_label) {
 
 $level_slug = $is_level_term ? $current_term->slug : '';
 $curricula = [];
-if (in_array($level_slug, ['starter', 'beginner', 'intermediate', 'upper-intermediate'], true)) {
+if (in_array($level_slug, ['starter', 'beginner', 'intermediate', 'upper-intermediate', 'advanced', 'proficiency'], true)) {
   require_once get_template_directory() . '/inc/level-route-curriculum.php';
   $curricula = spanishnova_level_curriculum();
 }
