@@ -35,8 +35,7 @@ function spanishnova_level_curriculum() {
     if ($kind !== 'Lección' || $v('Lección') === '') continue;
     // Starter uses the last declared unit; legacy Beginner rows may repeat the unit name.
     if ($unit === '') $unit = $current_unit[$level][$num] ?? '';
-    // Keep lessons visible when the editorial route has not assigned a unit yet.
-    if ($unit === '') $unit = 'Unit pending';
+    if ($unit === '') continue;
     if (!isset($routes[$level][$num]['units'][$unit]))
       $routes[$level][$num]['units'][$unit] = ['title'=>$unit,'lessons'=>[]];
     $routes[$level][$num]['units'][$unit]['lessons'][] = ['title'=>$v('Lección'),'type'=>$v('CPT'),'slug'=>$v('Slug')];
