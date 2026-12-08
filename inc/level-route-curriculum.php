@@ -3,7 +3,7 @@
 if (!defined('ABSPATH')) { exit; }
 function spanishnova_level_curriculum() {
   $file = get_template_directory() . '/docs/content-system/route-plan/route-inventory.csv';
-  $routes = ['starter' => [], 'beginner' => [], 'intermediate' => []];
+  $routes = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => []];
   if (!is_readable($file)) return $routes;
   $handle = fopen($file, 'r');
   if (!$handle) return $routes;
@@ -14,10 +14,10 @@ function spanishnova_level_curriculum() {
   foreach (['Nivel','Módulo','Nombre del módulo','Unidad','Tipo','Lección','CPT','Slug'] as $key) {
     if (!isset($cols[$key])) { fclose($handle); return $routes; }
   }
-  $current_unit = ['starter' => [], 'beginner' => [], 'intermediate' => []];
+  $current_unit = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => []];
   while (($row = fgetcsv($handle)) !== false) {
     $v = static function($k) use($row,$cols) { return trim((string)($row[$cols[$k]] ?? '')); };
-    $level_map = ['A1' => 'starter', 'A2' => 'beginner', 'B1' => 'intermediate'];
+    $level_map = ['A1' => 'starter', 'A2' => 'beginner', 'B1' => 'intermediate', 'B2' => 'upper-intermediate'];
     $level = $level_map[substr($v('Nivel'), 0, 2)] ?? '';
     $num = (int)$v('Módulo');
     $module = $v('Nombre del módulo');
@@ -35,7 +35,8 @@ function spanishnova_level_curriculum() {
     if ($kind !== 'Lección' || $v('Lección') === '') continue;
     // Starter uses the last declared unit; legacy Beginner rows may repeat the unit name.
     if ($unit === '') $unit = $current_unit[$level][$num] ?? '';
-    if ($unit === '') continue;
+    // Keep lessons visible when the editorial route has not assigned a unit yet.
+    if ($unit === '') $unit = 'Unit pending';
     if (!isset($routes[$level][$num]['units'][$unit]))
       $routes[$level][$num]['units'][$unit] = ['title'=>$unit,'lessons'=>[]];
     $routes[$level][$num]['units'][$unit]['lessons'][] = ['title'=>$v('Lección'),'type'=>$v('CPT'),'slug'=>$v('Slug')];
