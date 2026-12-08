@@ -123,24 +123,55 @@ function spanishnova_register_level_editorial_meta() {
 add_action('init', 'spanishnova_register_level_editorial_meta');
 
 
-// Default curriculum order for the Grammar admin list, before pagination.
+// Order Grammar in wp-admin using the same curriculum as Levels.
 add_action('pre_get_posts', function ($query) {
-    global $pagenow;
+    global $pagenow, $wpdb;
     if (!is_admin() || $pagenow !== 'edit.php' || !$query->is_main_query()
         || $query->get('post_type') !== 'grammar' || !empty($_GET['orderby'])) {
         return;
     }
-    $query->set('sn_grammar_roadmap_order', true);
+
+    require_once get_template_directory() . '/inc/level-route-curriculum.php';
+    $posts = $wpdb->get_results($wpdb->prepare(
+        "SELECT ID, post_name, post_title FROM {$wpdb->posts}
+         WHERE post_type = %s AND post_status NOT IN ('trash', 'auto-draft', 'inherit')",
+        'grammar'
+    ));
+    $by_slug = [];
+    $by_title = [];
+    foreach ($posts as $post) {
+        if ($post->post_name !== '') $by_slug[$post->post_name][] = (int) $post->ID;
+        $by_title[sanitize_title($post->post_title)][] = (int) $post->ID;
+    }
+
+    $ranked = [];
+    foreach (spanishnova_level_curriculum() as $modules) {
+        foreach ($modules as $module) {
+            foreach ($module['units'] as $unit) {
+                foreach ($unit['lessons'] as $entry) {
+                    if (strtolower(trim($entry['type'] ?? '')) !== 'grammar') continue;
+                    $slug = trim((string) ($entry['slug'] ?? ''));
+                    $title = sanitize_title($entry['title'] ?? '');
+                    $key = $slug !== '' ? $slug : $title;
+                    $matches = $by_slug[$key] ?? [];
+                    if (!$matches && $title !== '') {
+                        // Drafts can have an empty post_name; use an unambiguous title.
+                        $matches = $by_title[$title] ?? [];
+                    }
+                    if (count($matches) === 1) $ranked[$matches[0]] = $matches[0];
+                }
+            }
+        }
+    }
+    if ($ranked) $query->set('sn_grammar_roadmap_ids', array_values($ranked));
 });
 
 add_filter('posts_orderby', function ($orderby, $query) {
-    if (!$query->get('sn_grammar_roadmap_order')) return $orderby;
+    $ids = $query->get('sn_grammar_roadmap_ids');
+    if (!$ids) return $orderby;
     global $wpdb;
-    $rank = "(SELECT MIN(CAST(sn_order.meta_value AS UNSIGNED))
-        FROM {$wpdb->postmeta} sn_order
-        WHERE sn_order.post_id = {$wpdb->posts}.ID
-        AND sn_order.meta_key = 'level_global_order'
-        AND sn_order.meta_value REGEXP '^[0-9]+$')";
-    return "CASE WHEN $rank IS NULL THEN 1 ELSE 0 END ASC, $rank ASC,
+    $list = implode(',', array_map('absint', $ids));
+    $rank = "FIELD({$wpdb->posts}.ID, $list)";
+    return "CASE WHEN $rank = 0 THEN 1 ELSE 0 END ASC, $rank ASC,
         {$wpdb->posts}.post_date DESC, {$wpdb->posts}.ID ASC";
 }, 10, 2);
