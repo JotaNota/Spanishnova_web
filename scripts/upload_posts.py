@@ -52,6 +52,8 @@ def request_post_by_id(env, cpt, post_id):
 def find_existing_post(env, row):
     cpt = row.get("cpt", "").strip()
     slug = row.get("base_slug", "").strip()
+    if cpt == "vocabulary":
+        slug = row.get("wp_slug", "").strip() or slug
     title = row.get("public_title", "").strip()
     post_id = row.get("wp_post_id", "").strip()
 
@@ -141,9 +143,12 @@ def protected_upload_one(env, row, roadmap_path):
     existing = find_existing_post(env, row)
     ensure_no_wp_overwrite_conflict(row, existing)
 
+    target_slug = slug
+    if cpt == "vocabulary":
+        target_slug = (existing or {}).get("slug") or row.get("wp_slug", "").strip() or slug
     payload = {
         "title": title,
-        "slug": slug,
+        "slug": target_slug,
         "status": "draft",
         "content": content,
     }
@@ -180,7 +185,7 @@ def dry_run_type(content_type, roadmap_path, slug=None):
 
         content = html_path.read_text(encoding="utf-8").strip()
         post = {
-            "slug": row.get("base_slug", "").strip(),
+            "slug": (row.get("wp_slug", "").strip() if content_type == "vocabulary" else "") or row.get("base_slug", "").strip(),
             "title": row.get("public_title", "").strip(),
             "cpt": row.get("cpt", "").strip(),
             "status": row.get("status", "").strip(),

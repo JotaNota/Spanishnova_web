@@ -278,7 +278,7 @@ def new_roadmap_row(post, pk_value, priority):
 
 def update_roadmap_row(row, post):
     updates = {
-        "base_slug": post_slug(post),
+        "base_slug": row.get("base_slug", "").strip() or post_slug(post),
         "public_title": clean_title(post),
         "status": normalize_status(post.get("status")),
         "cpt": "vocabulary",
@@ -366,16 +366,18 @@ def pull_vocabulary(env, only_slug, apply):
             errors.append(f"slug={slug} wp_post_id={wp_post_id or '?'} has empty content")
             continue
 
-        repo_slug = post_slug(post)
+        row = by_wp_id.get(wp_post_id) if wp_post_id else None
+        row = row or by_slug.get(slug)
+        repo_slug = (row.get("base_slug", "").strip() if row else "") or slug
         html_path = GENERATED_HTML_DIR / f"{repo_slug}.html"
         json_path = CONTENT_DATA_DIR / f"{repo_slug}.json"
         markdown_path = GENERATED_MARKDOWN_DIR / f"{repo_slug}.md"
         repo_html = read_text_if_exists(html_path)
-        row = by_wp_id.get(wp_post_id) if wp_post_id else None
-        row = row or by_slug.get(slug)
         is_new = row is None or repo_html is None or not json_path.exists() or not markdown_path.exists()
 
         if not is_new and normalize_html(repo_html) == normalize_html(source_html):
+            if row and update_roadmap_row(row, post):
+                roadmap_changed = True
             summary["iguales"] += 1
             emit(f"igual slug={repo_slug}")
             continue

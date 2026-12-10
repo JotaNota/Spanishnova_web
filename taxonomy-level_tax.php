@@ -82,6 +82,10 @@ if (isset($curricula[$level_slug])) {
     if ($slug !== '') {
       return $posts_by_slug[$post_type . ':' . $slug] ?? null;
     }
+    // A broken roadmap reference must not fall back to an unrelated title.
+    if (!empty($entry['linked_vocabulary'])) {
+      return null;
+    }
     // For curriculum entries without an explicit slug, use the WordPress
     // slug generated from the displayed lesson title (e.g. Basic verbs -> basic-verbs).
     // An exact title match remains a fallback. Never link to an unrelated post.
