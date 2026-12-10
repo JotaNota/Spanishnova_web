@@ -623,3 +623,18 @@
 @media(max-width:650px){.starter-level-page .starter-module-heading{padding:18px;flex-direction:column;gap:8px}.starter-level-page .sn-unit-list{padding:10px;gap:8px}.starter-level-page .sn-unit-lesson{gap:8px;padding:12px}.starter-level-page .sn-lesson-status{font-size:10px}.starter-level-page .sn-lesson-arrow{display:none}}
 
 .starter-level-page .sn-lesson-icon svg{display:block;width:18px;height:18px}
+
+/* Curriculum accents use the content-type palette without changing lesson status. */
+.starter-level-page .sn-unit-lesson[data-lesson-type="grammar"]{--sn-lesson-accent:#b84a20}
+.starter-level-page .sn-unit-lesson[data-lesson-type="vocabulary"]{--sn-lesson-accent:#367a96}
+.starter-level-page .sn-unit-lesson[data-lesson-type="practice"]{--sn-lesson-accent:#8b5cf6;--sn-lesson-label:#7040ca}
+.starter-level-page .sn-unit-lesson[data-lesson-type="conversation"],
+.starter-level-page .sn-unit-lesson[data-lesson-type="conversations"]{--sn-lesson-accent:#4f7d68}
+.starter-level-page .sn-unit-lesson[data-lesson-type="podcast"]{--sn-lesson-accent:#64748b}
+.starter-level-page .sn-unit-lesson[data-lesson-type="reading"],
+.starter-level-page .sn-unit-lesson[data-lesson-type="readings"]{--sn-lesson-accent:#a16207}
+.starter-level-page .sn-unit-lesson[data-lesson-type="resource"],
+.starter-level-page .sn-unit-lesson[data-lesson-type="resources"]{--sn-lesson-accent:#78716c}
+.starter-level-page .sn-unit-lesson[data-lesson-type]{box-shadow:inset 3px 0 0 var(--sn-lesson-accent,transparent)}
+.starter-level-page .sn-unit-lesson[data-lesson-type] .sn-lesson-info small,
+.starter-level-page .sn-unit-lesson.is-pending[data-lesson-type] .sn-lesson-info small{color:var(--sn-lesson-label,var(--sn-lesson-accent,#77716b));font-weight:600}
