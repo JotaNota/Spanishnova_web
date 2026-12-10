@@ -1,61 +1,97 @@
 # Hobbies Vocabulary in Spanish
 
-Learn Spanish hobby vocabulary for talking about free time, interests, and favorite activities.
+Learn to talk about what you enjoy doing in your free time.
 
-## Vocabulary
+## Vocabulario
 
-### Creative Hobbies
+### Arte y entretenimiento – Art and entertainment
 
-- **leer** -> to read
-- **dibujar** -> to draw
-- **pintar** -> to paint
-- **cocinar** -> to cook
-- **escribir** -> to write
-- **tocar un instrumento** -> to play an instrument
+- **leer libros** – to read books
+- **dibujar** – to draw
+- **pintar** – to paint
+- **cantar** – to sing
+- **tocar un instrumento** – to play an instrument
+- **escuchar música** – to listen to music
+- **ver películas** – to watch movies
+- **jugar a videojuegos** – to play video games
 
-### Active and Relaxing Hobbies
+### Actividades físicas – Physical activities
 
-- **bailar** -> to dance
-- **correr** -> to run
-- **nadar** -> to swim
-- **ver pel?culas** -> to watch movies
-- **escuchar m?sica** -> to listen to music
-- **jugar videojuegos** -> to play video games
+- **bailar** – to dance
+- **nadar** – to swim
+- **correr** – to run
+- **caminar** – to walk
+- **montar en bicicleta** – to ride a bike
+- **hacer deporte** – to play sports
 
-## Common Phrases
+### Otros pasatiempos – Other hobbies
 
-- **Mi pasatiempo favorito es leer.** -> My favorite hobby is reading.
-- **Me gusta cocinar los fines de semana.** -> I like to cook on weekends.
-- **Quiero aprender a pintar.** -> I want to learn to paint.
-- **Escucho m?sica para relajarme.** -> I listen to music to relax.
+- **cocinar** – to cook
+- **viajar** – to travel
+- **tomar fotos** – to take photos
+- **escribir** – to write
+- **salir con amigos** – to go out with friends
+- **la fotografía** – photography
 
-## Fun Phrase
+Use me gusta with an infinitive: Me gusta leer. Use me gustan with plural nouns: Me gustan las películas.
 
-**Tengo demasiados pasatiempos y muy poco tiempo libre.** -> I have too many hobbies and too little free time.
+## Frases comunes
 
-## Exercises
+- **Me gusta leer libros.** – I like reading books.
+- **Me encanta escuchar música.** – I love listening to music.
+- **No me gusta correr.** – I do not like running.
+- **Mi pasatiempo favorito es cocinar.** – My favorite hobby is cooking.
+- **Juego a videojuegos los sábados.** – I play video games on Saturdays.
+- **Salgo con mis amigos los fines de semana.** – I go out with my friends on weekends.
+- **Quiero aprender a pintar.** – I want to learn to paint.
+- **Me gustan las películas.** – I like movies.
 
-### Translate
+## Ejercicios
 
-1. My favorite hobby is reading.
+### Traducir
 
-   Mi pasatiempo favorito es leer.
+1. I like reading books.
 
-2. I like to cook on weekends.
+   Me gusta leer libros.
 
-   Me gusta cocinar los fines de semana.
+2. I love listening to music.
 
-### Complete
+   Me encanta escuchar música.
 
-1. Quiero _____ aprender a pintar.
+3. I do not like running.
+
+   No me gusta correr.
+
+4. My favorite hobby is cooking.
+
+   Mi pasatiempo favorito es cocinar.
+
+5. I play video games on Saturdays.
+
+   Juego a videojuegos los sábados.
+
+6. I go out with my friends on weekends.
+
+   Salgo con mis amigos los fines de semana.
+
+7. I want to learn to paint.
 
    Quiero aprender a pintar.
 
-2. Mi _____ pasatiempo favorito es leer.
+8. I like movies.
 
-   Mi pasatiempo favorito es leer.
+   Me gustan las películas.
 
-## Questions
+### Complete these tasks.
 
-1. ?Cu?l es tu pasatiempo favorito?
-2. ?Qu? pasatiempo quieres aprender?
+- **Arte:** Name three creative hobbies.
+- **Actividades físicas:** Say which activities you like and dislike.
+- **Tiempo libre:** Describe what you do on weekends.
+
+## Preguntas – Questions
+
+1. ¿Cuál es tu pasatiempo favorito?
+2. ¿Te gusta leer?
+3. ¿Qué tipo de música escuchas?
+4. ¿Tocas un instrumento?
+5. ¿Qué haces los fines de semana?

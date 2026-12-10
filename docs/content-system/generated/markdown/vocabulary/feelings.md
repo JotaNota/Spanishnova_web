@@ -1,60 +1,107 @@
 # Feelings Vocabulary in Spanish
 
-Learn Spanish words for feelings and emotions so you can describe your mood and understand others.
+Learn to describe your emotions, physical needs and how you feel in Spanish.
 
-## Vocabulary
+## Vocabulario
 
-### Basic Feelings
+### Emociones – Emotions
 
-- **feliz** -> happy
-- **triste** -> sad
-- **enojado** -> angry
-- **nervioso** -> nervous
-- **tranquilo** -> calm
-- **cansado** -> tired
+- **feliz** – happy
+- **triste** – sad
+- **enojado / enojada** – angry
+- **nervioso / nerviosa** – nervous
+- **tranquilo / tranquila** – calm
+- **preocupado / preocupada** – worried
+- **aburrido / aburrida** – bored
+- **emocionado / emocionada** – excited
 
-### More Emotions
+### Estados – States
 
-- **preocupado** -> worried
-- **orgulloso** -> proud
-- **sorprendido** -> surprised
-- **aburrido** -> bored
-- **confundido** -> confused
+- **cansado / cansada** – tired
+- **enfermo / enferma** – sick
+- **ocupado / ocupada** – busy
+- **libre** – free
+- **bien** – well
+- **mal** – unwell
 
-## Common Phrases
+### Sensaciones – Physical sensations
 
-- **Estoy feliz hoy.** -> I am happy today.
-- **Me siento un poco nervioso.** -> I feel a little nervous.
-- **Ella est? preocupada.** -> She is worried.
-- **Necesito estar tranquilo.** -> I need to be calm.
+- **tener hambre** – to be hungry
+- **tener sed** – to be thirsty
+- **tener sueño** – to be sleepy
+- **tener frío** – to be cold
+- **tener calor** – to be hot
+- **tener miedo** – to be afraid
 
-## Fun Phrase
+Use estar with emotions and states, and tener with hambre, sed, sueño, frío, calor and miedo.
 
-**Tengo muchas emociones y solo una taza de caf?.** -> I have many emotions and only one cup of coffee.
+## Frases comunes
 
-## Exercises
+- **Estoy feliz hoy.** – I am happy today.
+- **Ana está cansada.** – Ana is tired.
+- **Estoy un poco nervioso.** – I am a little nervous.
+- **Tengo hambre.** – I am hungry.
+- **¿Tienes sed?** – Are you thirsty?
+- **Tengo mucho sueño.** – I am very sleepy.
+- **Mi hermano está enfermo.** – My brother is sick.
+- **Hoy estoy ocupado.** – I am busy today.
+- **Me siento bien.** – I feel well.
+- **No tengo frío.** – I am not cold.
 
-### Translate
+## Ejercicios
+
+### Traducir
 
 1. I am happy today.
 
    Estoy feliz hoy.
 
-2. I feel a little nervous.
+2. Ana is tired.
 
-   Me siento un poco nervioso.
+   Ana está cansada.
 
-### Complete
+3. I am a little nervous.
 
-1. Ella _____ est? preocupada.
+   Estoy un poco nervioso.
 
-   Ella est? preocupada.
+4. I am hungry.
 
-2. Estoy _____ feliz hoy.
+   Tengo hambre.
 
-   Estoy feliz hoy.
+5. Are you thirsty?
 
-## Questions
+   ¿Tienes sed?
 
-1. ?C?mo te sientes hoy?
-2. ?Qu? te pone feliz?
+6. I am very sleepy.
+
+   Tengo mucho sueño.
+
+7. My brother is sick.
+
+   Mi hermano está enfermo.
+
+8. I am busy today.
+
+   Hoy estoy ocupado.
+
+9. I feel well.
+
+   Me siento bien.
+
+10. I am not cold.
+
+   No tengo frío.
+
+### Complete these tasks.
+
+- **Emociones:** Describe how you feel today.
+- **Estados:** Describe how two people feel.
+- **Sensaciones:** Say which physical needs you have now.
+
+## Preguntas – Questions
+
+1. ¿Cómo te sientes hoy?
+2. ¿Estás cansado o cansada?
+3. ¿Tienes hambre?
+4. ¿Cuándo tienes sueño?
+5. ¿Estás ocupado u ocupada hoy?
