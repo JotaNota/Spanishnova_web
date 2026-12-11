@@ -281,8 +281,20 @@ def main():
     parser.add_argument("--dry-run-grammar-order", action="store_true", help="Preview grammar menu_order changes from roadmap priority.")
     parser.add_argument("--sync-grammar-order", action="store_true", help="Update grammar menu_order from roadmap priority.")
     parser.add_argument("--slug", help="Only process one base_slug.")
+    parser.add_argument("--local-batch", action="store_true", help="Import selected HTML into the registered Windows LocalWP site without REST credentials.")
+    parser.add_argument("--slugs", nargs="+", help="Explicit base_slug list for --local-batch.")
+    parser.add_argument("--replace-drafts", action="store_true", help="Allow replacing tracked drafts that have no newer WordPress edits, with backups.")
     args = parser.parse_args()
     roadmap_path = ROADMAPS[args.type]
+
+    if args.local_batch:
+        if not args.slugs or any((args.dry_run, args.check_auth, args.upload_one, args.sync_status, args.sync_route_meta, args.audit_grammar, args.dry_run_grammar_order, args.sync_grammar_order, args.slug)):
+            parser.error("--local-batch requires --slugs and cannot be combined with other modes.")
+        from spanishnova_upload.local import local_batch
+        local_batch(args.type, roadmap_path, args.slugs, args.replace_drafts)
+        return
+    if args.slugs or args.replace_drafts:
+        parser.error("--slugs and --replace-drafts require --local-batch.")
 
     if args.check_auth:
         env = load_env()

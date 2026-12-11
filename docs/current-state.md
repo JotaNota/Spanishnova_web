@@ -19,6 +19,11 @@ Track what exists, what is in progress, and what still needs work.
 
 ## Implemented
 
+### LocalWP content upload
+
+- `upload_posts.py --local-batch --slugs ...` supports selected drafts on Windows LocalWP without REST application passwords. Existing REST modes remain available. Windows runtime integration has not yet been tested on the user's site.
+
+
 ### Theme foundation
 
 - Theme setup file exists: `inc/setup.php`

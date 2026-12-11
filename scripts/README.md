@@ -71,7 +71,13 @@ Los metadatos del roadmap no aparecen dentro del post.
 
 ---
 
-## Archivo local necesario
+## Carga local sin API REST (Windows LocalWP)
+
+`python scripts/upload_posts.py --type vocabulary --local-batch --slugs colors personal-information`
+
+Detecta el sitio registrado, su PHP y su puerto de base de datos desde LocalWP. El sitio debe estar iniciado. No lee `.env.local`. Crea borradores para HTML seleccionados en estado `not-created` o `planned`, conserva los slugs de WordPress, impide duplicados y actualiza el CSV. Los posts publicados quedan protegidos. `--replace-drafts` permite actualizar borradores con ID registrado y sin modificaciones posteriores a la última fecha conocida; conserva una copia fuera del directorio público. Si hay conflictos se informa cada elemento bloqueado. Los cambios locales en HTML no se sobrescriben.
+
+## Archivo local necesario (modo REST anterior)
 
 El script necesita un archivo local:
 
