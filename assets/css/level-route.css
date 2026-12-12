@@ -638,3 +638,101 @@
 .starter-level-page .sn-unit-lesson[data-lesson-type]{box-shadow:inset 3px 0 0 var(--sn-lesson-accent,transparent)}
 .starter-level-page .sn-unit-lesson[data-lesson-type] .sn-lesson-info small,
 .starter-level-page .sn-unit-lesson.is-pending[data-lesson-type] .sn-lesson-info small{color:var(--sn-lesson-label,var(--sn-lesson-accent,#77716b));font-weight:600}
+
+/* Navigation between adjacent learning levels. */
+.sn-level-pagination {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 20px;
+  background: #fffaf5;
+}
+
+.sn-level-pagination-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.sn-level-pagination-prev {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+
+.sn-level-pagination-next {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  text-align: right;
+}
+
+.sn-level-pagination-copy {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.sn-level-pagination-copy > span,
+.sn-level-pagination-position {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.sn-level-pagination-copy strong {
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.sn-level-pagination-next strong,
+.sn-level-pagination-arrow {
+  color: var(--orange);
+}
+
+.sn-level-pagination-arrow {
+  flex: 0 0 auto;
+  font-size: 1.2rem;
+}
+
+.sn-level-pagination-position {
+  grid-column: 2;
+  grid-row: 1;
+  white-space: nowrap;
+}
+
+.sn-level-pagination-link:hover strong {
+  text-decoration: underline;
+}
+
+.sn-level-pagination-link:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+@media (max-width: 520px) {
+  .sn-level-pagination {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .sn-level-pagination-link {
+    gap: 5px;
+  }
+
+  .sn-level-pagination-copy strong {
+    font-size: 0.85rem;
+  }
+
+  .sn-level-pagination-copy > span,
+  .sn-level-pagination-position {
+    font-size: 0.68rem;
+  }
+}
