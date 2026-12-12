@@ -38,6 +38,17 @@ foreach ($level_slugs as $level_slug => $level_label) {
 }
 
 $level_slug = $is_level_term ? $current_term->slug : '';
+
+$level_order = array_keys($level_slugs);
+$level_position = array_search($level_slug, $level_order, true);
+$level_links_by_slug = array_column($level_links, null, 'slug');
+$previous_level = $level_position !== false && $level_position > 0
+  ? ($level_links_by_slug[$level_order[$level_position - 1]] ?? null)
+  : null;
+$next_level = $level_position !== false && $level_position < count($level_order) - 1
+  ? ($level_links_by_slug[$level_order[$level_position + 1]] ?? null)
+  : null;
+
 $curricula = [];
 if (in_array($level_slug, ['starter', 'beginner', 'intermediate', 'upper-intermediate', 'advanced', 'proficiency'], true)) {
   require_once get_template_directory() . '/inc/level-route-curriculum.php';
@@ -328,6 +339,32 @@ unset($level_module);
       </div>
     <?php endif; ?>
   </section>
+
+  <?php if ($previous_level || $next_level) : ?>
+    <nav class="sn-level-pagination" aria-label="Previous and next learning levels">
+      <?php if ($previous_level) : ?>
+        <a class="sn-level-pagination-link sn-level-pagination-prev" href="<?php echo esc_url($previous_level['url']); ?>" rel="prev">
+          <span class="sn-level-pagination-arrow" aria-hidden="true">&#8592;</span>
+          <span class="sn-level-pagination-copy">
+            <span>Previous level</span>
+            <strong><?php echo esc_html($previous_level['label']); ?></strong>
+          </span>
+        </a>
+      <?php endif; ?>
+      <span class="sn-level-pagination-position" aria-label="<?php echo esc_attr(sprintf('Level %d of %d', $level_position + 1, count($level_order))); ?>">
+        <?php echo esc_html($level_position + 1); ?> / <?php echo esc_html(count($level_order)); ?>
+      </span>
+      <?php if ($next_level) : ?>
+        <a class="sn-level-pagination-link sn-level-pagination-next" href="<?php echo esc_url($next_level['url']); ?>" rel="next">
+          <span class="sn-level-pagination-copy">
+            <span>Next level</span>
+            <strong><?php echo esc_html($next_level['label']); ?></strong>
+          </span>
+          <span class="sn-level-pagination-arrow" aria-hidden="true">&#8594;</span>
+        </a>
+      <?php endif; ?>
+    </nav>
+  <?php endif; ?>
 </main>
 
 <?php get_footer(); ?>
