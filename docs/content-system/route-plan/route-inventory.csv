@@ -1,33 +1,32 @@
 pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CPT,Slug,Estado
-route-324,,A1 · Starter,1,First sentences,Nouns and articles,Unidad,,,,Agrupador
-route-325,060,A1 · Starter,1,First sentences,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Por verificar
-route-002,,A1 · Starter,1,First sentences,,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
-route-003,,A1 · Starter,1,First sentences,,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe (por vincular)
-route-353,021,A1 · Starter,1,First sentences,,Lección,Classroom objects,Vocabulary,%f0%9f%94%a4utiles-escolares-school-supplies,Por verificar
-route-327,,A1 · Starter,1,First sentences,,Lección,My first Spanish words,Podcast,first-words,Por verificar
-route-328,,A1 · Starter,1,First sentences,Describing objects,Unidad,,,,Agrupador
-route-006,2,A1 · Starter,1,First sentences,,Lección,SER,Grammar,ser-presente,Existe (por vincular)
-route-004,,A1 · Starter,1,First sentences,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe (por vincular)
-route-329,066,A1 · Starter,1,First sentences,,Lección,Colors,Vocabulary,a1-vocabulary-colors,Por verificar
-route-332,,A1 · Starter,2,People and places,Identity and professions,Unidad,,,,Agrupador
-route-098,,A1 · Starter,2,People and places,,Lección,"Question words - pronombres interrogativos: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Por verificar
-route-333,067,A1 · Starter,2,People and places,,Lección,"Professions, countries and nationalities",Vocabulary,a1-vocabulary-professions,Por verificar
-route-007,,A1 · Starter,2,People and places,,Lección,Describe people,Practice,practice-verb-ser,Existe (por vincular)
-route-331,,A1 · Starter,2,People and places,,Lección,Introducing yourself,Conversation,introducing-yourself,Por verificar
-route-335,,A1 · Starter,2,People and places,States and locations,Unidad,,,,Agrupador
-route-010,3,A1 · Starter,2,People and places,,Lección,ESTAR,Grammar,estar-presente,Existe (por vincular)
-route-051,26,A1 · Starter,2,People and places,,Lección,Adverbs of place,Grammar,adverbios-lugar,Existe (por vincular)
-route-336,006,A1 · Starter,2,People and places,,Lección,"Feelings, states and places",Vocabulary,feelings,Por verificar
-route-013,,A1 · Starter,2,People and places,,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Por verificar
-route-334,,A1 · Starter,2,People and places,,Lección,Where is everyone?,Podcast,where-is-everyone,Por verificar
-route-337,,A1 · Starter,2,People and places,,Lección,Meet someone new,Conversation,meet-someone,Por verificar
+route-324,,A1 · Starter,1,Identity and descriptions,Introducing yourself,Unidad,,,,Agrupador
+route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Por verificar
+route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe (por vincular)
+route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,"Professions, countries and nationalities",Vocabulary,a1-vocabulary-professions,Por verificar
+route-331,,A1 · Starter,1,Identity and descriptions,,Lección,Introducing yourself,Conversation,introducing-yourself,Por verificar
+route-604,,A1 · Starter,1,Identity and descriptions,,Lección,Street interviews: Who are you?,Podcast,street-interviews,Por crear
+route-332,,A1 · Starter,1,Identity and descriptions,Describing people,Unidad,,,,Agrupador
+route-004,,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe (por vincular)
+route-007,,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe (por vincular)
+route-328,,A1 · Starter,2,"Objects, states and locations",Identifying and describing objects,Unidad,,,,Agrupador
+route-002,,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
+route-003,,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe (por vincular)
+route-353,021,A1 · Starter,2,"Objects, states and locations",,Lección,Classroom objects,Vocabulary,%f0%9f%94%a4utiles-escolares-school-supplies,Por verificar
+route-329,066,A1 · Starter,2,"Objects, states and locations",,Lección,Colors,Vocabulary,a1-vocabulary-colors,Por verificar
+route-335,,A1 · Starter,2,"Objects, states and locations",States and locations,Unidad,,,,Agrupador
+route-010,3,A1 · Starter,2,"Objects, states and locations",,Lección,ESTAR,Grammar,estar-presente,Existe (por vincular)
+route-051,26,A1 · Starter,2,"Objects, states and locations",,Lección,Adverbs of place,Grammar,adverbios-lugar,Existe (por vincular)
+route-336,006,A1 · Starter,2,"Objects, states and locations",,Lección,"Feelings, states and places",Vocabulary,feelings,Por verificar
+route-013,,A1 · Starter,2,"Objects, states and locations",,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Por verificar
+route-334,,A1 · Starter,2,"Objects, states and locations",,Lección,Where is everyone?,Podcast,where-is-everyone,Por verificar
+route-337,,A1 · Starter,2,"Objects, states and locations",,Lección,Meet someone new,Conversation,meet-someone,Por verificar
 route-338,,A1 · Starter,3,Actions in progress,Everyday activities,Unidad,,,,Agrupador
 route-600,,A1 · Starter,3,Actions in progress,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe (por vincular)
 route-339,124,A1 · Starter,3,Actions in progress,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Por verificar
 route-015,,A1 · Starter,3,Actions in progress,,Lección,Basic verbs,Practice,basic-verbs,Existe (por vincular)
-route-017,,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe (por vincular)
 route-340,,A1 · Starter,3,Actions in progress,,Lección,A day at home,Podcast,day-at-home,Por verificar
 route-341,,A1 · Starter,3,Actions in progress,Activities and hobbies,Unidad,,,,Agrupador
+route-017,,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe (por vincular)
 route-343,,A1 · Starter,3,Actions in progress,,Lección,Irregular gerunds,Grammar,irregular-gerunds,Por verificar
 route-342,013,A1 · Starter,3,Actions in progress,,Lección,Hobbies and free time,Vocabulary,hobbies,Por verificar
 route-018,,A1 · Starter,3,Actions in progress,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Por verificar
@@ -82,6 +81,7 @@ route-053,11,A1 · Starter,8,Places and movement,,Lección,IR A + infinitive,Gra
 route-376,071,A1 · Starter,8,Places and movement,,Lección,Transportation,Vocabulary,a1-vocabulary-transportation,Por verificar
 route-055,,A1 · Starter,8,Places and movement,,Lección,Where are you going?,Conversation,where-are-you-going,Por verificar
 route-378,,A1 · Starter,9,Questions and communication,Asking for information,Unidad,,,,Agrupador
+route-098,,A1 · Starter,9,Questions and communication,,Lección,"Question words - pronombres interrogativos: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Por verificar
 route-379,128,A1 · Starter,9,Questions and communication,,Lección,Personal information,Vocabulary,a1-vocabulary-personal-information,Por verificar
 route-381,,A1 · Starter,9,Questions and communication,,Lección,A phone conversation,Podcast,phone-conversation,Por verificar
 route-058,,A1 · Starter,9,Questions and communication,Time and dates,Unidad,,,,Agrupador
