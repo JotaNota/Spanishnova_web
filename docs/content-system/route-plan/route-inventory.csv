@@ -2,7 +2,8 @@ pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CP
 route-324,,A1 · Starter,1,Identity and descriptions,Introducing yourself,Unidad,,,,Agrupador
 route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Por verificar
 route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe (por vincular)
-route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,"Professions, countries and nationalities",Vocabulary,a1-vocabulary-professions,Por verificar
+route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,a1-vocabulary-professions,Por verificar
+route-605,,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Por verificar
 route-331,,A1 · Starter,1,Identity and descriptions,,Lección,Introducing yourself,Conversation,introducing-yourself,Por verificar
 route-604,,A1 · Starter,1,Identity and descriptions,,Lección,Street interviews: Who are you?,Podcast,street-interviews,Por crear
 route-332,,A1 · Starter,1,Identity and descriptions,Describing people,Unidad,,,,Agrupador
