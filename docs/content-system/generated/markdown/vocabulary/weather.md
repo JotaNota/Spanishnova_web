@@ -1,61 +1,90 @@
 # Weather Vocabulary in Spanish
 
-Learn useful Spanish weather vocabulary for talking about the forecast, seasons, and everyday plans.
+Describe the weather and name the four seasons.
 
-## Vocabulary
+## Vocabulario
 
-### Weather Conditions
+### El tiempo – Weather
 
-- **el tiempo** -> weather
-- **el sol** -> sun
-- **la lluvia** -> rain
-- **la nieve** -> snow
-- **el viento** -> wind
-- **la tormenta** -> storm
+- **el tiempo** – weather
+- **el sol** – sun
+- **la lluvia** – rain
+- **la nieve** – snow
+- **el viento** – wind
+- **la nube** – cloud
+- **la tormenta** – storm
+- **el pronóstico** – forecast
 
-### Descriptions
+### Estaciones – Seasons
 
-- **hace calor** -> it is hot
-- **hace fr?o** -> it is cold
-- **est? soleado** -> it is sunny
-- **est? nublado** -> it is cloudy
-- **llueve** -> it is raining
-- **el pron?stico** -> forecast
+- **la primavera** – spring
+- **el verano** – summer
+- **el otoño** – autumn / fall
+- **el invierno** – winter
 
-## Common Phrases
+### Expresiones – Expressions
 
-- **?Qu? tiempo hace hoy?** -> What is the weather like today?
-- **Hace mucho calor.** -> It is very hot.
-- **Parece que va a llover.** -> It looks like it is going to rain.
-- **Necesito un paraguas.** -> I need an umbrella.
+- **hace calor** – it is hot
+- **hace frío** – it is cold
+- **hace viento** – it is windy
+- **está soleado** – it is sunny
+- **está nublado** – it is cloudy
+- **llueve** – it is raining
+- **nieva** – it is snowing
 
-## Fun Phrase
+## Frases comunes
 
-**No hay mal tiempo, solo ropa equivocada.** -> There is no bad weather, only the wrong clothes.
+- **¿Qué tiempo hace hoy?** – What is the weather like today?
+- **Hace mucho calor.** – It is very hot.
+- **Hoy está nublado.** – It is cloudy today.
+- **Llueve en la ciudad.** – It is raining in the city.
+- **En invierno hace frío.** – It is cold in winter.
+- **En verano hace calor.** – It is hot in summer.
+- **Me gusta la primavera.** – I like spring.
+- **Necesito un paraguas.** – I need an umbrella.
 
-## Exercises
+## Ejercicios
 
-### Translate
+### Traducir
 
 1. What is the weather like today?
 
-   ?Qu? tiempo hace hoy?
+   ¿Qué tiempo hace hoy?
 
-2. It is very hot.
+2. It is cold in winter.
 
-   Hace mucho calor.
+   En invierno hace frío.
 
-### Complete
+3. It is cloudy today.
 
-1. Parece _____ que va a llover.
+   Hoy está nublado.
 
-   Parece que va a llover.
+4. I like spring.
 
-2. ?Qu? _____ tiempo hace hoy?
+   Me gusta la primavera.
 
-   ?Qu? tiempo hace hoy?
+5. It is raining in the city.
 
-## Questions
+   Llueve en la ciudad.
 
-1. ?Qu? tiempo hace hoy donde vives?
-2. ?Prefieres el verano o el invierno?
+6. I need an umbrella.
+
+   Necesito un paraguas.
+
+7. It is hot in summer.
+
+   En verano hace calor.
+
+### Complete these tasks.
+
+- **Tiempo:** Describe the weather in your city with three expressions.
+- **Estaciones:** Name the four seasons and choose one. Describe its weather.
+- **Conversación:** Ask someone about the weather where they are.
+
+## Preguntas – Questions
+
+1. ¿Qué tiempo hace hoy donde vives?
+2. ¿Hace frío o calor?
+3. ¿Está soleado o nublado?
+4. ¿Te gusta el invierno?
+5. ¿Qué tiempo hace en verano en tu ciudad?

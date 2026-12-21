@@ -1,94 +1,90 @@
 # Everyday activities
 
-Learn to talk about the activities you do during a typical day.
+Name everyday actions and describe what people are doing now.
 
 ## Vocabulario
 
-### Por la mañana – In the morning
+### En casa – At home
 
-- **despertarse** – to wake up
-- **levantarse** – to get up
-- **ducharse** – to shower
-- **vestirse** – to get dressed
+- **comer** – to eat
+- **beber** – to drink
+- **cocinar** – to cook
 - **desayunar** – to have breakfast
-- **salir de casa** – to leave home
+- **leer** – to read
+- **ver la televisión** – to watch TV
+- **descansar** – to rest
 
 ### Durante el día – During the day
 
 - **trabajar** – to work
 - **estudiar** – to study
-- **almorzar** – to have lunch
-- **hacer compras** – to go shopping
+- **escribir** – to write
+- **hablar por teléfono** – to talk on the phone
 - **caminar** – to walk
+- **comprar** – to buy
+- **hacer compras** – to go shopping
+
+### En movimiento – On the move
+
+- **correr** – to run
+- **salir de casa** – to leave home
 - **volver a casa** – to return home
-
-### Por la noche – In the evening
-
-- **cenar** – to have dinner
-- **descansar** – to rest
-- **ver la televisión** – to watch TV
-- **leer** – to read
-- **acostarse** – to go to bed
-- **dormir** – to sleep
+- **ir al parque** – to go to the park
+- **esperar** – to wait
+- **conducir** – to drive
 
 ## Frases comunes
 
-- **Me despierto a las siete.** – I wake up at seven.
-- **Me ducho por la mañana.** – I shower in the morning.
-- **Desayuno en casa.** – I have breakfast at home.
-- **Trabajo de lunes a viernes.** – I work from Monday to Friday.
-- **Almuerzo a las doce.** – I have lunch at twelve.
-- **Vuelvo a casa a las seis.** – I return home at six.
-- **Ceno con mi familia.** – I have dinner with my family.
-- **Me acuesto a las diez.** – I go to bed at ten.
+- **¿Qué estás haciendo?** – What are you doing?
+- **Estoy desayunando.** – I’m having breakfast.
+- **Ana está leyendo.** – Ana is reading.
+- **Luis está hablando por teléfono.** – Luis is talking on the phone.
+- **Estamos comprando comida.** – We’re buying food.
+- **Ellos están caminando.** – They’re walking.
+- **Marta no está trabajando. Está descansando.** – Marta isn’t working. She is resting.
+- **¿Está cocinando Pedro?** – Is Pedro cooking?
 
 ## Ejercicios
 
 ### Traducir
 
-1. I wake up at seven.
+1. What are you doing?
 
-   Me despierto a las siete.
+   ¿Qué estás haciendo?
 
-2. I shower in the morning.
+2. I’m having breakfast.
 
-   Me ducho por la mañana.
+   Estoy desayunando.
 
-3. I have breakfast at home.
+3. Ana is reading.
 
-   Desayuno en casa.
+   Ana está leyendo.
 
-4. I work from Monday to Friday.
+4. We’re buying food.
 
-   Trabajo de lunes a viernes.
+   Estamos comprando comida.
 
-5. I have lunch at twelve.
+5. Is Pedro cooking?
 
-   Almuerzo a las doce.
+   ¿Está cocinando Pedro?
 
-6. I return home at six.
+6. Marta isn’t working. She is resting.
 
-   Vuelvo a casa a las seis.
+   Marta no está trabajando. Está descansando.
 
-7. I have dinner with my family.
+7. They’re walking.
 
-   Ceno con mi familia.
-
-8. I go to bed at ten.
-
-   Me acuesto a las diez.
+   Ellos están caminando.
 
 ### Complete these tasks.
 
-- **Mañana:** Describe your morning routine.
-- **Durante el día:** Say what you do at midday.
-- **Noche:** Write three sentences about your evening.
+- **En casa:** Mime three activities and ask someone to say what you are doing.
+- **Durante el día:** Choose two people. Describe what they are doing now.
+- **Preguntas:** Ask someone about three activities using ¿Estás...?
 
 ## Preguntas – Questions
 
-1. ¿A qué hora te despiertas?
-2. ¿Dónde desayunas?
-3. ¿Trabajas o estudias?
-4. ¿A qué hora almuerzas?
-5. ¿Qué haces por la noche?
-6. ¿A qué hora te acuestas?
+1. ¿Qué estás haciendo ahora?
+2. ¿Estás trabajando o estudiando?
+3. ¿Estás comiendo?
+4. ¿Qué está haciendo tu amigo o amiga?
