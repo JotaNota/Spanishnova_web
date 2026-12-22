@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Create the selected A1 lessons as local drafts. Preserve existing posts."""
+"""Create the selected A1 lessons as local drafts, or explicitly publish them."""
+import argparse
 import csv
 import json
 import subprocess
@@ -25,6 +26,9 @@ TYPE_MAP = {"Grammar": "grammar", "Practice": "practice", "Conversation": "conve
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--publish', action='store_true', help='Publish only the existing selected Starter lessons on LocalWP; never create posts in this mode.')
+    args = parser.parse_args()
     with ROUTE.open(encoding="utf-8-sig", newline="") as handle:
         route = list(csv.DictReader(handle))
     payload = []
@@ -45,7 +49,7 @@ def main():
                         "post_tags": tags}, "last_seen": "", "last_upload": "",
                         "route_block": row["Módulo"], "route_step": ""})
     command, site_root, domain, port = local_runtime()
-    request = {"domain": domain, "port": port, "create_missing_only": True,
+    request = {"domain": domain, "port": port, "create_missing_only": not args.publish, "publish_selected": args.publish,
                "posts": payload, "backup_dir": str(site_root / "spanishnova-upload-backups")}
     result = subprocess.run(command, input=json.dumps(request, ensure_ascii=False).encode("utf-8"),
                             stdout=subprocess.PIPE, stderr=subprocess.PIPE, cwd=site_root)

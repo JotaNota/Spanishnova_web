@@ -113,6 +113,85 @@ function sn_backup($post, $dir) {
     }
 }
 
+/* Explicit publication of the selected local posts. Never create or replace content. */
+if (!empty($input['publish_selected'])) {
+    $errors = [];
+    $selected = [];
+    $seen = [];
+    foreach ($input['posts'] as $row) {
+        $base = $row['base_slug'];
+        try {
+            if (!in_array($row['cpt'], ['grammar', 'practice', 'conversations'], true)
+                || !post_type_exists($row['cpt'])) {
+                throw new RuntimeException("Unexpected post type.");
+            }
+            $post = sn_find_post($row);
+            if (!$post || $post->post_name !== $row['wp_slug']
+                || $post->post_title !== $row['title']
+                || !in_array($post->post_status, ['draft', 'publish'], true)
+                || trim($post->post_content) === '') {
+                throw new RuntimeException("Expected draft or published lesson not found.");
+            }
+            if (isset($seen[$post->ID])) {
+                throw new RuntimeException("Duplicate selected post.");
+            }
+            if (!current_user_can('publish_posts') || !current_user_can('edit_post', $post->ID)) {
+                throw new RuntimeException("Insufficient permissions.");
+            }
+            if (wp_unique_post_slug($post->post_name, $post->ID, 'publish', $post->post_type, $post->post_parent) !== $post->post_name) {
+                throw new RuntimeException("Slug would change on publication.");
+            }
+            $seen[$post->ID] = true;
+            $selected[$base] = $post;
+        } catch (Throwable $e) {
+            $errors[$base] = $e->getMessage();
+        }
+    }
+    if (!$errors) {
+        foreach ($selected as $base => $post) {
+            if ($post->post_status === 'draft') {
+                try {
+                    sn_backup($post, $input['backup_dir']);
+                } catch (Throwable $e) {
+                    $errors[$base] = $e->getMessage();
+                }
+            }
+        }
+    }
+    if ($errors) {
+        foreach ($input['posts'] as $row) {
+            $base = $row['base_slug'];
+            sn_result(['base_slug' => $base, 'error' => $errors[$base] ?? 'Publication preflight failed; no posts changed.']);
+        }
+        exit(1);
+    }
+    $failed = false;
+    foreach ($selected as $base => $post) {
+        try {
+            $fresh = get_post($post->ID);
+            if (!$fresh || $fresh->post_type !== $post->post_type || $fresh->post_name !== $post->post_name
+                || $fresh->post_status !== $post->post_status || $fresh->post_modified_gmt !== $post->post_modified_gmt) {
+                throw new RuntimeException("Post changed after preflight; left unchanged.");
+            }
+            $action = 'already-published';
+            if ($fresh->post_status === 'draft') {
+                wp_publish_post($fresh->ID);
+                $action = 'published';
+            }
+            $saved = get_post($post->ID);
+            if (!$saved || $saved->post_status !== 'publish' || $saved->post_name !== $post->post_name
+                || $saved->post_content !== $post->post_content) {
+                throw new RuntimeException("Publication could not be verified for ID " . $post->ID);
+            }
+            sn_result(['base_slug' => $base, 'action' => $action, 'id' => $post->ID, 'wp_status' => 'publish']);
+        } catch (Throwable $e) {
+            $failed = true;
+            sn_result(['base_slug' => $base, 'error' => $e->getMessage()]);
+        }
+    }
+    exit($failed ? 1 : 0);
+}
+
 /* Reconcile the explicitly selected Starter batch: plan all writes before changing posts. */
 $existing = [];
 $duplicate_actions = [];
