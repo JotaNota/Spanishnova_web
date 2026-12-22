@@ -11,6 +11,8 @@ from .roadmap import read_roadmap_rows
 from .uploader import find_html, split_terms
 
 RESULT_PREFIX = "SN_UPLOAD_RESULT "
+STARTER_VOCABULARY = ["greetings-and-introductions","feelings","places","everyday-activities","numbers","personal-belongings","family","furniture-and-household-objects","work-and-workplaces","food-and-drinks","sports","household-activities","directions-and-locations","transportation","personal-information","meses-y-dias-de-la-semana","weather"]
+STARTER_DUPLICATE_DRAFTS = {"food-and-drinks": 8807, "meses-y-dias-de-la-semana": 8809}
 
 
 def local_runtime():
@@ -71,7 +73,10 @@ def local_runtime():
     return command, site_root, site.get("domain", ""), port
 
 
-def local_batch(content_type, roadmap_path, slugs, replace_drafts=False):
+def local_batch(content_type, roadmap_path, slugs, replace_drafts=False, reconcile_starter=False):
+    if reconcile_starter:
+        if content_type != "vocabulary" or set(slugs) != set(STARTER_VOCABULARY):
+            raise SystemExit("Starter reconciliation requires the complete vocabulary batch.")
     if len(set(slugs)) != len(slugs):
         raise SystemExit("Duplicate requested slugs.")
     fields, rows = read_roadmap_rows(roadmap_path)
@@ -84,7 +89,7 @@ def local_batch(content_type, roadmap_path, slugs, replace_drafts=False):
         if len(matches) != 1:
             raise SystemExit("Missing or ambiguous roadmap row: " + slug)
         row = matches[0]
-        if row.get("status") not in {"not-created", "planned", "draft"}:
+        if row.get("status") not in ({"not-created", "planned", "draft", "published"} if reconcile_starter else {"not-created", "planned", "draft"}):
             raise SystemExit("Protected roadmap status: " + slug)
         html = find_html(row)
         if not html.is_file() or not html.read_text(encoding="utf-8").strip():
@@ -101,15 +106,17 @@ def local_batch(content_type, roadmap_path, slugs, replace_drafts=False):
                         "route_block": row.get("route_block", ""), "route_step": row.get("route_step", "")})
     command, site_root, domain, port = local_runtime()
     request = {"domain": domain, "port": port, "replace_drafts": replace_drafts,
-               "posts": payload, "backup_dir": str(site_root / "spanishnova-upload-backups")}
+               "posts": payload, "backup_dir": str(site_root / "spanishnova-upload-backups"),
+               "reconcile_starter": reconcile_starter,
+               "duplicate_drafts": STARTER_DUPLICATE_DRAFTS if reconcile_starter else {}}
     result = subprocess.run(command, input=json.dumps(request, ensure_ascii=False).encode("utf-8"),
                             stdout=subprocess.PIPE, stderr=subprocess.PIPE, cwd=site_root)
     completed = set()
     failures = 0
     for line in result.stdout.decode("utf-8", errors="replace").splitlines():
-        if not line.startswith(RESULT_PREFIX):
+        if RESULT_PREFIX not in line:
             continue
-        item = json.loads(line[len(RESULT_PREFIX):])
+        item = json.loads(line.split(RESULT_PREFIX, 1)[1])
         slug = item.get("base_slug")
         if slug not in selected or slug in completed:
             raise SystemExit("Unexpected result from LocalWP.")
@@ -119,9 +126,14 @@ def local_batch(content_type, roadmap_path, slugs, replace_drafts=False):
             print(f"{slug}: BLOCKED — {item['error']}")
             continue
         row = selected[slug]
-        row.update(status="draft", wp_post_id=str(item["id"]), wp_slug=item["slug"],
-                   wp_status="draft", last_wp_upload_modified_gmt=item["modified_gmt"],
-                   last_wp_seen_modified_gmt=item["modified_gmt"])
+        wp_status = item.get("wp_status", "draft")
+        row.update(status="published" if wp_status == "publish" else "draft",
+                   wp_post_id=str(item["id"]), wp_slug=item["slug"],
+                   wp_status=wp_status, last_wp_seen_modified_gmt=item["modified_gmt"])
+        if item["action"] in {"created", "updated", "unchanged-identical"}:
+            row["last_wp_upload_modified_gmt"] = item["modified_gmt"]
+        if item.get("cleanup"):
+            print(f"{slug}: {item['cleanup']}")
         print(f"{slug}: {item['action']} — ID {item['id']}")
     success = len(completed) - failures
     if success:

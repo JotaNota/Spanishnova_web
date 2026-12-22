@@ -6,7 +6,7 @@ if (PHP_SAPI !== 'cli') {
 }
 
 function sn_result($value) {
-    echo "SN_UPLOAD_RESULT " . json_encode($value, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) . PHP_EOL;
+    echo PHP_EOL . "SN_UPLOAD_RESULT " . json_encode($value, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE) . PHP_EOL;
 }
 
 $input = json_decode(file_get_contents('php://stdin'), true, 512, JSON_THROW_ON_ERROR);
@@ -49,14 +49,14 @@ if (!$admins) {
 }
 wp_set_current_user((int) $admins[0]);
 
-function sn_find_post($row) {
+function sn_find_post($row, $ignored_ids = []) {
     global $wpdb;
     $type = $row['cpt'];
     $matches = $wpdb->get_col($wpdb->prepare(
         "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s AND (post_name = %s OR post_name = %s OR post_title = %s)",
         $type, $row['wp_slug'], $row['base_slug'], $row['title']
     ));
-    $matches = array_values(array_unique(array_map('intval', $matches)));
+    $matches = array_values(array_diff(array_unique(array_map('intval', $matches)), $ignored_ids));
     $id = (int) $row['wp_post_id'];
     if ($id) {
         $post = get_post($id);
@@ -113,6 +113,85 @@ function sn_backup($post, $dir) {
     }
 }
 
+/* Reconcile the explicitly selected Starter batch: plan all writes before changing posts. */
+$existing = [];
+$duplicate_actions = [];
+$reconcile = !empty($input['reconcile_starter']);
+if ($reconcile) {
+    $errors = [];
+    $selected = [];
+    $seen_post_ids = [];
+    $seen_slugs = [];
+    foreach ($input['posts'] as $row) {
+        $base = $row['base_slug'];
+        try {
+            if ($row['cpt'] !== 'vocabulary' || !post_type_exists('vocabulary')
+                || trim($row['title']) === '' || trim($row['content']) === '') {
+                throw new RuntimeException("Invalid vocabulary content.");
+            }
+            if (isset($seen_slugs[$row['wp_slug']])) {
+                throw new RuntimeException("Duplicate requested WordPress slug.");
+            }
+            $seen_slugs[$row['wp_slug']] = true;
+            // These two draft IDs were created by the first Starter import; never ignore other matches.
+            $duplicate_id = (int) ($input['duplicate_drafts'][$base] ?? 0);
+            $ignored = [];
+            if ($duplicate_id) {
+                $canonical = get_post((int) $row['wp_post_id']);
+                $duplicate = get_post($duplicate_id);
+                if (!$canonical || $canonical->post_type !== 'vocabulary'
+                    || $canonical->post_status !== 'publish' || $canonical->post_name !== $row['wp_slug']) {
+                    throw new RuntimeException("Cannot verify the canonical published post.");
+                }
+                if ($duplicate && $duplicate->post_type === 'vocabulary'
+                    && $duplicate->post_status === 'trash'
+                    && in_array($duplicate->post_name, [$base, $base . '__trashed'], true)) {
+                    $ignored[] = $duplicate_id;
+                }
+                if ($duplicate && $duplicate->post_type === 'vocabulary'
+                    && $duplicate->post_status === 'draft' && $duplicate->post_name === $base
+                    && $duplicate->ID !== $canonical->ID) {
+                    $ignored[] = $duplicate_id;
+                    if ($duplicate->post_title === $row['title']
+                        && trim($duplicate->post_content) === trim($row['content'])
+                        && defined('EMPTY_TRASH_DAYS') && EMPTY_TRASH_DAYS > 0) {
+                        $duplicate_actions[$base] = $duplicate;
+                    } else {
+                        $duplicate_actions[$base] = "Duplicate draft protected (edited or trash disabled).";
+                    }
+                }
+            }
+            $post = sn_find_post($row, $ignored);
+            if ($post) {
+                if (!in_array($post->post_name, [$row['wp_slug'], $base], true)
+                    || !in_array($post->post_status, ['draft', 'publish'], true)) {
+                    throw new RuntimeException("Existing post has an unexpected slug or status; left unchanged.");
+                }
+                if (isset($seen_post_ids[$post->ID])) {
+                    throw new RuntimeException("Multiple roadmap entries resolve to the same WordPress post.");
+                }
+                $seen_post_ids[$post->ID] = true;
+                $existing[$base] = $post;
+            } else {
+                if (!in_array($row['status'], ['planned', 'not-created'], true)) {
+                    throw new RuntimeException("Recorded post not found; no duplicate created.");
+                }
+                sn_terms($row); // Validate taxonomies before any insert.
+            }
+            $selected[$base] = $row;
+        } catch (Throwable $e) {
+            $errors[$base] = $e->getMessage();
+        }
+    }
+    if ($errors) {
+        foreach ($input['posts'] as $row) {
+            $base = $row['base_slug'];
+            sn_result(['base_slug' => $base, 'error' => $errors[$base] ?? 'Batch preflight failed; no changes made.']);
+        }
+        exit(1);
+    }
+}
+
 foreach ($input['posts'] as $row) {
     $base = $row['base_slug'];
     try {
@@ -120,7 +199,38 @@ foreach ($input['posts'] as $row) {
             || trim($row['title']) === '' || trim($row['content']) === '') {
             throw new RuntimeException("Invalid content or missing CPT.");
         }
+        if ($reconcile && isset($existing[$base])) {
+            $post = $existing[$base];
+            $cleanup = '';
+            if (isset($duplicate_actions[$base])) {
+                $duplicate = $duplicate_actions[$base];
+                if (is_string($duplicate)) {
+                    $cleanup = $duplicate;
+                } else {
+                    $fresh = get_post($duplicate->ID);
+                    if (defined('EMPTY_TRASH_DAYS') && EMPTY_TRASH_DAYS > 0
+                        && $fresh && $fresh->post_status === 'draft' && $fresh->post_name === $base
+                        && $fresh->post_title === $row['title']
+                        && trim($fresh->post_content) === trim($row['content'])) {
+                        sn_backup($fresh, $input['backup_dir']);
+                        $trashed = wp_trash_post($fresh->ID);
+                        $cleanup = $trashed && get_post_status($fresh->ID) === 'trash'
+                            ? 'Duplicate draft ' . $fresh->ID . ' moved to trash.'
+                            : 'Duplicate draft could not be trashed; retained.';
+                    } else {
+                        $cleanup = 'Duplicate draft changed after preflight; retained.';
+                    }
+                }
+            }
+            sn_result(['base_slug' => $base, 'id' => $post->ID, 'slug' => $post->post_name,
+                       'modified_gmt' => $post->post_modified_gmt, 'wp_status' => $post->post_status,
+                       'action' => 'existing', 'cleanup' => $cleanup]);
+            continue;
+        }
         $post = sn_find_post($row);
+        if ($reconcile && $post) {
+            throw new RuntimeException("Post appeared after preflight; left unchanged.");
+        }
         if ($post && $post->post_status !== 'draft') {
             throw new RuntimeException("Existing post is not a draft; left unchanged.");
         }
@@ -141,7 +251,7 @@ foreach ($input['posts'] as $row) {
         $terms = sn_terms($row);
         if ($unchanged) {
             sn_result(['base_slug' => $base, 'id' => $post->ID, 'slug' => $post->post_name,
-                       'modified_gmt' => $post->post_modified_gmt, 'action' => 'unchanged']);
+                       'modified_gmt' => $post->post_modified_gmt, 'action' => 'unchanged-identical']);
             continue;
         }
         if ($post) sn_backup($post, $input['backup_dir']);
