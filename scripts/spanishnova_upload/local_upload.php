@@ -121,7 +121,7 @@ if (!empty($input['publish_selected'])) {
     foreach ($input['posts'] as $row) {
         $base = $row['base_slug'];
         try {
-            if (!in_array($row['cpt'], ['grammar', 'practice', 'conversations'], true)
+            if (!in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations'], true)
                 || !post_type_exists($row['cpt'])) {
                 throw new RuntimeException("Unexpected post type.");
             }
@@ -183,7 +183,7 @@ if (!empty($input['publish_selected'])) {
                 || $saved->post_content !== $post->post_content) {
                 throw new RuntimeException("Publication could not be verified for ID " . $post->ID);
             }
-            sn_result(['base_slug' => $base, 'action' => $action, 'id' => $post->ID, 'wp_status' => 'publish']);
+            sn_result(['base_slug' => $base, 'action' => $action, 'id' => $post->ID, 'slug' => $saved->post_name, 'modified_gmt' => $saved->post_modified_gmt, 'wp_status' => 'publish']);
         } catch (Throwable $e) {
             $failed = true;
             sn_result(['base_slug' => $base, 'error' => $e->getMessage()]);

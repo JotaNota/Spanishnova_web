@@ -1,0 +1,343 @@
+{
+  "intro": "Connect recurring situations with the actions that normally follow them.",
+  "overview": {
+    "body": "Use cuando + present indicative to name a situation that regularly occurs. The main clause also uses the present indicative for a habit. Use si for a condition that may or may not occur, rather than assuming it happens.",
+    "use_note": "Present indicative"
+  },
+  "examples": [
+    {
+      "spanish": "Cuando llego a casa, descanso.",
+      "english": "When I get home, I rest."
+    },
+    {
+      "spanish": "Si tengo tiempo, llamo a mi madre.",
+      "english": "If I have time, I call my mother."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "cuando + present, present",
+      "example": "Cuando hace calor, abro la ventana.",
+      "translation": "When it is hot, I open the window."
+    },
+    {
+      "pattern": "present + cuando + present",
+      "example": "Escucho música cuando limpio.",
+      "translation": "I listen to music when I clean."
+    },
+    {
+      "pattern": "si + present, present",
+      "example": "Si no hay pan, compro galletas.",
+      "translation": "If there is no bread, I buy crackers."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Habitual situations",
+      "body": "Use cuando for actions that recur.",
+      "examples": [
+        {
+          "spanish": "Cuando termino la clase, guardo mis cosas.",
+          "english": "When I finish class, I put my things away."
+        }
+      ]
+    },
+    {
+      "heading": "Different subjects",
+      "body": "The two verbs can have different subjects.",
+      "examples": [
+        {
+          "spanish": "Cuando llueve, los niños juegan dentro.",
+          "english": "When it rains, the children play inside."
+        }
+      ]
+    },
+    {
+      "heading": "Contrast with si",
+      "body": "Si introduces a condition, not an assumed recurring event.",
+      "examples": [
+        {
+          "spanish": "Si encuentro mi tarjeta, pago con ella.",
+          "english": "If I find my card, I pay with it."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Cuando me levanto, bebo agua.",
+        "english": "When I get up, I drink water."
+      },
+      {
+        "spanish": "Caminamos cuando hace buen tiempo.",
+        "english": "We walk when the weather is nice."
+      },
+      {
+        "spanish": "Cuando Julia cocina, escucha la radio.",
+        "english": "When Julia cooks, she listens to the radio."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "Cuando estoy ocupado, no contesto el teléfono.",
+        "english": "When I am busy, I do not answer the phone."
+      },
+      {
+        "spanish": "No salgo cuando nieva.",
+        "english": "I do not go out when it snows."
+      },
+      {
+        "spanish": "Cuando no hay clase, no madrugamos.",
+        "english": "When there is no class, we do not get up early."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué haces cuando tienes hambre?",
+        "english": "What do you do when you are hungry?"
+      },
+      {
+        "spanish": "¿Llevas paraguas cuando llueve?",
+        "english": "Do you carry an umbrella when it rains?"
+      },
+      {
+        "spanish": "¿Dónde comes cuando trabajas?",
+        "english": "Where do you eat when you work?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Cuando ___ del trabajo, paseo al perro.",
+        "options": [
+          "salgo",
+          "salí",
+          "salía"
+        ],
+        "answer": "Cuando salgo del trabajo, paseo al perro."
+      },
+      {
+        "prompt": "Cuando Marta ___ frío, se pone un abrigo.",
+        "options": [
+          "tuvo",
+          "tiene",
+          "tienen"
+        ],
+        "answer": "Cuando Marta tiene frío, se pone un abrigo."
+      },
+      {
+        "prompt": "Nos acostamos temprano cuando ___ cansados.",
+        "options": [
+          "estuvimos",
+          "están",
+          "estamos"
+        ],
+        "answer": "Nos acostamos temprano cuando estamos cansados."
+      },
+      {
+        "prompt": "Cuando mis amigos vienen, ___ pizza.",
+        "options": [
+          "pedimos",
+          "pedí",
+          "pidieron"
+        ],
+        "answer": "Cuando mis amigos vienen, pedimos pizza."
+      },
+      {
+        "prompt": "¿Qué haces cuando ___ el autobús?",
+        "options": [
+          "perdió",
+          "pierdes",
+          "perdías"
+        ],
+        "answer": "¿Qué haces cuando pierdes el autobús?"
+      },
+      {
+        "prompt": "Cuando hay mucho tráfico, Ana ___ el metro.",
+        "options": [
+          "tomó",
+          "toman",
+          "toma"
+        ],
+        "answer": "Cuando hay mucho tráfico, Ana toma el metro."
+      },
+      {
+        "prompt": "Cada mañana, ___ suena el despertador, me levanto.",
+        "options": [
+          "cuando",
+          "qué",
+          "dónde"
+        ],
+        "answer": "Cada mañana, cuando suena el despertador, me levanto."
+      },
+      {
+        "prompt": "Cuando mis padres viajan, me ___ de su gato.",
+        "options": [
+          "ocupó",
+          "ocupo",
+          "ocupan"
+        ],
+        "answer": "Cuando mis padres viajan, me ocupo de su gato."
+      },
+      {
+        "prompt": "Cuando tenemos visitas, ___ la mesa.",
+        "options": [
+          "ponen",
+          "pusimos",
+          "ponemos"
+        ],
+        "answer": "Cuando tenemos visitas, ponemos la mesa."
+      },
+      {
+        "prompt": "Cuando no ___ algo, pregunto.",
+        "options": [
+          "entiendo",
+          "entendió",
+          "entendí"
+        ],
+        "answer": "Cuando no entiendo algo, pregunto."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Cuando ___ (despertarse, yo), preparo té.",
+        "answer": "Cuando me despierto, preparo té."
+      },
+      {
+        "prompt": "Cuando los niños ___ (llegar), comen fruta.",
+        "answer": "Cuando los niños llegan, comen fruta."
+      },
+      {
+        "prompt": "Me pongo gafas cuando ___ (leer).",
+        "answer": "Me pongo gafas cuando leo."
+      },
+      {
+        "prompt": "Cuando tú ___ (tener) dudas, consultas el diccionario.",
+        "answer": "Cuando tú tienes dudas, consultas el diccionario."
+      },
+      {
+        "prompt": "Cuando ___ (hacer) sol, vamos al parque.",
+        "answer": "Cuando hace sol, vamos al parque."
+      },
+      {
+        "prompt": "No conduzco cuando ___ (estar, yo) muy cansado.",
+        "answer": "No conduzco cuando estoy muy cansado."
+      },
+      {
+        "prompt": "Cuando ustedes ___ (venir), hacemos café.",
+        "answer": "Cuando ustedes vienen, hacemos café."
+      },
+      {
+        "prompt": "Cuando ___ (terminar, nosotros) de comer, lavamos los platos.",
+        "answer": "Cuando terminamos de comer, lavamos los platos."
+      },
+      {
+        "prompt": "Luis se ríe cuando ___ (ver) películas cómicas.",
+        "answer": "Luis se ríe cuando ve películas cómicas."
+      },
+      {
+        "prompt": "Cuando mis amigos ___ (poder), juegan al fútbol.",
+        "answer": "Cuando mis amigos pueden, juegan al fútbol."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "When I travel, I take a book.",
+        "answer": "Cuando viajo, llevo un libro."
+      },
+      {
+        "prompt": "When she gets nervous, she speaks fast.",
+        "answer": "Cuando se pone nerviosa, habla rápido."
+      },
+      {
+        "prompt": "We eat outside when it is sunny.",
+        "answer": "Comemos afuera cuando hace sol."
+      },
+      {
+        "prompt": "When the store opens, he buys bread.",
+        "answer": "Cuando abre la tienda, compra pan."
+      },
+      {
+        "prompt": "What do you do when you are bored?",
+        "answer": "¿Qué haces cuando estás aburrido?"
+      },
+      {
+        "prompt": "When I do not have work, I visit my friends.",
+        "answer": "Cuando no tengo trabajo, visito a mis amigos."
+      },
+      {
+        "prompt": "When they arrive early, they have breakfast together.",
+        "answer": "Cuando llegan temprano, desayunan juntos."
+      },
+      {
+        "prompt": "If I find a cheap ticket, I buy it.",
+        "answer": "Si encuentro una entrada barata, la compro."
+      },
+      {
+        "prompt": "When there is a concert, my brother takes the bus.",
+        "answer": "Cuando hay un concierto, mi hermano toma el autobús."
+      },
+      {
+        "prompt": "I do not listen to music when I study.",
+        "answer": "No escucho música cuando estudio."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "Cuando salgo del trabajo, paseo al perro.",
+      "Cuando Marta tiene frío, se pone un abrigo.",
+      "Nos acostamos temprano cuando estamos cansados.",
+      "Cuando mis amigos vienen, pedimos pizza.",
+      "¿Qué haces cuando pierdes el autobús?",
+      "Cuando hay mucho tráfico, Ana toma el metro.",
+      "Cada mañana, cuando suena el despertador, me levanto.",
+      "Cuando mis padres viajan, me ocupo de su gato.",
+      "Cuando tenemos visitas, ponemos la mesa.",
+      "Cuando no entiendo algo, pregunto."
+    ],
+    "complete": [
+      "Cuando me despierto, preparo té.",
+      "Cuando los niños llegan, comen fruta.",
+      "Me pongo gafas cuando leo.",
+      "Cuando tú tienes dudas, consultas el diccionario.",
+      "Cuando hace sol, vamos al parque.",
+      "No conduzco cuando estoy muy cansado.",
+      "Cuando ustedes vienen, hacemos café.",
+      "Cuando terminamos de comer, lavamos los platos.",
+      "Luis se ríe cuando ve películas cómicas.",
+      "Cuando mis amigos pueden, juegan al fútbol."
+    ],
+    "translate": [
+      "Cuando viajo, llevo un libro.",
+      "Cuando se pone nerviosa, habla rápido.",
+      "Comemos afuera cuando hace sol.",
+      "Cuando abre la tienda, compra pan.",
+      "¿Qué haces cuando estás aburrido?",
+      "Cuando no tengo trabajo, visito a mis amigos.",
+      "Cuando llegan temprano, desayunan juntos.",
+      "Si encuentro una entrada barata, la compro.",
+      "Cuando hay un concierto, mi hermano toma el autobús.",
+      "No escucho música cuando estudio."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Recurring situation",
+      "example": "Cuando viajo en tren, leo.",
+      "translation": "When I travel by train, I read."
+    },
+    {
+      "use": "Main clause first",
+      "example": "Bebo café cuando tengo sueño.",
+      "translation": "I drink coffee when I am sleepy."
+    },
+    {
+      "use": "Possible condition",
+      "example": "Si tengo dinero, compro la entrada.",
+      "translation": "If I have money, I buy the ticket."
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "intro": "Use doler to identify what hurts and tener to describe symptoms.",
+  "overview": {
+    "body": "Doler agrees with the body part, not the person experiencing pain. Use an indirect object pronoun (me, te, le, nos, os, les). Tener agrees with the person and is followed by a symptom noun.",
+    "use_note": "Present indicative"
+  },
+  "examples": [
+    {
+      "spanish": "Me duele la cabeza.",
+      "english": "My head hurts."
+    },
+    {
+      "spanish": "Tengo fiebre.",
+      "english": "I have a fever."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "pronoun + duele + singular noun",
+      "example": "Le duele el cuello.",
+      "translation": "His or her neck hurts."
+    },
+    {
+      "pattern": "pronoun + duelen + plural noun",
+      "example": "Nos duelen los hombros.",
+      "translation": "Our shoulders hurt."
+    },
+    {
+      "pattern": "tener + symptom noun",
+      "example": "Tienes tos.",
+      "translation": "You have a cough."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Identify pain",
+      "body": "Use the definite article with the body part.",
+      "examples": [
+        {
+          "spanish": "A Elena le duele la muñeca.",
+          "english": "Elena's wrist hurts."
+        }
+      ]
+    },
+    {
+      "heading": "Describe symptoms",
+      "body": "Use tener with nouns such as fiebre, tos and dolor.",
+      "examples": [
+        {
+          "spanish": "Pablo tiene dolor de estómago.",
+          "english": "Pablo has a stomachache."
+        }
+      ]
+    },
+    {
+      "heading": "Ask about pain",
+      "body": "Use a question with te or le depending on how you address the person.",
+      "examples": [
+        {
+          "spanish": "¿Le duele el pie?",
+          "english": "Does your foot hurt? (formal)"
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Me duelen los dientes.",
+        "english": "My teeth hurt."
+      },
+      {
+        "spanish": "María tiene náuseas.",
+        "english": "María feels nauseous."
+      },
+      {
+        "spanish": "Nos duele la espalda.",
+        "english": "Our backs hurt."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No me duele el brazo.",
+        "english": "My arm does not hurt."
+      },
+      {
+        "spanish": "No tenemos fiebre.",
+        "english": "We do not have a fever."
+      },
+      {
+        "spanish": "A Hugo no le duelen las rodillas.",
+        "english": "Hugo's knees do not hurt."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué te duele?",
+        "english": "What hurts?"
+      },
+      {
+        "spanish": "¿Tiene mareos?",
+        "english": "Do you feel dizzy? (formal)"
+      },
+      {
+        "spanish": "¿Les duelen las manos?",
+        "english": "Do your hands hurt?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "A mí me ___ los pies.",
+        "options": [
+          "duelen",
+          "duele",
+          "tengo"
+        ],
+        "answer": "A mí me duelen los pies."
+      },
+      {
+        "prompt": "Luis ___ dolor de oído.",
+        "options": [
+          "duelen",
+          "tiene",
+          "tengo"
+        ],
+        "answer": "Luis tiene dolor de oído."
+      },
+      {
+        "prompt": "¿A Julia ___ duele un diente?",
+        "options": [
+          "se",
+          "la",
+          "le"
+        ],
+        "answer": "¿A Julia le duele un diente?"
+      },
+      {
+        "prompt": "Nos ___ el estómago.",
+        "options": [
+          "duele",
+          "duelen",
+          "tenemos"
+        ],
+        "answer": "Nos duele el estómago."
+      },
+      {
+        "prompt": "Ellas ___ tos.",
+        "options": [
+          "duele",
+          "tienen",
+          "tiene"
+        ],
+        "answer": "Ellas tienen tos."
+      },
+      {
+        "prompt": "¿___ duelen las piernas a ti?",
+        "options": [
+          "Me",
+          "Le",
+          "Te"
+        ],
+        "answer": "¿Te duelen las piernas a ti?"
+      },
+      {
+        "prompt": "A mis hijos les ___ los ojos.",
+        "options": [
+          "duelen",
+          "duele",
+          "tienen"
+        ],
+        "answer": "A mis hijos les duelen los ojos."
+      },
+      {
+        "prompt": "Yo no ___ dolor de garganta.",
+        "options": [
+          "tiene",
+          "tengo",
+          "tienen"
+        ],
+        "answer": "Yo no tengo dolor de garganta."
+      },
+      {
+        "prompt": "A nosotros ___ duelen las manos.",
+        "options": [
+          "me",
+          "les",
+          "nos"
+        ],
+        "answer": "A nosotros nos duelen las manos."
+      },
+      {
+        "prompt": "¿Usted ___ fiebre?",
+        "options": [
+          "tiene",
+          "tienes",
+          "duelen"
+        ],
+        "answer": "¿Usted tiene fiebre?"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "A Irene le ___ (doler) las piernas.",
+        "answer": "A Irene le duelen las piernas."
+      },
+      {
+        "prompt": "Yo ___ (tener) tos seca.",
+        "answer": "Yo tengo tos seca."
+      },
+      {
+        "prompt": "A ti ___ duele el hombro.",
+        "answer": "A ti te duele el hombro."
+      },
+      {
+        "prompt": "Nosotros ___ (tener) dolor de cabeza.",
+        "answer": "Nosotros tenemos dolor de cabeza."
+      },
+      {
+        "prompt": "¿A ustedes ___ duele el pecho?",
+        "answer": "¿A ustedes les duele el pecho?"
+      },
+      {
+        "prompt": "A Juan y a mí ___ duelen los codos.",
+        "answer": "A Juan y a mí nos duelen los codos."
+      },
+      {
+        "prompt": "Mi hija ___ (tener) fiebre.",
+        "answer": "Mi hija tiene fiebre."
+      },
+      {
+        "prompt": "A Roberto le ___ (doler) la garganta.",
+        "answer": "A Roberto le duele la garganta."
+      },
+      {
+        "prompt": "¿Tú ___ (tener) náuseas?",
+        "answer": "¿Tú tienes náuseas?"
+      },
+      {
+        "prompt": "A mí ___ duelen las orejas.",
+        "answer": "A mí me duelen las orejas."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "My ankle hurts.",
+        "answer": "Me duele el tobillo."
+      },
+      {
+        "prompt": "Her fingers hurt.",
+        "answer": "Le duelen los dedos."
+      },
+      {
+        "prompt": "We have a stomachache.",
+        "answer": "Tenemos dolor de estómago."
+      },
+      {
+        "prompt": "Does your nose hurt? (tú)",
+        "answer": "¿Te duele la nariz?"
+      },
+      {
+        "prompt": "They have a fever.",
+        "answer": "Tienen fiebre."
+      },
+      {
+        "prompt": "His ears do not hurt.",
+        "answer": "No le duelen las orejas."
+      },
+      {
+        "prompt": "I have a headache.",
+        "answer": "Tengo dolor de cabeza."
+      },
+      {
+        "prompt": "Does your daughter have a cough?",
+        "answer": "¿Tu hija tiene tos?"
+      },
+      {
+        "prompt": "My neck does not hurt.",
+        "answer": "No me duele el cuello."
+      },
+      {
+        "prompt": "What hurts, ma'am?",
+        "answer": "¿Qué le duele, señora?"
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "A mí me duelen los pies.",
+      "Luis tiene dolor de oído.",
+      "¿A Julia le duele un diente?",
+      "Nos duele el estómago.",
+      "Ellas tienen tos.",
+      "¿Te duelen las piernas a ti?",
+      "A mis hijos les duelen los ojos.",
+      "Yo no tengo dolor de garganta.",
+      "A nosotros nos duelen las manos.",
+      "¿Usted tiene fiebre?"
+    ],
+    "complete": [
+      "A Irene le duelen las piernas.",
+      "Yo tengo tos seca.",
+      "A ti te duele el hombro.",
+      "Nosotros tenemos dolor de cabeza.",
+      "¿A ustedes les duele el pecho?",
+      "A Juan y a mí nos duelen los codos.",
+      "Mi hija tiene fiebre.",
+      "A Roberto le duele la garganta.",
+      "¿Tú tienes náuseas?",
+      "A mí me duelen las orejas."
+    ],
+    "translate": [
+      "Me duele el tobillo.",
+      "Le duelen los dedos.",
+      "Tenemos dolor de estómago.",
+      "¿Te duele la nariz?",
+      "Tienen fiebre.",
+      "No le duelen las orejas.",
+      "Tengo dolor de cabeza.",
+      "¿Tu hija tiene tos?",
+      "No me duele el cuello.",
+      "¿Qué le duele, señora?"
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Singular body part",
+      "example": "Me duele la barriga.",
+      "translation": "My belly hurts."
+    },
+    {
+      "use": "Plural body parts",
+      "example": "Le duelen las muñecas.",
+      "translation": "His or her wrists hurt."
+    },
+    {
+      "use": "Symptom noun",
+      "example": "Tenemos mareos.",
+      "translation": "We feel dizzy."
+    }
+  ]
+}

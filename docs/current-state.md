@@ -157,3 +157,8 @@ The content production log exists at `docs/content-system/content-log.md`.
 Use this file for current project state.
 
 Use `docs/content/content_clasification.md` as the source of truth for the content model.
+
+## A2 content batch
+
+- 13 new lesson sources and generated HTML; eight recorded vocabulary drafts reused.
+- LocalWP import and explicit publication: `scripts/import_beginner_lessons.py`. WordPress verification remains pending until run locally. The podcast is a transcript, with audio pending.
