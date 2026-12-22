@@ -83,6 +83,7 @@ if (isset($curricula[$level_slug])) {
       'readings' => 'readings',
       'conversation' => 'conversations',
       'conversations' => 'conversations',
+      'podcast' => 'conversations',
       'resources' => 'resources',
     ];
     $post_type = $type_map[strtolower(trim($entry['type'] ?? ''))] ?? '';

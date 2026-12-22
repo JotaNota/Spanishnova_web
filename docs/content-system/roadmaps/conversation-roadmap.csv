@@ -21,3 +21,11 @@ pk_conversation,base_slug,public_title,default_variant,status,cpt,level_tax,gram
 020,moving-to-a-new-city,Spanish Conversation: Mudarse a una ciudad nueva,podcast_style,planned,conversations,intermediate,,Daily Life,city;moving;podcast,20,docs/content-system/generated/markdown/conversations/
 021,technology-and-routine,Spanish Conversation: La tecnología en la vida diaria,podcast_style,planned,conversations,intermediate,,Daily Life,technology;routine;podcast,21,docs/content-system/generated/markdown/conversations/
 022,holidays-and-family,Spanish Conversation: Fiestas y familia,podcast_style,planned,conversations,beginner,,Culture,holidays;family;podcast,22,docs/content-system/generated/markdown/conversations/
+023,talk-about-family,Talk about your family,street_interview,planned,conversations,starter,,relationships,speaking,23,docs/content-system/generated/markdown/conversations/
+024,describe-your-home,Describe your home,street_interview,planned,conversations,starter,,home,speaking,24,docs/content-system/generated/markdown/conversations/
+025,ordering-food,Ordering food,street_interview,planned,conversations,starter,,food,speaking,25,docs/content-system/generated/markdown/conversations/
+026,where-are-you-going,Where are you going?,street_interview,planned,conversations,starter,,travel,speaking,26,docs/content-system/generated/markdown/conversations/
+027,family-belongings,My family and their belongings,podcast_style,planned,conversations,starter,,relationships,podcast,27,docs/content-system/generated/markdown/conversations/
+028,meal-with-friends,A meal with friends,podcast_style,planned,conversations,starter,,food,podcast,28,docs/content-system/generated/markdown/conversations/
+029,abilities,What can they do?,podcast_style,planned,conversations,starter,,hobbies,podcast,29,docs/content-system/generated/markdown/conversations/
+030,phone-conversation,A phone conversation,podcast_style,planned,conversations,starter,,daily-life,podcast,30,docs/content-system/generated/markdown/conversations/

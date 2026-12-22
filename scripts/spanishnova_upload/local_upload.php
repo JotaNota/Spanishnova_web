@@ -117,7 +117,9 @@ function sn_backup($post, $dir) {
 $existing = [];
 $duplicate_actions = [];
 $reconcile = !empty($input['reconcile_starter']);
-if ($reconcile) {
+$create_missing = !empty($input['create_missing_only']);
+$preflight = $reconcile || $create_missing;
+if ($preflight) {
     $errors = [];
     $selected = [];
     $seen_post_ids = [];
@@ -125,16 +127,17 @@ if ($reconcile) {
     foreach ($input['posts'] as $row) {
         $base = $row['base_slug'];
         try {
-            if ($row['cpt'] !== 'vocabulary' || !post_type_exists('vocabulary')
+            if (($reconcile && $row['cpt'] !== 'vocabulary') ||
+                !in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations'], true) || !post_type_exists($row['cpt'])
                 || trim($row['title']) === '' || trim($row['content']) === '') {
-                throw new RuntimeException("Invalid vocabulary content.");
+                throw new RuntimeException("Invalid content or missing CPT.");
             }
             if (isset($seen_slugs[$row['wp_slug']])) {
                 throw new RuntimeException("Duplicate requested WordPress slug.");
             }
             $seen_slugs[$row['wp_slug']] = true;
             // These two draft IDs were created by the first Starter import; never ignore other matches.
-            $duplicate_id = (int) ($input['duplicate_drafts'][$base] ?? 0);
+            $duplicate_id = $reconcile ? (int) ($input['duplicate_drafts'][$base] ?? 0) : 0;
             $ignored = [];
             if ($duplicate_id) {
                 $canonical = get_post((int) $row['wp_post_id']);
@@ -195,11 +198,11 @@ if ($reconcile) {
 foreach ($input['posts'] as $row) {
     $base = $row['base_slug'];
     try {
-        if (!in_array($row['cpt'], ['grammar', 'vocabulary'], true) || !post_type_exists($row['cpt'])
+        if (!in_array($row['cpt'], $create_missing ? ['grammar', 'vocabulary', 'practice', 'conversations'] : ['grammar', 'vocabulary'], true) || !post_type_exists($row['cpt'])
             || trim($row['title']) === '' || trim($row['content']) === '') {
             throw new RuntimeException("Invalid content or missing CPT.");
         }
-        if ($reconcile && isset($existing[$base])) {
+        if ($preflight && isset($existing[$base])) {
             $post = $existing[$base];
             $cleanup = '';
             if (isset($duplicate_actions[$base])) {
@@ -228,7 +231,7 @@ foreach ($input['posts'] as $row) {
             continue;
         }
         $post = sn_find_post($row);
-        if ($reconcile && $post) {
+        if ($preflight && $post) {
             throw new RuntimeException("Post appeared after preflight; left unchanged.");
         }
         if ($post && $post->post_status !== 'draft') {
@@ -282,7 +285,7 @@ foreach ($input['posts'] as $row) {
             if ($row[$meta] !== '') update_post_meta($id, $meta, $row[$meta]);
         }
         $saved = get_post($id);
-        if (!$saved || $saved->post_status !== 'draft' || trim($saved->post_content) !== trim($row['content'])) {
+        if (!$saved || $saved->post_status !== 'draft' || $saved->post_name !== $row['wp_slug'] || trim($saved->post_content) !== trim($row['content'])) {
             throw new RuntimeException("Saved post could not be verified; inspect ID " . $id);
         }
         sn_result(['base_slug' => $base, 'id' => $id, 'slug' => $saved->post_name,
