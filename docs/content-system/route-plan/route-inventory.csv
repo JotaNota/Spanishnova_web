@@ -1,6 +1,6 @@
 pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CPT,Slug,Estado
 route-324,,A1 · Starter,1,Identity and descriptions,Introducing yourself,Unidad,,,,Agrupador
-route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,greetings-and-introductions,Por verificar
+route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Existe
 route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe (por vincular)
 route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,professions,Por verificar
 route-605,,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Por verificar
@@ -15,22 +15,22 @@ route-353,021,A1 · Starter,2,"Objects, states and locations",,Lección,Classroo
 route-329,066,A1 · Starter,2,"Objects, states and locations",,Lección,Colors,Vocabulary,colors,Por verificar
 route-335,,A1 · Starter,2,"Objects, states and locations",States and locations,Unidad,,,,Agrupador
 route-010,3,A1 · Starter,2,"Objects, states and locations",,Lección,ESTAR,Grammar,estar-presente,Existe (por vincular)
-route-336,006,A1 · Starter,2,"Objects, states and locations",,Lección,"Feelings, states",Vocabulary,feelings,Por verificar
-route-607,,A1 · Starter,2,"Objects, states and locations",,Lección,Places,Vocabulary,places,Por verificar
+route-336,006,A1 · Starter,2,"Objects, states and locations",,Lección,"Feelings, states",Vocabulary,feelings,Por crear
+route-607,191,A1 · Starter,2,"Objects, states and locations",,Lección,Places,Vocabulary,places,Existe (por vincular)
 route-013,,A1 · Starter,2,"Objects, states and locations",,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Por verificar
 route-341,,A1 · Starter,3,Actions in progress,Activities and hobbies,Unidad,,,,Agrupador
 route-017,,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe (por vincular)
 route-343,,A1 · Starter,3,Actions in progress,,Lección,Irregular gerunds,Grammar,irregular-gerunds,Por verificar
-route-339,124,A1 · Starter,3,Actions in progress,,Lección,Everyday activities,Vocabulary,everyday-activities,Por verificar
+route-339,124,A1 · Starter,3,Actions in progress,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Existe
 route-018,,A1 · Starter,3,Actions in progress,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Por verificar
 route-344,,A1 · Starter,3,Actions in progress,,Lección,What are you doing today?,Conversation,what-are-you-doing,Por verificar
 route-345,,A1 · Starter,4,Possession and descriptions,Possession and belongings,Unidad,,,,Agrupador
-route-601,,A1 · Starter,4,Possession and descriptions,,Lección,Numbers,Vocabulary,numbers,Por crear
+route-601,192,A1 · Starter,4,Possession and descriptions,,Lección,Numbers,Vocabulary,numbers,Existe (por vincular)
 route-021,7,A1 · Starter,4,Possession and descriptions,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe (por vincular)
-route-346,125,A1 · Starter,4,Possession and descriptions,,Lección,Personal belongings,Vocabulary,personal-belongings,Por verificar
+route-346,125,A1 · Starter,4,Possession and descriptions,,Lección,Personal belongings,Vocabulary,a1-vocabulary-personal-belongings,Existe
 route-349,,A1 · Starter,4,Possession and descriptions,Family and ownership,Unidad,,,,Agrupador
 route-023,,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe (por vincular)
-route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family members,Vocabulary,family,Por verificar
+route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family members,Vocabulary,familia-family,Existe
 route-348,,A1 · Starter,4,Possession and descriptions,,Lección,My family and their belongings,Podcast,family-belongings,Por verificar
 route-351,,A1 · Starter,4,Possession and descriptions,,Lección,Talk about your family,Conversation,talk-about-family,Por verificar
 route-352,,A1 · Starter,5,Objects and spaces,Identifying objects,Unidad,,,,Agrupador
@@ -38,41 +38,41 @@ route-026,,A1 · Starter,5,Objects and spaces,,Lección,Demonstratives,Grammar,d
 route-354,,A1 · Starter,5,Objects and spaces,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Por verificar
 route-356,,A1 · Starter,5,Objects and spaces,Rooms and furniture,Unidad,,,,Agrupador
 route-028,5,A1 · Starter,5,Objects and spaces,,Lección,Hay - No hay,Grammar,hay,Existe (por vincular)
-route-357,062,A1 · Starter,5,Objects and spaces,,Lección,"Rooms, furniture and household objects",Vocabulary,furniture-and-household-objects,Por verificar
+route-357,062,A1 · Starter,5,Objects and spaces,,Lección,"Rooms, furniture and household objects",Vocabulary,a1-vocabulary-furniture-and-household-objects,Existe
 route-358,,A1 · Starter,5,Objects and spaces,,Lección,Describe your home,Conversation,describe-your-home,Por verificar
 route-359,,A1 · Starter,6,Needs and preferences,Everyday obligations,Unidad,,,,Agrupador
 route-031,8,A1 · Starter,6,Needs and preferences,,Lección,TENER QUE / DEBER,Grammar,tener-que-deber,Existe (por vincular)
-route-360,068,A1 · Starter,6,Needs and preferences,,Lección,Work and workplaces,Vocabulary,work-and-workplaces,Por verificar
+route-360,068,A1 · Starter,6,Needs and preferences,,Lección,Work and workplaces,Vocabulary,a1-vocabulary-work-and-workplaces,Existe
 route-032,,A1 · Starter,6,Needs and preferences,,Lección,Daily obligations,Practice,daily-obligations,Por verificar
 route-362,,A1 · Starter,6,Needs and preferences,Food and preferences,Unidad,,,,Agrupador
 route-034,13,A1 · Starter,6,Needs and preferences,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe (por vincular)
 route-037,,A1 · Starter,6,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Existe (por vincular)
-route-035,126,A1 · Starter,6,Needs and preferences,,Lección,Food and drinks,Vocabulary,food-and-drinks,Por verificar
+route-035,126,A1 · Starter,6,Needs and preferences,,Lección,Food and drinks,Vocabulary,food-drinks-comida-bebida,Existe
 route-361,,A1 · Starter,6,Needs and preferences,,Lección,A meal with friends,Podcast,meal-with-friends,Por verificar
 route-039,,A1 · Starter,6,Needs and preferences,,Lección,Ordering food,Conversation,ordering-food,Por verificar
 route-364,,A1 · Starter,7,Abilities,Skills and abilities,Unidad,,,,Agrupador
 route-041,12,A1 · Starter,7,Abilities,,Lección,PODER,Grammar,poder-presente,Existe (por vincular)
 route-097,,A1 · Starter,7,Abilities,,Lección,Saber,Grammar,saber-presente,Existe (por vincular)
-route-365,073,A1 · Starter,7,Abilities,,Lección,Sports,Vocabulary,sports,Por verificar
+route-365,073,A1 · Starter,7,Abilities,,Lección,Sports,Vocabulary,a1-vocabulary-sports,Existe
 route-367,,A1 · Starter,7,Abilities,,Lección,What can they do?,Podcast,abilities,Por verificar
 route-368,,A1 · Starter,7,Abilities,Activities and tasks,Unidad,,,,Agrupador
 route-043,9,A1 · Starter,7,Abilities,,Lección,HACER,Grammar,hacer-presente,Existe (por vincular)
-route-369,127,A1 · Starter,7,Abilities,,Lección,Household activities,Vocabulary,household-activities,Por verificar
+route-369,127,A1 · Starter,7,Abilities,,Lección,Household activities,Vocabulary,a1-vocabulary-household-activities,Existe
 route-372,,A1 · Starter,8,Places and movement,Places and directions,Unidad,,,,Agrupador
 route-049,,A1 · Starter,8,Places and movement,,Lección,IR + lugar,Grammar,ir-lugar,Existe (por vincular)
-route-602,070,A1 · Starter,8,Places and movement,,Lección,Directions and locations - Places in the city (question donde),Vocabulary,directions-and-locations,Por verificar
+route-602,070,A1 · Starter,8,Places and movement,,Lección,Directions and locations - Places in the city (question donde),Vocabulary,directions-and-locations,Existe (por vincular)
 route-375,,A1 · Starter,8,Places and movement,Plans and transport,Unidad,,,,Agrupador
 route-053,11,A1 · Starter,8,Places and movement,,Lección,IR A + infinitive,Grammar,ir-presente,Existe (por vincular)
-route-376,071,A1 · Starter,8,Places and movement,,Lección,Transportation,Vocabulary,transportation,Por verificar
+route-376,071,A1 · Starter,8,Places and movement,,Lección,Transportation,Vocabulary,a1-vocabulary-transportation,Existe
 route-055,,A1 · Starter,8,Places and movement,,Lección,Where are you going?,Conversation,where-are-you-going,Por verificar
 route-378,,A1 · Starter,9,Questions and communication,Asking for information,Unidad,,,,Agrupador
-route-379,128,A1 · Starter,9,Questions and communication,,Lección,Personal information,Vocabulary,personal-information,Por verificar
+route-379,128,A1 · Starter,9,Questions and communication,,Lección,Personal information,Vocabulary,a1-vocabulary-personal-information,Existe
 route-381,,A1 · Starter,9,Questions and communication,,Lección,A phone conversation,Podcast,phone-conversation,Por verificar
 route-058,,A1 · Starter,9,Questions and communication,Time and dates,Unidad,,,,Agrupador
 route-382,,A1 · Starter,9,Questions and communication,,Lección,Time and dates with SER,Grammar,time-and-dates,Por verificar
-route-100,061,A1 · Starter,9,Questions and communication,,Lección,meses days of the week (con fechas especiales para recordar mejor),Vocabulary,meses-y-dias-de-la-semana,Por verificar
+route-100,061,A1 · Starter,9,Questions and communication,,Lección,meses days of the week (con fechas especiales para recordar mejor),Vocabulary,meses-dias,Existe
 route-099,,A1 · Starter,9,Questions and communication,,Lección,que hora es - partes del día,Practice,hora-time,Por verificar
-route-603,002,A1 · Starter,9,Questions and communication,,Lección,Weather and seasons,Vocabulary,weather,Por verificar
+route-603,002,A1 · Starter,9,Questions and communication,,Lección,Weather and seasons,Vocabulary,weather,Por crear
 route-383,,A2 · Beginner,1,Present tense,Regular actions and frequency,Unidad,,,,Agrupador
 route-384,129,A2 · Beginner,1,Present tense,,Lección,Work schedules and activities,Vocabulary,work-schedules-and-activities,Por verificar
 route-070,,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Por verificar
