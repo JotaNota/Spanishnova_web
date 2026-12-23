@@ -12,6 +12,15 @@ Revisar y corregir la organización curricular de las rutas de aprendizaje de Sp
 - **Contenidos faltantes:** identificar objetivos comunicativos, estructuras, vocabulario o actividades que el estudiante necesita y que no están cubiertos en la secuencia. Una lección planificada cuenta como cobertura curricular; su estado de publicación no es un vacío curricular.
 - **Distribución:** detectar recursos mal ubicados, redundancias sin función, módulos sobrecargados y objetivos sin práctica. Proponer reordenamientos, reubicaciones, agrupaciones o divisiones cuando exista una razón pedagógica. No imponer una cantidad fija de lecciones por módulo ni exigir un recurso de cada tipo.
 
+## Criterio ELE para B1–C2
+
+- Diseñar módulos alrededor de acciones que el estudiante necesita realizar en español: contar experiencias, resolver problemas, negociar, expresar opiniones, comprender conversaciones y adaptar sus mensajes.
+- La dificultad aumenta por el dominio del idioma, la precisión y la autonomía del estudiante; no por incorporar terminología de lingüística, filosofía o teoría del discurso.
+- Usar títulos comprensibles para estudiantes y ejemplos de las formas que se enseñan. Por ejemplo, «Making guesses: debe de, puede que and quizá», en lugar de «Epistemic modality».
+- Distinguir contenido avanzado de análisis académico. Enseñar ironía, suposiciones, registro, conectores y estructuras complejas mediante situaciones y textos; no exigir estudiar implicaturas, evidencialidad o análisis sintáctico como disciplinas.
+- Seleccionar vocabulario de acuerdo con la situación del módulo. El vocabulario especializado puede servir a una tarea comunicativa, pero no es obligatorio para alcanzar C1 o C2.
+- La revisión debe producir una ruta utilizable para crear las lecciones. Evitar añadir categorías, informes o comprobaciones que no contribuyan a ese resultado.
+
 ## Fuentes
 
 - Level roadmap (fuente de trabajo editorial): https://docs.google.com/spreadsheets/d/14Ozhic2_rciUUpi-nW2LREw0NNdYtRuGahlAT3vGm6E/edit?gid=1902704007#gid=1902704007
@@ -32,7 +41,7 @@ Revisar y corregir la organización curricular de las rutas de aprendizaje de Sp
 
 ## Límites
 
-- No revisar ni cambiar el idioma, la nomenclatura o los títulos de las publicaciones.
+- Puede corregir títulos y objetivos de las entradas de la ruta solicitada para que sean comprensibles y útiles en ELE; no modificar títulos de publicaciones existentes ni su contenido sin autorización específica.
 - No gestionar estados de producción o publicación.
 - No redactar ni modificar el cuerpo de las lecciones.
 - No modificar CPT, taxonomías, esquemas, templates, scripts, PHP, CSS, JS ni WordPress.
