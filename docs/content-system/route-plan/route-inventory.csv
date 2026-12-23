@@ -31,7 +31,7 @@ route-349,,A1 · Starter,4,Possession and descriptions,Family and ownership,Unid
 route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family members,Vocabulary,familia-family,Existe
 route-023,,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe (por vincular)
 route-352,,A1 · Starter,5,Objects and spaces,Identifying objects,Unidad,,,,Agrupador
-route-026,,A1 · Starter,5,Objects and spaces,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe (por vincular)
+route-026,85,A1 · Starter,5,Objects and spaces,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe
 route-354,,A1 · Starter,5,Objects and spaces,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe (por vincular)
 route-356,,A1 · Starter,5,Objects and spaces,Rooms and furniture,Unidad,,,,Agrupador
 route-357,062,A1 · Starter,5,Objects and spaces,,Lección,"Rooms, furniture and household objects",Vocabulary,a1-vocabulary-furniture-and-household-objects,Existe
@@ -64,14 +64,14 @@ route-100,061,A1 · Starter,9,Questions and communication,,Lección,meses days o
 route-382,88,A1 · Starter,9,Questions and communication,,Lección,Time and dates with SER,Grammar,time-and-dates,Existe
 route-383,,A2 · Beginner,1,Present tense,Regular actions and frequency,Unidad,,,,Agrupador
 route-384,129,A2 · Beginner,1,Present tense,,Lección,Work schedules and activities,Vocabulary,a2-vocabulary-work-schedules-and-activities,Existe
-route-063,,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe (por vincular)
+route-063,82,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe
 route-070,,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Existe (por vincular)
 route-387,,A2 · Beginner,1,Present tense,Irregular actions and progress,Unidad,,,,Agrupador
 route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Existe (por vincular)
 route-068,,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Existe (por vincular)
 route-390,,A2 · Beginner,2,Routines and reflexive verbs,Personal care and regular reflexives,Unidad,,,,Agrupador
 route-394,130,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Personal care and grooming,Vocabulary,a2-vocabulary-personal-care-and-grooming,Existe
-route-072,,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Regular reflexive verbs for daily routines,Grammar,reflexivos-regulares-obvios,Existe (por vincular)
+route-072,79,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Regular reflexive verbs for daily routines,Grammar,reflexivos-regulares-obvios,Existe
 route-393,,A2 · Beginner,2,Routines and reflexive verbs,Daily routines and irregular reflexives,Unidad,,,,Agrupador
 route-391,087,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Daily habits,Vocabulary,a2-vocabulary-daily-habits,Existe
 route-075,29,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Irregular reflexive verbs for daily routines,Grammar,reflexivos-irregulares,Existe (por vincular)
@@ -81,7 +81,7 @@ route-397,112,A2 · Beginner,3,Likes and reactions,,Lección,Music and concerts,
 route-083,15,A2 · Beginner,3,Likes and reactions,,Lección,ENCANTAR / INTERESAR,Grammar,me-encanta-me-interesa,Existe
 route-398,032,A2 · Beginner,3,Likes and reactions,,Lección,Two friends with different tastes,Podcast,a2-podcast-two-friends-with-different-tastes,Existe
 route-399,,A2 · Beginner,3,Likes and reactions,Emotions and reactions,Unidad,,,,Agrupador
-route-085,,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Grammar,molestar-importar,Existe (por vincular)
+route-085,16,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Grammar,molestar-importar,Existe
 route-401,,A2 · Beginner,3,Likes and reactions,,Lección,Describe what bothers you,Practice,a2-practice-describe-what-bothers-you,Existe (por vincular)
 route-402,,A2 · Beginner,4,Everyday situations,Shopping and requests,Unidad,,,,Agrupador
 route-091,131,A2 · Beginner,4,Everyday situations,,Lección,Shopping and services,Vocabulary,shopping-and-services,Existe
@@ -92,7 +92,7 @@ route-180,89,A2 · Beginner,4,Everyday situations,,Lección,DOLER and TENER: des
 route-124,033,A2 · Beginner,4,Everyday situations,,Lección,At the pharmacy,Conversation,at-the-pharmacy,Existe
 route-406,,A2 · Beginner,5,Completed past events,Completed past events,Unidad,,,,Agrupador
 route-407,101,A2 · Beginner,5,Completed past events,,Lección,Travel planning,Vocabulary,a2-vocabulary-travel-planning,Existe
-route-109,,A2 · Beginner,5,Completed past events,,Lección,Pretérito: regular verbs,Grammar,preterito-indefinido-regulares,Existe (por vincular)
+route-109,36,A2 · Beginner,5,Completed past events,,Lección,Pretérito: regular verbs,Grammar,preterito-indefinido-regulares,Existe
 route-409,,A2 · Beginner,5,Completed past events,Irregular past events,Unidad,,,,Agrupador
 route-183,,A2 · Beginner,5,Completed past events,,Lección,Pretérito: HACER and IR,Grammar,preterite-hacer-ir,Existe (por vincular)
 route-110,,A2 · Beginner,5,Completed past events,,Lección,"Pretérito: irregular verbs I (estar, poder, tener)",Grammar,preterito-irregular-raiz-u-1,Existe (por vincular)
@@ -114,21 +114,21 @@ route-121,,A2 · Beginner,7,Objects and comparisons,,Lección,"Comparatives: má
 route-122,034,A2 · Beginner,7,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Existe
 route-422,,A2 · Beginner,8,Real conditions and decisions,Real conditions,Unidad,,,,Agrupador
 route-423,118,A2 · Beginner,8,Real conditions and decisions,,Lección,Plans and decisions,Vocabulary,a2-vocabulary-plans-and-decisions,Existe
-route-102,,A2 · Beginner,8,Real conditions and decisions,,Lección,"Real conditional: si + present, present",Grammar,condicional-real-presente,Existe (por vincular)
+route-102,34,A2 · Beginner,8,Real conditions and decisions,,Lección,"Real conditional: si + present, present",Grammar,condicional-real-presente,Existe
 route-425,,A2 · Beginner,8,Real conditions and decisions,Solving everyday problems,Unidad,,,,Agrupador
 route-427,90,A2 · Beginner,8,Real conditions and decisions,,Lección,CUANDO + present: habitual actions,Grammar,a2-grammar-present-tense-with-si-and-cuando,Existe
 route-105,,A2 · Beginner,8,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Existe (por vincular)
 route-428,,B1 · Intermediate,1,Past narratives,Past habits and descriptions,Unidad,,,,Agrupador
 route-429,136,B1 · Intermediate,1,Past narratives,,Lección,Childhood and school life,Vocabulary,childhood-and-school-life,Por verificar
 route-126,,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Existe (por vincular)
-route-199,,B1 · Intermediate,1,Past narratives,,Lección,"Imperfecto: ser, ir y ver",Grammar,imperfecto-ser-ir-ver,Existe (por vincular)
+route-199,47,B1 · Intermediate,1,Past narratives,,Lección,"Imperfecto: ser, ir y ver",Grammar,imperfecto-ser-ir-ver,Existe
 route-430,,B1 · Intermediate,1,Past narratives,,Lección,Describe past habits,Practice,b1-practice-describe-past-habits,Por verificar
 route-432,,B1 · Intermediate,1,Past narratives,States and actions in the past,Unidad,,,,Agrupador
 route-287,49,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: state verbs,Grammar,imperfecto-verbos-estado,Existe
 route-288,46,B1 · Intermediate,1,Past narratives,,Lección,Imperfecto: irregular action verbs,Grammar,imperfecto-irregular-verbos-accion,Existe
 route-130,,B1 · Intermediate,1,Past narratives,,Lección,Tell a childhood memory,Conversation,childhood-memory,Por verificar
 route-435,,B1 · Intermediate,2,Narrating past events,Interrupted plans,Unidad,,,,Agrupador
-route-200,,B1 · Intermediate,2,Narrating past events,,Lección,Imperfecto: iba a + infinitivo,Grammar,imperfecto-iba-a-infinitivo,Existe (por vincular)
+route-200,48,B1 · Intermediate,2,Narrating past events,,Lección,Imperfecto: iba a + infinitivo,Grammar,imperfecto-iba-a-infinitivo,Existe
 route-437,,B1 · Intermediate,2,Narrating past events,,Lección,Describe plans that changed,Practice,b1-practice-describe-plans-that-changed,Por verificar
 route-439,,B1 · Intermediate,2,Narrating past events,Past tense contrast,Unidad,,,,Agrupador
 route-440,139,B1 · Intermediate,2,Narrating past events,,Lección,Road accidents and emergencies,Vocabulary,road-accidents-and-emergencies,Por verificar
