@@ -2,18 +2,18 @@ pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CP
 route-324,,A1 · Starter,1,Identity and descriptions,Introducing yourself,Unidad,,,,Agrupador
 route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Existe
 route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,professions,Existe
-route-605,,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Existe (por vincular)
+route-605,193,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Existe
 route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe
 route-098,80,A1 · Starter,1,Identity and descriptions,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe
 route-606,basic-verbs,A1 · Starter,1,Identity and descriptions,,Lección,Vocabulario. To start!,Practice,basic-verbs,Existe
 route-332,,A1 · Starter,1,Identity and descriptions,Describing people,Unidad,,,,Agrupador
-route-004,,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe (por vincular)
-route-007,,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe (por vincular)
+route-004,91,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe
+route-007,practice-verb-ser,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe
 route-328,,A1 · Starter,2,"Objects, states and locations",Identifying and describing objects,Unidad,,,,Agrupador
 route-353,021,A1 · Starter,2,"Objects, states and locations",,Lección,Classroom objects,Vocabulary,utiles-escolares-school-supplies,Existe
 route-329,066,A1 · Starter,2,"Objects, states and locations",,Lección,Colors,Vocabulary,colors,Existe
-route-002,,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe (por vincular)
-route-003,,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe (por vincular)
+route-002,92,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
+route-003,93,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe
 route-335,,A1 · Starter,2,"Objects, states and locations",States and locations,Unidad,,,,Agrupador
 route-336,006,A1 · Starter,2,"Objects, states and locations",,Lección,Feelings and states,Vocabulary,feelings,Existe
 route-607,191,A1 · Starter,2,"Objects, states and locations",,Lección,Places,Vocabulary,places,Existe
@@ -42,18 +42,18 @@ route-031,8,A1 · Starter,6,Needs and preferences,,Lección,TENER QUE / DEBER,Gr
 route-362,,A1 · Starter,6,Needs and preferences,Food and preferences,Unidad,,,,Agrupador
 route-035,126,A1 · Starter,6,Needs and preferences,,Lección,Food and drinks,Vocabulary,food-drinks-comida-bebida,Existe
 route-034,13,A1 · Starter,6,Needs and preferences,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe
-route-037,,A1 · Starter,6,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Existe (por vincular)
+route-037,94,A1 · Starter,6,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Existe
 route-039,025,A1 · Starter,6,Needs and preferences,,Lección,Ordering food,Conversation,ordering-food,Existe
 route-364,,A1 · Starter,7,Abilities,Skills and abilities,Unidad,,,,Agrupador
 route-365,073,A1 · Starter,7,Abilities,,Lección,Sports,Vocabulary,a1-vocabulary-sports,Existe
 route-041,12,A1 · Starter,7,Abilities,,Lección,PODER,Grammar,poder-presente,Existe
-route-097,,A1 · Starter,7,Abilities,,Lección,Saber,Grammar,saber-presente,Existe (por vincular)
+route-097,95,A1 · Starter,7,Abilities,,Lección,Saber,Grammar,saber-presente,Existe
 route-368,,A1 · Starter,7,Abilities,Activities and tasks,Unidad,,,,Agrupador
 route-369,127,A1 · Starter,7,Abilities,,Lección,Household activities,Vocabulary,a1-vocabulary-household-activities,Existe
 route-043,9,A1 · Starter,7,Abilities,,Lección,HACER,Grammar,hacer-presente,Existe
 route-372,,A1 · Starter,8,Places and movement,Places and directions,Unidad,,,,Agrupador
 route-602,070,A1 · Starter,8,Places and movement,,Lección,Directions and locations - Places in the city (question donde),Vocabulary,directions-and-locations,Existe
-route-049,,A1 · Starter,8,Places and movement,,Lección,IR + lugar,Grammar,ir-lugar,Existe (por vincular)
+route-049,96,A1 · Starter,8,Places and movement,,Lección,IR + lugar,Grammar,ir-lugar,Existe
 route-375,,A1 · Starter,8,Places and movement,Plans and transport,Unidad,,,,Agrupador
 route-376,071,A1 · Starter,8,Places and movement,,Lección,Transportation,Vocabulary,a1-vocabulary-transportation,Existe
 route-053,11,A1 · Starter,8,Places and movement,,Lección,IR A + infinitive,Grammar,ir-presente,Existe
@@ -67,14 +67,14 @@ route-384,129,A2 · Beginner,1,Present tense,,Lección,Work schedules and activi
 route-063,82,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe
 route-070,81,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Existe
 route-387,,A2 · Beginner,1,Present tense,Irregular actions and progress,Unidad,,,,Agrupador
-route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Existe (por vincular)
+route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Existe
 route-068,presente-vs-progressive,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Existe
 route-390,,A2 · Beginner,2,Routines and reflexive verbs,Personal care and regular reflexives,Unidad,,,,Agrupador
 route-394,130,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Personal care and grooming,Vocabulary,a2-vocabulary-personal-care-and-grooming,Existe
 route-072,79,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Regular reflexive verbs for daily routines,Grammar,reflexivos-regulares-obvios,Existe
 route-393,,A2 · Beginner,2,Routines and reflexive verbs,Daily routines and irregular reflexives,Unidad,,,,Agrupador
 route-391,087,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Daily habits,Vocabulary,a2-vocabulary-daily-habits,Existe
-route-075,29,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Irregular reflexive verbs for daily routines,Grammar,reflexivos-irregulares,Existe (por vincular)
+route-075,78,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Irregular reflexive verbs for daily routines,Grammar,reflexivos-irregulares,Existe
 route-081,031,A2 · Beginner,2,Routines and reflexive verbs,,Lección,Talk about your day,Conversation,talk-about-your-day,Existe
 route-396,,A2 · Beginner,3,Likes and reactions,Interests and preferences,Unidad,,,,Agrupador
 route-397,112,A2 · Beginner,3,Likes and reactions,,Lección,Music and concerts,Vocabulary,a2-vocabulary-music-and-concerts,Existe
@@ -94,9 +94,9 @@ route-406,,A2 · Beginner,5,Completed past events,Completed past events,Unidad,,
 route-407,101,A2 · Beginner,5,Completed past events,,Lección,Travel planning,Vocabulary,a2-vocabulary-travel-planning,Existe
 route-109,36,A2 · Beginner,5,Completed past events,,Lección,Pretérito: regular verbs,Grammar,preterito-indefinido-regulares,Existe
 route-409,,A2 · Beginner,5,Completed past events,Irregular past events,Unidad,,,,Agrupador
-route-183,,A2 · Beginner,5,Completed past events,,Lección,Pretérito: HACER and IR,Grammar,preterite-hacer-ir,Existe (por vincular)
-route-110,,A2 · Beginner,5,Completed past events,,Lección,"Pretérito: irregular verbs I (estar, poder, tener)",Grammar,preterito-irregular-raiz-u-1,Existe (por vincular)
-route-284,,A2 · Beginner,5,Completed past events,,Lección,Pretérito irregular II: querer and venir,Grammar,8278,Existe (por vincular)
+route-183,97,A2 · Beginner,5,Completed past events,,Lección,Pretérito: HACER and IR,Grammar,preterite-hacer-ir,Existe
+route-110,98,A2 · Beginner,5,Completed past events,,Lección,"Pretérito: irregular verbs I (estar, poder, tener)",Grammar,preterito-irregular-raiz-u-1,Existe
+route-284,99,A2 · Beginner,5,Completed past events,,Lección,Pretérito irregular II: querer and venir,Grammar,8278,Existe
 route-411,a2-practice-recount-an-unexpected-event,A2 · Beginner,5,Completed past events,,Lección,Recount an unexpected event,Practice,a2-practice-recount-an-unexpected-event,Existe
 route-413,,A2 · Beginner,6,Past actions in context,Reflexive actions in the past,Unidad,,,,Agrupador
 route-285,38,A2 · Beginner,6,Past actions in context,,Lección,Reflexive verbs in the preterite,Grammar,reflexivos-preterito,Existe
@@ -107,10 +107,10 @@ route-107,75,A2 · Beginner,6,Past actions in context,,Lección,Past progressive
 route-108,que-estabas-haciendo,A2 · Beginner,6,Past actions in context,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Existe
 route-416,,A2 · Beginner,7,Objects and comparisons,Choosing and describing objects,Unidad,,,,Agrupador
 route-417,095,A2 · Beginner,7,Objects and comparisons,,Lección,Clothes and shopping,Vocabulary,a2-vocabulary-clothes-and-shopping,Existe
-route-119,,A2 · Beginner,7,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,objeto-directo,Existe (por vincular)
+route-119,100,A2 · Beginner,7,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,objeto-directo,Existe
 route-120,choosing-describing-products,A2 · Beginner,7,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Existe
 route-419,,A2 · Beginner,7,Objects and comparisons,Comparing options,Unidad,,,,Agrupador
-route-121,,A2 · Beginner,7,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Existe (por vincular)
+route-121,101,A2 · Beginner,7,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Existe
 route-122,034,A2 · Beginner,7,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Existe
 route-422,,A2 · Beginner,8,Real conditions and decisions,Real conditions,Unidad,,,,Agrupador
 route-423,118,A2 · Beginner,8,Real conditions and decisions,,Lección,Plans and decisions,Vocabulary,a2-vocabulary-plans-and-decisions,Existe
@@ -120,7 +120,7 @@ route-427,90,A2 · Beginner,8,Real conditions and decisions,,Lección,CUANDO + p
 route-105,solve-everyday-situation-conditions,A2 · Beginner,8,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Existe
 route-428,,B1 · Intermediate,1,Past narratives,Past habits and descriptions,Unidad,,,,Agrupador
 route-429,136,B1 · Intermediate,1,Past narratives,,Lección,Childhood and school life,Vocabulary,childhood-and-school-life,Por verificar
-route-126,,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Existe (por vincular)
+route-126,102,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Existe
 route-199,47,B1 · Intermediate,1,Past narratives,,Lección,"Imperfecto: ser, ir y ver",Grammar,imperfecto-ser-ir-ver,Existe
 route-430,,B1 · Intermediate,1,Past narratives,,Lección,Describe past habits,Practice,b1-practice-describe-past-habits,Por verificar
 route-432,,B1 · Intermediate,1,Past narratives,States and actions in the past,Unidad,,,,Agrupador
@@ -132,7 +132,7 @@ route-200,48,B1 · Intermediate,2,Narrating past events,,Lección,Imperfecto: ib
 route-437,,B1 · Intermediate,2,Narrating past events,,Lección,Describe plans that changed,Practice,b1-practice-describe-plans-that-changed,Por verificar
 route-439,,B1 · Intermediate,2,Narrating past events,Past tense contrast,Unidad,,,,Agrupador
 route-440,139,B1 · Intermediate,2,Narrating past events,,Lección,Road accidents and emergencies,Vocabulary,road-accidents-and-emergencies,Por verificar
-route-128,,B1 · Intermediate,2,Narrating past events,,Lección,pretérito vs. imperfecto,Grammar,perfecto-vs-indefinido,Existe (por vincular)
+route-128,103,B1 · Intermediate,2,Narrating past events,,Lección,pretérito vs. imperfecto,Grammar,perfecto-vs-indefinido,Existe
 route-131,,B1 · Intermediate,2,Narrating past events,,Lección,A story from the past,Practice,past-story-practice,Por verificar
 route-441,,B1 · Intermediate,2,Narrating past events,,Lección,Describe an unexpected event,Conversation,b1-conversation-describe-an-unexpected-event,Por verificar
 route-442,,B1 · Intermediate,3,People and interactions,Direct and indirect objects,Unidad,,,,Agrupador
@@ -194,11 +194,11 @@ route-303,,B2 · Upper Intermediate,1,People and interactions,,Lección,Por and 
 route-304,,B2 · Upper Intermediate,1,People and interactions,,Lección,Explain reasons and intentions,Practice,reasons-and-intentions,Por crear
 route-486,,B2 · Upper Intermediate,2,Present subjunctive,Forms and uncertainty,Unidad,,,,Agrupador
 route-487,154,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Recruitment and workplace rights,Vocabulary,recruitment-and-workplace-rights,Por verificar
-route-154,,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Presente de subjuntivo: regular verbs,Grammar,subjuntivo-subjuntive-present-regular-verbs,Existe (por vincular)
+route-154,104,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Presente de subjuntivo: regular verbs,Grammar,subjuntivo-subjuntive-present-regular-verbs,Existe
 route-155,61,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Presente de subjuntivo: regular and irregular forms,Grammar,subjuntivo-presente-regulares-irregulares,Existe
 route-488,,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Complete statements with the subjunctive,Practice,b2-practice-complete-statements-with-the-subjunctive,Por verificar
 route-490,,B2 · Upper Intermediate,2,Present subjunctive,Wishes and recommendations,Unidad,,,,Agrupador
-route-156,,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Querer que + subjunctive,Grammar,present-subjunctive-ii-quiero-que,Existe (por vincular)
+route-156,105,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Querer que + subjunctive,Grammar,present-subjunctive-ii-quiero-que,Existe
 route-305,60,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Subjunctive with poder: wishes and recommendations,Grammar,subjuntivo-presente-poder,Existe
 route-493,,B2 · Upper Intermediate,2,Present subjunctive,,Lección,Discuss your aspirations,Conversation,b2-conversation-discuss-your-aspirations,Por verificar
 route-494,,B2 · Upper Intermediate,3,Opinions and feelings,Emotions and reactions,Unidad,,,,Agrupador
