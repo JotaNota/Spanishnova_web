@@ -137,8 +137,8 @@ The content production log exists at `docs/content-system/content-log.md`.
 
 - Active WordPress plugins are not documented.
 - Active theme state is not confirmed with WP-CLI.
-- Database content inventory is not documented.
-- Existing page/content count is not documented.
+- Live database content inventory is not directly accessible here; see the LocalWP export reconciliation below.
+- The six curricular CPTs are inventoried in the supplied LocalWP snapshot below; general page count is not documented.
 - Production hosting and deployment process are `TBD`.
 - Monetization model is `TBD`.
 - Active WordPress validation is pending because WP-CLI availability depends on the local environment.
@@ -161,4 +161,15 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## A2 content batch
 
 - 13 new lesson sources and generated HTML; eight recorded vocabulary drafts reused.
-- LocalWP import and explicit publication: `scripts/import_beginner_lessons.py`. WordPress verification remains pending until run locally. The podcast is a transcript, with audio pending.
+- LocalWP import and explicit publication: `scripts/import_beginner_lessons.py`. The supplied 2026-12-23 LocalWP export records all 13 IDs 8836–8848 as publish; direct local runtime access was not available. The podcast is a transcript, with audio pending.
+
+## Plan SpanishNova — etapa 2 (2026-12-23)
+
+- **COMPLETADA — conciliación documental de IDs/estados de LocalWP.** Base: `dde2556e0ea95b8b291d5d5bc86fbd238b028a29` (conserva el commit `991f0042c77ba9e8ccd67b716512a50dcc04fb89` y su conciliación previa; no se modificó ningún `source_pk`).
+- Evidencia del usuario: exportación de Site Shell adjunta `Texto pegado(20261223-150559).txt` (263 IDs únicos: 177 publish, 78 draft, 8 trash). La segunda exportación `Texto pegado(20261223-152109).txt` incluye títulos (254 IDs únicos: 194 publish, 60 draft); 17 IDs pasaron de draft a publish, sin cambios CPT/slug entre IDs comunes. Se usó la segunda como estado más reciente; omite los ocho trash y el recurso ID 43, cuyo estado posterior no se infiere. No hubo acceso directo a LocalWP ni verificación de producción.
+- 257 lecciones conciliadas por CPT + slug exactos (Podcast y Conversation → conversations). 116 coincidencias únicas, las 116 con estado publish: A1 46, A2 40, B1 18, B2 8, C1 4, C2 0. Las otras 141 no tienen coincidencia exacta en la exportación más reciente; esto no prueba inexistencia con otro slug. Conservar para etapas posteriores sin crear duplicados. En la ruta: `Existe` cuando el PK se vincula sin conflicto; `Existe (por vincular)` si falta relación inequívoca. Resultado de Estado: 71 Existe, 45 Existe (por vincular), 85 Por verificar, 56 Por crear. Se mantienen los estados editoriales de las 141 sin coincidencia.
+- ID/slug/estado WP conciliados en 91 referencias de roadmap (71 filas modificadas; grammar 49, vocabulary 9, conversation 5, practice 8). `Classroom objects`: PK 021, ID 6657 confirmado por el mismo ID y título; wp_slug corregido a `utiles-escolares-school-supplies`, publish. Los cuatro PK ambiguos anteriores permanecen vacíos; sus IDs exactos se distinguen en los roadmaps sin asignar nuevos PK.
+- 25 coincidencias WP (todas publish, CPT y slug exacto en route-inventory.csv) cuyo vínculo al roadmap no se pudo confirmar sin alterar/reinterpretar PK. Pares route_item=wp_post_id: route-605=8801, route-606=8032, route-004=8625, route-007=8027, route-002=8621, route-003=8623, route-013=8659, route-018=8661, route-037=7340, route-097=8703, route-049=8714, route-066=7348, route-068=8711, route-075=7472, route-183=8475, route-110=8309, route-284=8278, route-107=7499, route-119=8231, route-121=7641, route-126=8327, route-128=8342, route-188=6526, route-154=8453, route-156=8468.
+- Discrepancias pendientes de vinculación, no de existencia WP: route-066 / PK 23 → 7348 (roadmap PK 30 tiene ese ID y slug diferente); route-075 / PK 29 → 7472 (roadmap PK 78 tiene ese ID y slug diferente). No cambiar esos PK ni duplicar IDs. route-203: mismo slug `preterito-perfecto-reflexivos` en **practice** ID 6358 draft, no en grammar; no se vincula.
+- Archivos: `docs/content-system/route-plan/route-inventory.csv`, `docs/content-system/roadmaps/{grammar,vocabulary,conversation,practice}-roadmap.csv`, este registro. Verificación estructural: mismo esquema, orden, identificadores, títulos, CPT y slugs curriculares; cambios limitados al Estado de 80 lecciones y columnas WP en los roadmaps. No se hicieron cambios en WordPress.
+- **Siguiente ejecución: etapa 3, Desarrollador**, desbloquear contenidos existentes por nivel/lote; usar IDs exactos del inventario y no asumir que los 141 sin match deben crearse. No ejecutada en esta etapa.
