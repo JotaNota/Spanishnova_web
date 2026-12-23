@@ -4,7 +4,7 @@ route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and 
 route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,professions,Existe
 route-605,,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Existe (por vincular)
 route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe
-route-098,,A1 · Starter,1,Identity and descriptions,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe (por vincular)
+route-098,80,A1 · Starter,1,Identity and descriptions,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe
 route-606,,A1 · Starter,1,Identity and descriptions,,Lección,Vocabulario. To start!,Practice,basic-verbs,Existe (por vincular)
 route-332,,A1 · Starter,1,Identity and descriptions,Describing people,Unidad,,,,Agrupador
 route-004,,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe (por vincular)
@@ -21,7 +21,7 @@ route-010,3,A1 · Starter,2,"Objects, states and locations",,Lección,ESTAR,Gram
 route-013,,A1 · Starter,2,"Objects, states and locations",,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Existe (por vincular)
 route-341,,A1 · Starter,3,Actions in progress,Everyday actions in progress,Unidad,,,,Agrupador
 route-339,124,A1 · Starter,3,Actions in progress,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Existe
-route-017,,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe (por vincular)
+route-017,87,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe
 route-018,,A1 · Starter,3,Actions in progress,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Existe (por vincular)
 route-345,,A1 · Starter,4,Possession and descriptions,Possession and belongings,Unidad,,,,Agrupador
 route-601,192,A1 · Starter,4,Possession and descriptions,,Lección,Numbers,Vocabulary,numbers,Existe
@@ -29,7 +29,7 @@ route-346,125,A1 · Starter,4,Possession and descriptions,,Lección,Personal bel
 route-021,7,A1 · Starter,4,Possession and descriptions,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
 route-349,,A1 · Starter,4,Possession and descriptions,Family and ownership,Unidad,,,,Agrupador
 route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family members,Vocabulary,familia-family,Existe
-route-023,,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe (por vincular)
+route-023,86,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe
 route-352,,A1 · Starter,5,Objects and spaces,Identifying objects,Unidad,,,,Agrupador
 route-026,85,A1 · Starter,5,Objects and spaces,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe
 route-354,demonstratives-possessives,A1 · Starter,5,Objects and spaces,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe
@@ -65,7 +65,7 @@ route-382,88,A1 · Starter,9,Questions and communication,,Lección,Time and date
 route-383,,A2 · Beginner,1,Present tense,Regular actions and frequency,Unidad,,,,Agrupador
 route-384,129,A2 · Beginner,1,Present tense,,Lección,Work schedules and activities,Vocabulary,a2-vocabulary-work-schedules-and-activities,Existe
 route-063,82,A2 · Beginner,1,Present tense,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe
-route-070,,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Existe (por vincular)
+route-070,81,A2 · Beginner,1,Present tense,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Existe
 route-387,,A2 · Beginner,1,Present tense,Irregular actions and progress,Unidad,,,,Agrupador
 route-066,23,A2 · Beginner,1,Present tense,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Existe (por vincular)
 route-068,,A2 · Beginner,1,Present tense,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Existe (por vincular)
