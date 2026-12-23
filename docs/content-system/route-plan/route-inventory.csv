@@ -32,7 +32,7 @@ route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family membe
 route-023,,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe (por vincular)
 route-352,,A1 · Starter,5,Objects and spaces,Identifying objects,Unidad,,,,Agrupador
 route-026,85,A1 · Starter,5,Objects and spaces,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe
-route-354,,A1 · Starter,5,Objects and spaces,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe (por vincular)
+route-354,demonstratives-possessives,A1 · Starter,5,Objects and spaces,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe
 route-356,,A1 · Starter,5,Objects and spaces,Rooms and furniture,Unidad,,,,Agrupador
 route-357,062,A1 · Starter,5,Objects and spaces,,Lección,"Rooms, furniture and household objects",Vocabulary,a1-vocabulary-furniture-and-household-objects,Existe
 route-028,5,A1 · Starter,5,Objects and spaces,,Lección,Hay - No hay,Grammar,hay,Existe
@@ -82,10 +82,10 @@ route-083,15,A2 · Beginner,3,Likes and reactions,,Lección,ENCANTAR / INTERESAR
 route-398,032,A2 · Beginner,3,Likes and reactions,,Lección,Two friends with different tastes,Podcast,a2-podcast-two-friends-with-different-tastes,Existe
 route-399,,A2 · Beginner,3,Likes and reactions,Emotions and reactions,Unidad,,,,Agrupador
 route-085,16,A2 · Beginner,3,Likes and reactions,,Lección,MOLESTAR / IMPORTAR,Grammar,molestar-importar,Existe
-route-401,,A2 · Beginner,3,Likes and reactions,,Lección,Describe what bothers you,Practice,a2-practice-describe-what-bothers-you,Existe (por vincular)
+route-401,a2-practice-describe-what-bothers-you,A2 · Beginner,3,Likes and reactions,,Lección,Describe what bothers you,Practice,a2-practice-describe-what-bothers-you,Existe
 route-402,,A2 · Beginner,4,Everyday situations,Shopping and requests,Unidad,,,,Agrupador
 route-091,131,A2 · Beginner,4,Everyday situations,,Lección,Shopping and services,Vocabulary,shopping-and-services,Existe
-route-283,,A2 · Beginner,4,Everyday situations,,Lección,PODER + infinitive: making requests,Practice,poder-infinitivo-peticiones,Existe (por vincular)
+route-283,poder-infinitivo-peticiones,A2 · Beginner,4,Everyday situations,,Lección,PODER + infinitive: making requests,Practice,poder-infinitivo-peticiones,Existe
 route-179,,A2 · Beginner,4,Everyday situations,Health and pharmacy,Unidad,,,,Agrupador
 route-123,132,A2 · Beginner,4,Everyday situations,,Lección,"Body, symptoms and health services",Vocabulary,body-symptoms-health-services,Existe
 route-180,89,A2 · Beginner,4,Everyday situations,,Lección,DOLER and TENER: describing symptoms,Grammar,doler-tener-sintomas,Existe
@@ -97,18 +97,18 @@ route-409,,A2 · Beginner,5,Completed past events,Irregular past events,Unidad,,
 route-183,,A2 · Beginner,5,Completed past events,,Lección,Pretérito: HACER and IR,Grammar,preterite-hacer-ir,Existe (por vincular)
 route-110,,A2 · Beginner,5,Completed past events,,Lección,"Pretérito: irregular verbs I (estar, poder, tener)",Grammar,preterito-irregular-raiz-u-1,Existe (por vincular)
 route-284,,A2 · Beginner,5,Completed past events,,Lección,Pretérito irregular II: querer and venir,Grammar,8278,Existe (por vincular)
-route-411,,A2 · Beginner,5,Completed past events,,Lección,Recount an unexpected event,Practice,a2-practice-recount-an-unexpected-event,Existe (por vincular)
+route-411,a2-practice-recount-an-unexpected-event,A2 · Beginner,5,Completed past events,,Lección,Recount an unexpected event,Practice,a2-practice-recount-an-unexpected-event,Existe
 route-413,,A2 · Beginner,6,Past actions in context,Reflexive actions in the past,Unidad,,,,Agrupador
 route-285,38,A2 · Beginner,6,Past actions in context,,Lección,Reflexive verbs in the preterite,Grammar,reflexivos-preterito,Existe
-route-415,,A2 · Beginner,6,Past actions in context,,Lección,Describe a past routine,Practice,a2-practice-describe-a-past-routine,Existe (por vincular)
+route-415,a2-practice-describe-a-past-routine,A2 · Beginner,6,Past actions in context,,Lección,Describe a past routine,Practice,a2-practice-describe-a-past-routine,Existe
 route-181,,A2 · Beginner,6,Past actions in context,Actions in progress in the past,Unidad,,,,Agrupador
 route-408,133,A2 · Beginner,6,Past actions in context,,Lección,Daily events and accidents,Vocabulary,a2-vocabulary-daily-events-and-accidents,Existe
 route-107,,A2 · Beginner,6,Past actions in context,,Lección,Past progressive: estaba + gerundio,Grammar,pasado-progresivo,Existe (por vincular)
-route-108,,A2 · Beginner,6,Past actions in context,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Existe (por vincular)
+route-108,que-estabas-haciendo,A2 · Beginner,6,Past actions in context,,Lección,¿Qué estabas haciendo?,Practice,que-estabas-haciendo,Existe
 route-416,,A2 · Beginner,7,Objects and comparisons,Choosing and describing objects,Unidad,,,,Agrupador
 route-417,095,A2 · Beginner,7,Objects and comparisons,,Lección,Clothes and shopping,Vocabulary,a2-vocabulary-clothes-and-shopping,Existe
 route-119,,A2 · Beginner,7,Objects and comparisons,,Lección,"Direct object pronouns: lo, la, los, las",Grammar,objeto-directo,Existe (por vincular)
-route-120,,A2 · Beginner,7,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Existe (por vincular)
+route-120,choosing-describing-products,A2 · Beginner,7,Objects and comparisons,,Lección,Choosing and describing products,Practice,choosing-describing-products,Existe
 route-419,,A2 · Beginner,7,Objects and comparisons,Comparing options,Unidad,,,,Agrupador
 route-121,,A2 · Beginner,7,Objects and comparisons,,Lección,"Comparatives: más que, menos que, tan como",Grammar,comparativos,Existe (por vincular)
 route-122,034,A2 · Beginner,7,Objects and comparisons,,Lección,"Compare people, places and products",Conversation,compare-people-places-products,Existe
@@ -117,7 +117,7 @@ route-423,118,A2 · Beginner,8,Real conditions and decisions,,Lección,Plans and
 route-102,34,A2 · Beginner,8,Real conditions and decisions,,Lección,"Real conditional: si + present, present",Grammar,condicional-real-presente,Existe
 route-425,,A2 · Beginner,8,Real conditions and decisions,Solving everyday problems,Unidad,,,,Agrupador
 route-427,90,A2 · Beginner,8,Real conditions and decisions,,Lección,CUANDO + present: habitual actions,Grammar,a2-grammar-present-tense-with-si-and-cuando,Existe
-route-105,,A2 · Beginner,8,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Existe (por vincular)
+route-105,solve-everyday-situation-conditions,A2 · Beginner,8,Real conditions and decisions,,Lección,Solve an everyday situation,Practice,solve-everyday-situation-conditions,Existe
 route-428,,B1 · Intermediate,1,Past narratives,Past habits and descriptions,Unidad,,,,Agrupador
 route-429,136,B1 · Intermediate,1,Past narratives,,Lección,Childhood and school life,Vocabulary,childhood-and-school-life,Por verificar
 route-126,,B1 · Intermediate,1,Past narratives,,Lección,pasado imperfecto,Grammar,pasado-imperfecto,Existe (por vincular)
