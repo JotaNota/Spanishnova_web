@@ -1,0 +1,355 @@
+{
+  "intro": "Describe things you have done for yourself or changes you have experienced up to now.",
+  "overview": {
+    "body": "Put the reflexive pronoun before haber, followed by the past participle. The pronoun changes with the subject, while the participle remains the same. In many regions the simple past is also normal for recent events; here we practice the compound form.",
+    "use_note": "present perfect; reflexive verbs; haber; participle"
+  },
+  "examples": [
+    {
+      "spanish": "Hoy me he levantado a las siete.",
+      "english": "Today I have gotten up at seven."
+    },
+    {
+      "spanish": "¿Te has mudado alguna vez?",
+      "english": "Have you ever moved house?"
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Recent actions",
+      "body": "Use the compound form for actions connected to the present, especially with time expressions such as hoy or esta semana.",
+      "examples": [
+        {
+          "spanish": "Esta mañana se ha duchado muy temprano.",
+          "english": "This morning he has showered very early."
+        },
+        {
+          "spanish": "Nos hemos reunido dos veces esta semana.",
+          "english": "We have met twice this week."
+        }
+      ]
+    },
+    {
+      "heading": "Life experiences",
+      "body": "Use alguna vez, nunca and hasta ahora to ask about or describe experiences.",
+      "examples": [
+        {
+          "spanish": "Nunca me he perdido en esta ciudad.",
+          "english": "I have never gotten lost in this city."
+        },
+        {
+          "spanish": "¿Se han quedado en un hostal alguna vez?",
+          "english": "Have they ever stayed in a hostel?"
+        }
+      ]
+    },
+    {
+      "heading": "Changes and feelings",
+      "body": "Some reflexive verbs describe a change of state or an emotional reaction.",
+      "examples": [
+        {
+          "spanish": "Mi primo se ha cansado del trabajo.",
+          "english": "My cousin has gotten tired of work."
+        },
+        {
+          "spanish": "Me he dado cuenta del error.",
+          "english": "I have realized the mistake."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "El bebé se ha dormido en el coche.",
+        "english": "The baby has fallen asleep in the car."
+      },
+      {
+        "spanish": "Me he puesto el abrigo.",
+        "english": "I have put on my coat."
+      },
+      {
+        "spanish": "Los amigos se han despedido en la estación.",
+        "english": "The friends have said goodbye at the station."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "Todavía no nos hemos sentado.",
+        "english": "We have not sat down yet."
+      },
+      {
+        "spanish": "No me he sentido bien hoy.",
+        "english": "I have not felt well today."
+      },
+      {
+        "spanish": "Rosa no se ha cortado el pelo.",
+        "english": "Rosa has not cut her hair."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Se ha recuperado tu padre?",
+        "english": "Has your father recovered?"
+      },
+      {
+        "spanish": "¿Os habéis divertido en la fiesta?",
+        "english": "Have you had fun at the party?"
+      },
+      {
+        "spanish": "¿Te has acordado del nombre?",
+        "english": "Have you remembered the name?"
+      }
+    ]
+  },
+  "structure": [
+    {
+      "pattern": "me/te/se/nos/os/se + haber + participle",
+      "example": "Nos hemos preparado.",
+      "translation": "We have gotten ready."
+    },
+    {
+      "pattern": "no + pronoun + haber + participle",
+      "example": "No se han acostado aún.",
+      "translation": "They have not gone to bed yet."
+    },
+    {
+      "pattern": "question: pronoun + haber + participle",
+      "example": "¿Te has vestido?",
+      "translation": "Have you gotten dressed?"
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "La reunión empieza en cinco minutos y Marta _____ (prepararse).",
+        "options": [
+          "se ha preparado",
+          "ha se preparado",
+          "se han preparado"
+        ],
+        "answer": "La reunión empieza en cinco minutos y Marta se ha preparado (prepararse)."
+      },
+      {
+        "prompt": "¿Ya _____ (lavarse) las manos, niños?",
+        "options": [
+          "han se lavado",
+          "se han lavado",
+          "se han lavados"
+        ],
+        "answer": "¿Ya se han lavado (lavarse) las manos, niños?"
+      },
+      {
+        "prompt": "Ayer perdí las llaves; hoy _____ (acordarse) de dónde estaban.",
+        "options": [
+          "he me acordado",
+          "me ha acordado",
+          "me he acordado"
+        ],
+        "answer": "Ayer perdí las llaves; hoy me he acordado (acordarse) de dónde estaban."
+      },
+      {
+        "prompt": "Durante el viaje mi hermano _____ (enfermarse).",
+        "options": [
+          "se ha enfermado",
+          "ha enfermádose",
+          "se han enfermado"
+        ],
+        "answer": "Durante el viaje mi hermano se ha enfermado (enfermarse)."
+      },
+      {
+        "prompt": "Esta semana _____ (encontrarse, nosotros) con dos antiguos colegas.",
+        "options": [
+          "hemos nos encontrado",
+          "nos hemos encontrado",
+          "nos han encontrado"
+        ],
+        "answer": "Esta semana nos hemos encontrado (encontrarse, nosotros) con dos antiguos colegas."
+      },
+      {
+        "prompt": "¿Alguna vez _____ (equivocarse, tú) de tren?",
+        "options": [
+          "has te equivocado",
+          "te has equivocada",
+          "te has equivocado"
+        ],
+        "answer": "¿Alguna vez te has equivocado (equivocarse, tú) de tren?"
+      },
+      {
+        "prompt": "No _____ (sentarse, yo) porque no hay sitio.",
+        "options": [
+          "me he sentado",
+          "he me sentado",
+          "me has sentado"
+        ],
+        "answer": "No me he sentado (sentarse, yo) porque no hay sitio."
+      },
+      {
+        "prompt": "Los niños _____ (vestirse) solos esta mañana.",
+        "options": [
+          "han se vestido",
+          "se han vestido",
+          "se ha vestido"
+        ],
+        "answer": "Los niños se han vestido (vestirse) solos esta mañana."
+      },
+      {
+        "prompt": "¿Usted _____ (acostarse) tarde esta semana?",
+        "options": [
+          "se han acostado",
+          "ha se acostado",
+          "se ha acostado"
+        ],
+        "answer": "¿Usted se ha acostado (acostarse) tarde esta semana?"
+      },
+      {
+        "prompt": "¡Por fin _____ (ponerse, nosotros) de acuerdo!",
+        "options": [
+          "nos hemos puesto",
+          "nos hemos ponido",
+          "nos hemos ponido todavía"
+        ],
+        "answer": "¡Por fin nos hemos puesto (ponerse, nosotros) de acuerdo!"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Antes de salir, Sara _____ (maquillarse).",
+        "answer": "Antes de salir, Sara se ha maquillado."
+      },
+      {
+        "prompt": "Mis padres todavía no _____ (jubilarse).",
+        "answer": "Mis padres todavía no se han jubilado."
+      },
+      {
+        "prompt": "¿_____ (arrepentirse, tú) de la decisión alguna vez?",
+        "answer": "¿Te has arrepentido de la decisión alguna vez?"
+      },
+      {
+        "prompt": "No sé dónde estoy; creo que _____ (perderse, yo).",
+        "answer": "No sé dónde estoy; creo que me he perdido."
+      },
+      {
+        "prompt": "Esta semana _____ (inscribirse, nosotros) en un curso.",
+        "answer": "Esta semana nos hemos inscrito en un curso."
+      },
+      {
+        "prompt": "El perro _____ (esconderse) debajo de la mesa.",
+        "answer": "El perro se ha escondido debajo de la mesa."
+      },
+      {
+        "prompt": "¿Por qué _____ (enfadarse, ustedes)?",
+        "answer": "¿Por qué se han enfadado?"
+      },
+      {
+        "prompt": "No _____ (atreverse, yo) a hablar con ella.",
+        "answer": "No me he atrevido a hablar con ella."
+      },
+      {
+        "prompt": "¿Tu hermana _____ (hacerse) una nueva amiga?",
+        "answer": "¿Tu hermana se ha hecho una nueva amiga?"
+      },
+      {
+        "prompt": "Hoy los clientes _____ (quejarse) del servicio.",
+        "answer": "Hoy los clientes se han quejado del servicio."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I have forgotten the password.",
+        "answer": "Me he olvidado de la contraseña."
+      },
+      {
+        "prompt": "The children have woken up.",
+        "answer": "Los niños se han despertado."
+      },
+      {
+        "prompt": "Have you ever gotten lost?",
+        "answer": "¿Te has perdido alguna vez?"
+      },
+      {
+        "prompt": "We have moved to another city.",
+        "answer": "Nos hemos mudado a otra ciudad."
+      },
+      {
+        "prompt": "You haven't washed your face yet.",
+        "answer": "Todavía no te has lavado la cara."
+      },
+      {
+        "prompt": "She has found out about the change.",
+        "answer": "Se ha enterado del cambio."
+      },
+      {
+        "prompt": "They have gotten married this year.",
+        "answer": "Se han casado este año."
+      },
+      {
+        "prompt": "I have gotten used to my schedule.",
+        "answer": "Me he acostumbrado a mi horario."
+      },
+      {
+        "prompt": "Have you all met before?",
+        "answer": "¿Se han conocido antes?"
+      },
+      {
+        "prompt": "He has broken his arm.",
+        "answer": "Se ha roto el brazo."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "La reunión empieza en cinco minutos y Marta se ha preparado (prepararse).",
+      "¿Ya se han lavado (lavarse) las manos, niños?",
+      "Ayer perdí las llaves; hoy me he acordado (acordarse) de dónde estaban.",
+      "Durante el viaje mi hermano se ha enfermado (enfermarse).",
+      "Esta semana nos hemos encontrado (encontrarse, nosotros) con dos antiguos colegas.",
+      "¿Alguna vez te has equivocado (equivocarse, tú) de tren?",
+      "No me he sentado (sentarse, yo) porque no hay sitio.",
+      "Los niños se han vestido (vestirse) solos esta mañana.",
+      "¿Usted se ha acostado (acostarse) tarde esta semana?",
+      "¡Por fin nos hemos puesto (ponerse, nosotros) de acuerdo!"
+    ],
+    "complete": [
+      "Antes de salir, Sara se ha maquillado.",
+      "Mis padres todavía no se han jubilado.",
+      "¿Te has arrepentido de la decisión alguna vez?",
+      "No sé dónde estoy; creo que me he perdido.",
+      "Esta semana nos hemos inscrito en un curso.",
+      "El perro se ha escondido debajo de la mesa.",
+      "¿Por qué se han enfadado?",
+      "No me he atrevido a hablar con ella.",
+      "¿Tu hermana se ha hecho una nueva amiga?",
+      "Hoy los clientes se han quejado del servicio."
+    ],
+    "translate": [
+      "Me he olvidado de la contraseña.",
+      "Los niños se han despertado.",
+      "¿Te has perdido alguna vez?",
+      "Nos hemos mudado a otra ciudad.",
+      "Todavía no te has lavado la cara.",
+      "Se ha enterado del cambio.",
+      "Se han casado este año.",
+      "Me he acostumbrado a mi horario.",
+      "¿Se han conocido antes?",
+      "Se ha roto el brazo."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Pronoun before haber",
+      "example": "Me he bañado.",
+      "translation": "I have taken a bath."
+    },
+    {
+      "use": "No agreement of participle",
+      "example": "Ellas se han vestido.",
+      "translation": "They have gotten dressed."
+    },
+    {
+      "use": "Negative",
+      "example": "No te has levantado.",
+      "translation": "You have not gotten up."
+    }
+  ]
+}

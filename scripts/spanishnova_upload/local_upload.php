@@ -121,7 +121,7 @@ if (!empty($input['publish_selected'])) {
     foreach ($input['posts'] as $row) {
         $base = $row['base_slug'];
         try {
-            if (!in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations'], true)
+            if (!in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations', 'readings'], true)
                 || !post_type_exists($row['cpt'])) {
                 throw new RuntimeException("Unexpected post type.");
             }
@@ -207,7 +207,7 @@ if ($preflight) {
         $base = $row['base_slug'];
         try {
             if (($reconcile && $row['cpt'] !== 'vocabulary') ||
-                !in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations'], true) || !post_type_exists($row['cpt'])
+                !in_array($row['cpt'], ['grammar', 'vocabulary', 'practice', 'conversations', 'readings'], true) || !post_type_exists($row['cpt'])
                 || trim($row['title']) === '' || trim($row['content']) === '') {
                 throw new RuntimeException("Invalid content or missing CPT.");
             }
@@ -277,7 +277,7 @@ if ($preflight) {
 foreach ($input['posts'] as $row) {
     $base = $row['base_slug'];
     try {
-        if (!in_array($row['cpt'], $create_missing ? ['grammar', 'vocabulary', 'practice', 'conversations'] : ['grammar', 'vocabulary'], true) || !post_type_exists($row['cpt'])
+        if (!in_array($row['cpt'], $create_missing ? ['grammar', 'vocabulary', 'practice', 'conversations', 'readings'] : ['grammar', 'vocabulary'], true) || !post_type_exists($row['cpt'])
             || trim($row['title']) === '' || trim($row['content']) === '') {
             throw new RuntimeException("Invalid content or missing CPT.");
         }

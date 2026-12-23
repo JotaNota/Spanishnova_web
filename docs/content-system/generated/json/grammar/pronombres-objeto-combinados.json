@@ -1,0 +1,360 @@
+{
+  "intro": "Use two object pronouns together to avoid repeating a thing and the person who receives it.",
+  "overview": {
+    "body": "First identify what is given, sent or explained (lo, la, los, las). Then identify to whom (me, te, le, nos, os, les). The recipient pronoun comes first. When le or les comes before lo, la, los or las, it becomes se.",
+    "use_note": "direct and indirect object pronouns together; se lo; se la"
+  },
+  "examples": [
+    {
+      "spanish": "Le di el libro a Julia. Se lo di ayer.",
+      "english": "I gave Julia the book. I gave it to her yesterday."
+    },
+    {
+      "spanish": "¿Me prestas la bicicleta? Sí, te la presto.",
+      "english": "Will you lend me the bike? Yes, I will lend it to you."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Giving and sending things",
+      "body": "The direct object pronoun agrees with the thing, not with the person receiving it.",
+      "examples": [
+        {
+          "spanish": "Mi hermana necesitaba las llaves. Se las llevé.",
+          "english": "My sister needed the keys. I took them to her."
+        },
+        {
+          "spanish": "¿Han enviado los documentos a ustedes? Nos los enviaron esta mañana.",
+          "english": "Did they send you the documents? They sent them to us this morning."
+        }
+      ]
+    },
+    {
+      "heading": "Explaining and telling",
+      "body": "Add a named recipient if se alone would be unclear.",
+      "examples": [
+        {
+          "spanish": "Se lo expliqué a mis padres.",
+          "english": "I explained it to my parents."
+        },
+        {
+          "spanish": "¿Te contó Laura la noticia? No, no me la contó.",
+          "english": "Did Laura tell you the news? No, she did not tell me."
+        }
+      ]
+    },
+    {
+      "heading": "Position with two verbs",
+      "body": "Keep the pronouns together: before the conjugated verb or attached to the infinitive.",
+      "examples": [
+        {
+          "spanish": "Puedo mandártela por correo.",
+          "english": "I can send it to you by email."
+        },
+        {
+          "spanish": "Nos lo quieren devolver mañana.",
+          "english": "They want to return it to us tomorrow."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Mi vecino me los devolvió.",
+        "english": "My neighbor returned them to me."
+      },
+      {
+        "spanish": "Se las compró a su hija.",
+        "english": "He bought them for his daughter."
+      },
+      {
+        "spanish": "La profesora nos lo mostró en clase.",
+        "english": "The teacher showed it to us in class."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No te la puedo dejar hoy.",
+        "english": "I cannot lend it to you today."
+      },
+      {
+        "spanish": "No se los hemos entregado todavía.",
+        "english": "We have not delivered them yet."
+      },
+      {
+        "spanish": "No me lo mandes por mensaje.",
+        "english": "Do not send it to me by text."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Me la puedes enviar esta tarde?",
+        "english": "Can you send it to me this afternoon?"
+      },
+      {
+        "spanish": "¿Se lo has contado a Marta?",
+        "english": "Have you told Marta about it?"
+      },
+      {
+        "spanish": "¿Nos los prestas hasta el lunes?",
+        "english": "Will you lend them to us until Monday?"
+      }
+    ]
+  },
+  "structure": [
+    {
+      "pattern": "me/te/nos/os + lo/la/los/las + verb",
+      "example": "Nos los enviaron.",
+      "translation": "They sent them to us."
+    },
+    {
+      "pattern": "se + lo/la/los/las + verb",
+      "example": "Se las entregué al jefe.",
+      "translation": "I handed them to the boss."
+    },
+    {
+      "pattern": "pronouns before the first verb",
+      "example": "Te lo voy a contar.",
+      "translation": "I am going to tell you about it."
+    },
+    {
+      "pattern": "pronouns attached to the infinitive",
+      "example": "Voy a contártelo.",
+      "translation": "I am going to tell you about it."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "¿Les diste los billetes a tus amigos? Sí, _____ di.",
+        "options": [
+          "se los",
+          "les los",
+          "se las"
+        ],
+        "answer": "¿Les diste los billetes a tus amigos? Sí, se los di."
+      },
+      {
+        "prompt": "El cliente pidió la factura. Ya _____ envié.",
+        "options": [
+          "le la",
+          "se la",
+          "se lo"
+        ],
+        "answer": "El cliente pidió la factura. Ya se la envié."
+      },
+      {
+        "prompt": "¿Me haces un café? Sí, _____ hago ahora.",
+        "options": [
+          "me lo",
+          "te la",
+          "te lo"
+        ],
+        "answer": "¿Me haces un café? Sí, te lo hago ahora."
+      },
+      {
+        "prompt": "Necesitamos las entradas. ¿_____ puedes traer hoy?",
+        "options": [
+          "nos las",
+          "las nos",
+          "nos los"
+        ],
+        "answer": "Necesitamos las entradas. ¿nos las puedes traer hoy?"
+      },
+      {
+        "prompt": "Le presté mi abrigo a Eva y todavía no _____ devolvió.",
+        "options": [
+          "se lo",
+          "me lo",
+          "me la"
+        ],
+        "answer": "Le presté mi abrigo a Eva y todavía no me lo devolvió."
+      },
+      {
+        "prompt": "¿Explicaste el problema a tu madre? No _____ expliqué aún.",
+        "options": [
+          "le lo",
+          "se la",
+          "se lo"
+        ],
+        "answer": "¿Explicaste el problema a tu madre? No se lo expliqué aún."
+      },
+      {
+        "prompt": "Ustedes quieren ver mis fotos. _____ mostraré después.",
+        "options": [
+          "se las",
+          "les las",
+          "nos las"
+        ],
+        "answer": "Ustedes quieren ver mis fotos. se las mostraré después."
+      },
+      {
+        "prompt": "Los vecinos necesitan el número. Voy a _____ (a ellos).",
+        "options": [
+          "darlelo",
+          "dárselo",
+          "dárselos"
+        ],
+        "answer": "Los vecinos necesitan el número. Voy a dárselo (a ellos)."
+      },
+      {
+        "prompt": "Me pediste los apuntes; _____ dejé en tu mesa.",
+        "options": [
+          "me los",
+          "te las",
+          "te los"
+        ],
+        "answer": "Me pediste los apuntes; te los dejé en tu mesa."
+      },
+      {
+        "prompt": "¿Has mandado la carta a Carlos? Sí, ya _____ he mandado.",
+        "options": [
+          "se la",
+          "le la",
+          "se lo"
+        ],
+        "answer": "¿Has mandado la carta a Carlos? Sí, ya se la he mandado."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "¿Les llevaste las sillas a los invitados? Sí, _____ llevé.",
+        "answer": "Sí, se las llevé."
+      },
+      {
+        "prompt": "Mi abuela me pidió la receta. _____ envié (a ella).",
+        "answer": "Se la envié."
+      },
+      {
+        "prompt": "¿Me puedes pasar el agua? Claro, _____ paso.",
+        "answer": "Claro, te la paso."
+      },
+      {
+        "prompt": "No encontramos los recibos. ¿_____ puedes mostrar (a nosotros)?",
+        "answer": "¿Nos los puedes mostrar?"
+      },
+      {
+        "prompt": "El profesor devolvió los exámenes a los alumnos. _____ devolvió ayer.",
+        "answer": "Se los devolvió ayer."
+      },
+      {
+        "prompt": "¿Te dio Ana el regalo? No, no _____ dio.",
+        "answer": "No, no me lo dio."
+      },
+      {
+        "prompt": "El director pidió la lista. Voy a _____ (entregar).",
+        "answer": "Voy a entregársela."
+      },
+      {
+        "prompt": "Ustedes necesitan el mapa. _____ puedo prestar.",
+        "answer": "Se lo puedo prestar."
+      },
+      {
+        "prompt": "¿Les compraste la comida a los niños? Sí, _____ compré.",
+        "answer": "Sí, se la compré."
+      },
+      {
+        "prompt": "La editorial va a publicar mi historia. Me prometieron que _____ mandarían (los libros).",
+        "answer": "Me prometieron que me los mandarían."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "She lent it to me (the jacket).",
+        "answer": "Me la prestó."
+      },
+      {
+        "prompt": "I sent him the invitation. I sent it to him yesterday.",
+        "answer": "Le mandé la invitación. Se la mandé ayer."
+      },
+      {
+        "prompt": "Can you show us the tickets?",
+        "answer": "¿Nos puedes mostrar las entradas?"
+      },
+      {
+        "prompt": "He hasn't returned them to her (the shoes).",
+        "answer": "No se los ha devuelto."
+      },
+      {
+        "prompt": "I will explain it to you (the rule).",
+        "answer": "Te la explicaré."
+      },
+      {
+        "prompt": "They gave it to us (the book).",
+        "answer": "Nos lo dieron."
+      },
+      {
+        "prompt": "I want to tell you about it (the news).",
+        "answer": "Quiero contártela."
+      },
+      {
+        "prompt": "They didn't send them to me (the photos).",
+        "answer": "No me las mandaron."
+      },
+      {
+        "prompt": "Did you give it to them (the money)?",
+        "answer": "¿Se lo diste?"
+      },
+      {
+        "prompt": "We can lend it to her (the car).",
+        "answer": "Podemos prestárselo."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "¿Les diste los billetes a tus amigos? Sí, se los di.",
+      "El cliente pidió la factura. Ya se la envié.",
+      "¿Me haces un café? Sí, te lo hago ahora.",
+      "Necesitamos las entradas. ¿nos las puedes traer hoy?",
+      "Le presté mi abrigo a Eva y todavía no me lo devolvió.",
+      "¿Explicaste el problema a tu madre? No se lo expliqué aún.",
+      "Ustedes quieren ver mis fotos. se las mostraré después.",
+      "Los vecinos necesitan el número. Voy a dárselo (a ellos).",
+      "Me pediste los apuntes; te los dejé en tu mesa.",
+      "¿Has mandado la carta a Carlos? Sí, ya se la he mandado."
+    ],
+    "complete": [
+      "Sí, se las llevé.",
+      "Se la envié.",
+      "Claro, te la paso.",
+      "¿Nos los puedes mostrar?",
+      "Se los devolvió ayer.",
+      "No, no me lo dio.",
+      "Voy a entregársela.",
+      "Se lo puedo prestar.",
+      "Sí, se la compré.",
+      "Me prometieron que me los mandarían."
+    ],
+    "translate": [
+      "Me la prestó.",
+      "Le mandé la invitación. Se la mandé ayer.",
+      "¿Nos puedes mostrar las entradas?",
+      "No se los ha devuelto.",
+      "Te la explicaré.",
+      "Nos lo dieron.",
+      "Quiero contártela.",
+      "No me las mandaron.",
+      "¿Se lo diste?",
+      "Podemos prestárselo."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Recipient before thing",
+      "example": "Me lo dio.",
+      "translation": "She gave it to me."
+    },
+    {
+      "use": "Le/les becomes se",
+      "example": "Se las mandé.",
+      "translation": "I sent them to her."
+    },
+    {
+      "use": "With infinitive",
+      "example": "Quiero contártelo.",
+      "translation": "I want to tell you about it."
+    }
+  ]
+}

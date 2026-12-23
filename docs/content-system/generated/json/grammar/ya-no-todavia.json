@@ -1,0 +1,360 @@
+{
+  "intro": "Talk about habits and situations that continue or have stopped.",
+  "overview": {
+    "body": "Ya no means that something was true before but is not true now. Todavía (also aún) means that it continues. Compare these with ya for something that has happened and todavía no for something that has not happened yet.",
+    "use_note": "adverbs; ya no; todavía; aún; continuity"
+  },
+  "examples": [
+    {
+      "spanish": "Antes vivía con mis padres; ya no vivo con ellos.",
+      "english": "I used to live with my parents; I no longer live with them."
+    },
+    {
+      "spanish": "Mi hermano todavía vive allí.",
+      "english": "My brother still lives there."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Describing a change",
+      "body": "Use ya no when the old situation has ended.",
+      "examples": [
+        {
+          "spanish": "Ya no hay una farmacia en esa esquina.",
+          "english": "There is no longer a pharmacy on that corner."
+        },
+        {
+          "spanish": "Desde enero ya no trabajo los sábados.",
+          "english": "Since January I no longer work Saturdays."
+        }
+      ]
+    },
+    {
+      "heading": "Describing continuity",
+      "body": "Use todavía or aún when the situation continues.",
+      "examples": [
+        {
+          "spanish": "Aún usamos el mismo sofá.",
+          "english": "We still use the same sofa."
+        },
+        {
+          "spanish": "A pesar del frío, todavía salimos a correr.",
+          "english": "Despite the cold, we still go running."
+        }
+      ]
+    },
+    {
+      "heading": "Asking if something changed",
+      "body": "A question with todavía often asks whether an earlier situation remains true.",
+      "examples": [
+        {
+          "spanish": "¿Todavía guardas mis cartas?",
+          "english": "Do you still keep my letters?"
+        },
+        {
+          "spanish": "¿Ya no hacen entregas a domicilio?",
+          "english": "Don't they deliver to homes anymore?"
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Todavía conozco a todos los vecinos.",
+        "english": "I still know all the neighbors."
+      },
+      {
+        "spanish": "El alquiler sigue siendo barato; todavía puedo pagarlo.",
+        "english": "The rent is still cheap; I can still pay it."
+      },
+      {
+        "spanish": "Ella todavía conserva su primer reloj.",
+        "english": "She still has her first watch."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "Ya no sale tanto por las noches.",
+        "english": "He no longer goes out as much at night."
+      },
+      {
+        "spanish": "Ya no funciona la calefacción.",
+        "english": "The heating does not work anymore."
+      },
+      {
+        "spanish": "El contrato todavía no está listo.",
+        "english": "The contract is not ready yet."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Todavía llamas a tu antiguo jefe?",
+        "english": "Do you still call your old boss?"
+      },
+      {
+        "spanish": "¿Ya no vives cerca de la estación?",
+        "english": "Don't you live near the station anymore?"
+      },
+      {
+        "spanish": "¿Aún debemos pagar la luz?",
+        "english": "Do we still have to pay the electricity bill?"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "pattern": "ya no + verb",
+      "example": "Ya no tenemos coche.",
+      "translation": "We no longer have a car."
+    },
+    {
+      "pattern": "todavía + verb",
+      "example": "Todavía tenemos las mismas llaves.",
+      "translation": "We still have the same keys."
+    },
+    {
+      "pattern": "ya + completed action",
+      "example": "Ya hemos firmado.",
+      "translation": "We have already signed."
+    },
+    {
+      "pattern": "todavía no + completed action",
+      "example": "Todavía no hemos firmado.",
+      "translation": "We have not signed yet."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Antes fumaba a diario, pero ahora _____ fumo.",
+        "options": [
+          "ya no",
+          "todavía",
+          "ya"
+        ],
+        "answer": "Antes fumaba a diario, pero ahora ya no fumo."
+      },
+      {
+        "prompt": "No ha cerrado: la tienda _____ está abierta.",
+        "options": [
+          "ya no",
+          "todavía",
+          "todavía no"
+        ],
+        "answer": "No ha cerrado: la tienda todavía está abierta."
+      },
+      {
+        "prompt": "Hace años usábamos ese número, pero _____ sirve.",
+        "options": [
+          "todavía",
+          "ya",
+          "ya no"
+        ],
+        "answer": "Hace años usábamos ese número, pero ya no sirve."
+      },
+      {
+        "prompt": "La mudanza fue en marzo; _____ vivimos aquí.",
+        "options": [
+          "ya",
+          "todavía no",
+          "ya no"
+        ],
+        "answer": "La mudanza fue en marzo; ya vivimos aquí."
+      },
+      {
+        "prompt": "El tren lleva una hora de retraso y _____ ha llegado.",
+        "options": [
+          "ya no",
+          "todavía no",
+          "ya"
+        ],
+        "answer": "El tren lleva una hora de retraso y todavía no ha llegado."
+      },
+      {
+        "prompt": "Sonia sigue teniendo su carnet; _____ lo tiene.",
+        "options": [
+          "ya no",
+          "todavía no",
+          "todavía"
+        ],
+        "answer": "Sonia sigue teniendo su carnet; todavía lo tiene."
+      },
+      {
+        "prompt": "El niño aprendió a caminar; _____ necesita ayuda para dar pasos.",
+        "options": [
+          "ya no",
+          "todavía",
+          "ya"
+        ],
+        "answer": "El niño aprendió a caminar; ya no necesita ayuda para dar pasos."
+      },
+      {
+        "prompt": "La reunión empezó hace diez minutos y _____ continúa.",
+        "options": [
+          "ya no",
+          "todavía",
+          "todavía no"
+        ],
+        "answer": "La reunión empezó hace diez minutos y todavía continúa."
+      },
+      {
+        "prompt": "Terminé el informe: _____ está listo.",
+        "options": [
+          "todavía no",
+          "ya no",
+          "ya"
+        ],
+        "answer": "Terminé el informe: ya está listo."
+      },
+      {
+        "prompt": "Antes tenía alergia a los gatos, pero _____ tengo ese problema.",
+        "options": [
+          "ya no",
+          "todavía",
+          "ya"
+        ],
+        "answer": "Antes tenía alergia a los gatos, pero ya no tengo ese problema."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "He vendido la bicicleta. _____ la uso (no longer).",
+        "answer": "Ya no la uso."
+      },
+      {
+        "prompt": "Seguimos esperando el autobús. _____ esperamos (still).",
+        "answer": "Todavía esperamos."
+      },
+      {
+        "prompt": "¿Sigues tomando café? ¿_____ tomas café (still)?",
+        "answer": "¿Todavía tomas café?"
+      },
+      {
+        "prompt": "El abogado no ha respondido. _____ ha respondido (not yet).",
+        "answer": "Todavía no ha respondido."
+      },
+      {
+        "prompt": "Antes había un mercado aquí; _____ hay mercado (no longer).",
+        "answer": "Ya no hay mercado."
+      },
+      {
+        "prompt": "Mi hermana sigue buscando piso. _____ busca piso (still).",
+        "answer": "Todavía busca piso."
+      },
+      {
+        "prompt": "Hemos terminado de pintar. _____ hemos terminado (already).",
+        "answer": "Ya hemos terminado."
+      },
+      {
+        "prompt": "El móvil se rompió ayer; _____ enciende (no longer).",
+        "answer": "Ya no enciende."
+      },
+      {
+        "prompt": "¿Sigues jugando al tenis? ¿_____ juegas al tenis (still)?",
+        "answer": "¿Todavía juegas al tenis?"
+      },
+      {
+        "prompt": "Vendimos el coche, pero conservamos las llaves. _____ conservamos las llaves (still).",
+        "answer": "Todavía conservamos las llaves."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I still remember our old house.",
+        "answer": "Todavía recuerdo nuestra antigua casa."
+      },
+      {
+        "prompt": "We no longer live in the center.",
+        "answer": "Ya no vivimos en el centro."
+      },
+      {
+        "prompt": "She doesn't need glasses anymore.",
+        "answer": "Ya no necesita gafas."
+      },
+      {
+        "prompt": "Do you still have that phone?",
+        "answer": "¿Todavía tienes ese teléfono?"
+      },
+      {
+        "prompt": "They haven't paid the rent yet.",
+        "answer": "Todavía no han pagado el alquiler."
+      },
+      {
+        "prompt": "I have already canceled the reservation.",
+        "answer": "Ya he cancelado la reserva."
+      },
+      {
+        "prompt": "He is still waiting for a response.",
+        "answer": "Todavía está esperando una respuesta."
+      },
+      {
+        "prompt": "The elevator no longer works.",
+        "answer": "Ya no funciona el ascensor."
+      },
+      {
+        "prompt": "Do you still see your school friends?",
+        "answer": "¿Todavía ves a tus amigos de la escuela?"
+      },
+      {
+        "prompt": "We don't work on weekends anymore.",
+        "answer": "Ya no trabajamos los fines de semana."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "Antes fumaba a diario, pero ahora ya no fumo.",
+      "No ha cerrado: la tienda todavía está abierta.",
+      "Hace años usábamos ese número, pero ya no sirve.",
+      "La mudanza fue en marzo; ya vivimos aquí.",
+      "El tren lleva una hora de retraso y todavía no ha llegado.",
+      "Sonia sigue teniendo su carnet; todavía lo tiene.",
+      "El niño aprendió a caminar; ya no necesita ayuda para dar pasos.",
+      "La reunión empezó hace diez minutos y todavía continúa.",
+      "Terminé el informe: ya está listo.",
+      "Antes tenía alergia a los gatos, pero ya no tengo ese problema."
+    ],
+    "complete": [
+      "Ya no la uso.",
+      "Todavía esperamos.",
+      "¿Todavía tomas café?",
+      "Todavía no ha respondido.",
+      "Ya no hay mercado.",
+      "Todavía busca piso.",
+      "Ya hemos terminado.",
+      "Ya no enciende.",
+      "¿Todavía juegas al tenis?",
+      "Todavía conservamos las llaves."
+    ],
+    "translate": [
+      "Todavía recuerdo nuestra antigua casa.",
+      "Ya no vivimos en el centro.",
+      "Ya no necesita gafas.",
+      "¿Todavía tienes ese teléfono?",
+      "Todavía no han pagado el alquiler.",
+      "Ya he cancelado la reserva.",
+      "Todavía está esperando una respuesta.",
+      "Ya no funciona el ascensor.",
+      "¿Todavía ves a tus amigos de la escuela?",
+      "Ya no trabajamos los fines de semana."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Something has stopped",
+      "example": "Ya no llueve.",
+      "translation": "It is not raining anymore."
+    },
+    {
+      "use": "Something continues",
+      "example": "Todavía llueve.",
+      "translation": "It is still raining."
+    },
+    {
+      "use": "Something has not happened",
+      "example": "Todavía no ha llovido.",
+      "translation": "It has not rained yet."
+    }
+  ]
+}

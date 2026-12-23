@@ -39,3 +39,4 @@ pk_reading,base_slug,public_title,default_variant,status,cpt,level_tax,grammar_t
 038,leap-year,Spanish Reading: ¿Por qué febrero tiene 28 días?,curiosity_article,planned,readings,beginner,,Culture,calendar;February;leap-year,38,docs/content-system/generated/markdown/readings/
 039,earth-birthday,Spanish Reading: ¿Qué día es el verdadero cumpleaños de la Tierra?,curiosity_article,planned,readings,intermediate,,Culture,Earth;calendar;science,39,docs/content-system/generated/markdown/readings/
 040,origin-of-the-clock,Spanish Reading: El origen del reloj,curiosity_article,planned,readings,beginner,,Culture,time;clock;history,40,docs/content-system/generated/markdown/readings/
+041,unexpected-experience-reading,An unexpected experience,practical_situation,planned,readings,intermediate,,Travel,past;pluperfect;travel;unexpected-event,41,docs/content-system/generated/markdown/readings/

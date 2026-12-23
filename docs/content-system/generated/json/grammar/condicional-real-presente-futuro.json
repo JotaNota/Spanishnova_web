@@ -1,0 +1,355 @@
+{
+  "intro": "Make plans and predictions that depend on a possible future event.",
+  "overview": {
+    "body": "Use si + present indicative to name the condition, and the simple future to describe its likely result. Do not use the future tense immediately after conditional si. Either clause can come first; use a comma when the condition comes first.",
+    "use_note": "real conditional; present indicative; simple future"
+  },
+  "examples": [
+    {
+      "spanish": "Si llueve mañana, cancelaremos la excursión.",
+      "english": "If it rains tomorrow, we will cancel the trip."
+    },
+    {
+      "spanish": "Te escribiré si llego temprano.",
+      "english": "I will write to you if I arrive early."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Planning around a condition",
+      "body": "Talk about arrangements or choices that depend on something still undecided.",
+      "examples": [
+        {
+          "spanish": "Si consigo entradas, iremos al concierto.",
+          "english": "If I get tickets, we will go to the concert."
+        },
+        {
+          "spanish": "Marcos vendrá si termina el trabajo a tiempo.",
+          "english": "Marcos will come if he finishes work on time."
+        }
+      ]
+    },
+    {
+      "heading": "Predicting consequences",
+      "body": "Use this structure to say what you expect will happen if a condition occurs.",
+      "examples": [
+        {
+          "spanish": "Si sube la temperatura, se derretirá la nieve.",
+          "english": "If the temperature rises, the snow will melt."
+        },
+        {
+          "spanish": "Si no revisas la bicicleta, tendrás problemas.",
+          "english": "If you do not check the bike, you will have problems."
+        }
+      ]
+    },
+    {
+      "heading": "Offering or promising help",
+      "body": "Use the future to say what you will do when a possible need arises.",
+      "examples": [
+        {
+          "spanish": "Si necesitas dinero, te prestaré algo.",
+          "english": "If you need money, I will lend you some."
+        },
+        {
+          "spanish": "Llamaremos al seguro si hay otro problema.",
+          "english": "We will call the insurance company if there is another problem."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Si encuentras el archivo, podremos enviarlo hoy.",
+        "english": "If you find the file, we will be able to send it today."
+      },
+      {
+        "spanish": "El bus saldrá antes si no hay tráfico.",
+        "english": "The bus will leave earlier if there is no traffic."
+      },
+      {
+        "spanish": "Si los precios bajan, compraremos dos billetes.",
+        "english": "If prices fall, we will buy two tickets."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "Si no llego a tiempo, no me esperarán.",
+        "english": "If I do not arrive on time, they will not wait for me."
+      },
+      {
+        "spanish": "No sabremos la respuesta si no preguntamos.",
+        "english": "We will not know the answer if we do not ask."
+      },
+      {
+        "spanish": "Si nieva, no conduciré.",
+        "english": "If it snows, I will not drive."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué harás si se cancela el vuelo?",
+        "english": "What will you do if the flight is canceled?"
+      },
+      {
+        "spanish": "¿Vendrás si te envío la dirección?",
+        "english": "Will you come if I send you the address?"
+      },
+      {
+        "spanish": "¿Qué pasará si perdemos el tren?",
+        "english": "What will happen if we miss the train?"
+      }
+    ]
+  },
+  "structure": [
+    {
+      "pattern": "si + present, future",
+      "example": "Si ahorramos, viajaremos.",
+      "translation": "If we save money, we will travel."
+    },
+    {
+      "pattern": "future + si + present",
+      "example": "Saldré si termina la reunión.",
+      "translation": "I will leave if the meeting ends."
+    },
+    {
+      "pattern": "si + no + present, future",
+      "example": "Si no hay autobús, caminaremos.",
+      "translation": "If there is no bus, we will walk."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Si mañana _____ sol, iremos a la playa.",
+        "options": [
+          "hace",
+          "hará",
+          "hacía"
+        ],
+        "answer": "Si mañana hace sol, iremos a la playa."
+      },
+      {
+        "prompt": "Si no recibo una respuesta hoy, mañana _____ otra vez.",
+        "options": [
+          "llamé",
+          "llamaré",
+          "llamaba"
+        ],
+        "answer": "Si no recibo una respuesta hoy, mañana llamaré otra vez."
+      },
+      {
+        "prompt": "¿A qué hora saldrán si el partido _____ tarde?",
+        "options": [
+          "terminará",
+          "terminaría",
+          "termina"
+        ],
+        "answer": "¿A qué hora saldrán si el partido termina tarde?"
+      },
+      {
+        "prompt": "Nos _____ en casa mañana si hay tormenta.",
+        "options": [
+          "quedaremos",
+          "quedamos ayer",
+          "quedábamos"
+        ],
+        "answer": "Nos quedaremos en casa mañana si hay tormenta."
+      },
+      {
+        "prompt": "Si mis padres _____, prepararé la cena.",
+        "options": [
+          "vendrán",
+          "vienen",
+          "vendrían"
+        ],
+        "answer": "Si mis padres vienen, prepararé la cena."
+      },
+      {
+        "prompt": "Si tenemos tiempo el próximo mes, _____ a nuestros primos.",
+        "options": [
+          "visitábamos",
+          "visitamos ayer",
+          "visitaremos"
+        ],
+        "answer": "Si tenemos tiempo el próximo mes, visitaremos a nuestros primos."
+      },
+      {
+        "prompt": "¿Qué _____ si no hay agua caliente mañana?",
+        "options": [
+          "harás",
+          "hiciste",
+          "hacías"
+        ],
+        "answer": "¿Qué harás si no hay agua caliente mañana?"
+      },
+      {
+        "prompt": "Te llevaré al médico si te _____ mal mañana.",
+        "options": [
+          "sentirás",
+          "sientes",
+          "sentías"
+        ],
+        "answer": "Te llevaré al médico si te sientes mal mañana."
+      },
+      {
+        "prompt": "Si perdemos la llave, _____ al dueño mañana.",
+        "options": [
+          "llamábamos",
+          "llamamos ayer",
+          "llamaremos"
+        ],
+        "answer": "Si perdemos la llave, llamaremos al dueño mañana."
+      },
+      {
+        "prompt": "La película empezará tarde si muchos espectadores _____ retrasados.",
+        "options": [
+          "llegan",
+          "llegarán",
+          "llegaban"
+        ],
+        "answer": "La película empezará tarde si muchos espectadores llegan retrasados."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Si Ana _____ (aprobar), celebraremos.",
+        "answer": "Si Ana aprueba, celebraremos."
+      },
+      {
+        "prompt": "Si la computadora funciona, _____ (poder, nosotros) trabajar.",
+        "answer": "Si la computadora funciona, podremos trabajar."
+      },
+      {
+        "prompt": "_____ (llegar, yo) antes si tomo un taxi.",
+        "answer": "Llegaré antes si tomo un taxi."
+      },
+      {
+        "prompt": "Si los niños _____ (tener) hambre, compraré pan.",
+        "answer": "Si los niños tienen hambre, compraré pan."
+      },
+      {
+        "prompt": "No _____ (salir, nosotros) si el camino está cerrado.",
+        "answer": "No saldremos si el camino está cerrado."
+      },
+      {
+        "prompt": "Si no _____ (venir, tú), comeremos sin ti.",
+        "answer": "Si no vienes, comeremos sin ti."
+      },
+      {
+        "prompt": "¿Me _____ (avisar, tú) si cambian la hora?",
+        "answer": "¿Me avisarás si cambian la hora?"
+      },
+      {
+        "prompt": "Si mis amigos consiguen vacaciones, _____ (hacer, ellos) un viaje.",
+        "answer": "Si mis amigos consiguen vacaciones, harán un viaje."
+      },
+      {
+        "prompt": "Si _____ (haber) problemas, trabajaremos juntos.",
+        "answer": "Si hay problemas, trabajaremos juntos."
+      },
+      {
+        "prompt": "_____ (traer, yo) un paraguas si hace falta.",
+        "answer": "Traeré un paraguas si hace falta."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "If they close the road, we will take the train.",
+        "answer": "Si cierran la carretera, tomaremos el tren."
+      },
+      {
+        "prompt": "If you study today, you will have a free weekend.",
+        "answer": "Si estudias hoy, tendrás el fin de semana libre."
+      },
+      {
+        "prompt": "I'll call you if I need help.",
+        "answer": "Te llamaré si necesito ayuda."
+      },
+      {
+        "prompt": "What will you do if it rains?",
+        "answer": "¿Qué harás si llueve?"
+      },
+      {
+        "prompt": "We will not go out if the temperature drops.",
+        "answer": "No saldremos si baja la temperatura."
+      },
+      {
+        "prompt": "If the shop opens, I will buy the gift.",
+        "answer": "Si abre la tienda, compraré el regalo."
+      },
+      {
+        "prompt": "She will come if she can.",
+        "answer": "Vendrá si puede."
+      },
+      {
+        "prompt": "If the restaurant is full, will you wait?",
+        "answer": "Si el restaurante está lleno, ¿esperarás?"
+      },
+      {
+        "prompt": "They will find the house if they have the address.",
+        "answer": "Encontrarán la casa si tienen la dirección."
+      },
+      {
+        "prompt": "If the bus arrives late, we will miss the flight.",
+        "answer": "Si el autobús llega tarde, perderemos el vuelo."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "Si mañana hace sol, iremos a la playa.",
+      "Si no recibo una respuesta hoy, mañana llamaré otra vez.",
+      "¿A qué hora saldrán si el partido termina tarde?",
+      "Nos quedaremos en casa mañana si hay tormenta.",
+      "Si mis padres vienen, prepararé la cena.",
+      "Si tenemos tiempo el próximo mes, visitaremos a nuestros primos.",
+      "¿Qué harás si no hay agua caliente mañana?",
+      "Te llevaré al médico si te sientes mal mañana.",
+      "Si perdemos la llave, llamaremos al dueño mañana.",
+      "La película empezará tarde si muchos espectadores llegan retrasados."
+    ],
+    "complete": [
+      "Si Ana aprueba, celebraremos.",
+      "Si la computadora funciona, podremos trabajar.",
+      "Llegaré antes si tomo un taxi.",
+      "Si los niños tienen hambre, compraré pan.",
+      "No saldremos si el camino está cerrado.",
+      "Si no vienes, comeremos sin ti.",
+      "¿Me avisarás si cambian la hora?",
+      "Si mis amigos consiguen vacaciones, harán un viaje.",
+      "Si hay problemas, trabajaremos juntos.",
+      "Traeré un paraguas si hace falta."
+    ],
+    "translate": [
+      "Si cierran la carretera, tomaremos el tren.",
+      "Si estudias hoy, tendrás el fin de semana libre.",
+      "Te llamaré si necesito ayuda.",
+      "¿Qué harás si llueve?",
+      "No saldremos si baja la temperatura.",
+      "Si abre la tienda, compraré el regalo.",
+      "Vendrá si puede.",
+      "Si el restaurante está lleno, ¿esperarás?",
+      "Encontrarán la casa si tienen la dirección.",
+      "Si el autobús llega tarde, perderemos el vuelo."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Condition: present indicative",
+      "example": "Si llega el correo...",
+      "translation": "If the mail arrives..."
+    },
+    {
+      "use": "Result: simple future",
+      "example": "...te avisaré.",
+      "translation": "...I will let you know."
+    },
+    {
+      "use": "Result first",
+      "example": "Te avisaré si llega el correo.",
+      "translation": "I will let you know if the mail arrives."
+    }
+  ]
+}

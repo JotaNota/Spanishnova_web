@@ -1,0 +1,355 @@
+{
+  "intro": "Make your ideas easier to understand by giving an example or expressing the same idea in another way.",
+  "overview": {
+    "body": "Por ejemplo introduces a concrete case. Es decir and o sea introduce a clarification or restate what you mean. Es decir is neutral or more formal; o sea is common in everyday conversation. Do not use these expressions when you actually want to introduce a reason or result.",
+    "use_note": "connectors; por ejemplo; es decir; o sea; explanation and examples"
+  },
+  "examples": [
+    {
+      "spanish": "Hay actividades gratuitas, por ejemplo, los conciertos en el parque.",
+      "english": "There are free activities, for example, concerts in the park."
+    },
+    {
+      "spanish": "El local cierra al mediodía, es decir, a las doce.",
+      "english": "The store closes at noon, that is, at twelve."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Giving an example",
+      "body": "Use a particular item or situation to illustrate a general statement.",
+      "examples": [
+        {
+          "spanish": "Me gustan los deportes de equipo, por ejemplo, el baloncesto.",
+          "english": "I like team sports, for example, basketball."
+        },
+        {
+          "spanish": "Podemos hacer algo sencillo, por ejemplo, preparar una ensalada.",
+          "english": "We can do something simple, for instance, make a salad."
+        }
+      ]
+    },
+    {
+      "heading": "Explaining a word or idea",
+      "body": "Es decir helps when a word or statement might need clarification.",
+      "examples": [
+        {
+          "spanish": "El plazo es de una semana, es decir, siete días.",
+          "english": "The time limit is one week, that is, seven days."
+        },
+        {
+          "spanish": "El tren es directo, es decir, no tenemos que cambiar.",
+          "english": "The train is direct, that is, we don't have to change trains."
+        }
+      ]
+    },
+    {
+      "heading": "Clarifying in conversation",
+      "body": "O sea is useful when you are explaining what you mean or checking that you understood.",
+      "examples": [
+        {
+          "spanish": "Solo puedo ir por la tarde, o sea, después del trabajo.",
+          "english": "I can only go in the afternoon, I mean, after work."
+        },
+        {
+          "spanish": "¿O sea que no tienes coche?",
+          "english": "So you don't have a car?"
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Algunas frutas, por ejemplo, las naranjas, tienen mucha vitamina C.",
+        "english": "Some fruits, for example, oranges, have a lot of vitamin C."
+      },
+      {
+        "spanish": "Esta habitación es doble, es decir, tiene espacio para dos personas.",
+        "english": "This room is double, that is, it has space for two people."
+      },
+      {
+        "spanish": "El evento es en línea, o sea, podemos verlo desde casa.",
+        "english": "The event is online, in other words, we can watch it from home."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No hay ascensor, es decir, tenemos que subir por las escaleras.",
+        "english": "There is no elevator, that is, we have to go up the stairs."
+      },
+      {
+        "spanish": "No todos los días son iguales; por ejemplo, los viernes salimos antes.",
+        "english": "Not every day is the same; for example, on Fridays we leave earlier."
+      },
+      {
+        "spanish": "No tengo efectivo, o sea, no puedo pagar en metálico.",
+        "english": "I have no cash, in other words, I cannot pay in cash."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Puedes darme un caso, por ejemplo, de tu trabajo?",
+        "english": "Can you give me a case, for example, from your work?"
+      },
+      {
+        "spanish": "¿Es decir que hay dos opciones?",
+        "english": "Does that mean there are two options?"
+      },
+      {
+        "spanish": "¿O sea que mañana no vienes?",
+        "english": "So you're not coming tomorrow?"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "pattern": "general idea + por ejemplo + specific case",
+      "example": "Hay descuentos, por ejemplo, para estudiantes.",
+      "translation": "There are discounts, for example, for students."
+    },
+    {
+      "pattern": "idea + es decir + explanation",
+      "example": "La entrada es gratuita, es decir, no hay que pagar.",
+      "translation": "Admission is free, that is, you do not have to pay."
+    },
+    {
+      "pattern": "idea + o sea + informal clarification",
+      "example": "Es mi compañero de piso, o sea, vivimos juntos.",
+      "translation": "He is my roommate, in other words, we live together."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Hay muchos medios de transporte, _____, el metro.",
+        "options": [
+          "por ejemplo",
+          "es decir",
+          "por eso"
+        ],
+        "answer": "Hay muchos medios de transporte, por ejemplo, el metro."
+      },
+      {
+        "prompt": "El precio incluye todo, _____, no hay costes adicionales.",
+        "options": [
+          "por ejemplo",
+          "es decir",
+          "sin embargo"
+        ],
+        "answer": "El precio incluye todo, es decir, no hay costes adicionales."
+      },
+      {
+        "prompt": "En la tienda venden productos locales, _____, queso de la región.",
+        "options": [
+          "o sea",
+          "porque",
+          "por ejemplo"
+        ],
+        "answer": "En la tienda venden productos locales, por ejemplo, queso de la región."
+      },
+      {
+        "prompt": "Tengo el día libre, _____, no trabajo hoy.",
+        "options": [
+          "o sea",
+          "por ejemplo",
+          "aunque"
+        ],
+        "answer": "Tengo el día libre, o sea, no trabajo hoy."
+      },
+      {
+        "prompt": "La entrada es individual, _____, solo sirve para una persona.",
+        "options": [
+          "por ejemplo",
+          "es decir",
+          "pero"
+        ],
+        "answer": "La entrada es individual, es decir, solo sirve para una persona."
+      },
+      {
+        "prompt": "Hay lugares tranquilos, _____, la biblioteca del barrio.",
+        "options": [
+          "es decir",
+          "por eso",
+          "por ejemplo"
+        ],
+        "answer": "Hay lugares tranquilos, por ejemplo, la biblioteca del barrio."
+      },
+      {
+        "prompt": "La cita es virtual, _____, será por videollamada.",
+        "options": [
+          "es decir",
+          "por ejemplo",
+          "sin embargo"
+        ],
+        "answer": "La cita es virtual, es decir, será por videollamada."
+      },
+      {
+        "prompt": "Ciertas tareas se pueden hacer en casa, _____, leer los mensajes.",
+        "options": [
+          "o sea",
+          "por ejemplo",
+          "porque"
+        ],
+        "answer": "Ciertas tareas se pueden hacer en casa, por ejemplo, leer los mensajes."
+      },
+      {
+        "prompt": "Solo aceptan mayores de edad, _____, personas de dieciocho años o más.",
+        "options": [
+          "por ejemplo",
+          "aunque",
+          "es decir"
+        ],
+        "answer": "Solo aceptan mayores de edad, es decir, personas de dieciocho años o más."
+      },
+      {
+        "prompt": "¿_____ que no necesitas llevar nada? (clarify in conversation)",
+        "options": [
+          "O sea",
+          "Por ejemplo",
+          "Porque"
+        ],
+        "answer": "¿O sea que no necesitas llevar nada?"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Algunos alimentos, _____, los huevos, contienen proteínas (example).",
+        "answer": "Algunos alimentos, por ejemplo, los huevos, contienen proteínas."
+      },
+      {
+        "prompt": "El vuelo es sin escalas, _____, no hace ninguna parada (clarify).",
+        "answer": "El vuelo es sin escalas, es decir, no hace ninguna parada."
+      },
+      {
+        "prompt": "En diciembre hace frío en muchos lugares, _____, en Madrid (example).",
+        "answer": "En diciembre hace frío en muchos lugares, por ejemplo, en Madrid."
+      },
+      {
+        "prompt": "Es un piso amueblado, _____, ya tiene muebles (informal clarification).",
+        "answer": "Es un piso amueblado, o sea, ya tiene muebles."
+      },
+      {
+        "prompt": "La tienda solo abre días laborables, _____, de lunes a viernes (clarify).",
+        "answer": "La tienda solo abre días laborables, es decir, de lunes a viernes."
+      },
+      {
+        "prompt": "Me gustan las bebidas calientes, _____, el té (example).",
+        "answer": "Me gustan las bebidas calientes, por ejemplo, el té."
+      },
+      {
+        "prompt": "Estoy de vacaciones, _____, no tengo clases (informal clarification).",
+        "answer": "Estoy de vacaciones, o sea, no tengo clases."
+      },
+      {
+        "prompt": "El espectáculo es para todos los públicos, _____, también pueden venir niños (clarify).",
+        "answer": "El espectáculo es para todos los públicos, es decir, también pueden venir niños."
+      },
+      {
+        "prompt": "Puedes traer una fruta, _____, una manzana (example).",
+        "answer": "Puedes traer una fruta, por ejemplo, una manzana."
+      },
+      {
+        "prompt": "No hay entradas disponibles, _____, se han vendido todas (clarify).",
+        "answer": "No hay entradas disponibles, es decir, se han vendido todas."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "Some cities have beaches, for example, Barcelona.",
+        "answer": "Algunas ciudades tienen playas, por ejemplo, Barcelona."
+      },
+      {
+        "prompt": "The museum is free, that is, it costs nothing to enter.",
+        "answer": "El museo es gratis, es decir, no cuesta nada entrar."
+      },
+      {
+        "prompt": "I work from home, in other words, I do not go to the office.",
+        "answer": "Trabajo desde casa, o sea, no voy a la oficina."
+      },
+      {
+        "prompt": "We can do something outdoors, for example, go for a walk.",
+        "answer": "Podemos hacer algo al aire libre, por ejemplo, dar un paseo."
+      },
+      {
+        "prompt": "It is a shared room, that is, several people sleep there.",
+        "answer": "Es una habitación compartida, es decir, varias personas duermen allí."
+      },
+      {
+        "prompt": "So you are not coming to dinner?",
+        "answer": "¿O sea que no vienes a cenar?"
+      },
+      {
+        "prompt": "Some jobs involve travel, for example, being a flight attendant.",
+        "answer": "Algunos trabajos implican viajar, por ejemplo, ser auxiliar de vuelo."
+      },
+      {
+        "prompt": "It is an express bus, that is, it makes few stops.",
+        "answer": "Es un autobús exprés, es decir, hace pocas paradas."
+      },
+      {
+        "prompt": "I have a day shift, in other words, I work during the day.",
+        "answer": "Tengo turno de día, o sea, trabajo durante el día."
+      },
+      {
+        "prompt": "Some shops open late, for example, the bakery.",
+        "answer": "Algunas tiendas abren tarde, por ejemplo, la panadería."
+      }
+    ]
+  },
+  "answers": {
+    "select": [
+      "Hay muchos medios de transporte, por ejemplo, el metro.",
+      "El precio incluye todo, es decir, no hay costes adicionales.",
+      "En la tienda venden productos locales, por ejemplo, queso de la región.",
+      "Tengo el día libre, o sea, no trabajo hoy.",
+      "La entrada es individual, es decir, solo sirve para una persona.",
+      "Hay lugares tranquilos, por ejemplo, la biblioteca del barrio.",
+      "La cita es virtual, es decir, será por videollamada.",
+      "Ciertas tareas se pueden hacer en casa, por ejemplo, leer los mensajes.",
+      "Solo aceptan mayores de edad, es decir, personas de dieciocho años o más.",
+      "¿O sea que no necesitas llevar nada?"
+    ],
+    "complete": [
+      "Algunos alimentos, por ejemplo, los huevos, contienen proteínas.",
+      "El vuelo es sin escalas, es decir, no hace ninguna parada.",
+      "En diciembre hace frío en muchos lugares, por ejemplo, en Madrid.",
+      "Es un piso amueblado, o sea, ya tiene muebles.",
+      "La tienda solo abre días laborables, es decir, de lunes a viernes.",
+      "Me gustan las bebidas calientes, por ejemplo, el té.",
+      "Estoy de vacaciones, o sea, no tengo clases.",
+      "El espectáculo es para todos los públicos, es decir, también pueden venir niños.",
+      "Puedes traer una fruta, por ejemplo, una manzana.",
+      "No hay entradas disponibles, es decir, se han vendido todas."
+    ],
+    "translate": [
+      "Algunas ciudades tienen playas, por ejemplo, Barcelona.",
+      "El museo es gratis, es decir, no cuesta nada entrar.",
+      "Trabajo desde casa, o sea, no voy a la oficina.",
+      "Podemos hacer algo al aire libre, por ejemplo, dar un paseo.",
+      "Es una habitación compartida, es decir, varias personas duermen allí.",
+      "¿O sea que no vienes a cenar?",
+      "Algunos trabajos implican viajar, por ejemplo, ser auxiliar de vuelo.",
+      "Es un autobús exprés, es decir, hace pocas paradas.",
+      "Tengo turno de día, o sea, trabajo durante el día.",
+      "Algunas tiendas abren tarde, por ejemplo, la panadería."
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Example",
+      "example": "Por ejemplo, las manzanas.",
+      "translation": "For example, apples."
+    },
+    {
+      "use": "Clarification",
+      "example": "Es decir, no cuesta nada.",
+      "translation": "That is, it costs nothing."
+    },
+    {
+      "use": "Informal reformulation",
+      "example": "O sea, no podemos ir.",
+      "translation": "In other words, we cannot go."
+    }
+  ]
+}
