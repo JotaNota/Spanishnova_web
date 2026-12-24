@@ -82,3 +82,5 @@
 .sn-home .sn-home-skill h3{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0}
 .sn-home .sn-home-skill h3::after{content:"→";font-size:15px;color:var(--muted);font-weight:500}
 @media(max-width:600px){.sn-home .sn-home-skill{min-height:0}}
+
+.sn-home-feature-controls[hidden]{display:none!important}

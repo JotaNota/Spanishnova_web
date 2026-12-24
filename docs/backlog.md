@@ -81,6 +81,8 @@ Recommended labels:
 
 | BL-017 | TBD | Unify visual components, simplify mobile navigation and lesson actions | ux-ui | High | In progress | ux-ui-agent | Implemented in theme; actual desktop/mobile LocalWP rendering and PHP lint pending. |
 
+| BL-018 | TBD | Shared catalog, learner progress, route navigation, account study, contact and newsletter campaign | ux-ui | High | In progress | wp-theme-developer | Theme implementation; PHP/runtime, account registration settings, mail delivery and podcast media pending. |
+
 ## Maintenance
 
 - Add new work as GitHub Issues first.

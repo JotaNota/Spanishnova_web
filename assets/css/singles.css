@@ -25,7 +25,7 @@ body.single-conversations {
   max-width: 1180px;
   margin: 0 auto;
   padding: 48px 24px 80px;
-  color: #24313b;
+  color: var(--sn-ink);
 }
 
 .sn-grammar-page .sn-breadcrumb {
@@ -51,7 +51,7 @@ body.single-conversations {
   margin: 0 0 12px;
   padding: 0;
   border: 0;
-  color: #24313b;
+  color: var(--sn-ink);
   font-size: clamp(32px, 5vw, 48px);
   line-height: 1.12;
   letter-spacing: -0.025em;
@@ -70,7 +70,7 @@ body.single-conversations {
   padding: 6px 10px;
   border-radius: 999px;
   background: #edf5f4;
-  color: #24655f;
+  color: var(--sn-category-grammar);
   font-size: 13px;
   font-weight: 700;
   text-transform: none;
@@ -106,14 +106,14 @@ body.single-conversations {
 }
 
 .sn-grammar-page .sn-post-content {
-  color: #24313b;
+  color: var(--sn-ink);
   font-size: 16px;
   line-height: 1.7;
 }
 
 .sn-grammar-page .sn-post-content .sn-intro {
   margin: 0 0 32px;
-  color: #24313b;
+  color: var(--sn-ink);
   font-size: 20px;
   line-height: 1.6;
 }
@@ -125,7 +125,7 @@ body.single-conversations {
 .sn-grammar-page .sn-post-content h1,
 .sn-grammar-page .sn-post-content h2,
 .sn-grammar-page .sn-post-content h3 {
-  color: #24313b;
+  color: var(--sn-ink);
   letter-spacing: -0.01em;
 }
 
@@ -182,7 +182,7 @@ body.single-conversations {
 .sn-grammar-page .sn-post-content .sn-translation {
   display: block;
   margin-top: 3px;
-  color: #61717b;
+  color: var(--sn-muted);
 }
 
 .sn-grammar-page .sn-post-content details {
@@ -193,7 +193,7 @@ body.single-conversations {
 }
 
 .sn-grammar-page .sn-post-content summary {
-  color: #24655f;
+  color: var(--sn-category-grammar);
   cursor: pointer;
   font-weight: 700;
 }
@@ -228,7 +228,7 @@ body.single-conversations {
 
 .sn-grammar-page .sn-post-content th {
   background: #f3f7f7;
-  color: #24313b;
+  color: var(--sn-ink);
   font-size: 15px;
   font-weight: 700;
   text-transform: none;
@@ -253,7 +253,7 @@ body.single-conversations {
 
 .sn-grammar-page .sn-post-content .sn-exercise-label {
   margin: 0 0 8px;
-  color: #b16e07;
+  color: var(--sn-category-grammar);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: .06em;
@@ -263,7 +263,7 @@ body.single-conversations {
 .sn-lesson-cta {
   padding: 28px;
   border-radius:var(--sn-radius-card);
-  background: #1f5e59;
+  background: var(--sn-action-hover);
   color: #fff;
 }
 
@@ -306,7 +306,7 @@ body.single-conversations {
 
 .sn-sidebar-box h2 {
   margin: 0 0 14px;
-  color: #24313b;
+  color: var(--sn-ink);
   font-size: 18px;
   line-height: 1.25;
 }
@@ -322,7 +322,7 @@ body.single-conversations {
 .sn-next-lesson-link {
   padding: 10px 0;
   border-bottom: 1px solid #edf0f1;
-  color: #24655f;
+  color: var(--sn-category-grammar);
   font-weight: 700;
   text-decoration: none;
 }
@@ -355,14 +355,14 @@ body.single-conversations {
 
 .sn-video-youtube-link {
   display: block;
-  color: #24655f;
+  color: var(--sn-category-grammar);
   font-weight: 700;
   text-decoration: none;
 }
 
 .sn-video-youtube-link:hover,
 .sn-video-youtube-link:focus-visible {
-  color: #1f5e59;
+  color: var(--sn-action-hover);
   text-decoration: underline;
 }
 
@@ -439,7 +439,7 @@ body.single-conversations {
   align-items: center;
   margin: 0 8px 0 0;
   padding: 7px 12px;
-  border: 1px solid #24655f;
+  border: 1px solid var(--sn-category-grammar);
   border-radius: 999px;
   font: inherit;
   font-size: 0.88rem;
@@ -448,13 +448,13 @@ body.single-conversations {
 }
 
 .sn-conj-check {
-  background: #24655f;
+  background: var(--sn-category-grammar);
   color: #fff;
 }
 
 .sn-conj-reset {
   background: transparent;
-  color: #24655f;
+  color: var(--sn-category-grammar);
 }
 
 /* Conversation post content */

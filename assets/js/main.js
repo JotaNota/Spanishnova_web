@@ -37,68 +37,23 @@ document.addEventListener('click', function (event) {
   if (!contact) return;
 
   const toggle = contact.querySelector('.sn-contact-toggle');
-  const options = contact.querySelector('.sn-contact-options');
-  const emailTrigger = contact.querySelector('.sn-contact-email-trigger');
   const panel = contact.querySelector('.sn-contact-panel');
   const panelClose = contact.querySelector('.sn-contact-panel-close');
   const form = contact.querySelector('.sn-contact-form');
   const feedback = contact.querySelector('.sn-contact-feedback');
   const submit = contact.querySelector('.sn-contact-submit');
   const nameField = contact.querySelector('#sn-contact-name');
-  if (!toggle || !options || !emailTrigger || !panel || !panelClose || !form || !feedback || !submit) return;
-
-  function closePanel(restoreFocus) {
-    const wasOpen = !panel.hidden;
-    panel.hidden = true;
-    emailTrigger.setAttribute('aria-expanded', 'false');
-    if (wasOpen && restoreFocus) toggle.focus();
-  }
-
-  function setOpen(open) {
-    options.hidden = !open;
-    toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close contact options' : 'Open contact options');
-    if (!open) closePanel(false);
-  }
-
-  toggle.addEventListener('click', function () {
-    setOpen(options.hidden);
-  });
-
-  document.querySelectorAll('.sn-lesson-contact-button').forEach(function (button) {
-    button.addEventListener('click', function () {
-      emailTrigger.click();
-    });
-  });
-
-  emailTrigger.addEventListener('click', function () {
-    panel.hidden = false;
-    options.hidden = true;
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Open contact options');
-    emailTrigger.setAttribute('aria-expanded', 'true');
-    nameField.focus();
-  });
-
-  panelClose.addEventListener('click', function () {
-    closePanel(true);
-  });
-
-  document.addEventListener('click', function (event) {
-    if (!contact.contains(event.target) && !event.target.closest('.sn-lesson-contact-button')) {
-      closePanel(false);
-      setOpen(false);
-    }
-  });
-
-  document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && (!options.hidden || !panel.hidden)) {
-      closePanel(false);
-      setOpen(false);
-      toggle.focus();
-    }
-  });
-
+  if(!toggle||!panel||!panelClose||!form||!feedback||!submit)return;
+  let opener=toggle;
+  function closePanel(restore){const wasOpen=!panel.hidden;panel.hidden=true;toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open contact form');if(wasOpen&&restore)opener.focus();}
+  function openPanel(source){opener=source||toggle;panel.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.setAttribute('aria-label','Close contact form');nameField.focus();}
+  toggle.addEventListener('click',()=>panel.hidden?openPanel(toggle):closePanel(true));
+  document.querySelectorAll('#sn-classes-layout .snc-price-card').forEach(card=>{const name=card.querySelector('h4')?.textContent,price=card.querySelector('.snc-price-summary')?.textContent;if(!name||!price)return;const link=document.createElement('a');link.href='/contact/';link.className='sn-plan-inquiry';link.dataset.snContactPlan=name+' ('+price.trim()+')';link.textContent='Ask about this plan →';card.append(link);});
+  document.querySelectorAll('#sn-classes-layout .snc-promotion a[href*="contact"]').forEach(a=>a.dataset.snContactPlan='4 × 2 promotion');
+  document.querySelectorAll('.sn-lesson-contact-button,[data-sn-contact-plan]').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();const plan=button.dataset.snContactPlan;if(plan)form.elements.message.value='I am interested in '+plan+'. What times are available?';openPanel(button);}));
+  panelClose.addEventListener('click',()=>closePanel(true));
+  document.addEventListener('click',event=>{if(!contact.contains(event.target)&&!event.target.closest('.sn-lesson-contact-button,[data-sn-contact-plan]'))closePanel(false);});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden)closePanel(true);});
   form.addEventListener('submit', async function (event) {
     event.preventDefault();
     if (!form.reportValidity() || submit.disabled) return;

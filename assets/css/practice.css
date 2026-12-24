@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
 /* SpanishNova practice lesson components. Applied only inside .sn-practice-lesson. */
-.sn-practice-lesson{--sv-ink:#192a34;--sv-muted:#53666d;--sv-accent:var(--sn-category-practice);--sv-line:#d9e0e3;--sv-pale:#f3f7f7;--sv-warm:#fff3eb;color:var(--sv-ink);line-height:1.65;max-width:100%;font-size:16px}
+.sn-practice-lesson{--sv-ink:var(--sn-ink);--sv-muted:var(--sn-muted);--sv-accent:var(--sn-category-practice);--sv-line:#d9e0e3;--sv-pale:#f3f7f7;--sv-warm:#fff3eb;color:var(--sv-ink);line-height:1.65;max-width:100%;font-size:16px}
 .sn-practice-lesson,.sn-practice-lesson *{box-sizing:border-box}
 .sn-practice-lesson h2,.sn-practice-lesson h3{color:var(--sv-ink);font-family:Georgia,serif;line-height:1.22;letter-spacing:-.012em;border:0;padding:0}
 .sn-practice-lesson h2{font-size:26px;margin:0 0 16px}.sn-practice-lesson h3{font-size:19px;margin:0 0 10px}
@@ -50,10 +50,10 @@
   padding: 0;
   margin: 0 0 20px;
   border: 0;
-  color: #202b36;
+  color: var(--sn-ink);
 }
 .sn-practice-page .sn-post-content .sn-practice-lesson.sv-profile-drill {
-  color: #202b36;
+  color: var(--sn-ink);
   font-size: 16px;
   line-height: 1.55;
   max-width: 780px;
@@ -63,14 +63,14 @@
   border: 0;
   padding: 0;
   letter-spacing: normal;
-  color: #202b36;
+  color: var(--sn-ink);
   line-height: 1.35;
 }
 .sn-practice-page .sn-post-content .sn-practice-lesson.sv-profile-drill .sv-intro {
   margin: 0 0 8px;
   font-size: 16px;
   line-height: 1.55;
-  color: #202b36;
+  color: var(--sn-ink);
 }
 .sn-practice-page .sn-post-content .sn-practice-lesson.sv-profile-drill .sv-question-prompts {
   display: flex;
@@ -112,7 +112,7 @@
 .sn-practice-page .sn-post-content .sn-practice-lesson.sv-profile-drill .sv-examples {
   background: #f8f9fa;
   border: 0;
-  border-left: 3px solid #f26b2f;
+  border-left: 3px solid var(--sn-action);
   border-radius: 0;
   padding: 17px 20px;
   margin: 0;
@@ -189,7 +189,7 @@
 .sn-practice-lesson .sv-activity-examples {
   background: #f8f9fa;
   border: 0;
-  border-left: 3px solid #f26b2f;
+  border-left: 3px solid var(--sn-action);
   border-radius: 0;
   padding: 6px 20px;
 }

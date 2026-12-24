@@ -54,6 +54,11 @@ function spanishnova_related_lessons($post_id, $limit = 3, $exclude = []) {
     if (count($shared)>1) $filters[] = $shared;
     if ($level) $filters[] = [$level];
     $results = [];
+    foreach(sn_lesson_route($post_id)['related'] as $id) {
+        if(in_array($id,$exclude,true))continue;
+        $candidate=get_post($id);if($candidate)$results[]=$candidate;
+        if(count($results)>=$limit)return $results;
+    }
     foreach ($filters as $tax_query) {
         $remaining = $limit - count($results);
         if (!$remaining) break;

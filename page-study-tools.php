@@ -44,7 +44,7 @@ get_header();
       </form>
     <?php elseif ($tool === 'my-study') : ?>
       <h1>My study</h1>
-      <p>Your saved lessons, completed lessons and recent visits stay in this browser. They are not synced between devices.</p>
+      <?php if(is_user_logged_in()): ?><p>Your study data is linked to your account. <a href="<?php echo esc_url(wp_logout_url(spanishnova_tool('my-study'))); ?>">Sign out</a></p><?php else: ?><p>Your study data stays in this browser. <a href="<?php echo esc_url(wp_login_url(spanishnova_tool('my-study'))); ?>">Sign in to sync between devices</a><?php if(get_option('users_can_register')): ?> or <a href="<?php echo esc_url(wp_registration_url()); ?>">create an account</a><?php endif; ?>.</p><?php endif; ?>
       <div data-sn-study>
         <p data-sn-study-status role="status"></p>
         <section><h2>Saved lessons <span data-sn-count="saved"></span></h2><ul data-sn-list="saved"></ul></section>

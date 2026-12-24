@@ -16,7 +16,7 @@ function spanishnova_lesson_details_fields() {
 }
 
 function spanishnova_add_lesson_details_metabox($post_type) {
-    $types = ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resources'];
+    $types = ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'];
     if (!in_array($post_type, $types, true)) return;
 
     // Avoid a second "Lesson details" box when it was registered elsewhere.

@@ -56,8 +56,9 @@ if (in_array($level_slug, ['starter', 'beginner', 'intermediate', 'upper-interme
 }
 if (isset($curricula[$level_slug])) {
   $published_posts = get_posts([
-    'post_type' => ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resources'],
+    'post_type' => ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'],
     'post_status' => 'publish',
+    'has_password' => false,
     'numberposts' => -1,
   ]);
   $posts_by_slug = [];
@@ -84,7 +85,8 @@ if (isset($curricula[$level_slug])) {
       'conversation' => 'conversations',
       'conversations' => 'conversations',
       'podcast' => 'conversations',
-      'resources' => 'resources',
+      'resources' => 'resource',
+      'resource' => 'resource',
     ];
     $post_type = $type_map[strtolower(trim($entry['type'] ?? ''))] ?? '';
     if (!$post_type) {
@@ -123,6 +125,7 @@ if (isset($curricula[$level_slug])) {
           'title' => $entry['title'],
           'type' => $entry['type'],
           'url' => $post ? get_permalink($post) : '',
+          'id' => $post ? $post->ID : 0,
         ];
         $module_total++;
         $level_lesson_total++;
@@ -280,11 +283,11 @@ unset($level_module);
                 <h3><?php echo esc_html($level_module['label']); ?></h3>
                 <?php if (isset($level_module['units'])) : ?>
                   <p class="sn-module-meta"><?php echo esc_html(count($level_module['units'])); ?> units · <?php echo esc_html($level_module['total']); ?> lessons</p>
-                  <div class="sn-module-progress" role="progressbar" aria-label="Published lessons" aria-valuemin="0" aria-valuemax="<?php echo esc_attr($level_module['total']); ?>" aria-valuenow="<?php echo esc_attr($level_module['published']); ?>"><span style="width:<?php echo esc_attr($level_module['total'] ? round(100 * $level_module['published'] / $level_module['total'], 2) : 0); ?>%"></span></div>
+                  <div data-sn-module-progress hidden><div class="sn-module-progress" role="progressbar" aria-label="Completed lessons" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span style="width:0%"></span></div><small data-sn-module-count></small></div>
                 <?php endif; ?>
               </div>
               <?php if (isset($level_module['total'])) : ?>
-                <span class="starter-module-progress"><?php echo esc_html($level_module['published']); ?> of <?php echo esc_html($level_module['total']); ?> available</span>
+                <?php if ($level_module['published'] < $level_module['total']) : ?><span class="starter-module-progress"><?php echo esc_html($level_module['total'] - $level_module['published']); ?> coming soon</span><?php endif; ?>
               <?php endif; ?>
             </header>
             <?php if (isset($level_module['units'])) : ?>
@@ -293,13 +296,13 @@ unset($level_module);
                   <details class="sn-unit" open>
                     <summary class="sn-unit-summary">
                       <span class="sn-unit-number"><?php echo esc_html(str_pad((string)$unit['number'], 2, '0', STR_PAD_LEFT)); ?></span>
-                      <span class="sn-unit-info"><strong><?php echo esc_html($unit['title']); ?></strong><span><?php echo esc_html($unit['total']); ?> lessons · <?php echo esc_html($unit['published']); ?> available</span></span>
+                      <span class="sn-unit-info"><strong><?php echo esc_html($unit['title']); ?></strong><span><?php echo esc_html($unit['total']); ?> lessons</span></span>
                       <span class="sn-unit-chevron" aria-hidden="true"></span>
                     </summary>
                     <div class="sn-unit-lessons">
                       <?php foreach ($unit['lessons'] as $lesson) : ?>
                         <?php $available = !empty($lesson['url']); $lesson_type = sanitize_title($lesson['type']); ?>
-                        <?php if ($available) : ?><a class="sn-unit-lesson is-available" data-lesson-type="<?php echo esc_attr($lesson_type); ?>" href="<?php echo esc_url($lesson['url']); ?>">
+                        <?php if ($available) : ?><a class="sn-unit-lesson is-available" data-sn-lesson-id="<?php echo esc_attr($lesson['id']); ?>" data-lesson-type="<?php echo esc_attr($lesson_type); ?>" href="<?php echo esc_url($lesson['url']); ?>">
                         <?php else : ?><div class="sn-unit-lesson is-pending" data-lesson-type="<?php echo esc_attr($lesson_type); ?>"><?php endif; ?>
                           <span class="sn-lesson-icon" aria-hidden="true">
                             <?php if ($available) : ?>
@@ -309,7 +312,7 @@ unset($level_module);
                             <?php endif; ?>
                           </span>
                           <span class="sn-lesson-info"><strong><?php echo esc_html($lesson['title']); ?></strong><small><?php echo esc_html($lesson['type']); ?></small></span>
-                          <span class="sn-lesson-status"><?php echo $available ? 'Available' : 'Coming soon'; ?></span>
+                          <span class="sn-lesson-status" data-sn-completion <?php if ($available) echo 'hidden'; ?>><?php echo $available ? '' : 'Coming soon'; ?></span>
                           <?php if ($available) : ?><span class="sn-lesson-arrow" aria-hidden="true">&#8599;</span><?php endif; ?>
                         <?php if ($available) : ?></a><?php else : ?></div><?php endif; ?>
                       <?php endforeach; ?>

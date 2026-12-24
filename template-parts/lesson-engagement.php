@@ -7,11 +7,11 @@ if (post_password_required($post_id)) return;
   <div class="sn-engagement-actions" data-sn-js hidden>
     <button type="button" data-sn-action="saved" aria-pressed="false">Save</button>
     <button type="button" data-sn-action="completed" aria-pressed="false">Mark complete</button>
-    <button type="button" data-sn-share>Share</button>
-    <button type="button" data-sn-print>Print</button>
+    <details class="sn-lesson-more"><summary>More</summary><div><button type="button" data-sn-share>Share</button><button type="button" data-sn-print>Print</button></div></details>
   </div>
   <p class="sn-engagement-status" data-sn-status role="status"></p>
-  <?php if ($related) : $suggestions = spanishnova_related_lessons($post_id); ?>
+  <?php sn_render_lesson_navigation($post_id); ?>
+  <?php if ($related) : $route=sn_lesson_route($post_id); $suggestions=spanishnova_related_lessons($post_id,3,array_filter([$route['previous'],$route['next']])); ?>
     <?php if ($suggestions) : ?>
       <nav class="sn-engagement-related" aria-label="Related lessons">
         <h2>Explore more lessons</h2>

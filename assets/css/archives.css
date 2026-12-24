@@ -832,3 +832,7 @@
 .grammar-reset-button:hover{color:var(--sn-action);border-color:transparent}
 .grammar-catalog-pagination .grammar-page-control,.sn-explore-pagination button{min-height:40px}
 @media(max-width:600px){.explore-result-meta{flex-direction:row;align-items:center;gap:6px 10px}.explore-result-level::before{content:"·";margin-right:8px}.explore-result,.grammar-term-lessons .sn-catalog-card.sn-catalog-grammar,.practice-catalog-list .practice-catalog-card{padding:12px}.panel{padding:16px}.explore-page .sn-explore-topic{min-height:40px}}
+
+.sn-catalog-filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px}.sn-catalog-filters .grammar-filter-field{flex:1 1 160px;min-width:0}.sn-catalog-filters .grammar-filter-field:first-child{flex:2 1 240px}.sn-catalog-controls{display:flex;align-items:center;gap:10px}.sn-catalog-controls a{display:inline-flex;align-items:center}.sn-catalog-count{color:var(--sn-muted);font-size:14px}
+.explore-result--resource{--sn-category-accent:var(--sn-category-resource);border-left-color:var(--sn-category-resource)}.explore-result--grammar{--sn-category-accent:var(--sn-category-grammar);border-left-color:var(--sn-category-grammar)}
+@media(max-width:600px){.sn-catalog-filters .grammar-filter-field{flex-basis:42%}.sn-catalog-filters .grammar-filter-field:first-child{flex-basis:100%}}

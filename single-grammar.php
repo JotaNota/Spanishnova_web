@@ -17,7 +17,7 @@
       $duration = get_post_meta($post_id, '_sn_lesson_duration', true);
       $video_url = get_post_meta($post_id, '_sn_lesson_video_url', true);
       $pdf_url = get_post_meta($post_id, '_sn_lesson_pdf_url', true);
-      $audio_url = get_post_meta($post_id, '_sn_lesson_audio_url', true);
+      $audio_url = sn_lesson_audio_url($post_id);
       $slides_url = get_post_meta($post_id, '_sn_lesson_slides_url', true);
       $flashcard_word = get_post_meta($post_id, '_sn_flashcard_word', true);
       $flashcard_meaning = get_post_meta($post_id, '_sn_flashcard_meaning', true);
@@ -123,7 +123,10 @@
       };
 
       $continue_practicing = $get_topic_recommendations('practice', 1, array());
-      $related_lessons = spanishnova_related_lessons($post_id, 3, $next_lesson_id ? [$next_lesson_id] : []);
+      $route=sn_lesson_route($post_id);
+      if($route['next'])$next_lesson=null;
+      foreach($route['related'] as $peer)if(get_post_type($peer)==='practice'){$continue_practicing=[get_post($peer)];break;}
+      $related_lessons=spanishnova_related_lessons($post_id,3,array_filter([$next_lesson_id,$route['previous'],$route['next']]));
       $has_resources = $pdf_url || $audio_url || $slides_url;
       $has_sidebar = $video_url || $has_resources || $flashcard_word || $next_lesson || $related_lessons;
     ?>
@@ -192,7 +195,7 @@
                 <h2>Lesson materials</h2>
                 <nav class="sn-resource-list">
                   <?php if ($continue_practicing) : ?><a href="<?php echo esc_url(get_permalink($continue_practicing[0])); ?>">Practice exercises</a><?php endif; ?>
-                  <?php if ($audio_url) : ?><a href="<?php echo esc_url($audio_url); ?>">Listen to the lesson</a><?php endif; ?>
+                  <?php if ($audio_url) : ?><audio controls preload="none" src="<?php echo esc_url($audio_url); ?>"></audio><?php endif; ?>
                   <?php if ($pdf_url) : ?><a href="<?php echo esc_url($pdf_url); ?>">Download PDF</a><?php endif; ?>
                   <?php if ($slides_url) : ?><a href="<?php echo esc_url($slides_url); ?>">View slides</a><?php endif; ?>
                 </nav>

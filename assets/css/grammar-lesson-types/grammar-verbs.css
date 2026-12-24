@@ -1,9 +1,9 @@
 /* Grammar > Verbos. Applies only to lessons wrapped in .sn-grammar-verb-lesson. */
 .sn-grammar-page .sn-post-content .sn-grammar-verb-lesson {
-  --gv-ink: #192a34;
-  --gv-muted: #53666d;
+  --gv-ink: var(--sn-ink);
+  --gv-muted: var(--sn-muted);
   --gv-accent:var(--sn-category-grammar);
-  --gv-line: #d9e0e3;
+  --gv-line: var(--sn-border);
   --gv-pale: #f3f7f7;
   --gv-warm: #fff3eb;
   color: var(--gv-ink);
@@ -35,7 +35,7 @@
   padding: 9px 13px; font: inherit; cursor: pointer; color: var(--gv-ink);
 }
 .sn-grammar-verb-lesson .grammar-lesson-option:hover,
-.sn-grammar-verb-lesson .grammar-lesson-option:focus-visible {border-color: #d16c30;}
+.sn-grammar-verb-lesson .grammar-lesson-option:focus-visible {border-color: var(--sn-action);}
 .sn-grammar-verb-lesson .grammar-lesson-option.correct {background:#e9f6ee;border-color:#55a575;}
 .sn-grammar-verb-lesson .grammar-lesson-option.incorrect {background:#fcece8;border-color:#d88272;}
 .sn-grammar-page .sn-post-content .sn-grammar-verb-lesson .grammar-lesson-feedback {
@@ -45,7 +45,7 @@
 .sn-grammar-verb-lesson .grammar-lesson-feedback[data-result="incorrect"] {color:#c52c2c;}
 .sn-grammar-verb-lesson .grammar-lesson-feedback[data-result="correct"] {color:#187642;}
 .sn-grammar-verb-lesson .sn-simple-example {
-  margin:13px 0 20px;padding:9px 15px;border-left:3px solid #ce6638;background:#fcf9f6;
+  margin:13px 0 20px;padding:9px 15px;border-left:3px solid var(--sn-action);background:#fcf9f6;
 }
 .sn-grammar-verb-lesson .sn-simple-example ul {margin:0;padding-left:20px;}
 .sn-grammar-verb-lesson .sn-example-arrow {margin:0 5px;}

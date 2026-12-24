@@ -37,6 +37,7 @@
     <h1 class="sn-post-title"><?php echo $is_profile_drill ? esc_html('Practice: Where is he from? Where is he?') : esc_html(get_the_title()); ?></h1>
 
     <div class="sn-post-content">
+<?php sn_render_lesson_audio(get_the_ID()); ?>
       <?php the_content(); ?>
     </div>
     <?php spanishnova_render_lesson_engagement(); ?>

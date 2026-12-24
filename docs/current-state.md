@@ -230,3 +230,11 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Header: Classes is the sole filled action; utility links are text. Search remains visible on small screens; one mobile menu exposes categories and expandable topic lists. Homepage and catalog cards use shared accents, remove duplicate labels, and retain routes and content. Curriculum display is quieter; no roadmap or publication state changed.
 - Lesson actions use compact text controls, duplicate category/topic metadata removed, comments/report and footer newsletter simplified. Level test retains the same 24 questions and scoring; displays four at a time with back/continue and progress. CSS assets are cache-versioned.
 - Verified JS syntax and simulated mobile menu, expansion, Escape, breakpoint change, quiz validation, navigation, score and reset. PHP lint and actual LocalWP/visual verification pending (no PHP/browser executable in the development environment). No production deployment.
+
+
+### Follow-up frontend and study flow
+- Shared server-rendered catalog with live filters, reset, URL-backed paging and curriculum order; existing archive/filter URLs retained.
+- Units remain expanded; roadmap data untouched. Learner progress uses completed lesson IDs. Previous/next and same-unit recommendations, resume, lesson contents, compact secondary actions, direct contact, plan inquiries, manual carousel and resource CPT fixes.
+- Guest study remains in browser; signed-in WordPress users sync account study. Registration follows the existing site setting. Guest data is not automatically copied to an account.
+- Audio player reads the existing lesson audio URL fields; actual recordings must be attached in WordPress Media, not committed to the theme. Admin newsletter campaign sends manually in batches of 20 to confirmed subscribers, with unsubscribe links. No emails sent by this change.
+- PHP lint, runtime rendering, mail delivery and registration settings require verification in WordPress. No production settings or data edited.

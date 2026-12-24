@@ -3,7 +3,7 @@
   max-width: 1060px;
   margin: 0 auto;
   padding: 42px 24px 80px;
-  color: #24313b;
+  color: var(--sn-ink);
 }
 .sn-vocabulary-page .sn-post-title {
   margin: 12px 0 26px;
@@ -38,7 +38,7 @@
   border: 0;
   font-size: clamp(20px, 3vw, 25px);
   line-height: 1.25;
-  color: #211c19;
+  color: var(--sn-ink);
 }
 .sn-vocabulary-page .sn-vocab-headers,
 .sn-vocabulary-page .sn-vocab-row {
@@ -47,7 +47,7 @@
 }
 .sn-vocabulary-page .sn-vocab-headers {
   background: #faf7f4;
-  color: #70655d;
+  color: var(--sn-muted);
   font-size: 11px;
   font-weight: 750;
   letter-spacing: .055em;

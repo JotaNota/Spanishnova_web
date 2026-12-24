@@ -14,11 +14,6 @@
   <div>© 2025 Spanish Nova – All rights reserved</div>
 </footer>
 <div class="sn-contact" data-sn-contact>
-  <div class="sn-contact-options" id="sn-contact-options" hidden>
-    <button class="sn-contact-link sn-contact-email-trigger" type="button" aria-controls="sn-contact-form-panel" aria-expanded="false">
-      <span aria-hidden="true">✉</span> Email
-    </button>
-  </div>
   <section class="sn-contact-panel" id="sn-contact-form-panel" role="dialog" aria-label="Contact SpanishNova" hidden>
     <div class="sn-contact-panel-header">
       <h2>Contact SpanishNova</h2>
@@ -42,7 +37,7 @@
       <button class="sn-contact-submit" type="submit">Send message</button>
     </form>
   </section>
-  <button class="sn-contact-toggle" type="button" aria-label="Open contact options" aria-expanded="false" aria-controls="sn-contact-options">
+  <button class="sn-contact-toggle" type="button" aria-label="Open contact form" aria-expanded="false" aria-controls="sn-contact-form-panel">
     <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 3H13a8.5 8.5 0 0 1 8 8.5Z"/></svg>
   </button>
 </div>

@@ -396,3 +396,7 @@ main {
 .sn-meta-row .sn-pill{font-weight:650;color:var(--sn-action)}
 
 /* Keep brand orange for decorative lines, not small text or filled controls. */
+
+.sn-post-content a:not([class]){color:var(--sn-action);text-decoration:underline;text-underline-offset:3px}
+.sn-post-content :where(img,video,audio){max-width:100%;height:auto}
+.sn-post-content :where(h2,h3,section[id]){scroll-margin-top:20px}

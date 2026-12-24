@@ -31,6 +31,7 @@
         </div>
         <h1 class="sn-post-title"><?php the_title(); ?></h1>
         <div class="sn-post-content">
+<?php sn_render_lesson_audio(get_the_ID()); ?>
           <?php the_content(); ?>
         </div>
     <?php spanishnova_render_lesson_engagement(); ?>

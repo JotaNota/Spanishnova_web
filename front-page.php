@@ -5,7 +5,7 @@
  */
 get_header();
 
-$sn_home_types = ['grammar','vocabulary','readings','conversations','practice','resources'];
+$sn_home_types = ['grammar','vocabulary','readings','conversations','practice','resource'];
 $sn_special_query = new WP_Query([
   'post_type' => $sn_home_types,
   'post_status' => 'publish',
@@ -112,7 +112,7 @@ $sn_skills = [
         </article>
       <?php endforeach; ?>
       <?php if (!$sn_has_special && count($sn_featured_posts) > 1) : ?>
-        <div class="sn-home-feature-controls" aria-label="Featured lesson carousel controls">
+        <div class="sn-home-feature-controls" hidden aria-label="Featured lesson carousel controls">
           <button type="button" data-sn-prev aria-label="Previous featured lesson">‹</button>
           <span class="sn-home-feature-count" data-sn-count aria-live="off">1 / <?php echo esc_html(count($sn_featured_posts)); ?></span>
           <button type="button" data-sn-next aria-label="Next featured lesson">›</button>
@@ -135,6 +135,7 @@ $sn_skills = [
     require_once get_template_directory() . '/inc/level-route-curriculum.php';
     $sn_curricula = spanishnova_level_curriculum();
   ?>
+  <section class="sn-home-section sn-resume" data-sn-resume hidden><h2>Continue learning</h2><a data-sn-resume-link href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study →</a></section>
   <section class="sn-home-section" aria-labelledby="sn-level-heading">
     <h2 id="sn-level-heading">Learn by level</h2>
     <p class="sn-home-section-intro">Browse learning routes by level. <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Find your level →</a></p>
@@ -212,31 +213,9 @@ $sn_skills = [
   var counter = carousel.querySelector('[data-sn-count]');
   if (!previous || !next || slides.length < 2) return;
   var active = 0;
-  var timer;
-  function show(index) {
-    active = (index + slides.length) % slides.length;
-    slides.forEach(function (slide, i) { slide.hidden = i !== active; });
-    counter.textContent = (active + 1) + ' / ' + slides.length;
-  }
-  function pause() { if (timer) { clearInterval(timer); timer = null; } }
-  function resume() {
-    pause();
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      timer = setInterval(function () { show(active + 1); }, 7000);
-    }
-  }
-  previous.addEventListener('click', function () { show(active - 1); resume(); });
-  next.addEventListener('click', function () { show(active + 1); resume(); });
-  carousel.addEventListener('mouseenter', pause);
-  carousel.addEventListener('mouseleave', resume);
-  carousel.addEventListener('focusin', pause);
-  carousel.addEventListener('focusout', function (event) {
-    if (!carousel.contains(event.relatedTarget)) resume();
-  });
-  document.addEventListener('visibilitychange', function () {
-    document.hidden ? pause() : resume();
-  });
-  resume();
+  function show(index){active=(index+slides.length)%slides.length;slides.forEach(function(slide,i){slide.hidden=i!==active;});counter.textContent=(active+1)+' / '+slides.length;}
+  previous.parentElement.hidden=false;
+  previous.addEventListener('click',function(){show(active-1);});next.addEventListener('click',function(){show(active+1);});show(0);
 })();
 </script>
 <?php get_footer(); ?>

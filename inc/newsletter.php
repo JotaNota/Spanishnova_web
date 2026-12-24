@@ -74,7 +74,9 @@ function spanishnova_newsletter_valid_token($id, $mode, $token) {
     $post = get_post($id);
     if (!$post || $post->post_type !== 'sn_subscriber' || !in_array($post->post_status,['pending','publish'],true)) return false;
     $hash = get_post_meta($id, '_sn_token_hash', true);
-    if (!$hash || !hash_equals((string)$hash, hash('sha256', $token))) return false;
+    if (!$hash) return false;
+    $campaign_token=substr(hash_hmac('sha256','unsubscribe:'.$id.':'.$hash,wp_salt('auth')),0,48);
+    if(!hash_equals((string)$hash,hash('sha256',$token))&&!($mode==='unsubscribe'&&hash_equals($campaign_token,$token)))return false;
     if ($mode === 'confirm' && $post->post_status === 'pending' && (int)get_post_meta($id,'_sn_token_expiry',true) < time()) return false;
     return true;
 }

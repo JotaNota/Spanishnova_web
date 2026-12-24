@@ -1,9 +1,9 @@
 .sn-grammar-page {
   --sn-grammar-background: #ffffff;
-  --sn-grammar-ink: #211C19;
-  --sn-grammar-muted: #5C5049;
+  --sn-grammar-ink: var(--sn-ink);
+  --sn-grammar-muted: var(--sn-muted);
   --sn-grammar-border: #E8D8CA;
-  --sn-grammar-orange: #FF6B2C;
+  --sn-grammar-orange: var(--sn-action);
   --sn-grammar-orange-soft: #FFF0E8;
   --sn-grammar-panel: #FFF9F4;
 }
@@ -197,7 +197,7 @@
 .sn-grammar-page .sn-reading-profile-kicker {
   display: block;
   margin: 0 0 3px;
-  color: #a4552f;
+  color: var(--sn-action);
   font: 700 11px/1.4 Inter, system-ui, sans-serif;
   letter-spacing: .06em;
 }

@@ -10,7 +10,7 @@ function spanishnova_enqueue_assets() {
         wp_enqueue_style('spanishnova-home', get_template_directory_uri() . '/assets/css/home.css', ['spanishnova-main'], filemtime(get_template_directory() . '/assets/css/home.css'));
     }
 
-    if (is_singular(['post', 'grammar', 'vocabulary', 'readings', 'conversations'])) {
+    if (is_singular(['post', 'grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'])) {
         wp_enqueue_style('spanishnova-singles', get_template_directory_uri() . '/assets/css/singles.css', ['spanishnova-main'], filemtime(get_template_directory() . '/assets/css/singles.css'));
     }
 

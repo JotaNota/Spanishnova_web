@@ -9,8 +9,15 @@
     delete window.snNewsletterToken;
   }
   const KEY = 'spanishnova.study.v1';
+  const account=window.snStudyAccount||null;let remote=account?.initial||{lessons:{}};
+  async function accountUpdate(kind,id,value){
+    try{const body=new URLSearchParams({action:'sn_study_update',nonce:account.nonce,kind,id:String(id||''),value:value?'1':'0'});
+    const response=await fetch(account.endpoint,{method:'POST',body,credentials:'same-origin'});const result=await response.json();
+    if(!response.ok||!result.success)return false;remote=result.data;refreshProgress();return true;}catch(_){return false;}
+  }
   const empty = () => ({ lessons: {} });
   function load() {
+    if(account)return remote;
     try {
       const data = JSON.parse(localStorage.getItem(KEY) || 'null');
       return data && data.lessons && typeof data.lessons === 'object' ? data : empty();
@@ -40,8 +47,9 @@
     const status = lesson.querySelector('[data-sn-status]');
     const actions = lesson.querySelector('[data-sn-js]');
     actions.hidden = false;
-    function update(visit, field) {
+    async function update(visit, field) {
       if (!/^\d+$/.test(id) || !url) return false;
+      if(account)return accountUpdate(visit?'visit':field,id,!(load().lessons[id]||{})[field]);
       const data = load();
       const record = { ...(data.lessons[id] || {}), title, url };
       if (visit) record.visited = Date.now();
@@ -59,15 +67,18 @@
           : (active ? 'Completed ✓' : 'Mark complete');
       }
     }
-    if (!update(true)) status.textContent = 'Study history is unavailable in this browser.';
     render();
+    for(const b of lesson.querySelectorAll('[data-sn-action]'))b.disabled=true;
+    update(true).then(ok=>{if(!ok)status.textContent='Study history is unavailable.';render();refreshProgress();for(const b of lesson.querySelectorAll('[data-sn-action]'))b.disabled=false;});
     for (const button of lesson.querySelectorAll('[data-sn-action]')) {
-      button.addEventListener('click', () => {
-        if (!update(false, button.dataset.snAction)) {
+      button.addEventListener('click',async()=>{
+        for(const b of lesson.querySelectorAll('[data-sn-action]'))b.disabled=true;
+        const ok=await update(false,button.dataset.snAction);
+        for(const b of lesson.querySelectorAll('[data-sn-action]'))b.disabled=false;
+        if(!ok) {
           status.textContent = 'Unable to save changes in this browser.'; return;
         }
-        render();
-        status.textContent = button.getAttribute('aria-pressed') === 'true' ? 'Saved on this browser.' : 'Removed from your study list.';
+        render();refreshProgress();status.textContent=account?'Study account updated.':'Study data updated in this browser.';
       });
     }
     lesson.querySelector('[data-sn-print]').addEventListener('click', () => window.print());
@@ -124,7 +135,8 @@
             const remove = document.createElement('button');
             remove.type = 'button'; remove.textContent = 'Remove';
             remove.setAttribute('aria-label', 'Remove ' + link.textContent + ' from ' + kind);
-            remove.addEventListener('click', () => {
+            remove.addEventListener('click',async()=>{
+              if(account){remove.disabled=true;if(!await accountUpdate(kind,id,false)){remove.disabled=false;status.textContent='Unable to save changes.';return;}renderStudy();return;}
               const store = load();
               if (store.lessons[id]) store.lessons[id][kind] = false;
               if (!persist(prune(store))) { status.textContent = 'Unable to save changes.'; return; }
@@ -137,12 +149,41 @@
       }
     }
     renderStudy();
-    clear.addEventListener('click', () => {
-      if (!window.confirm('Clear your saved, completed and recent lessons in this browser?')) return;
+    clear.addEventListener('click',async()=>{
+      if(!window.confirm(account?'Clear study data from your account?':'Clear your saved, completed and recent lessons in this browser?'))return;
+      if(account){clear.disabled=true;const ok=await accountUpdate('clear');clear.disabled=false;status.textContent=ok?'Study data cleared.':'Unable to clear study data.';if(ok)renderStudy();return;}
       try { localStorage.removeItem(KEY); renderStudy(); status.textContent = 'Study data cleared.'; }
       catch (_) { status.textContent = 'Unable to clear study data.'; }
     });
     window.addEventListener('storage', e => { if (e.key === KEY) renderStudy(); });
+  }
+  function refreshProgress(){
+    const records=load().lessons;
+    for(const row of document.querySelectorAll('[data-sn-lesson-id]')){
+      const state=records[row.dataset.snLessonId]||{},label=row.querySelector('[data-sn-completion]');
+      if(label){label.hidden=!state.completed;label.textContent=state.completed?'Completed ✓':'';}
+      row.classList.toggle('sn-completed',Boolean(state.completed));
+    }
+    for(const module of document.querySelectorAll('.starter-module')){
+      const block=module.querySelector('[data-sn-module-progress]');if(!block)continue;
+      const ids=[...new Set([...module.querySelectorAll('[data-sn-lesson-id]')].map(n=>n.dataset.snLessonId))];if(!ids.length){block.hidden=true;continue;}
+      const count=ids.filter(id=>records[id]?.completed).length;block.hidden=false;
+      const bar=block.querySelector('[role=progressbar]');bar.setAttribute('aria-valuemax',String(ids.length));bar.setAttribute('aria-valuenow',String(count));bar.firstElementChild.style.width=(100*count/ids.length)+'%';block.querySelector('[data-sn-module-count]').textContent=count+' of '+ids.length+' available lessons completed';
+    }
+    const resume=document.querySelector('[data-sn-resume]');
+    if(resume){const recent=Object.values(records).filter(v=>v&&!v.completed&&v.visited&&safeUrl(v.url)).sort((a,b)=>b.visited-a.visited)[0];resume.hidden=!recent;if(recent){const a=resume.querySelector('[data-sn-resume-link]');a.href=safeUrl(recent.url);a.textContent=recent.title+' →';}}
+  }
+  refreshProgress();
+  document.addEventListener('sn:catalog-updated',refreshProgress);window.addEventListener('storage',e=>{if(e.key===KEY&&!account)refreshProgress();});
+  const content=document.querySelector('.sn-single-page .sn-post-content');
+  if(content){
+    const headings=[...content.querySelectorAll('h2')].filter(h=>!h.closest('.sn-lesson-cta,.sn-lesson-audio'));
+    if(headings.length>=4){
+      const nav=document.createElement('nav');nav.className='sn-lesson-toc';nav.setAttribute('aria-label','Lesson contents');
+      const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');summary.textContent='In this lesson';details.append(summary,list);nav.append(details);
+      headings.forEach((h,i)=>{let id=h.id||h.closest('section[id]')?.id;if(!id){id='sn-section-'+(i+1);while(document.getElementById(id))id+='-x';h.id=id;}const li=document.createElement('li'),a=document.createElement('a');a.href='#'+encodeURIComponent(id);a.textContent=h.textContent;li.append(a);list.append(li);});
+      content.prepend(nav);
+    }
   }
   const test = document.querySelector('[data-sn-level-test]');
   if (test) {
