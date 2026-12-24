@@ -1,0 +1,339 @@
+{
+  "intro": "Distinguish reasons, purposes, movement and recipients.",
+  "overview": {
+    "body": "Por often marks a cause, an exchange, a means, or movement through a place. Para often marks an intended goal, recipient, destination or deadline. The choice changes the meaning of a sentence.",
+    "use_note": "Distinguish reasons, purposes, movement and recipients."
+  },
+  "examples": [
+    {
+      "spanish": "Cancelamos la salida por la lluvia.",
+      "english": "We canceled the outing because of the rain."
+    },
+    {
+      "spanish": "Pasamos por Rosario.",
+      "english": "We passed through Rosario."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Reason and purpose",
+      "body": "Ask whether a phrase explains a cause (por) or an intended result (para).",
+      "examples": [
+        {
+          "spanish": "Cancelamos la salida por la lluvia.",
+          "english": "We canceled the outing because of the rain."
+        },
+        {
+          "spanish": "Estudio para conseguir trabajo.",
+          "english": "I study to get a job."
+        }
+      ]
+    },
+    {
+      "heading": "Movement and destination",
+      "body": "Por marks a route through a place; para can mark a destination.",
+      "examples": [
+        {
+          "spanish": "Pasamos por Rosario.",
+          "english": "We passed through Rosario."
+        },
+        {
+          "spanish": "Salimos para Córdoba al amanecer.",
+          "english": "We left for Córdoba at dawn."
+        }
+      ]
+    },
+    {
+      "heading": "Means, recipient and deadline",
+      "body": "Por can mark a channel or means; para can mark an intended recipient or deadline.",
+      "examples": [
+        {
+          "spanish": "Te envío el contrato por correo.",
+          "english": "I'll send you the contract by email."
+        },
+        {
+          "spanish": "El informe es para el viernes.",
+          "english": "The report is due Friday."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Estudio para conseguir trabajo.",
+        "english": "I study to get a job."
+      },
+      {
+        "spanish": "Salimos para Córdoba al amanecer.",
+        "english": "We left for Córdoba at dawn."
+      },
+      {
+        "spanish": "El informe es para el viernes.",
+        "english": "The report is due Friday."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No lo compré por su precio.",
+        "english": "I didn't buy it because of its price."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Para quién son estas flores?",
+        "english": "Who are these flowers for?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Pagaron cien pesos _____ el envío.",
+        "options": [
+          "por",
+          "para",
+          "de"
+        ],
+        "answer": "Pagaron cien pesos por el envío."
+      },
+      {
+        "prompt": "El regalo es _____ mi hermana.",
+        "options": [
+          "por",
+          "para",
+          "con"
+        ],
+        "answer": "El regalo es para mi hermana."
+      },
+      {
+        "prompt": "Cerraron el puente _____ las obras.",
+        "options": [
+          "para",
+          "desde",
+          "por"
+        ],
+        "answer": "Cerraron el puente por las obras."
+      },
+      {
+        "prompt": "Compré este cuaderno _____ tomar apuntes.",
+        "options": [
+          "para",
+          "por",
+          "con"
+        ],
+        "answer": "Compré este cuaderno para tomar apuntes."
+      },
+      {
+        "prompt": "No salimos _____ la tormenta.",
+        "options": [
+          "para",
+          "por",
+          "hasta"
+        ],
+        "answer": "No salimos por la tormenta."
+      },
+      {
+        "prompt": "El avión sale _____ Madrid a las ocho.",
+        "options": [
+          "por",
+          "con",
+          "para"
+        ],
+        "answer": "El avión sale para Madrid a las ocho."
+      },
+      {
+        "prompt": "Cambié dos entradas _____ una camiseta.",
+        "options": [
+          "por",
+          "para",
+          "sobre"
+        ],
+        "answer": "Cambié dos entradas por una camiseta."
+      },
+      {
+        "prompt": "Este medicamento es _____ mi perro.",
+        "options": [
+          "por",
+          "para",
+          "de"
+        ],
+        "answer": "Este medicamento es para mi perro."
+      },
+      {
+        "prompt": "Nos vimos _____ casualidad.",
+        "options": [
+          "para",
+          "hasta",
+          "por"
+        ],
+        "answer": "Nos vimos por casualidad."
+      },
+      {
+        "prompt": "Todo debe estar listo _____ mañana.",
+        "options": [
+          "para",
+          "por",
+          "en"
+        ],
+        "answer": "Todo debe estar listo para mañana."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Necesito el informe _____ el lunes. (deadline)",
+        "answer": "Necesito el informe para el lunes."
+      },
+      {
+        "prompt": "Paseamos _____ el parque al terminar la clase. (through)",
+        "answer": "por"
+      },
+      {
+        "prompt": "Este manual sirve _____ aprender a cocinar.",
+        "answer": "para"
+      },
+      {
+        "prompt": "Le dieron las gracias _____ su ayuda.",
+        "answer": "por"
+      },
+      {
+        "prompt": "Compró un abrigo _____ su hijo.",
+        "answer": "para"
+      },
+      {
+        "prompt": "Lo supe _____ un amigo. (through)",
+        "answer": "por"
+      },
+      {
+        "prompt": "El tren va _____ Sevilla. (destination)",
+        "answer": "para"
+      },
+      {
+        "prompt": "El concierto se suspendió _____ falta de entradas.",
+        "answer": "por"
+      },
+      {
+        "prompt": "Necesito una sala _____ preparar la entrevista.",
+        "answer": "para"
+      },
+      {
+        "prompt": "Te envié las fotos _____ mensaje.",
+        "answer": "por"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "We canceled the outing because of the rain.",
+        "answer": "Cancelamos la salida por la lluvia."
+      },
+      {
+        "prompt": "We passed through Rosario.",
+        "answer": "Pasamos por Rosario."
+      },
+      {
+        "prompt": "I'll send you the contract by email.",
+        "answer": "Te envío el contrato por correo."
+      },
+      {
+        "prompt": "I study to get a job.",
+        "answer": "Estudio para conseguir trabajo."
+      },
+      {
+        "prompt": "We left for Córdoba at dawn.",
+        "answer": "Salimos para Córdoba al amanecer."
+      },
+      {
+        "prompt": "The report is due Friday.",
+        "answer": "El informe es para el viernes."
+      },
+      {
+        "prompt": "I didn't buy it because of its price.",
+        "answer": "No lo compré por su precio."
+      },
+      {
+        "prompt": "Who are these flowers for?",
+        "answer": "¿Para quién son estas flores?"
+      },
+      {
+        "prompt": "I called because of the delay.",
+        "answer": "Llamé por el retraso."
+      },
+      {
+        "prompt": "We went to the beach to rest.",
+        "answer": "Fuimos a la playa para descansar."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Reason and purpose",
+      "example": "Cancelamos la salida por la lluvia.",
+      "translation": "We canceled the outing because of the rain."
+    },
+    {
+      "use": "Movement and destination",
+      "example": "Pasamos por Rosario.",
+      "translation": "We passed through Rosario."
+    },
+    {
+      "use": "Means, recipient and deadline",
+      "example": "Te envío el contrato por correo.",
+      "translation": "I'll send you the contract by email."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Reason and purpose",
+      "example": "Cancelamos la salida por la lluvia.",
+      "translation": "We canceled the outing because of the rain."
+    },
+    {
+      "pattern": "Movement and destination",
+      "example": "Pasamos por Rosario.",
+      "translation": "We passed through Rosario."
+    },
+    {
+      "pattern": "Means, recipient and deadline",
+      "example": "Te envío el contrato por correo.",
+      "translation": "I'll send you the contract by email."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Pagaron cien pesos por el envío.",
+      "El regalo es para mi hermana.",
+      "Cerraron el puente por las obras.",
+      "Compré este cuaderno para tomar apuntes.",
+      "No salimos por la tormenta.",
+      "El avión sale para Madrid a las ocho.",
+      "Cambié dos entradas por una camiseta.",
+      "Este medicamento es para mi perro.",
+      "Nos vimos por casualidad.",
+      "Todo debe estar listo para mañana."
+    ],
+    "complete": [
+      "Necesito el informe para el lunes.",
+      "por",
+      "para",
+      "por",
+      "para",
+      "por",
+      "para",
+      "por",
+      "para",
+      "por"
+    ],
+    "translate": [
+      "Cancelamos la salida por la lluvia.",
+      "Pasamos por Rosario.",
+      "Te envío el contrato por correo.",
+      "Estudio para conseguir trabajo.",
+      "Salimos para Córdoba al amanecer.",
+      "El informe es para el viernes.",
+      "No lo compré por su precio.",
+      "¿Para quién son estas flores?",
+      "Llamé por el retraso.",
+      "Fuimos a la playa para descansar."
+    ]
+  }
+}

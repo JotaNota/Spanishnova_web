@@ -1,0 +1,339 @@
+{
+  "intro": "Report statements, questions and requests without quoting every word.",
+  "overview": {
+    "body": "Use decir, contar or explicar + que for statements; preguntar + si for yes/no questions or a question word for open questions. Requests can be reported with pedir + que + subjunctive. Adapt pronouns to the new speaker.",
+    "use_note": "Report statements, questions and requests without quoting every word."
+  },
+  "examples": [
+    {
+      "spanish": "Ana dice que está cansada.",
+      "english": "Ana says she's tired."
+    },
+    {
+      "spanish": "Me preguntó si tenía tiempo.",
+      "english": "She asked me whether I had time."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Statements",
+      "body": "Report a claim with que, changing person when the reporting perspective changes.",
+      "examples": [
+        {
+          "spanish": "Ana dice que está cansada.",
+          "english": "Ana says she's tired."
+        },
+        {
+          "spanish": "Luis me contó que había cambiado de empleo.",
+          "english": "Luis told me he had changed jobs."
+        }
+      ]
+    },
+    {
+      "heading": "Questions",
+      "body": "Use si for yes/no questions; preserve interrogative accents in open questions.",
+      "examples": [
+        {
+          "spanish": "Me preguntó si tenía tiempo.",
+          "english": "She asked me whether I had time."
+        },
+        {
+          "spanish": "Le pregunté dónde vivía.",
+          "english": "I asked him where he lived."
+        }
+      ]
+    },
+    {
+      "heading": "Requests",
+      "body": "Report a request or instruction with a subjunctive after pedir or similar verbs.",
+      "examples": [
+        {
+          "spanish": "La jefa pidió que enviáramos el informe.",
+          "english": "The boss asked us to send the report."
+        },
+        {
+          "spanish": "Mi vecino me pidió que bajara el volumen.",
+          "english": "My neighbor asked me to turn down the volume."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Luis me contó que había cambiado de empleo.",
+        "english": "Luis told me he had changed jobs."
+      },
+      {
+        "spanish": "Le pregunté dónde vivía.",
+        "english": "I asked him where he lived."
+      },
+      {
+        "spanish": "Mi vecino me pidió que bajara el volumen.",
+        "english": "My neighbor asked me to turn down the volume."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No dijo que quisiera irse.",
+        "english": "He didn't say that he wanted to leave."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Te preguntó cuándo empezaba la clase?",
+        "english": "Did she ask you when the class started?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Me preguntaron _____ tenía coche.",
+        "options": [
+          "si",
+          "que",
+          "porque"
+        ],
+        "answer": "Me preguntaron si tenía coche."
+      },
+      {
+        "prompt": "Dice _____ no viene hoy.",
+        "options": [
+          "si",
+          "que",
+          "cuando"
+        ],
+        "answer": "Dice que no viene hoy."
+      },
+      {
+        "prompt": "Pidió que nosotros _____ temprano.",
+        "options": [
+          "llegamos",
+          "llegaremos",
+          "llegáramos"
+        ],
+        "answer": "Pidió que nosotros llegáramos temprano."
+      },
+      {
+        "prompt": "Ana cuenta _____ el tren salió tarde.",
+        "options": [
+          "que",
+          "si",
+          "donde"
+        ],
+        "answer": "Ana cuenta que el tren salió tarde."
+      },
+      {
+        "prompt": "Me preguntó _____ trabajo. (where)",
+        "options": [
+          "que",
+          "dónde",
+          "si"
+        ],
+        "answer": "Me preguntó dónde trabajo. (where)"
+      },
+      {
+        "prompt": "El médico aconsejó que _____ agua.",
+        "options": [
+          "bebía",
+          "beber",
+          "bebiera"
+        ],
+        "answer": "El médico aconsejó que bebiera agua."
+      },
+      {
+        "prompt": "¿Has dicho _____ estás ocupado?",
+        "options": [
+          "que",
+          "si",
+          "donde"
+        ],
+        "answer": "¿Has dicho que estás ocupado?"
+      },
+      {
+        "prompt": "Le pregunté _____ podía esperar.",
+        "options": [
+          "que",
+          "si",
+          "porque"
+        ],
+        "answer": "Le pregunté si podía esperar."
+      },
+      {
+        "prompt": "Pablo explicó _____ funcionaba la máquina. (how)",
+        "options": [
+          "que",
+          "si",
+          "cómo"
+        ],
+        "answer": "Pablo explicó cómo funcionaba la máquina. (how)"
+      },
+      {
+        "prompt": "Pidieron que la gente _____ en silencio.",
+        "options": [
+          "permaneciera",
+          "permanecía",
+          "permanecer"
+        ],
+        "answer": "Pidieron que la gente permaneciera en silencio."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Ella pregunta: «¿Tienes hambre?» (indirect speech)",
+        "answer": "Ella pregunta si tengo hambre."
+      },
+      {
+        "prompt": "«No tengo coche», dice Eva. Eva dice _____ no tiene coche.",
+        "answer": "que"
+      },
+      {
+        "prompt": "«¿Vienes mañana?», pregunta Ana. Ana pregunta _____ voy mañana.",
+        "answer": "si"
+      },
+      {
+        "prompt": "«¿Quién llamó?», preguntó Tomás. Tomás preguntó _____ había llamado.",
+        "answer": "quién"
+      },
+      {
+        "prompt": "«Apaga la luz», pidió. Pidió que _____ (apagar, yo) la luz.",
+        "answer": "apagara"
+      },
+      {
+        "prompt": "«Vivimos cerca», explican. Explican _____ viven cerca.",
+        "answer": "que"
+      },
+      {
+        "prompt": "«¿Cuánto cuesta?», me pregunta. Me pregunta _____ cuesta.",
+        "answer": "cuánto"
+      },
+      {
+        "prompt": "«No corran», ordenó. Ordenó que no _____ (correr, ellos).",
+        "answer": "corrieran"
+      },
+      {
+        "prompt": "«¿Hay pan?», preguntó. Preguntó _____ había pan.",
+        "answer": "si"
+      },
+      {
+        "prompt": "«¿Por qué te vas?», pregunta. Pregunta _____ me voy.",
+        "answer": "por qué"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "Ana says she's tired.",
+        "answer": "Ana dice que está cansada."
+      },
+      {
+        "prompt": "She asked me whether I had time.",
+        "answer": "Me preguntó si tenía tiempo."
+      },
+      {
+        "prompt": "The boss asked us to send the report.",
+        "answer": "La jefa pidió que enviáramos el informe."
+      },
+      {
+        "prompt": "Luis told me he had changed jobs.",
+        "answer": "Luis me contó que había cambiado de empleo."
+      },
+      {
+        "prompt": "I asked him where he lived.",
+        "answer": "Le pregunté dónde vivía."
+      },
+      {
+        "prompt": "My neighbor asked me to turn down the volume.",
+        "answer": "Mi vecino me pidió que bajara el volumen."
+      },
+      {
+        "prompt": "He didn't say that he wanted to leave.",
+        "answer": "No dijo que quisiera irse."
+      },
+      {
+        "prompt": "Did she ask you when the class started?",
+        "answer": "¿Te preguntó cuándo empezaba la clase?"
+      },
+      {
+        "prompt": "He told me he was busy.",
+        "answer": "Me dijo que estaba ocupado."
+      },
+      {
+        "prompt": "She asked whether the shop was open.",
+        "answer": "Preguntó si la tienda estaba abierta."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Statements",
+      "example": "Ana dice que está cansada.",
+      "translation": "Ana says she's tired."
+    },
+    {
+      "use": "Questions",
+      "example": "Me preguntó si tenía tiempo.",
+      "translation": "She asked me whether I had time."
+    },
+    {
+      "use": "Requests",
+      "example": "La jefa pidió que enviáramos el informe.",
+      "translation": "The boss asked us to send the report."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Statements",
+      "example": "Ana dice que está cansada.",
+      "translation": "Ana says she's tired."
+    },
+    {
+      "pattern": "Questions",
+      "example": "Me preguntó si tenía tiempo.",
+      "translation": "She asked me whether I had time."
+    },
+    {
+      "pattern": "Requests",
+      "example": "La jefa pidió que enviáramos el informe.",
+      "translation": "The boss asked us to send the report."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Me preguntaron si tenía coche.",
+      "Dice que no viene hoy.",
+      "Pidió que nosotros llegáramos temprano.",
+      "Ana cuenta que el tren salió tarde.",
+      "Me preguntó dónde trabajo. (where)",
+      "El médico aconsejó que bebiera agua.",
+      "¿Has dicho que estás ocupado?",
+      "Le pregunté si podía esperar.",
+      "Pablo explicó cómo funcionaba la máquina. (how)",
+      "Pidieron que la gente permaneciera en silencio."
+    ],
+    "complete": [
+      "Ella pregunta si tengo hambre.",
+      "que",
+      "si",
+      "quién",
+      "apagara",
+      "que",
+      "cuánto",
+      "corrieran",
+      "si",
+      "por qué"
+    ],
+    "translate": [
+      "Ana dice que está cansada.",
+      "Me preguntó si tenía tiempo.",
+      "La jefa pidió que enviáramos el informe.",
+      "Luis me contó que había cambiado de empleo.",
+      "Le pregunté dónde vivía.",
+      "Mi vecino me pidió que bajara el volumen.",
+      "No dijo que quisiera irse.",
+      "¿Te preguntó cuándo empezaba la clase?",
+      "Me dijo que estaba ocupado.",
+      "Preguntó si la tienda estaba abierta."
+    ]
+  }
+}

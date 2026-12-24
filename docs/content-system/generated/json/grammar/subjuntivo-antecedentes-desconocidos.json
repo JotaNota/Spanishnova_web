@@ -1,0 +1,339 @@
+{
+  "intro": "Describe what you need when you do not yet know whether it exists.",
+  "overview": {
+    "body": "The relative clause takes the subjunctive when the antecedent is sought, hypothetical or denied; use indicative for an identified person or thing whose properties you assert. Contrast busco un piso que tenga with tengo un piso que tiene.",
+    "use_note": "Describe what you need when you do not yet know whether it exists."
+  },
+  "examples": [
+    {
+      "spanish": "Buscamos a alguien que sepa de electricidad.",
+      "english": "We're looking for someone who knows about electricity."
+    },
+    {
+      "spanish": "Quiero un piso que tenga balcón.",
+      "english": "I want an apartment with a balcony."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Unidentified people",
+      "body": "When the person’s identity or existence is not established, use the subjunctive in the description.",
+      "examples": [
+        {
+          "spanish": "Buscamos a alguien que sepa de electricidad.",
+          "english": "We're looking for someone who knows about electricity."
+        },
+        {
+          "spanish": "Necesito un compañero que pueda venir temprano.",
+          "english": "I need a colleague who can come early."
+        }
+      ]
+    },
+    {
+      "heading": "Unidentified things",
+      "body": "Use subjunctive to state a requirement that a sought object must meet.",
+      "examples": [
+        {
+          "spanish": "Quiero un piso que tenga balcón.",
+          "english": "I want an apartment with a balcony."
+        },
+        {
+          "spanish": "No hay ningún autobús que llegue allí.",
+          "english": "There is no bus that goes there."
+        }
+      ]
+    },
+    {
+      "heading": "Known antecedents",
+      "body": "With an identified antecedent, use indicative to state an actual property.",
+      "examples": [
+        {
+          "spanish": "Conozco a una abogada que habla francés.",
+          "english": "I know a lawyer who speaks French."
+        },
+        {
+          "spanish": "Tengo un ordenador que funciona bien.",
+          "english": "I have a computer that works well."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Necesito un compañero que pueda venir temprano.",
+        "english": "I need a colleague who can come early."
+      },
+      {
+        "spanish": "No hay ningún autobús que llegue allí.",
+        "english": "There is no bus that goes there."
+      },
+      {
+        "spanish": "Tengo un ordenador que funciona bien.",
+        "english": "I have a computer that works well."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No encuentro un lugar que esté abierto.",
+        "english": "I can't find a place that's open."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Conoces a alguien que pueda ayudarme?",
+        "english": "Do you know anyone who can help me?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Necesitamos un local que _____ luz natural.",
+        "options": [
+          "tenga",
+          "tiene",
+          "tener"
+        ],
+        "answer": "Necesitamos un local que tenga luz natural."
+      },
+      {
+        "prompt": "Este es el técnico que _____ nuestra caldera.",
+        "options": [
+          "repare",
+          "repara",
+          "reparar"
+        ],
+        "answer": "Este es el técnico que repara nuestra caldera."
+      },
+      {
+        "prompt": "Busco una tienda que _____ hasta tarde.",
+        "options": [
+          "abre",
+          "abrir",
+          "abra"
+        ],
+        "answer": "Busco una tienda que abra hasta tarde."
+      },
+      {
+        "prompt": "Quiero un perro que no _____ mucho.",
+        "options": [
+          "ladre",
+          "ladra",
+          "ladrar"
+        ],
+        "answer": "Quiero un perro que no ladre mucho."
+      },
+      {
+        "prompt": "La vecina que _____ tres perros vive arriba.",
+        "options": [
+          "tenga",
+          "tiene",
+          "tener"
+        ],
+        "answer": "La vecina que tiene tres perros vive arriba."
+      },
+      {
+        "prompt": "Busco un taller que _____ bicicletas eléctricas.",
+        "options": [
+          "repara",
+          "reparar",
+          "repare"
+        ],
+        "answer": "Busco un taller que repare bicicletas eléctricas."
+      },
+      {
+        "prompt": "No conozco a nadie que _____ ese dialecto.",
+        "options": [
+          "hable",
+          "habla",
+          "hablar"
+        ],
+        "answer": "No conozco a nadie que hable ese dialecto."
+      },
+      {
+        "prompt": "La chica que _____ aquí es ingeniera.",
+        "options": [
+          "trabaje",
+          "trabaja",
+          "trabajar"
+        ],
+        "answer": "La chica que trabaja aquí es ingeniera."
+      },
+      {
+        "prompt": "¿Hay un autobús que _____ al centro?",
+        "options": [
+          "va",
+          "ir",
+          "vaya"
+        ],
+        "answer": "¿Hay un autobús que vaya al centro?"
+      },
+      {
+        "prompt": "Necesito unas gafas que me _____ bien.",
+        "options": [
+          "queden",
+          "quedan",
+          "quedar"
+        ],
+        "answer": "Necesito unas gafas que me queden bien."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "No hay nadie que _____ (querer) cambiar de turno.",
+        "answer": "No hay nadie que quiera cambiar de turno."
+      },
+      {
+        "prompt": "Busco un curso que _____ (ofrecer) clases virtuales.",
+        "answer": "ofrezca"
+      },
+      {
+        "prompt": "El curso que _____ (ofrecer) clases virtuales empieza hoy.",
+        "answer": "ofrece"
+      },
+      {
+        "prompt": "Necesitamos una mesa que _____ (caber) en la cocina.",
+        "answer": "quepa"
+      },
+      {
+        "prompt": "No hay ningún libro que _____ (explicar) este problema.",
+        "answer": "explique"
+      },
+      {
+        "prompt": "Tengo un reloj que _____ (resistir) el agua.",
+        "answer": "resiste"
+      },
+      {
+        "prompt": "Buscan una persona que _____ (saber) cocinar.",
+        "answer": "sepa"
+      },
+      {
+        "prompt": "¿Existe un programa que _____ (permitir) editar fotos?",
+        "answer": "permita"
+      },
+      {
+        "prompt": "Conozco un vecino que _____ (tener) un jardín.",
+        "answer": "tiene"
+      },
+      {
+        "prompt": "No encuentro zapatos que me _____ (servir).",
+        "answer": "sirvan"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "We're looking for someone who knows about electricity.",
+        "answer": "Buscamos a alguien que sepa de electricidad."
+      },
+      {
+        "prompt": "I want an apartment with a balcony.",
+        "answer": "Quiero un piso que tenga balcón."
+      },
+      {
+        "prompt": "I know a lawyer who speaks French.",
+        "answer": "Conozco a una abogada que habla francés."
+      },
+      {
+        "prompt": "I need a colleague who can come early.",
+        "answer": "Necesito un compañero que pueda venir temprano."
+      },
+      {
+        "prompt": "There is no bus that goes there.",
+        "answer": "No hay ningún autobús que llegue allí."
+      },
+      {
+        "prompt": "I have a computer that works well.",
+        "answer": "Tengo un ordenador que funciona bien."
+      },
+      {
+        "prompt": "I can't find a place that's open.",
+        "answer": "No encuentro un lugar que esté abierto."
+      },
+      {
+        "prompt": "Do you know anyone who can help me?",
+        "answer": "¿Conoces a alguien que pueda ayudarme?"
+      },
+      {
+        "prompt": "I'm looking for a room that has a window.",
+        "answer": "Busco una habitación que tenga ventana."
+      },
+      {
+        "prompt": "We need someone who can translate the letter.",
+        "answer": "Necesitamos a alguien que pueda traducir la carta."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Unidentified people",
+      "example": "Buscamos a alguien que sepa de electricidad.",
+      "translation": "We're looking for someone who knows about electricity."
+    },
+    {
+      "use": "Unidentified things",
+      "example": "Quiero un piso que tenga balcón.",
+      "translation": "I want an apartment with a balcony."
+    },
+    {
+      "use": "Known antecedents",
+      "example": "Conozco a una abogada que habla francés.",
+      "translation": "I know a lawyer who speaks French."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Unidentified people",
+      "example": "Buscamos a alguien que sepa de electricidad.",
+      "translation": "We're looking for someone who knows about electricity."
+    },
+    {
+      "pattern": "Unidentified things",
+      "example": "Quiero un piso que tenga balcón.",
+      "translation": "I want an apartment with a balcony."
+    },
+    {
+      "pattern": "Known antecedents",
+      "example": "Conozco a una abogada que habla francés.",
+      "translation": "I know a lawyer who speaks French."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Necesitamos un local que tenga luz natural.",
+      "Este es el técnico que repara nuestra caldera.",
+      "Busco una tienda que abra hasta tarde.",
+      "Quiero un perro que no ladre mucho.",
+      "La vecina que tiene tres perros vive arriba.",
+      "Busco un taller que repare bicicletas eléctricas.",
+      "No conozco a nadie que hable ese dialecto.",
+      "La chica que trabaja aquí es ingeniera.",
+      "¿Hay un autobús que vaya al centro?",
+      "Necesito unas gafas que me queden bien."
+    ],
+    "complete": [
+      "No hay nadie que quiera cambiar de turno.",
+      "ofrezca",
+      "ofrece",
+      "quepa",
+      "explique",
+      "resiste",
+      "sepa",
+      "permita",
+      "tiene",
+      "sirvan"
+    ],
+    "translate": [
+      "Buscamos a alguien que sepa de electricidad.",
+      "Quiero un piso que tenga balcón.",
+      "Conozco a una abogada que habla francés.",
+      "Necesito un compañero que pueda venir temprano.",
+      "No hay ningún autobús que llegue allí.",
+      "Tengo un ordenador que funciona bien.",
+      "No encuentro un lugar que esté abierto.",
+      "¿Conoces a alguien que pueda ayudarme?",
+      "Busco una habitación que tenga ventana.",
+      "Necesitamos a alguien que pueda traducir la carta."
+    ]
+  }
+}

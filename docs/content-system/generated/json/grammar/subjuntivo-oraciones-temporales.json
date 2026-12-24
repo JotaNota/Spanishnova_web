@@ -1,0 +1,339 @@
+{
+  "intro": "Coordinate future events using cuando, hasta que and en cuanto.",
+  "overview": {
+    "body": "When a time clause introduces an event that has not happened yet, use present subjunctive after cuando, hasta que, en cuanto and antes de que. Use indicative with habitual or completed events; antes de que always takes subjunctive.",
+    "use_note": "Coordinate future events using cuando, hasta que and en cuanto."
+  },
+  "examples": [
+    {
+      "spanish": "Te avisaré cuando llegue el paquete.",
+      "english": "I'll let you know when the package arrives."
+    },
+    {
+      "spanish": "Quédate aquí hasta que vuelva.",
+      "english": "Stay here until I come back."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Future arrangements",
+      "body": "Use present subjunctive for an anticipated event in a temporal clause, even with a future main verb.",
+      "examples": [
+        {
+          "spanish": "Te avisaré cuando llegue el paquete.",
+          "english": "I'll let you know when the package arrives."
+        },
+        {
+          "spanish": "En cuanto terminen, saldremos.",
+          "english": "As soon as they finish, we'll leave."
+        }
+      ]
+    },
+    {
+      "heading": "Waiting and sequence",
+      "body": "Hasta que marks the endpoint; antes de que marks an event not yet reached.",
+      "examples": [
+        {
+          "spanish": "Quédate aquí hasta que vuelva.",
+          "english": "Stay here until I come back."
+        },
+        {
+          "spanish": "Reserva antes de que se agoten las entradas.",
+          "english": "Book before the tickets sell out."
+        }
+      ]
+    },
+    {
+      "heading": "Habitual and past events",
+      "body": "Use indicative for repeated or completed temporal events.",
+      "examples": [
+        {
+          "spanish": "Cuando llego a casa, preparo café.",
+          "english": "When I get home, I make coffee."
+        },
+        {
+          "spanish": "Esperamos hasta que salió el sol.",
+          "english": "We waited until the sun rose."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "En cuanto terminen, saldremos.",
+        "english": "As soon as they finish, we'll leave."
+      },
+      {
+        "spanish": "Reserva antes de que se agoten las entradas.",
+        "english": "Book before the tickets sell out."
+      },
+      {
+        "spanish": "Esperamos hasta que salió el sol.",
+        "english": "We waited until the sun rose."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No saldré hasta que pare de llover.",
+        "english": "I won't go out until it stops raining."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué harás cuando termine el curso?",
+        "english": "What will you do when the course ends?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Te llamaré en cuanto _____ noticias.",
+        "options": [
+          "tenga",
+          "tengo",
+          "tendré"
+        ],
+        "answer": "Te llamaré en cuanto tenga noticias."
+      },
+      {
+        "prompt": "Cada vez que _____ a mi madre, hablamos de cocina.",
+        "options": [
+          "visite",
+          "visito",
+          "visitaré"
+        ],
+        "answer": "Cada vez que visito a mi madre, hablamos de cocina."
+      },
+      {
+        "prompt": "No abras hasta que _____ la señal.",
+        "options": [
+          "oyes",
+          "oirás",
+          "oigas"
+        ],
+        "answer": "No abras hasta que oigas la señal."
+      },
+      {
+        "prompt": "En cuanto _____ el sol, nos iremos.",
+        "options": [
+          "salga",
+          "sale",
+          "saldrá"
+        ],
+        "answer": "En cuanto salga el sol, nos iremos."
+      },
+      {
+        "prompt": "Siempre llamo a Ana cuando _____ libre.",
+        "options": [
+          "esté",
+          "estoy",
+          "estaré"
+        ],
+        "answer": "Siempre llamo a Ana cuando estoy libre."
+      },
+      {
+        "prompt": "Esperaremos hasta que el banco _____.",
+        "options": [
+          "abre",
+          "abrirá",
+          "abra"
+        ],
+        "answer": "Esperaremos hasta que el banco abra."
+      },
+      {
+        "prompt": "Lo guardé cuando _____ la comida.",
+        "options": [
+          "terminé",
+          "termine",
+          "terminaré"
+        ],
+        "answer": "Lo guardé cuando terminé la comida."
+      },
+      {
+        "prompt": "Cierra la ventana antes de que _____.",
+        "options": [
+          "llueve",
+          "llueva",
+          "lloverá"
+        ],
+        "answer": "Cierra la ventana antes de que llueva."
+      },
+      {
+        "prompt": "Cuando _____ tu turno, entra.",
+        "options": [
+          "es",
+          "será",
+          "sea"
+        ],
+        "answer": "Cuando sea tu turno, entra."
+      },
+      {
+        "prompt": "¿Me avisarás en cuanto _____ el resultado?",
+        "options": [
+          "sepas",
+          "sabes",
+          "sabrás"
+        ],
+        "answer": "¿Me avisarás en cuanto sepas el resultado?"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Guardemos los documentos antes de que _____ (cerrar) la oficina.",
+        "answer": "Guardemos los documentos antes de que cierre la oficina."
+      },
+      {
+        "prompt": "Te enviaré el mapa cuando _____ (tener) conexión.",
+        "answer": "tenga"
+      },
+      {
+        "prompt": "Cada mañana desayuno cuando _____ (levantarse, yo).",
+        "answer": "me levanto"
+      },
+      {
+        "prompt": "No cruces hasta que el semáforo _____ (cambiar).",
+        "answer": "cambie"
+      },
+      {
+        "prompt": "Ayer se fue cuando _____ (terminar) la película.",
+        "answer": "terminó"
+      },
+      {
+        "prompt": "En cuanto ustedes _____ (recibir) el correo, confirmen.",
+        "answer": "reciban"
+      },
+      {
+        "prompt": "Haz una copia antes de que se _____ (borrar) el archivo.",
+        "answer": "borre"
+      },
+      {
+        "prompt": "Siempre se ríe cuando _____ (ver) ese anuncio.",
+        "answer": "ve"
+      },
+      {
+        "prompt": "Voy a esperar hasta que tú _____ (volver).",
+        "answer": "vuelvas"
+      },
+      {
+        "prompt": "Almorzaremos cuando todos _____ (estar) aquí.",
+        "answer": "estén"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I'll let you know when the package arrives.",
+        "answer": "Te avisaré cuando llegue el paquete."
+      },
+      {
+        "prompt": "Stay here until I come back.",
+        "answer": "Quédate aquí hasta que vuelva."
+      },
+      {
+        "prompt": "When I get home, I make coffee.",
+        "answer": "Cuando llego a casa, preparo café."
+      },
+      {
+        "prompt": "As soon as they finish, we'll leave.",
+        "answer": "En cuanto terminen, saldremos."
+      },
+      {
+        "prompt": "Book before the tickets sell out.",
+        "answer": "Reserva antes de que se agoten las entradas."
+      },
+      {
+        "prompt": "We waited until the sun rose.",
+        "answer": "Esperamos hasta que salió el sol."
+      },
+      {
+        "prompt": "I won't go out until it stops raining.",
+        "answer": "No saldré hasta que pare de llover."
+      },
+      {
+        "prompt": "What will you do when the course ends?",
+        "answer": "¿Qué harás cuando termine el curso?"
+      },
+      {
+        "prompt": "We'll eat when everyone arrives.",
+        "answer": "Comeremos cuando lleguen todos."
+      },
+      {
+        "prompt": "I'll close the door before the cat comes in.",
+        "answer": "Cerraré la puerta antes de que entre el gato."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Future arrangements",
+      "example": "Te avisaré cuando llegue el paquete.",
+      "translation": "I'll let you know when the package arrives."
+    },
+    {
+      "use": "Waiting and sequence",
+      "example": "Quédate aquí hasta que vuelva.",
+      "translation": "Stay here until I come back."
+    },
+    {
+      "use": "Habitual and past events",
+      "example": "Cuando llego a casa, preparo café.",
+      "translation": "When I get home, I make coffee."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Future arrangements",
+      "example": "Te avisaré cuando llegue el paquete.",
+      "translation": "I'll let you know when the package arrives."
+    },
+    {
+      "pattern": "Waiting and sequence",
+      "example": "Quédate aquí hasta que vuelva.",
+      "translation": "Stay here until I come back."
+    },
+    {
+      "pattern": "Habitual and past events",
+      "example": "Cuando llego a casa, preparo café.",
+      "translation": "When I get home, I make coffee."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Te llamaré en cuanto tenga noticias.",
+      "Cada vez que visito a mi madre, hablamos de cocina.",
+      "No abras hasta que oigas la señal.",
+      "En cuanto salga el sol, nos iremos.",
+      "Siempre llamo a Ana cuando estoy libre.",
+      "Esperaremos hasta que el banco abra.",
+      "Lo guardé cuando terminé la comida.",
+      "Cierra la ventana antes de que llueva.",
+      "Cuando sea tu turno, entra.",
+      "¿Me avisarás en cuanto sepas el resultado?"
+    ],
+    "complete": [
+      "Guardemos los documentos antes de que cierre la oficina.",
+      "tenga",
+      "me levanto",
+      "cambie",
+      "terminó",
+      "reciban",
+      "borre",
+      "ve",
+      "vuelvas",
+      "estén"
+    ],
+    "translate": [
+      "Te avisaré cuando llegue el paquete.",
+      "Quédate aquí hasta que vuelva.",
+      "Cuando llego a casa, preparo café.",
+      "En cuanto terminen, saldremos.",
+      "Reserva antes de que se agoten las entradas.",
+      "Esperamos hasta que salió el sol.",
+      "No saldré hasta que pare de llover.",
+      "¿Qué harás cuando termine el curso?",
+      "Comeremos cuando lleguen todos.",
+      "Cerraré la puerta antes de que entre el gato."
+    ]
+  }
+}

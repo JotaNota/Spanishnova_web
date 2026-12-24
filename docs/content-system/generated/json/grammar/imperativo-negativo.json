@@ -1,0 +1,339 @@
+{
+  "intro": "Give negative instructions and stop someone doing something.",
+  "overview": {
+    "body": "For negative commands, use no followed by the present subjunctive. Object and reflexive pronouns go before the verb. Tú forms include no hables, no comas, no vivas and irregular forms such as no hagas, no vayas and no seas.",
+    "use_note": "Give negative instructions and stop someone doing something."
+  },
+  "examples": [
+    {
+      "spanish": "No abras la puerta.",
+      "english": "Don't open the door."
+    },
+    {
+      "spanish": "No hagas ruido.",
+      "english": "Don't make noise."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Regular commands",
+      "body": "The negative command follows the regular present subjunctive endings.",
+      "examples": [
+        {
+          "spanish": "No abras la puerta.",
+          "english": "Don't open the door."
+        },
+        {
+          "spanish": "No comas delante del ordenador.",
+          "english": "Don't eat in front of the computer."
+        }
+      ]
+    },
+    {
+      "heading": "Irregular commands",
+      "body": "Irregular present subjunctive stems are retained in negative commands.",
+      "examples": [
+        {
+          "spanish": "No hagas ruido.",
+          "english": "Don't make noise."
+        },
+        {
+          "spanish": "No vayas por esa calle.",
+          "english": "Don't go down that street."
+        }
+      ]
+    },
+    {
+      "heading": "Pronouns and courtesy",
+      "body": "Place reflexive and object pronouns between no and the verb.",
+      "examples": [
+        {
+          "spanish": "No te preocupes.",
+          "english": "Don't worry."
+        },
+        {
+          "spanish": "No me lo envíe todavía.",
+          "english": "Please don't send it to me yet."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "No comas delante del ordenador.",
+        "english": "Don't eat in front of the computer."
+      },
+      {
+        "spanish": "No vayas por esa calle.",
+        "english": "Don't go down that street."
+      },
+      {
+        "spanish": "No me lo envíe todavía.",
+        "english": "Please don't send it to me yet."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No pongáis las bolsas aquí.",
+        "english": "Don't put the bags here."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Puedes no tocar el timbre?",
+        "english": "Could you avoid ringing the doorbell?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "No _____ la contraseña a nadie.",
+        "options": [
+          "digas",
+          "dices",
+          "di"
+        ],
+        "answer": "No digas la contraseña a nadie."
+      },
+      {
+        "prompt": "No _____ los platos calientes. (tú)",
+        "options": [
+          "tocas",
+          "toques",
+          "toca"
+        ],
+        "answer": "No toques los platos calientes. (tú)"
+      },
+      {
+        "prompt": "No _____ olviden de confirmar. (ustedes)",
+        "options": [
+          "les",
+          "los",
+          "se"
+        ],
+        "answer": "No se olviden de confirmar. (ustedes)"
+      },
+      {
+        "prompt": "No _____ tan rápido. (tú)",
+        "options": [
+          "corras",
+          "corre",
+          "corres"
+        ],
+        "answer": "No corras tan rápido. (tú)"
+      },
+      {
+        "prompt": "No _____ tarde. (tú)",
+        "options": [
+          "llega",
+          "llegues",
+          "llegas"
+        ],
+        "answer": "No llegues tarde. (tú)"
+      },
+      {
+        "prompt": "No _____ esa foto en redes. (tú)",
+        "options": [
+          "publica",
+          "publicas",
+          "publiques"
+        ],
+        "answer": "No publiques esa foto en redes. (tú)"
+      },
+      {
+        "prompt": "No _____ el teléfono, por favor. (tú)",
+        "options": [
+          "cuelgues",
+          "cuelga",
+          "cuelgas"
+        ],
+        "answer": "No cuelgues el teléfono, por favor. (tú)"
+      },
+      {
+        "prompt": "No _____ el documento. (tú)",
+        "options": [
+          "pierde",
+          "pierdas",
+          "pierdes"
+        ],
+        "answer": "No pierdas el documento. (tú)"
+      },
+      {
+        "prompt": "No _____ todavía. (usted)",
+        "options": [
+          "váyase",
+          "se va",
+          "se vaya"
+        ],
+        "answer": "No se vaya todavía. (usted)"
+      },
+      {
+        "prompt": "No _____ la música. (ustedes)",
+        "options": [
+          "suban",
+          "suben",
+          "subir"
+        ],
+        "answer": "No suban la música. (ustedes)"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "No _____ (salir, tú) sin abrigo.",
+        "answer": "No salgas sin abrigo."
+      },
+      {
+        "prompt": "No _____ (traer, tú) comida al laboratorio.",
+        "answer": "traigas"
+      },
+      {
+        "prompt": "No _____ (tocar, usted) el cable.",
+        "answer": "toque"
+      },
+      {
+        "prompt": "No _____ (dar, tú) dinero a desconocidos.",
+        "answer": "des"
+      },
+      {
+        "prompt": "No _____ (ser, tú) impaciente.",
+        "answer": "seas"
+      },
+      {
+        "prompt": "No _____ (decir, ustedes) nada todavía.",
+        "answer": "digan"
+      },
+      {
+        "prompt": "No _____ (venir, tú) sin cita.",
+        "answer": "vengas"
+      },
+      {
+        "prompt": "No _____ (quitar, vosotros) las etiquetas.",
+        "answer": "quitéis"
+      },
+      {
+        "prompt": "No _____ (leer, tú) el mensaje en voz alta.",
+        "answer": "leas"
+      },
+      {
+        "prompt": "No _____ (irse, nosotros) sin despedirnos.",
+        "answer": "nos vayamos"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "Don't open the door.",
+        "answer": "No abras la puerta."
+      },
+      {
+        "prompt": "Don't make noise.",
+        "answer": "No hagas ruido."
+      },
+      {
+        "prompt": "Don't worry.",
+        "answer": "No te preocupes."
+      },
+      {
+        "prompt": "Don't eat in front of the computer.",
+        "answer": "No comas delante del ordenador."
+      },
+      {
+        "prompt": "Don't go down that street.",
+        "answer": "No vayas por esa calle."
+      },
+      {
+        "prompt": "Please don't send it to me yet.",
+        "answer": "No me lo envíe todavía."
+      },
+      {
+        "prompt": "Don't put the bags here.",
+        "answer": "No pongáis las bolsas aquí."
+      },
+      {
+        "prompt": "Could you avoid ringing the doorbell?",
+        "answer": "¿Puedes no tocar el timbre?"
+      },
+      {
+        "prompt": "Don't give it to me yet. (tú)",
+        "answer": "No me lo des todavía."
+      },
+      {
+        "prompt": "Don't tell him the secret. (tú)",
+        "answer": "No le digas el secreto."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Regular commands",
+      "example": "No abras la puerta.",
+      "translation": "Don't open the door."
+    },
+    {
+      "use": "Irregular commands",
+      "example": "No hagas ruido.",
+      "translation": "Don't make noise."
+    },
+    {
+      "use": "Pronouns and courtesy",
+      "example": "No te preocupes.",
+      "translation": "Don't worry."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Regular commands",
+      "example": "No abras la puerta.",
+      "translation": "Don't open the door."
+    },
+    {
+      "pattern": "Irregular commands",
+      "example": "No hagas ruido.",
+      "translation": "Don't make noise."
+    },
+    {
+      "pattern": "Pronouns and courtesy",
+      "example": "No te preocupes.",
+      "translation": "Don't worry."
+    }
+  ],
+  "answers": {
+    "select": [
+      "No digas la contraseña a nadie.",
+      "No toques los platos calientes. (tú)",
+      "No se olviden de confirmar. (ustedes)",
+      "No corras tan rápido. (tú)",
+      "No llegues tarde. (tú)",
+      "No publiques esa foto en redes. (tú)",
+      "No cuelgues el teléfono, por favor. (tú)",
+      "No pierdas el documento. (tú)",
+      "No se vaya todavía. (usted)",
+      "No suban la música. (ustedes)"
+    ],
+    "complete": [
+      "No salgas sin abrigo.",
+      "traigas",
+      "toque",
+      "des",
+      "seas",
+      "digan",
+      "vengas",
+      "quitéis",
+      "leas",
+      "nos vayamos"
+    ],
+    "translate": [
+      "No abras la puerta.",
+      "No hagas ruido.",
+      "No te preocupes.",
+      "No comas delante del ordenador.",
+      "No vayas por esa calle.",
+      "No me lo envíe todavía.",
+      "No pongáis las bolsas aquí.",
+      "¿Puedes no tocar el timbre?",
+      "No me lo des todavía.",
+      "No le digas el secreto."
+    ]
+  }
+}

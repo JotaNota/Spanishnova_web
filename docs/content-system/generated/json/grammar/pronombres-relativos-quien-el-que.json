@@ -1,0 +1,339 @@
+{
+  "intro": "Refer back to people using quien, quienes, el que and their variants.",
+  "overview": {
+    "body": "Quien refers to people. It commonly follows a preposition or appears without an expressed antecedent; with a stated antecedent in a defining subject clause, use que. El que changes with gender and number and can refer to a person or thing.",
+    "use_note": "Refer back to people using quien, quienes, el que and their variants."
+  },
+  "examples": [
+    {
+      "spanish": "La persona con quien hablé fue amable.",
+      "english": "The person I spoke with was kind."
+    },
+    {
+      "spanish": "Quien llegue primero puede abrir la puerta.",
+      "english": "Whoever arrives first can open the door."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "After a preposition",
+      "body": "Use quien or the agreeing form of el que after a preposition referring to a person.",
+      "examples": [
+        {
+          "spanish": "La persona con quien hablé fue amable.",
+          "english": "The person I spoke with was kind."
+        },
+        {
+          "spanish": "El colega al que llamé llegó tarde.",
+          "english": "The colleague I called arrived late."
+        }
+      ]
+    },
+    {
+      "heading": "Without an antecedent",
+      "body": "Without a stated noun, quien and el que can mean whoever or the person who.",
+      "examples": [
+        {
+          "spanish": "Quien llegue primero puede abrir la puerta.",
+          "english": "Whoever arrives first can open the door."
+        },
+        {
+          "spanish": "Las que quieran participar deben inscribirse.",
+          "english": "Those who want to participate must sign up."
+        }
+      ]
+    },
+    {
+      "heading": "With gender and number",
+      "body": "The article agrees with the person or thing referred to.",
+      "examples": [
+        {
+          "spanish": "La mujer a la que envié el mensaje respondió.",
+          "english": "The woman I sent the message to replied."
+        },
+        {
+          "spanish": "Los que trabajan aquí conocen el barrio.",
+          "english": "Those who work here know the neighborhood."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "El colega al que llamé llegó tarde.",
+        "english": "The colleague I called arrived late."
+      },
+      {
+        "spanish": "Las que quieran participar deben inscribirse.",
+        "english": "Those who want to participate must sign up."
+      },
+      {
+        "spanish": "Los que trabajan aquí conocen el barrio.",
+        "english": "Those who work here know the neighborhood."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No sé quién vendrá; el que venga puede sentarse aquí.",
+        "english": "I don't know who will come; whoever comes can sit here."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Es ella la persona con quien colaboras?",
+        "english": "Is she the person you collaborate with?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "La amiga con _____ viajé vive lejos.",
+        "options": [
+          "quien",
+          "donde",
+          "cuyo"
+        ],
+        "answer": "La amiga con quien viajé vive lejos."
+      },
+      {
+        "prompt": "Los _____ terminaron antes pueden salir.",
+        "options": [
+          "quien",
+          "que",
+          "donde"
+        ],
+        "answer": "Los que terminaron antes pueden salir."
+      },
+      {
+        "prompt": "La diputada a _____ entrevistaron publicó un libro.",
+        "options": [
+          "el que",
+          "los que",
+          "la que"
+        ],
+        "answer": "La diputada a la que entrevistaron publicó un libro."
+      },
+      {
+        "prompt": "Los alumnos con _____ trabajé aprobaron.",
+        "options": [
+          "quienes",
+          "quien",
+          "donde"
+        ],
+        "answer": "Los alumnos con quienes trabajé aprobaron."
+      },
+      {
+        "prompt": "El joven al _____ entrevistaron es músico.",
+        "options": [
+          "quienes",
+          "que",
+          "donde"
+        ],
+        "answer": "El joven al que entrevistaron es músico."
+      },
+      {
+        "prompt": "La colega de _____ te hablé ya llegó.",
+        "options": [
+          "que el",
+          "donde",
+          "quien"
+        ],
+        "answer": "La colega de quien te hablé ya llegó."
+      },
+      {
+        "prompt": "_____ tenga dudas puede preguntar.",
+        "options": [
+          "Quien",
+          "Donde",
+          "Cuyo"
+        ],
+        "answer": "Quien tenga dudas puede preguntar."
+      },
+      {
+        "prompt": "Las amigas a _____ invité vendrán mañana.",
+        "options": [
+          "los que",
+          "las que",
+          "la que"
+        ],
+        "answer": "Las amigas a las que invité vendrán mañana."
+      },
+      {
+        "prompt": "El equipo con _____ colaboramos trabaja en Lima.",
+        "options": [
+          "la que",
+          "los que",
+          "el que"
+        ],
+        "answer": "El equipo con el que colaboramos trabaja en Lima."
+      },
+      {
+        "prompt": "_____ no paguen la cuota perderán su reserva.",
+        "options": [
+          "Los que",
+          "El que",
+          "La que"
+        ],
+        "answer": "Los que no paguen la cuota perderán su reserva."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Las personas con _____ comparto piso son estudiantes. (quien)",
+        "answer": "Las personas con quienes comparto piso son estudiantes."
+      },
+      {
+        "prompt": "La testigo con _____ habló el periodista pidió anonimato. (quien)",
+        "answer": "quien"
+      },
+      {
+        "prompt": "Los músicos a _____ contrataron tocarán el viernes. (el que)",
+        "answer": "los que"
+      },
+      {
+        "prompt": "_____ termine el examen puede salir. (quien)",
+        "answer": "Quien"
+      },
+      {
+        "prompt": "La vecina de _____ te hablé se mudó. (quien)",
+        "answer": "quien"
+      },
+      {
+        "prompt": "Los amigos entre _____ repartimos las entradas llegaron juntos. (quien)",
+        "answer": "quienes"
+      },
+      {
+        "prompt": "La profesora a _____ escribiste está de licencia. (el que)",
+        "answer": "la que"
+      },
+      {
+        "prompt": "Las personas con _____ compartimos la oficina trabajan de noche. (quien)",
+        "answer": "quienes"
+      },
+      {
+        "prompt": "_____ necesiten ayuda deben acercarse al mostrador. (el que, masculino plural)",
+        "answer": "Los que"
+      },
+      {
+        "prompt": "El abogado al _____ consultamos nos llamó. (el que, after al)",
+        "answer": "que"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The person I spoke with was kind.",
+        "answer": "La persona con quien hablé fue amable."
+      },
+      {
+        "prompt": "Whoever arrives first can open the door.",
+        "answer": "Quien llegue primero puede abrir la puerta."
+      },
+      {
+        "prompt": "The woman I sent the message to replied.",
+        "answer": "La mujer a la que envié el mensaje respondió."
+      },
+      {
+        "prompt": "The colleague I called arrived late.",
+        "answer": "El colega al que llamé llegó tarde."
+      },
+      {
+        "prompt": "Those who want to participate must sign up.",
+        "answer": "Las que quieran participar deben inscribirse."
+      },
+      {
+        "prompt": "Those who work here know the neighborhood.",
+        "answer": "Los que trabajan aquí conocen el barrio."
+      },
+      {
+        "prompt": "I don't know who will come; whoever comes can sit here.",
+        "answer": "No sé quién vendrá; el que venga puede sentarse aquí."
+      },
+      {
+        "prompt": "Is she the person you collaborate with?",
+        "answer": "¿Es ella la persona con quien colaboras?"
+      },
+      {
+        "prompt": "Whoever has the keys can come in.",
+        "answer": "Quien tenga las llaves puede entrar."
+      },
+      {
+        "prompt": "Those who disagree can explain their reasons.",
+        "answer": "Los que no estén de acuerdo pueden explicar sus motivos."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "After a preposition",
+      "example": "La persona con quien hablé fue amable.",
+      "translation": "The person I spoke with was kind."
+    },
+    {
+      "use": "Without an antecedent",
+      "example": "Quien llegue primero puede abrir la puerta.",
+      "translation": "Whoever arrives first can open the door."
+    },
+    {
+      "use": "With gender and number",
+      "example": "La mujer a la que envié el mensaje respondió.",
+      "translation": "The woman I sent the message to replied."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "After a preposition",
+      "example": "La persona con quien hablé fue amable.",
+      "translation": "The person I spoke with was kind."
+    },
+    {
+      "pattern": "Without an antecedent",
+      "example": "Quien llegue primero puede abrir la puerta.",
+      "translation": "Whoever arrives first can open the door."
+    },
+    {
+      "pattern": "With gender and number",
+      "example": "La mujer a la que envié el mensaje respondió.",
+      "translation": "The woman I sent the message to replied."
+    }
+  ],
+  "answers": {
+    "select": [
+      "La amiga con quien viajé vive lejos.",
+      "Los que terminaron antes pueden salir.",
+      "La diputada a la que entrevistaron publicó un libro.",
+      "Los alumnos con quienes trabajé aprobaron.",
+      "El joven al que entrevistaron es músico.",
+      "La colega de quien te hablé ya llegó.",
+      "Quien tenga dudas puede preguntar.",
+      "Las amigas a las que invité vendrán mañana.",
+      "El equipo con el que colaboramos trabaja en Lima.",
+      "Los que no paguen la cuota perderán su reserva."
+    ],
+    "complete": [
+      "Las personas con quienes comparto piso son estudiantes.",
+      "quien",
+      "los que",
+      "Quien",
+      "quien",
+      "quienes",
+      "la que",
+      "quienes",
+      "Los que",
+      "que"
+    ],
+    "translate": [
+      "La persona con quien hablé fue amable.",
+      "Quien llegue primero puede abrir la puerta.",
+      "La mujer a la que envié el mensaje respondió.",
+      "El colega al que llamé llegó tarde.",
+      "Las que quieran participar deben inscribirse.",
+      "Los que trabajan aquí conocen el barrio.",
+      "No sé quién vendrá; el que venga puede sentarse aquí.",
+      "¿Es ella la persona con quien colaboras?",
+      "Quien tenga las llaves puede entrar.",
+      "Los que no estén de acuerdo pueden explicar sus motivos."
+    ]
+  }
+}

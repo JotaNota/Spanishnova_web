@@ -1,0 +1,339 @@
+{
+  "intro": "Give instructions politely, address a group and make collective suggestions.",
+  "overview": {
+    "body": "Use present subjunctive forms for affirmative and negative commands with usted, ustedes and nosotros. Attach pronouns to affirmative commands and place them before negative commands. With nosotros + nos, the final s disappears (sentémonos).",
+    "use_note": "Give instructions politely, address a group and make collective suggestions."
+  },
+  "examples": [
+    {
+      "spanish": "Pase por aquí, por favor.",
+      "english": "Come this way, please."
+    },
+    {
+      "spanish": "Entreguen los formularios aquí.",
+      "english": "Hand in the forms here."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Usted",
+      "body": "Use the third-person singular subjunctive form for polite commands to one person.",
+      "examples": [
+        {
+          "spanish": "Pase por aquí, por favor.",
+          "english": "Come this way, please."
+        },
+        {
+          "spanish": "No firme todavía.",
+          "english": "Don't sign yet."
+        }
+      ]
+    },
+    {
+      "heading": "Ustedes",
+      "body": "Use the third-person plural form to address a group as ustedes.",
+      "examples": [
+        {
+          "spanish": "Entreguen los formularios aquí.",
+          "english": "Hand in the forms here."
+        },
+        {
+          "spanish": "No se olviden del recibo.",
+          "english": "Don't forget the receipt."
+        }
+      ]
+    },
+    {
+      "heading": "Nosotros",
+      "body": "Use the first-person plural form to include yourself in a proposal.",
+      "examples": [
+        {
+          "spanish": "Revisemos las cuentas juntos.",
+          "english": "Let's review the accounts together."
+        },
+        {
+          "spanish": "Sentémonos cerca de la puerta.",
+          "english": "Let's sit near the door."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "No firme todavía.",
+        "english": "Don't sign yet."
+      },
+      {
+        "spanish": "No se olviden del recibo.",
+        "english": "Don't forget the receipt."
+      },
+      {
+        "spanish": "Sentémonos cerca de la puerta.",
+        "english": "Let's sit near the door."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No nos vayamos sin pagar.",
+        "english": "Let's not leave without paying."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Le parece si hablamos mañana?",
+        "english": "Shall we talk tomorrow?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Señor, _____ su documento aquí.",
+        "options": [
+          "muestre",
+          "muestra",
+          "mostrar"
+        ],
+        "answer": "Señor, muestre su documento aquí."
+      },
+      {
+        "prompt": "Compañeros, _____ las sillas. (ustedes)",
+        "options": [
+          "mueve",
+          "muevan",
+          "mover"
+        ],
+        "answer": "Compañeros, muevan las sillas. (ustedes)"
+      },
+      {
+        "prompt": "_____ la reunión para el lunes. (nosotros)",
+        "options": [
+          "Aplaza",
+          "Aplazan",
+          "Aplacemos"
+        ],
+        "answer": "Aplacemos la reunión para el lunes. (nosotros)"
+      },
+      {
+        "prompt": "Señora, _____ por esta puerta.",
+        "options": [
+          "entre",
+          "entra",
+          "entrar"
+        ],
+        "answer": "Señora, entre por esta puerta."
+      },
+      {
+        "prompt": "Señores, _____ los cinturones.",
+        "options": [
+          "se abrochan",
+          "abróchense",
+          "abrochar"
+        ],
+        "answer": "Señores, abróchense los cinturones."
+      },
+      {
+        "prompt": "_____ otra mesa. (nosotros)",
+        "options": [
+          "Busca",
+          "Buscan",
+          "Busquemos"
+        ],
+        "answer": "Busquemos otra mesa. (nosotros)"
+      },
+      {
+        "prompt": "No _____ en el pasillo. (usted)",
+        "options": [
+          "fume",
+          "fuma",
+          "fumar"
+        ],
+        "answer": "No fume en el pasillo. (usted)"
+      },
+      {
+        "prompt": "_____ la aplicación. (ustedes)",
+        "options": [
+          "Descarga",
+          "Descarguen",
+          "Descargar"
+        ],
+        "answer": "Descarguen la aplicación. (ustedes)"
+      },
+      {
+        "prompt": "_____ antes de que anochezca. (nosotros)",
+        "options": [
+          "Vuelve",
+          "Volver",
+          "Volvamos"
+        ],
+        "answer": "Volvamos antes de que anochezca. (nosotros)"
+      },
+      {
+        "prompt": "Señor, _____ su respuesta por escrito.",
+        "options": [
+          "envíe",
+          "envía",
+          "envían"
+        ],
+        "answer": "Señor, envíe su respuesta por escrito."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "_____ (decir, usted) su nombre, por favor.",
+        "answer": "Diga su nombre, por favor."
+      },
+      {
+        "prompt": "_____ (sentarse, usted) aquí, por favor.",
+        "answer": "Siéntese"
+      },
+      {
+        "prompt": "_____ (apagar, ustedes) los móviles.",
+        "answer": "Apaguen"
+      },
+      {
+        "prompt": "_____ (preparar, nosotros) café.",
+        "answer": "Preparemos"
+      },
+      {
+        "prompt": "No _____ (olvidar, usted) el recibo.",
+        "answer": "olvide"
+      },
+      {
+        "prompt": "_____ (abrir, ustedes) sus libros.",
+        "answer": "Abran"
+      },
+      {
+        "prompt": "_____ (ir, nosotros) al mercado. (use subjunctive command)",
+        "answer": "Vayamos"
+      },
+      {
+        "prompt": "_____ (tener, usted) cuidado.",
+        "answer": "Tenga"
+      },
+      {
+        "prompt": "No _____ (correr, ustedes) por la escalera.",
+        "answer": "corran"
+      },
+      {
+        "prompt": "_____ (ponerse, nosotros) de acuerdo.",
+        "answer": "Pongámonos"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "Come this way, please.",
+        "answer": "Pase por aquí, por favor."
+      },
+      {
+        "prompt": "Hand in the forms here.",
+        "answer": "Entreguen los formularios aquí."
+      },
+      {
+        "prompt": "Let's review the accounts together.",
+        "answer": "Revisemos las cuentas juntos."
+      },
+      {
+        "prompt": "Don't sign yet.",
+        "answer": "No firme todavía."
+      },
+      {
+        "prompt": "Don't forget the receipt.",
+        "answer": "No se olviden del recibo."
+      },
+      {
+        "prompt": "Let's sit near the door.",
+        "answer": "Sentémonos cerca de la puerta."
+      },
+      {
+        "prompt": "Let's not leave without paying.",
+        "answer": "No nos vayamos sin pagar."
+      },
+      {
+        "prompt": "Shall we talk tomorrow?",
+        "answer": "¿Le parece si hablamos mañana?"
+      },
+      {
+        "prompt": "Let's not open the box.",
+        "answer": "No abramos la caja."
+      },
+      {
+        "prompt": "Please sign here. (usted)",
+        "answer": "Firme aquí, por favor."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Usted",
+      "example": "Pase por aquí, por favor.",
+      "translation": "Come this way, please."
+    },
+    {
+      "use": "Ustedes",
+      "example": "Entreguen los formularios aquí.",
+      "translation": "Hand in the forms here."
+    },
+    {
+      "use": "Nosotros",
+      "example": "Revisemos las cuentas juntos.",
+      "translation": "Let's review the accounts together."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Usted",
+      "example": "Pase por aquí, por favor.",
+      "translation": "Come this way, please."
+    },
+    {
+      "pattern": "Ustedes",
+      "example": "Entreguen los formularios aquí.",
+      "translation": "Hand in the forms here."
+    },
+    {
+      "pattern": "Nosotros",
+      "example": "Revisemos las cuentas juntos.",
+      "translation": "Let's review the accounts together."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Señor, muestre su documento aquí.",
+      "Compañeros, muevan las sillas. (ustedes)",
+      "Aplacemos la reunión para el lunes. (nosotros)",
+      "Señora, entre por esta puerta.",
+      "Señores, abróchense los cinturones.",
+      "Busquemos otra mesa. (nosotros)",
+      "No fume en el pasillo. (usted)",
+      "Descarguen la aplicación. (ustedes)",
+      "Volvamos antes de que anochezca. (nosotros)",
+      "Señor, envíe su respuesta por escrito."
+    ],
+    "complete": [
+      "Diga su nombre, por favor.",
+      "Siéntese",
+      "Apaguen",
+      "Preparemos",
+      "olvide",
+      "Abran",
+      "Vayamos",
+      "Tenga",
+      "corran",
+      "Pongámonos"
+    ],
+    "translate": [
+      "Pase por aquí, por favor.",
+      "Entreguen los formularios aquí.",
+      "Revisemos las cuentas juntos.",
+      "No firme todavía.",
+      "No se olviden del recibo.",
+      "Sentémonos cerca de la puerta.",
+      "No nos vayamos sin pagar.",
+      "¿Le parece si hablamos mañana?",
+      "No abramos la caja.",
+      "Firme aquí, por favor."
+    ]
+  }
+}

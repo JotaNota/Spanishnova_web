@@ -40,3 +40,4 @@ pk_reading,base_slug,public_title,default_variant,status,cpt,level_tax,grammar_t
 039,earth-birthday,Spanish Reading: ¿Qué día es el verdadero cumpleaños de la Tierra?,curiosity_article,planned,readings,intermediate,,Culture,Earth;calendar;science,39,docs/content-system/generated/markdown/readings/,,,,,
 040,origin-of-the-clock,Spanish Reading: El origen del reloj,curiosity_article,planned,readings,beginner,,Culture,time;clock;history,40,docs/content-system/generated/markdown/readings/,,,,,
 041,unexpected-experience-reading,An unexpected experience,practical_situation,published,readings,intermediate,,Travel,past;pluperfect;travel;unexpected-event,41,docs/content-system/generated/markdown/readings/,8897,unexpected-experience-reading,publish,0000-00-00 00:00:00,0000-00-00 00:00:00
+042,summarize-article,Summarize an article,practical_situation,planned,readings,upper-intermediate,,,,42,docs/content-system/generated/markdown/readings/,,summarize-article,,,

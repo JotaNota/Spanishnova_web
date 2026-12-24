@@ -1,0 +1,339 @@
+{
+  "intro": "React to facts, actions and news using the subjunctive.",
+  "overview": {
+    "body": "Verbs and expressions of emotion such as alegrarse de que, molestar que and sorprender que normally take the subjunctive in the dependent clause. When the subject stays the same, an infinitive is often possible.",
+    "use_note": "React to facts, actions and news using the subjunctive."
+  },
+  "examples": [
+    {
+      "spanish": "Me alegra que hayas venido.",
+      "english": "I'm glad you've come."
+    },
+    {
+      "spanish": "Me preocupa que no contesten.",
+      "english": "I'm worried they aren't answering."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Positive reactions",
+      "body": "Use the subjunctive for a reaction to another person’s action, including a completed action.",
+      "examples": [
+        {
+          "spanish": "Me alegra que hayas venido.",
+          "english": "I'm glad you've come."
+        },
+        {
+          "spanish": "Nos encanta que nos visites.",
+          "english": "We love that you visit us."
+        }
+      ]
+    },
+    {
+      "heading": "Concern and irritation",
+      "body": "Expressions of worry and annoyance introduce what causes the feeling.",
+      "examples": [
+        {
+          "spanish": "Me preocupa que no contesten.",
+          "english": "I'm worried they aren't answering."
+        },
+        {
+          "spanish": "A Laura le molesta que lleguen tarde.",
+          "english": "Laura is annoyed that they arrive late."
+        }
+      ]
+    },
+    {
+      "heading": "Same subject versus another subject",
+      "body": "Use an infinitive when the same person experiences the emotion and carries out the action.",
+      "examples": [
+        {
+          "spanish": "Me alegra verte.",
+          "english": "I'm glad to see you."
+        },
+        {
+          "spanish": "Me alegra que estés aquí.",
+          "english": "I'm glad you're here."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Nos encanta que nos visites.",
+        "english": "We love that you visit us."
+      },
+      {
+        "spanish": "A Laura le molesta que lleguen tarde.",
+        "english": "Laura is annoyed that they arrive late."
+      },
+      {
+        "spanish": "Me alegra que estés aquí.",
+        "english": "I'm glad you're here."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No me sorprende que el precio suba.",
+        "english": "I'm not surprised that the price goes up."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Te molesta que abra la ventana?",
+        "english": "Does it bother you if I open the window?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Me entristece que se _____.",
+        "options": [
+          "vaya",
+          "va",
+          "irá"
+        ],
+        "answer": "Me entristece que se vaya."
+      },
+      {
+        "prompt": "Nos alegra que _____ trabajo.",
+        "options": [
+          "has encontrado",
+          "hayas encontrado",
+          "encontrarás"
+        ],
+        "answer": "Nos alegra que hayas encontrado trabajo."
+      },
+      {
+        "prompt": "Les molesta que el vecino _____ ruido.",
+        "options": [
+          "hace",
+          "hará",
+          "haga"
+        ],
+        "answer": "Les molesta que el vecino haga ruido."
+      },
+      {
+        "prompt": "Me preocupa que el niño no _____ bien.",
+        "options": [
+          "duerma",
+          "duerme",
+          "dormir"
+        ],
+        "answer": "Me preocupa que el niño no duerma bien."
+      },
+      {
+        "prompt": "A Pedro le sorprende que la tienda _____ hoy.",
+        "options": [
+          "abre",
+          "abra",
+          "abrir"
+        ],
+        "answer": "A Pedro le sorprende que la tienda abra hoy."
+      },
+      {
+        "prompt": "Me da pena que ustedes se _____.",
+        "options": [
+          "mudan",
+          "mudaron",
+          "muden"
+        ],
+        "answer": "Me da pena que ustedes se muden."
+      },
+      {
+        "prompt": "Me encanta _____ música mientras cocino.",
+        "options": [
+          "escuchar",
+          "escuche",
+          "escuches"
+        ],
+        "answer": "Me encanta escuchar música mientras cocino."
+      },
+      {
+        "prompt": "Nos molesta que Marta nos _____.",
+        "options": [
+          "interrumpe",
+          "interrumpa",
+          "interrumpir"
+        ],
+        "answer": "Nos molesta que Marta nos interrumpa."
+      },
+      {
+        "prompt": "Siento que no _____ acompañarnos.",
+        "options": [
+          "puedes",
+          "poder",
+          "puedas"
+        ],
+        "answer": "Siento que no puedas acompañarnos."
+      },
+      {
+        "prompt": "Me alegra que los resultados _____ buenos.",
+        "options": [
+          "sean",
+          "son",
+          "ser"
+        ],
+        "answer": "Me alegra que los resultados sean buenos."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "A Julia le preocupa que sus hijos _____ (perderse).",
+        "answer": "A Julia le preocupa que sus hijos se pierdan."
+      },
+      {
+        "prompt": "A mi padre le preocupa que yo _____ (conducir) de noche.",
+        "answer": "conduzca"
+      },
+      {
+        "prompt": "Me sorprende que ustedes _____ (conocer) ese lugar.",
+        "answer": "conozcan"
+      },
+      {
+        "prompt": "A Laura le alegra que su hijo _____ (aprender) a leer.",
+        "answer": "aprenda"
+      },
+      {
+        "prompt": "Nos da miedo que se _____ (perder) los documentos.",
+        "answer": "pierdan"
+      },
+      {
+        "prompt": "A ellos les molesta que no los _____ (escuchar, nosotros).",
+        "answer": "escuchemos"
+      },
+      {
+        "prompt": "Me encanta que tú _____ (preparar) el desayuno.",
+        "answer": "prepares"
+      },
+      {
+        "prompt": "No me extraña que él _____ (dudar) de la oferta.",
+        "answer": "dude"
+      },
+      {
+        "prompt": "Siento que _____ (tener, ustedes) problemas con el vuelo.",
+        "answer": "tengan"
+      },
+      {
+        "prompt": "Me tranquiliza que todos _____ (estar) a salvo.",
+        "answer": "estén"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I'm glad you've come.",
+        "answer": "Me alegra que hayas venido."
+      },
+      {
+        "prompt": "I'm worried they aren't answering.",
+        "answer": "Me preocupa que no contesten."
+      },
+      {
+        "prompt": "I'm glad to see you.",
+        "answer": "Me alegra verte."
+      },
+      {
+        "prompt": "We love that you visit us.",
+        "answer": "Nos encanta que nos visites."
+      },
+      {
+        "prompt": "Laura is annoyed that they arrive late.",
+        "answer": "A Laura le molesta que lleguen tarde."
+      },
+      {
+        "prompt": "I'm glad you're here.",
+        "answer": "Me alegra que estés aquí."
+      },
+      {
+        "prompt": "I'm not surprised that the price goes up.",
+        "answer": "No me sorprende que el precio suba."
+      },
+      {
+        "prompt": "Does it bother you if I open the window?",
+        "answer": "¿Te molesta que abra la ventana?"
+      },
+      {
+        "prompt": "I'm surprised that they know the answer.",
+        "answer": "Me sorprende que sepan la respuesta."
+      },
+      {
+        "prompt": "We're sorry that you have to leave.",
+        "answer": "Sentimos que tengas que irte."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Positive reactions",
+      "example": "Me alegra que hayas venido.",
+      "translation": "I'm glad you've come."
+    },
+    {
+      "use": "Concern and irritation",
+      "example": "Me preocupa que no contesten.",
+      "translation": "I'm worried they aren't answering."
+    },
+    {
+      "use": "Same subject versus another subject",
+      "example": "Me alegra verte.",
+      "translation": "I'm glad to see you."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Positive reactions",
+      "example": "Me alegra que hayas venido.",
+      "translation": "I'm glad you've come."
+    },
+    {
+      "pattern": "Concern and irritation",
+      "example": "Me preocupa que no contesten.",
+      "translation": "I'm worried they aren't answering."
+    },
+    {
+      "pattern": "Same subject versus another subject",
+      "example": "Me alegra verte.",
+      "translation": "I'm glad to see you."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Me entristece que se vaya.",
+      "Nos alegra que hayas encontrado trabajo.",
+      "Les molesta que el vecino haga ruido.",
+      "Me preocupa que el niño no duerma bien.",
+      "A Pedro le sorprende que la tienda abra hoy.",
+      "Me da pena que ustedes se muden.",
+      "Me encanta escuchar música mientras cocino.",
+      "Nos molesta que Marta nos interrumpa.",
+      "Siento que no puedas acompañarnos.",
+      "Me alegra que los resultados sean buenos."
+    ],
+    "complete": [
+      "A Julia le preocupa que sus hijos se pierdan.",
+      "conduzca",
+      "conozcan",
+      "aprenda",
+      "pierdan",
+      "escuchemos",
+      "prepares",
+      "dude",
+      "tengan",
+      "estén"
+    ],
+    "translate": [
+      "Me alegra que hayas venido.",
+      "Me preocupa que no contesten.",
+      "Me alegra verte.",
+      "Nos encanta que nos visites.",
+      "A Laura le molesta que lleguen tarde.",
+      "Me alegra que estés aquí.",
+      "No me sorprende que el precio suba.",
+      "¿Te molesta que abra la ventana?",
+      "Me sorprende que sepan la respuesta.",
+      "Sentimos que tengas que irte."
+    ]
+  }
+}

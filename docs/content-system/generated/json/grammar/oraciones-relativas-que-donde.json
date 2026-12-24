@@ -1,0 +1,339 @@
+{
+  "intro": "Describe a person, object or place by adding information to a noun.",
+  "overview": {
+    "body": "Que can refer to people or things and does not change with gender or number. Donde refers to a place; en el que and en la que can also express location. Defining clauses identify the noun; commas separate additional information.",
+    "use_note": "Describe a person, object or place by adding information to a noun."
+  },
+  "examples": [
+    {
+      "spanish": "La mujer que vive al lado es médica.",
+      "english": "The woman who lives next door is a doctor."
+    },
+    {
+      "spanish": "El café donde nos conocimos cerró.",
+      "english": "The café where we met closed."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Que identifies a noun",
+      "body": "Use que with a named person or thing, regardless of number.",
+      "examples": [
+        {
+          "spanish": "La mujer que vive al lado es médica.",
+          "english": "The woman who lives next door is a doctor."
+        },
+        {
+          "spanish": "Perdí el libro que me prestaste.",
+          "english": "I lost the book you lent me."
+        }
+      ]
+    },
+    {
+      "heading": "Donde identifies a place",
+      "body": "Use donde for a place and the location where something occurs.",
+      "examples": [
+        {
+          "spanish": "El café donde nos conocimos cerró.",
+          "english": "The café where we met closed."
+        },
+        {
+          "spanish": "La ciudad donde nací tiene puerto.",
+          "english": "The city where I was born has a port."
+        }
+      ]
+    },
+    {
+      "heading": "Additional information",
+      "body": "Use commas when the clause adds information rather than identifies the noun.",
+      "examples": [
+        {
+          "spanish": "Mi hermano, que trabaja de noche, duerme por la mañana.",
+          "english": "My brother, who works at night, sleeps in the morning."
+        },
+        {
+          "spanish": "El museo, donde hicimos la visita, abre los domingos.",
+          "english": "The museum, where we took the tour, opens on Sundays."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Perdí el libro que me prestaste.",
+        "english": "I lost the book you lent me."
+      },
+      {
+        "spanish": "La ciudad donde nací tiene puerto.",
+        "english": "The city where I was born has a port."
+      },
+      {
+        "spanish": "El museo, donde hicimos la visita, abre los domingos.",
+        "english": "The museum, where we took the tour, opens on Sundays."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No conozco al chico que llegó ayer.",
+        "english": "I don't know the guy who arrived yesterday."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Es esta la sala donde ensayan?",
+        "english": "Is this the room where they rehearse?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "El parque _____ paseo está cerrado.",
+        "options": [
+          "donde",
+          "quien",
+          "cuyo"
+        ],
+        "answer": "El parque donde paseo está cerrado."
+      },
+      {
+        "prompt": "El informe _____ pediste está listo.",
+        "options": [
+          "donde",
+          "que",
+          "quienes"
+        ],
+        "answer": "El informe que pediste está listo."
+      },
+      {
+        "prompt": "Las vecinas _____ organizaron la fiesta viven aquí.",
+        "options": [
+          "donde",
+          "cuyo",
+          "que"
+        ],
+        "answer": "Las vecinas que organizaron la fiesta viven aquí."
+      },
+      {
+        "prompt": "El hotel _____ nos alojamos tenía piscina.",
+        "options": [
+          "donde",
+          "que",
+          "quienes"
+        ],
+        "answer": "El hotel donde nos alojamos tenía piscina."
+      },
+      {
+        "prompt": "Busco las llaves _____ dejé en la mesa.",
+        "options": [
+          "donde",
+          "que",
+          "quien"
+        ],
+        "answer": "Busco las llaves que dejé en la mesa."
+      },
+      {
+        "prompt": "El chico _____ toca la guitarra es vecino mío.",
+        "options": [
+          "donde",
+          "cuyo",
+          "que"
+        ],
+        "answer": "El chico que toca la guitarra es vecino mío."
+      },
+      {
+        "prompt": "Este es el pueblo _____ pasábamos los veranos.",
+        "options": [
+          "donde",
+          "quienes",
+          "cuya"
+        ],
+        "answer": "Este es el pueblo donde pasábamos los veranos."
+      },
+      {
+        "prompt": "La película _____ vimos ayer ganó un premio.",
+        "options": [
+          "donde",
+          "que",
+          "quienes"
+        ],
+        "answer": "La película que vimos ayer ganó un premio."
+      },
+      {
+        "prompt": "La plaza _____ está la fuente queda cerca.",
+        "options": [
+          "quien",
+          "cuyas",
+          "donde"
+        ],
+        "answer": "La plaza donde está la fuente queda cerca."
+      },
+      {
+        "prompt": "Las fotos _____ sacaste salieron bien.",
+        "options": [
+          "que",
+          "donde",
+          "cuyo"
+        ],
+        "answer": "Las fotos que sacaste salieron bien."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "No encuentro la caja _____ guardé las fotos. (lugar)",
+        "answer": "No encuentro la caja donde guardé las fotos."
+      },
+      {
+        "prompt": "La biblioteca _____ estudia Paula cierra a las seis.",
+        "answer": "donde"
+      },
+      {
+        "prompt": "La chaqueta _____ lleva Sergio es de lana.",
+        "answer": "que"
+      },
+      {
+        "prompt": "El restaurante _____ cenamos anoche es vegetariano.",
+        "answer": "donde"
+      },
+      {
+        "prompt": "Los documentos _____ faltaban llegaron por correo.",
+        "answer": "que"
+      },
+      {
+        "prompt": "La calle _____ aparqué el coche estaba vacía.",
+        "answer": "donde"
+      },
+      {
+        "prompt": "El médico _____ nos atendió explicó el tratamiento.",
+        "answer": "que"
+      },
+      {
+        "prompt": "Las personas _____ organizaron el festival son voluntarias.",
+        "answer": "que"
+      },
+      {
+        "prompt": "Volvimos al puerto _____ embarcamos el lunes.",
+        "answer": "donde"
+      },
+      {
+        "prompt": "El reloj _____ heredé de mi abuelo sigue funcionando.",
+        "answer": "que"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The woman who lives next door is a doctor.",
+        "answer": "La mujer que vive al lado es médica."
+      },
+      {
+        "prompt": "The café where we met closed.",
+        "answer": "El café donde nos conocimos cerró."
+      },
+      {
+        "prompt": "My brother, who works at night, sleeps in the morning.",
+        "answer": "Mi hermano, que trabaja de noche, duerme por la mañana."
+      },
+      {
+        "prompt": "I lost the book you lent me.",
+        "answer": "Perdí el libro que me prestaste."
+      },
+      {
+        "prompt": "The city where I was born has a port.",
+        "answer": "La ciudad donde nací tiene puerto."
+      },
+      {
+        "prompt": "The museum, where we took the tour, opens on Sundays.",
+        "answer": "El museo, donde hicimos la visita, abre los domingos."
+      },
+      {
+        "prompt": "I don't know the guy who arrived yesterday.",
+        "answer": "No conozco al chico que llegó ayer."
+      },
+      {
+        "prompt": "Is this the room where they rehearse?",
+        "answer": "¿Es esta la sala donde ensayan?"
+      },
+      {
+        "prompt": "The teacher who explained this is on vacation.",
+        "answer": "El profesor que explicó esto está de vacaciones."
+      },
+      {
+        "prompt": "I met the person who wrote the novel.",
+        "answer": "Conocí a la persona que escribió la novela."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Que identifies a noun",
+      "example": "La mujer que vive al lado es médica.",
+      "translation": "The woman who lives next door is a doctor."
+    },
+    {
+      "use": "Donde identifies a place",
+      "example": "El café donde nos conocimos cerró.",
+      "translation": "The café where we met closed."
+    },
+    {
+      "use": "Additional information",
+      "example": "Mi hermano, que trabaja de noche, duerme por la mañana.",
+      "translation": "My brother, who works at night, sleeps in the morning."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Que identifies a noun",
+      "example": "La mujer que vive al lado es médica.",
+      "translation": "The woman who lives next door is a doctor."
+    },
+    {
+      "pattern": "Donde identifies a place",
+      "example": "El café donde nos conocimos cerró.",
+      "translation": "The café where we met closed."
+    },
+    {
+      "pattern": "Additional information",
+      "example": "Mi hermano, que trabaja de noche, duerme por la mañana.",
+      "translation": "My brother, who works at night, sleeps in the morning."
+    }
+  ],
+  "answers": {
+    "select": [
+      "El parque donde paseo está cerrado.",
+      "El informe que pediste está listo.",
+      "Las vecinas que organizaron la fiesta viven aquí.",
+      "El hotel donde nos alojamos tenía piscina.",
+      "Busco las llaves que dejé en la mesa.",
+      "El chico que toca la guitarra es vecino mío.",
+      "Este es el pueblo donde pasábamos los veranos.",
+      "La película que vimos ayer ganó un premio.",
+      "La plaza donde está la fuente queda cerca.",
+      "Las fotos que sacaste salieron bien."
+    ],
+    "complete": [
+      "No encuentro la caja donde guardé las fotos.",
+      "donde",
+      "que",
+      "donde",
+      "que",
+      "donde",
+      "que",
+      "que",
+      "donde",
+      "que"
+    ],
+    "translate": [
+      "La mujer que vive al lado es médica.",
+      "El café donde nos conocimos cerró.",
+      "Mi hermano, que trabaja de noche, duerme por la mañana.",
+      "Perdí el libro que me prestaste.",
+      "La ciudad donde nací tiene puerto.",
+      "El museo, donde hicimos la visita, abre los domingos.",
+      "No conozco al chico que llegó ayer.",
+      "¿Es esta la sala donde ensayan?",
+      "El profesor que explicó esto está de vacaciones.",
+      "Conocí a la persona que escribió la novela."
+    ]
+  }
+}

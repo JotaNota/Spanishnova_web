@@ -1,0 +1,339 @@
+{
+  "intro": "Distinguish asserting an opinion from challenging or withholding it.",
+  "overview": {
+    "body": "Creo que and pienso que generally introduce the indicative when the speaker presents a belief as true. No creo que and dudo que normally introduce the subjunctive. Negative phrases can use indicative in special contexts when echoing or rejecting wording; learn the usual contrast first.",
+    "use_note": "Distinguish asserting an opinion from challenging or withholding it."
+  },
+  "examples": [
+    {
+      "spanish": "Creo que el plan funciona.",
+      "english": "I think the plan works."
+    },
+    {
+      "spanish": "No creo que el plan funcione.",
+      "english": "I don't think the plan works."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Asserting a belief",
+      "body": "Use indicative when presenting the content of an affirmative opinion as likely or true.",
+      "examples": [
+        {
+          "spanish": "Creo que el plan funciona.",
+          "english": "I think the plan works."
+        },
+        {
+          "spanish": "Pienso que tienen razón.",
+          "english": "I think they are right."
+        }
+      ]
+    },
+    {
+      "heading": "Withholding belief",
+      "body": "Use subjunctive when the speaker doubts or does not assert the proposition.",
+      "examples": [
+        {
+          "spanish": "No creo que el plan funcione.",
+          "english": "I don't think the plan works."
+        },
+        {
+          "spanish": "Dudo que sepan la verdad.",
+          "english": "I doubt they know the truth."
+        }
+      ]
+    },
+    {
+      "heading": "Asking for an opinion",
+      "body": "Questions with crees que commonly use indicative or a conditional when inviting an opinion.",
+      "examples": [
+        {
+          "spanish": "¿Crees que el plazo es suficiente?",
+          "english": "Do you think the deadline is sufficient?"
+        },
+        {
+          "spanish": "¿No crees que sería mejor esperar?",
+          "english": "Don't you think it would be better to wait?"
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Pienso que tienen razón.",
+        "english": "I think they are right."
+      },
+      {
+        "spanish": "Dudo que sepan la verdad.",
+        "english": "I doubt they know the truth."
+      },
+      {
+        "spanish": "¿No crees que sería mejor esperar?",
+        "english": "Don't you think it would be better to wait?"
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No pienso que sea una buena idea.",
+        "english": "I don't think it's a good idea."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Piensas que vendrán mañana?",
+        "english": "Do you think they'll come tomorrow?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Creo que Marta _____ en casa.",
+        "options": [
+          "está",
+          "esté",
+          "estar"
+        ],
+        "answer": "Creo que Marta está en casa."
+      },
+      {
+        "prompt": "Dudo que el banco _____ abierto.",
+        "options": [
+          "está",
+          "esté",
+          "estar"
+        ],
+        "answer": "Dudo que el banco esté abierto."
+      },
+      {
+        "prompt": "No creo que _____ tiempo suficiente.",
+        "options": [
+          "tenemos",
+          "tuvimos",
+          "tengamos"
+        ],
+        "answer": "No creo que tengamos tiempo suficiente."
+      },
+      {
+        "prompt": "Pienso que el presupuesto _____ suficiente.",
+        "options": [
+          "es",
+          "sea",
+          "ser"
+        ],
+        "answer": "Pienso que el presupuesto es suficiente."
+      },
+      {
+        "prompt": "No creo que ellos _____ la reunión hoy.",
+        "options": [
+          "tienen",
+          "tengan",
+          "tener"
+        ],
+        "answer": "No creo que ellos tengan la reunión hoy."
+      },
+      {
+        "prompt": "Dudo que la policía _____ esos datos.",
+        "options": [
+          "publica",
+          "publicar",
+          "publique"
+        ],
+        "answer": "Dudo que la policía publique esos datos."
+      },
+      {
+        "prompt": "Creo que todavía _____ boletos.",
+        "options": [
+          "quedan",
+          "queden",
+          "quedar"
+        ],
+        "answer": "Creo que todavía quedan boletos."
+      },
+      {
+        "prompt": "No pienso que la propuesta _____ viable.",
+        "options": [
+          "es",
+          "sea",
+          "ser"
+        ],
+        "answer": "No pienso que la propuesta sea viable."
+      },
+      {
+        "prompt": "Me parece que el vecino _____ razón.",
+        "options": [
+          "tenga",
+          "tener",
+          "tiene"
+        ],
+        "answer": "Me parece que el vecino tiene razón."
+      },
+      {
+        "prompt": "No me parece que ellos _____ los requisitos.",
+        "options": [
+          "cumplan",
+          "cumplen",
+          "cumplir"
+        ],
+        "answer": "No me parece que ellos cumplan los requisitos."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "No pienso que ellos _____ (entender) la situación.",
+        "answer": "No pienso que ellos entiendan la situación."
+      },
+      {
+        "prompt": "Creo que la tienda _____ (cerrar) a las ocho.",
+        "answer": "cierra"
+      },
+      {
+        "prompt": "Dudo que Martín _____ (venir) esta tarde.",
+        "answer": "venga"
+      },
+      {
+        "prompt": "Pienso que los precios _____ (bajar) cada semana.",
+        "answer": "bajan"
+      },
+      {
+        "prompt": "No creo que el servicio _____ (funcionar) bien.",
+        "answer": "funcione"
+      },
+      {
+        "prompt": "Me parece que tú _____ (saber) más de este tema.",
+        "answer": "sabes"
+      },
+      {
+        "prompt": "No pienso que ellos _____ (poder) llegar a tiempo.",
+        "answer": "puedan"
+      },
+      {
+        "prompt": "Creo que una solución _____ (existir).",
+        "answer": "existe"
+      },
+      {
+        "prompt": "Dudo que nosotros _____ (recibir) una respuesta hoy.",
+        "answer": "recibamos"
+      },
+      {
+        "prompt": "Me parece que ustedes _____ (estar) de acuerdo.",
+        "answer": "están"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I think the plan works.",
+        "answer": "Creo que el plan funciona."
+      },
+      {
+        "prompt": "I don't think the plan works.",
+        "answer": "No creo que el plan funcione."
+      },
+      {
+        "prompt": "Do you think the deadline is sufficient?",
+        "answer": "¿Crees que el plazo es suficiente?"
+      },
+      {
+        "prompt": "I think they are right.",
+        "answer": "Pienso que tienen razón."
+      },
+      {
+        "prompt": "I doubt they know the truth.",
+        "answer": "Dudo que sepan la verdad."
+      },
+      {
+        "prompt": "Don't you think it would be better to wait?",
+        "answer": "¿No crees que sería mejor esperar?"
+      },
+      {
+        "prompt": "I don't think it's a good idea.",
+        "answer": "No pienso que sea una buena idea."
+      },
+      {
+        "prompt": "Do you think they'll come tomorrow?",
+        "answer": "¿Piensas que vendrán mañana?"
+      },
+      {
+        "prompt": "I think the bus is late.",
+        "answer": "Creo que el autobús lleva retraso."
+      },
+      {
+        "prompt": "I don't think they sell that model here.",
+        "answer": "No creo que vendan ese modelo aquí."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Asserting a belief",
+      "example": "Creo que el plan funciona.",
+      "translation": "I think the plan works."
+    },
+    {
+      "use": "Withholding belief",
+      "example": "No creo que el plan funcione.",
+      "translation": "I don't think the plan works."
+    },
+    {
+      "use": "Asking for an opinion",
+      "example": "¿Crees que el plazo es suficiente?",
+      "translation": "Do you think the deadline is sufficient?"
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Asserting a belief",
+      "example": "Creo que el plan funciona.",
+      "translation": "I think the plan works."
+    },
+    {
+      "pattern": "Withholding belief",
+      "example": "No creo que el plan funcione.",
+      "translation": "I don't think the plan works."
+    },
+    {
+      "pattern": "Asking for an opinion",
+      "example": "¿Crees que el plazo es suficiente?",
+      "translation": "Do you think the deadline is sufficient?"
+    }
+  ],
+  "answers": {
+    "select": [
+      "Creo que Marta está en casa.",
+      "Dudo que el banco esté abierto.",
+      "No creo que tengamos tiempo suficiente.",
+      "Pienso que el presupuesto es suficiente.",
+      "No creo que ellos tengan la reunión hoy.",
+      "Dudo que la policía publique esos datos.",
+      "Creo que todavía quedan boletos.",
+      "No pienso que la propuesta sea viable.",
+      "Me parece que el vecino tiene razón.",
+      "No me parece que ellos cumplan los requisitos."
+    ],
+    "complete": [
+      "No pienso que ellos entiendan la situación.",
+      "cierra",
+      "venga",
+      "bajan",
+      "funcione",
+      "sabes",
+      "puedan",
+      "existe",
+      "recibamos",
+      "están"
+    ],
+    "translate": [
+      "Creo que el plan funciona.",
+      "No creo que el plan funcione.",
+      "¿Crees que el plazo es suficiente?",
+      "Pienso que tienen razón.",
+      "Dudo que sepan la verdad.",
+      "¿No crees que sería mejor esperar?",
+      "No pienso que sea una buena idea.",
+      "¿Piensas que vendrán mañana?",
+      "Creo que el autobús lleva retraso.",
+      "No creo que vendan ese modelo aquí."
+    ]
+  }
+}

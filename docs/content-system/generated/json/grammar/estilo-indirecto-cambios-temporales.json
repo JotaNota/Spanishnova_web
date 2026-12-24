@@ -1,0 +1,339 @@
+{
+  "intro": "Adapt tenses and time expressions when reporting a past conversation.",
+  "overview": {
+    "body": "After a past reporting verb, present often shifts to imperfect, future to conditional, and completed past to pluperfect when anteriority matters. These are perspective changes, not automatic substitutions; a still-current fact can remain present. Adapt hoy, mañana and aquí to the reporting context.",
+    "use_note": "Adapt tenses and time expressions when reporting a past conversation."
+  },
+  "examples": [
+    {
+      "spanish": "Dijo que tenía frío.",
+      "english": "She said she was cold."
+    },
+    {
+      "spanish": "Contó que había comprado el coche el día anterior.",
+      "english": "He said he'd bought the car the previous day."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Present and future",
+      "body": "When reporting from a later viewpoint, present often becomes imperfect and future becomes conditional.",
+      "examples": [
+        {
+          "spanish": "Dijo que tenía frío.",
+          "english": "She said she was cold."
+        },
+        {
+          "spanish": "Anunció que volvería al día siguiente.",
+          "english": "She announced she'd return the next day."
+        }
+      ]
+    },
+    {
+      "heading": "Past and time expressions",
+      "body": "Use the pluperfect for events already completed before the original statement; adjust time expressions to context.",
+      "examples": [
+        {
+          "spanish": "Contó que había comprado el coche el día anterior.",
+          "english": "He said he'd bought the car the previous day."
+        },
+        {
+          "spanish": "Explicó que entonces vivía allí.",
+          "english": "She explained that she lived there at the time."
+        }
+      ]
+    },
+    {
+      "heading": "Still-current facts and requests",
+      "body": "A current fact can remain in present; requests normally shift to imperfect subjunctive after a past reporting verb.",
+      "examples": [
+        {
+          "spanish": "Dijo que la Tierra gira alrededor del Sol.",
+          "english": "He said Earth revolves around the Sun."
+        },
+        {
+          "spanish": "Me pidió que lo llamara al día siguiente.",
+          "english": "She asked me to call her the next day."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Anunció que volvería al día siguiente.",
+        "english": "She announced she'd return the next day."
+      },
+      {
+        "spanish": "Explicó que entonces vivía allí.",
+        "english": "She explained that she lived there at the time."
+      },
+      {
+        "spanish": "Me pidió que lo llamara al día siguiente.",
+        "english": "She asked me to call her the next day."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No sabía que habían cambiado el horario.",
+        "english": "I didn't know they had changed the schedule."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Dijo cuándo llegaría el tren?",
+        "english": "Did he say when the train would arrive?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "«Mañana llamaré». Dijo que _____ al día siguiente.",
+        "options": [
+          "llamaría",
+          "llamará",
+          "llamar"
+        ],
+        "answer": "«Mañana llamaré». Dijo que llamaría al día siguiente."
+      },
+      {
+        "prompt": "«Estoy enfermo». Dijo que _____ enfermo en ese momento.",
+        "options": [
+          "estará",
+          "estaba",
+          "estuviera"
+        ],
+        "answer": "«Estoy enfermo». Dijo que estaba enfermo en ese momento."
+      },
+      {
+        "prompt": "«Ya he comido». Dijo que ya _____.",
+        "options": [
+          "comería",
+          "comer",
+          "había comido"
+        ],
+        "answer": "«Ya he comido». Dijo que ya había comido."
+      },
+      {
+        "prompt": "«Estoy estudiando». Dijo que _____ estudiando.",
+        "options": [
+          "estaba",
+          "estará",
+          "esté"
+        ],
+        "answer": "«Estoy estudiando». Dijo que estaba estudiando."
+      },
+      {
+        "prompt": "«Ayer llamé». Dijo que había llamado _____.",
+        "options": [
+          "mañana",
+          "el día anterior",
+          "hoy"
+        ],
+        "answer": "«Ayer llamé». Dijo que había llamado el día anterior."
+      },
+      {
+        "prompt": "«Vendremos». Dijeron que _____.",
+        "options": [
+          "vienen",
+          "venían ayer",
+          "vendrían"
+        ],
+        "answer": "«Vendremos». Dijeron que vendrían."
+      },
+      {
+        "prompt": "«Aquí trabajo». Dijo, desde otra ciudad, que trabajaba _____.",
+        "options": [
+          "allí",
+          "aquí",
+          "mañana"
+        ],
+        "answer": "«Aquí trabajo». Dijo, desde otra ciudad, que trabajaba allí."
+      },
+      {
+        "prompt": "«No puedo». Dijo que no _____ en ese momento.",
+        "options": [
+          "podrá",
+          "podía",
+          "pueda"
+        ],
+        "answer": "«No puedo». Dijo que no podía en ese momento."
+      },
+      {
+        "prompt": "«Anoche nevó». Dijo que _____ nevado la noche anterior.",
+        "options": [
+          "habrá",
+          "haya",
+          "había"
+        ],
+        "answer": "«Anoche nevó». Dijo que había nevado la noche anterior."
+      },
+      {
+        "prompt": "«Mañana salgo». Anunció que saldría _____.",
+        "options": [
+          "al día siguiente",
+          "ayer",
+          "ahora"
+        ],
+        "answer": "«Mañana salgo». Anunció que saldría al día siguiente."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "«Hoy no trabajo». Dijo que no trabajaba _____. (report later)",
+        "answer": "Dijo que no trabajaba ese día."
+      },
+      {
+        "prompt": "«Tengo frío». Dijo que _____ (tener) frío entonces.",
+        "answer": "tenía"
+      },
+      {
+        "prompt": "«Te escribiré». Me dijo que me _____ (escribir).",
+        "answer": "escribiría"
+      },
+      {
+        "prompt": "«Compré pan». Dijo que _____ (comprar) pan antes de la reunión.",
+        "answer": "había comprado"
+      },
+      {
+        "prompt": "«Hoy no puedo». Dijo que _____ día no podía.",
+        "answer": "ese"
+      },
+      {
+        "prompt": "«Vivo aquí». Dijo, en otra ciudad, que vivía _____.",
+        "answer": "allí"
+      },
+      {
+        "prompt": "«Ayer llovió». Dijo que había llovido el día _____.",
+        "answer": "anterior"
+      },
+      {
+        "prompt": "«La semana que viene viajaré». Dijo que viajaría la semana _____.",
+        "answer": "siguiente"
+      },
+      {
+        "prompt": "«No he contestado». Dijo que no _____ (contestar) aún.",
+        "answer": "había contestado"
+      },
+      {
+        "prompt": "«Estoy en casa». Dijo que _____ (estar) en casa entonces.",
+        "answer": "estaba"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "She said she was cold.",
+        "answer": "Dijo que tenía frío."
+      },
+      {
+        "prompt": "He said he'd bought the car the previous day.",
+        "answer": "Contó que había comprado el coche el día anterior."
+      },
+      {
+        "prompt": "He said Earth revolves around the Sun.",
+        "answer": "Dijo que la Tierra gira alrededor del Sol."
+      },
+      {
+        "prompt": "She announced she'd return the next day.",
+        "answer": "Anunció que volvería al día siguiente."
+      },
+      {
+        "prompt": "She explained that she lived there at the time.",
+        "answer": "Explicó que entonces vivía allí."
+      },
+      {
+        "prompt": "She asked me to call her the next day.",
+        "answer": "Me pidió que lo llamara al día siguiente."
+      },
+      {
+        "prompt": "I didn't know they had changed the schedule.",
+        "answer": "No sabía que habían cambiado el horario."
+      },
+      {
+        "prompt": "Did he say when the train would arrive?",
+        "answer": "¿Dijo cuándo llegaría el tren?"
+      },
+      {
+        "prompt": "She said she had arrived the day before.",
+        "answer": "Dijo que había llegado el día anterior."
+      },
+      {
+        "prompt": "He said he would send the documents the following day.",
+        "answer": "Dijo que enviaría los documentos al día siguiente."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Present and future",
+      "example": "Dijo que tenía frío.",
+      "translation": "She said she was cold."
+    },
+    {
+      "use": "Past and time expressions",
+      "example": "Contó que había comprado el coche el día anterior.",
+      "translation": "He said he'd bought the car the previous day."
+    },
+    {
+      "use": "Still-current facts and requests",
+      "example": "Dijo que la Tierra gira alrededor del Sol.",
+      "translation": "He said Earth revolves around the Sun."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Present and future",
+      "example": "Dijo que tenía frío.",
+      "translation": "She said she was cold."
+    },
+    {
+      "pattern": "Past and time expressions",
+      "example": "Contó que había comprado el coche el día anterior.",
+      "translation": "He said he'd bought the car the previous day."
+    },
+    {
+      "pattern": "Still-current facts and requests",
+      "example": "Dijo que la Tierra gira alrededor del Sol.",
+      "translation": "He said Earth revolves around the Sun."
+    }
+  ],
+  "answers": {
+    "select": [
+      "«Mañana llamaré». Dijo que llamaría al día siguiente.",
+      "«Estoy enfermo». Dijo que estaba enfermo en ese momento.",
+      "«Ya he comido». Dijo que ya había comido.",
+      "«Estoy estudiando». Dijo que estaba estudiando.",
+      "«Ayer llamé». Dijo que había llamado el día anterior.",
+      "«Vendremos». Dijeron que vendrían.",
+      "«Aquí trabajo». Dijo, desde otra ciudad, que trabajaba allí.",
+      "«No puedo». Dijo que no podía en ese momento.",
+      "«Anoche nevó». Dijo que había nevado la noche anterior.",
+      "«Mañana salgo». Anunció que saldría al día siguiente."
+    ],
+    "complete": [
+      "Dijo que no trabajaba ese día.",
+      "tenía",
+      "escribiría",
+      "había comprado",
+      "ese",
+      "allí",
+      "anterior",
+      "siguiente",
+      "había contestado",
+      "estaba"
+    ],
+    "translate": [
+      "Dijo que tenía frío.",
+      "Contó que había comprado el coche el día anterior.",
+      "Dijo que la Tierra gira alrededor del Sol.",
+      "Anunció que volvería al día siguiente.",
+      "Explicó que entonces vivía allí.",
+      "Me pidió que lo llamara al día siguiente.",
+      "No sabía que habían cambiado el horario.",
+      "¿Dijo cuándo llegaría el tren?",
+      "Dijo que había llegado el día anterior.",
+      "Dijo que enviaría los documentos al día siguiente."
+    ]
+  }
+}

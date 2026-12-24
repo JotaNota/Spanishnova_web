@@ -1,0 +1,339 @@
+{
+  "intro": "Express judgments, necessity and recommendations.",
+  "overview": {
+    "body": "Impersonal expressions such as es necesario que, es importante que and conviene que introduce the subjunctive when evaluating or recommending an action. Expressions of certainty like es evidente que normally take the indicative. Without a specified subject, use an infinitive.",
+    "use_note": "Express judgments, necessity and recommendations."
+  },
+  "examples": [
+    {
+      "spanish": "Es importante que revises el contrato.",
+      "english": "It's important that you review the contract."
+    },
+    {
+      "spanish": "Conviene reservar con tiempo.",
+      "english": "It's advisable to book in advance."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Judgments and needs",
+      "body": "An evaluated action with a specified subject takes que and the subjunctive.",
+      "examples": [
+        {
+          "spanish": "Es importante que revises el contrato.",
+          "english": "It's important that you review the contract."
+        },
+        {
+          "spanish": "Hace falta que alguien firme.",
+          "english": "Someone needs to sign."
+        }
+      ]
+    },
+    {
+      "heading": "General recommendations",
+      "body": "An infinitive can express what is advisable without specifying who must do it.",
+      "examples": [
+        {
+          "spanish": "Conviene reservar con tiempo.",
+          "english": "It's advisable to book in advance."
+        },
+        {
+          "spanish": "Es necesario llevar el pasaporte.",
+          "english": "It is necessary to bring your passport."
+        }
+      ]
+    },
+    {
+      "heading": "Certainty versus evaluation",
+      "body": "Contrast certainty about a fact with a recommendation about an action.",
+      "examples": [
+        {
+          "spanish": "Es evidente que el tren lleva retraso.",
+          "english": "It's clear that the train is late."
+        },
+        {
+          "spanish": "Es mejor que esperemos aquí.",
+          "english": "It's better that we wait here."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Hace falta que alguien firme.",
+        "english": "Someone needs to sign."
+      },
+      {
+        "spanish": "Es necesario llevar el pasaporte.",
+        "english": "It is necessary to bring your passport."
+      },
+      {
+        "spanish": "Es mejor que esperemos aquí.",
+        "english": "It's better that we wait here."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No es necesario que pagues hoy.",
+        "english": "You don't need to pay today."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Es posible que cambien la fecha?",
+        "english": "Is it possible they'll change the date?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Es urgente que _____ al médico.",
+        "options": [
+          "llames",
+          "llamas",
+          "llamar"
+        ],
+        "answer": "Es urgente que llames al médico."
+      },
+      {
+        "prompt": "Es evidente que la puerta _____ cerrada.",
+        "options": [
+          "esté",
+          "está",
+          "estar"
+        ],
+        "answer": "Es evidente que la puerta está cerrada."
+      },
+      {
+        "prompt": "Conviene que los alumnos _____ preguntas.",
+        "options": [
+          "hacen",
+          "hacer",
+          "hagan"
+        ],
+        "answer": "Conviene que los alumnos hagan preguntas."
+      },
+      {
+        "prompt": "Hace falta que el director _____ la solicitud.",
+        "options": [
+          "firme",
+          "firma",
+          "firmar"
+        ],
+        "answer": "Hace falta que el director firme la solicitud."
+      },
+      {
+        "prompt": "Es recomendable _____ una copia del documento.",
+        "options": [
+          "guardes",
+          "guardar",
+          "guarde"
+        ],
+        "answer": "Es recomendable guardar una copia del documento."
+      },
+      {
+        "prompt": "Es cierto que el plazo _____ mañana.",
+        "options": [
+          "termine",
+          "terminar",
+          "termina"
+        ],
+        "answer": "Es cierto que el plazo termina mañana."
+      },
+      {
+        "prompt": "Conviene que tú _____ el precio antes.",
+        "options": [
+          "preguntes",
+          "preguntas",
+          "preguntar"
+        ],
+        "answer": "Conviene que tú preguntes el precio antes."
+      },
+      {
+        "prompt": "Es posible que mañana _____ nieve.",
+        "options": [
+          "hay",
+          "haya",
+          "haber"
+        ],
+        "answer": "Es posible que mañana haya nieve."
+      },
+      {
+        "prompt": "Es mejor que nosotros _____ una pausa.",
+        "options": [
+          "hacemos",
+          "hacer",
+          "hagamos"
+        ],
+        "answer": "Es mejor que nosotros hagamos una pausa."
+      },
+      {
+        "prompt": "Es obvio que los niños _____ hambre.",
+        "options": [
+          "tienen",
+          "tengan",
+          "tener"
+        ],
+        "answer": "Es obvio que los niños tienen hambre."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Es fundamental que nosotros _____ (tener) el permiso.",
+        "answer": "Es fundamental que nosotros tengamos el permiso."
+      },
+      {
+        "prompt": "Es preciso que alguien _____ (abrir) la ventana.",
+        "answer": "abra"
+      },
+      {
+        "prompt": "Es importante que nosotros _____ (respetar) el acuerdo.",
+        "answer": "respetemos"
+      },
+      {
+        "prompt": "Es evidente que el autobús _____ (ir) lleno.",
+        "answer": "va"
+      },
+      {
+        "prompt": "Conviene que todos _____ (llegar) temprano.",
+        "answer": "lleguen"
+      },
+      {
+        "prompt": "Es posible que el museo _____ (cerrar) por las obras.",
+        "answer": "cierre"
+      },
+      {
+        "prompt": "Es necesario _____ (llevar) una identificación. (general)",
+        "answer": "llevar"
+      },
+      {
+        "prompt": "Es fundamental que tú _____ (ser) puntual.",
+        "answer": "seas"
+      },
+      {
+        "prompt": "Es cierto que Marta _____ (trabajar) allí.",
+        "answer": "trabaja"
+      },
+      {
+        "prompt": "Hace falta que ustedes _____ (traer) más sillas.",
+        "answer": "traigan"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "It's important that you review the contract.",
+        "answer": "Es importante que revises el contrato."
+      },
+      {
+        "prompt": "It's advisable to book in advance.",
+        "answer": "Conviene reservar con tiempo."
+      },
+      {
+        "prompt": "It's clear that the train is late.",
+        "answer": "Es evidente que el tren lleva retraso."
+      },
+      {
+        "prompt": "Someone needs to sign.",
+        "answer": "Hace falta que alguien firme."
+      },
+      {
+        "prompt": "It is necessary to bring your passport.",
+        "answer": "Es necesario llevar el pasaporte."
+      },
+      {
+        "prompt": "It's better that we wait here.",
+        "answer": "Es mejor que esperemos aquí."
+      },
+      {
+        "prompt": "You don't need to pay today.",
+        "answer": "No es necesario que pagues hoy."
+      },
+      {
+        "prompt": "Is it possible they'll change the date?",
+        "answer": "¿Es posible que cambien la fecha?"
+      },
+      {
+        "prompt": "It is better to wait until tomorrow.",
+        "answer": "Es mejor esperar hasta mañana."
+      },
+      {
+        "prompt": "It's necessary that we arrive before eight.",
+        "answer": "Es necesario que lleguemos antes de las ocho."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Judgments and needs",
+      "example": "Es importante que revises el contrato.",
+      "translation": "It's important that you review the contract."
+    },
+    {
+      "use": "General recommendations",
+      "example": "Conviene reservar con tiempo.",
+      "translation": "It's advisable to book in advance."
+    },
+    {
+      "use": "Certainty versus evaluation",
+      "example": "Es evidente que el tren lleva retraso.",
+      "translation": "It's clear that the train is late."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Judgments and needs",
+      "example": "Es importante que revises el contrato.",
+      "translation": "It's important that you review the contract."
+    },
+    {
+      "pattern": "General recommendations",
+      "example": "Conviene reservar con tiempo.",
+      "translation": "It's advisable to book in advance."
+    },
+    {
+      "pattern": "Certainty versus evaluation",
+      "example": "Es evidente que el tren lleva retraso.",
+      "translation": "It's clear that the train is late."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Es urgente que llames al médico.",
+      "Es evidente que la puerta está cerrada.",
+      "Conviene que los alumnos hagan preguntas.",
+      "Hace falta que el director firme la solicitud.",
+      "Es recomendable guardar una copia del documento.",
+      "Es cierto que el plazo termina mañana.",
+      "Conviene que tú preguntes el precio antes.",
+      "Es posible que mañana haya nieve.",
+      "Es mejor que nosotros hagamos una pausa.",
+      "Es obvio que los niños tienen hambre."
+    ],
+    "complete": [
+      "Es fundamental que nosotros tengamos el permiso.",
+      "abra",
+      "respetemos",
+      "va",
+      "lleguen",
+      "cierre",
+      "llevar",
+      "seas",
+      "trabaja",
+      "traigan"
+    ],
+    "translate": [
+      "Es importante que revises el contrato.",
+      "Conviene reservar con tiempo.",
+      "Es evidente que el tren lleva retraso.",
+      "Hace falta que alguien firme.",
+      "Es necesario llevar el pasaporte.",
+      "Es mejor que esperemos aquí.",
+      "No es necesario que pagues hoy.",
+      "¿Es posible que cambien la fecha?",
+      "Es mejor esperar hasta mañana.",
+      "Es necesario que lleguemos antes de las ocho."
+    ]
+  }
+}
