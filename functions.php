@@ -35,7 +35,7 @@ if (!function_exists('spanishnova_get_card_excerpt')) {
  * Keep topic filters and leave /explore/ as the cross-type search.
  */
 add_action('template_redirect', function () {
-    if (!is_page('explore') || !isset($_GET['type']) || is_admin()) {
+    if (!is_page('explore') || !isset($_GET['type']) || !is_string($_GET['type']) || is_admin()) {
         return;
     }
     $type = sanitize_key(wp_unslash($_GET['type']));
@@ -46,10 +46,17 @@ add_action('template_redirect', function () {
     if (!$url) {
         return;
     }
-    if (isset($_GET['topic'])) {
-        $topic = sanitize_title(wp_unslash($_GET['topic']));
+    $raw_topic = $_GET['sn_topic'] ?? ($_GET['topic'] ?? '');
+    if (is_string($raw_topic)) {
+        $topic = sanitize_title(wp_unslash($raw_topic));
         if ($topic) {
-            $url = add_query_arg('topic', $topic, $url);
+            $url = add_query_arg('sn_topic', $topic, $url);
+        }
+    }
+    foreach (['sn_level', 'sn_search', 'sn_page'] as $key) {
+        if (isset($_GET[$key]) && is_string($_GET[$key])) {
+            $value = sanitize_text_field(wp_unslash($_GET[$key]));
+            if ($value !== '') $url = add_query_arg($key, $value, $url);
         }
     }
     wp_safe_redirect($url, 301);
@@ -75,6 +82,27 @@ function spanishnova_filter_topic_archive($query) {
     $query->set('tax_query', $filters);
 }
 add_action('pre_get_posts', 'spanishnova_filter_topic_archive');
+
+/** The header search finds published lessons and supports the result filters. */
+function spanishnova_filter_lesson_search($query) {
+    if (is_admin() || !$query->is_main_query() || !$query->is_search()) return;
+    $types = ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'];
+    $raw_type = $_GET['sn_type'] ?? '';
+    $type = is_string($raw_type) ? sanitize_key(wp_unslash($raw_type)) : '';
+    $query->set('post_type', in_array($type, $types, true) ? $type : $types);
+    $query->set('post_status', 'publish');
+    $query->set('posts_per_page', 12);
+    $raw_level = $_GET['sn_level'] ?? '';
+    $level = is_string($raw_level) ? sanitize_title(wp_unslash($raw_level)) : '';
+    if ($level && term_exists($level, 'level_tax')) {
+        $filters = ['relation' => 'AND'];
+        $existing = $query->get('tax_query');
+        if ($existing) $filters[] = $existing;
+        $filters[] = ['taxonomy' => 'level_tax', 'field' => 'slug', 'terms' => $level];
+        $query->set('tax_query', $filters);
+    }
+}
+add_action('pre_get_posts', 'spanishnova_filter_lesson_search');
 
 /**
  * Handle visitor messages from the floating contact form.

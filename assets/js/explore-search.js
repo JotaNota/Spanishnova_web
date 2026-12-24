@@ -10,6 +10,8 @@
 
   const input = root.querySelector('#sn-explore-query');
   const clear = root.querySelector('#sn-explore-clear');
+  const levelSelect = root.querySelector('#sn-explore-level');
+  if (!levelSelect) return;
   const topicsNode = root.querySelector('#sn-explore-topics');
   const topicArea = root.querySelector('#sn-explore-topic-area');
   const resultsNode = root.querySelector('#sn-explore-results');
@@ -36,9 +38,33 @@
     return element;
   };
 
-  const initial = topics.find(topic => topic.slug === data.selectedTopic);
-  let topic = initial ? initial.id : null;
+  let topic = null;
   let page = 0;
+  function readLocation() {
+    const params = new URLSearchParams(window.location.search);
+    const slug = params.get('sn_topic') ?? params.get('topic') ?? '';
+    topic = topics.find(item => item.slug === slug)?.id ?? null;
+    input.value = params.get('sn_search') || '';
+    levelSelect.value = params.get('sn_level') ?? '';
+    if (levelSelect.selectedIndex < 0) levelSelect.value = '';
+    const requestedPage = Number(params.get('sn_page') || '1');
+    page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage - 1 : 0;
+  }
+  function syncLocation(push = false) {
+    const url = new URL(window.location.href);
+    const slug = topics.find(item => item.id === topic)?.slug;
+    url.searchParams.delete('topic');
+    for (const [key, value] of [
+      ['sn_topic', slug], ['sn_level', levelSelect.value],
+      ['sn_search', input.value.trim()], ['sn_page', page ? String(page + 1) : '']
+    ]) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    if (url.href !== window.location.href) {
+      window.history[push ? 'pushState' : 'replaceState'](null, '', url);
+    }
+  }
   const perPage = 12;
   const indexed = items.map(item => ({
     item,
@@ -59,15 +85,30 @@
   function changeTopic(id) {
     topic = id;
     page = 0;
+    updateTopicSelection();
     render();
+    syncLocation(true);
+  }
+  function updateTopicSelection() {
+    for (const chip of topicsNode.querySelectorAll('button')) {
+      const active = chip.dataset.topic === (topic === null ? '' : String(topic));
+      chip.classList.toggle('is-active', active);
+      chip.setAttribute('aria-pressed', String(active));
+    }
   }
   function renderTopics() {
     topicsNode.replaceChildren();
     topicArea.hidden = topics.length === 0;
     if (!topics.length) return;
-    topicsNode.append(button('All topics','sn-explore-topic' + (topic === null ? ' is-active' : ''), () => changeTopic(null)));
+    const appendTopic = (label, id) => {
+      const chip = button(label, 'sn-explore-topic' + (topic === id ? ' is-active' : ''), () => changeTopic(id));
+      chip.dataset.topic = id === null ? '' : String(id);
+      chip.setAttribute('aria-pressed', String(topic === id));
+      topicsNode.append(chip);
+    };
+    appendTopic('All topics', null);
     topics.forEach(item => {
-      topicsNode.append(button(item.name,'sn-explore-topic' + (topic === item.id ? ' is-active' : ''), () => changeTopic(item.id)));
+      appendTopic(item.name, item.id);
     });
   }
   function renderCard(item) {
@@ -85,26 +126,29 @@
     const query = words(q);
     clear.hidden = !q;
     const matching = indexed.map(entry => ({ ...entry, score: query.length ? relevance(entry,query) : 0 }))
-      .filter(entry => entry.score >= 0 && (topic === null || entry.item.topics.includes(topic)))
+      .filter(entry => entry.score >= 0 && (topic === null || entry.item.topics.includes(topic)) && (!levelSelect.value || entry.item.levelSlugs.includes(levelSelect.value)))
       .sort((a,b) => query.length ? b.score-a.score : 0);
     const count = matching.length;
     if (page * perPage >= count && page) page = 0;
     resultsTitle.textContent = q ? 'Search results' : (topic === null ? 'Lessons' : topics.find(t => t.id === topic)?.name || 'Lessons');
     countNode.textContent = count + (count === 1 ? ' result' : ' results');
     resultsNode.replaceChildren();
-    if (!count) resultsNode.append(node('p','sn-explore-empty','No matches. Try another keyword or topic.'));
+    if (!count) resultsNode.append(node('p','sn-explore-empty','No matches. Try another keyword, topic or level.'));
     matching.slice(page * perPage, (page + 1) * perPage).forEach(entry => resultsNode.append(renderCard(entry.item)));
     pager.replaceChildren();
     if (count > perPage) {
-      const prev = button('← Previous','',()=>{page--;render()});
-      const next = button('Next →','',()=>{page++;render()});
+      const prev = button('← Previous','',()=>{page--;render();syncLocation(true)});
+      const next = button('Next →','',()=>{page++;render();syncLocation(true)});
       prev.disabled = page === 0;
       next.disabled = (page+1)*perPage >= count;
       pager.append(prev,node('span','',(page+1)+' / '+Math.ceil(count/perPage)),next);
     }
   }
-  input.addEventListener('input',()=>{page=0;render()});
-  clear.addEventListener('click',()=>{input.value='';page=0;input.focus();render()});
+  input.addEventListener('input',()=>{page=0;render();syncLocation()});
+  clear.addEventListener('click',()=>{input.value='';page=0;input.focus();render();syncLocation()});
+  levelSelect.addEventListener('change',()=>{page=0;render();syncLocation(true)});
+  window.addEventListener('popstate',()=>{readLocation();updateTopicSelection();render()});
+  readLocation();
   renderTopics();
   render();
 })();

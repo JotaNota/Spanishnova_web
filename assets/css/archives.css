@@ -810,3 +810,9 @@
     height: 76px;
   }
 }
+
+/* Explore: align the level filter with live search. */
+.explore-page .sn-explore-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(130px,1fr);gap:12px;align-items:end;margin-bottom:22px}
+.explore-page .sn-explore-filters .sn-explore-search{margin:0}
+.explore-page .sn-explore-level-field select{min-height:50px}
+@media(max-width:600px){.explore-page .sn-explore-filters{grid-template-columns:1fr}}
