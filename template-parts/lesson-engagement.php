@@ -5,11 +5,10 @@ if (post_password_required($post_id)) return;
 ?>
 <section class="sn-engagement" aria-label="Lesson actions" data-sn-lesson data-id="<?php echo esc_attr($post_id); ?>" data-title="<?php echo esc_attr(get_the_title($post_id)); ?>" data-url="<?php echo esc_url($url); ?>">
   <div class="sn-engagement-actions" data-sn-js hidden>
-    <button type="button" data-sn-action="saved" aria-pressed="false">Save lesson</button>
-    <button type="button" data-sn-action="completed" aria-pressed="false">Mark completed</button>
+    <button type="button" data-sn-action="saved" aria-pressed="false">Save</button>
+    <button type="button" data-sn-action="completed" aria-pressed="false">Mark complete</button>
     <button type="button" data-sn-share>Share</button>
     <button type="button" data-sn-print>Print</button>
-    <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study →</a>
   </div>
   <p class="sn-engagement-status" data-sn-status role="status"></p>
   <?php if ($related) : $suggestions = spanishnova_related_lessons($post_id); ?>

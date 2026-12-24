@@ -7,8 +7,6 @@
   <?php endif; ?>
   <div class="footer-links">
     <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Level test</a>
-    <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
-    <a href="<?php echo esc_url(spanishnova_tool('newsletter')); ?>">Newsletter</a>
     <a href="<?php echo esc_url(home_url('/about/')); ?>">About</a>
     <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>">Privacy policy and cookies</a>
     <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>">Terms and conditions</a>

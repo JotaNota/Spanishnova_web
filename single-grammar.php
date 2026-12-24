@@ -142,7 +142,7 @@
 
       <header class="sn-lesson-header">
         <div class="sn-meta-row">
-          <span class="sn-pill"><a href="<?php echo esc_url($grammar_url); ?>">Grammar</a></span>
+
           <?php foreach ($level_terms as $term) : ?>
             <?php $term_link = get_term_link($term); ?>
             <?php if (!is_wp_error($term_link)) : ?>

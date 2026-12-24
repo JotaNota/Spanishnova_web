@@ -184,12 +184,10 @@ $sn_skills = [
     <div class="sn-home-skill-grid">
       <?php foreach ($sn_skills as $sn_skill) : ?>
         <?php [$sn_title,$sn_tag,$sn_desc,$sn_example,$sn_type] = $sn_skill; ?>
-        <a class="sn-home-skill" href="<?php echo esc_url(get_post_type_archive_link($sn_type) ?: home_url('/' . ($sn_type === 'resource' ? 'resources' : $sn_type) . '/')); ?>">
-          <span class="sn-home-skill-tag"><?php echo esc_html($sn_tag); ?></span>
+        <a class="sn-home-skill" data-content-type="<?php echo esc_attr($sn_type); ?>" href="<?php echo esc_url(get_post_type_archive_link($sn_type) ?: home_url('/' . ($sn_type === 'resource' ? 'resources' : $sn_type) . '/')); ?>">
           <h3><?php echo esc_html($sn_title); ?></h3>
           <p><?php echo esc_html($sn_desc); ?></p>
           <span class="sn-home-skill-example">e.g. <?php echo esc_html($sn_example); ?></span>
-          <span class="sn-home-skill-go">Explore →</span>
         </a>
       <?php endforeach; ?>
     </div>

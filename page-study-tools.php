@@ -14,7 +14,7 @@ get_header();
       <p>Answer 24 questions from basic to advanced written Spanish. Your result suggests a starting level; it does not certify CEFR proficiency or assess speaking and listening.</p>
       <form data-sn-level-test>
         <?php foreach (spanishnova_level_test_questions() as $level=>$questions) : ?>
-          <fieldset class="sn-test-group" data-level="<?php echo esc_attr($level); ?>">
+          <fieldset class="sn-test-group" tabindex="-1" data-level="<?php echo esc_attr($level); ?>">
             <legend><?php echo esc_html($level); ?></legend>
             <?php foreach ($questions as $index=>$question) : ?>
               <fieldset class="sn-test-question" data-answer="<?php echo esc_attr($question[2]); ?>">
@@ -26,7 +26,12 @@ get_header();
             <?php endforeach; ?>
           </fieldset>
         <?php endforeach; ?>
-        <button type="submit" data-sn-test-submit hidden>See my result</button>
+        <div class="sn-test-nav" data-sn-test-nav hidden>
+          <span data-sn-test-progress role="status"></span>
+          <button type="button" data-sn-test-back hidden>Previous</button>
+          <button type="button" data-sn-test-next>Continue</button>
+          <button type="submit" data-sn-test-submit hidden>See my result</button>
+        </div>
         <noscript><p>Enable JavaScript to calculate the result.</p></noscript>
         <section data-sn-test-result hidden tabindex="-1" aria-live="polite">
           <h2 data-sn-test-heading></h2>

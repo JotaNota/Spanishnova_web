@@ -30,7 +30,7 @@
   overflow: hidden;
   background: #fff;
   border: 1px solid #e8d8ca;
-  border-radius: 16px;
+  border-radius:var(--sn-radius-card);
 }
 .sn-vocabulary-page .sn-vocab-card > h2 {
   margin: 0;

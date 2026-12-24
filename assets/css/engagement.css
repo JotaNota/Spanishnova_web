@@ -17,7 +17,7 @@
 .sn-lesson-comments{margin-top:24px;border-top:1px solid var(--border,#e2d3c1)}
 .sn-comment-list{padding-left:22px;overflow-wrap:anywhere}
 .sn-tools-page{max-width:960px;margin:0 auto;padding:24px 16px 64px}
-.sn-tools-panel{background:#fff;border:1px solid var(--border,#e2d3c1);border-radius:14px;padding:clamp(16px,4vw,32px)}
+.sn-tools-panel{background:#fff;border:1px solid var(--border,#e2d3c1);border-radius:var(--sn-radius-card);padding:clamp(16px,4vw,32px)}
 .sn-tools-panel h1{margin-top:0}
 .sn-tools-panel [data-sn-study] section{margin:18px 0;padding:12px;border:1px solid var(--border,#e2d3c1);border-radius:10px}
 .sn-tools-panel [data-sn-study] li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
@@ -44,3 +44,39 @@
 
 .sn-footer-newsletter .sn-newsletter-form label:first-of-type{display:block}
 .sn-tools-panel [data-sn-token-label] input{display:block;width:100%;max-width:480px;padding:8px;margin:8px 0;border:1px solid var(--border,#e2d3c1);border-radius:8px}
+
+.sn-engagement-actions{gap:2px 14px}
+.sn-engagement-actions button{background:transparent;border:0;border-radius:var(--sn-radius-control);min-height:44px;padding:6px 4px;font-weight:650}
+.sn-engagement-actions button:hover{text-decoration:underline;text-underline-offset:3px;color:var(--sn-action)}
+.sn-engagement-actions button[aria-pressed=true]{background:var(--orange-soft);color:#8f401f;padding:6px 9px;text-decoration:none}
+.sn-engagement-actions button[data-sn-action=completed]{margin-left:auto}
+.sn-engagement-status:empty{display:none}
+.sn-engagement-report{border:0;border-top:1px solid var(--border);border-radius:0;margin:16px 0;padding:12px 0}
+.sn-engagement-report summary{font-size:14px;color:var(--muted)}
+.sn-engagement-report summary:hover{color:var(--sn-action);text-decoration:underline}
+.sn-lesson-comments .comment-form-comment label,.sn-lesson-comments .comment-form-author label,.sn-lesson-comments .comment-form-email label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.sn-lesson-comments .comment-form-url{display:none}
+.sn-lesson-comments .comment-notes,.sn-lesson-comments .comment-form-cookies-consent{font-size:13px;color:var(--muted)}
+.sn-tools-panel [data-sn-study] section{margin:16px 0;padding:14px 0;border:0;border-top:1px solid var(--border);border-radius:0}
+.sn-tools-panel [data-sn-study] button:not([data-sn-clear-study]){border:0;padding:6px 0;color:var(--muted);text-decoration:underline}
+.sn-test-group{border:0;padding:0;margin:18px 0}
+.sn-test-question{border-bottom:1px solid var(--border);margin:12px 0;padding:12px 0}
+.sn-test-question label{display:flex;align-items:flex-start;gap:8px;min-height:42px;padding:8px 0}
+.sn-test-question input[type=radio]{margin-top:5px;accent-color:var(--sn-action)}
+.sn-test-nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sn-test-nav [data-sn-test-progress]{flex:1;min-width:100px;font-size:14px;color:var(--muted)}
+.sn-test-nav [data-sn-test-next]{background:var(--sn-action);border-color:var(--sn-action);color:#fff}
+.sn-test-nav [data-sn-test-back]{background:transparent;border-color:transparent;text-decoration:underline}
+.sn-test-group[hidden]{display:none!important}
+.site-footer .sn-footer-newsletter{max-width:none;display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,1.7fr);align-items:start;gap:12px 24px;margin:0;padding:0 0 16px;border-bottom:1px solid #655448}
+.site-footer .sn-footer-newsletter h2{font-size:20px;margin-top:8px}
+.site-footer .sn-newsletter-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;margin:0}
+.site-footer .sn-newsletter-form label:first-of-type{grid-column:1}
+.site-footer .sn-newsletter-form button{grid-column:2;grid-row:1;align-self:end;min-height:42px;justify-self:stretch}
+.site-footer .sn-newsletter-form .sn-newsletter-consent{grid-column:1/-1;margin:0;font-size:12px}
+.site-footer .sn-newsletter-form input[type=email]{min-height:42px;margin-top:4px}
+.footer-links a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.sn-engagement-actions{gap:1px 12px}.sn-engagement-actions button[data-sn-action=completed]{margin-left:0}.site-footer .sn-footer-newsletter{grid-template-columns:1fr;gap:10px}.site-footer .sn-footer-newsletter h2{margin:0}.site-footer .sn-newsletter-form{grid-template-columns:1fr auto}.sn-test-nav [data-sn-test-progress]{flex-basis:100%}}
+
+.sn-test-nav button{min-height:44px}
+.sn-test-group{scroll-margin-top:24px}

@@ -79,6 +79,8 @@ Recommended labels:
 
 | BL-016 | TBD | Visitor navigation recovery, moderated questions, lesson actions, diagnostic, local study and newsletter | ux-ui | High | In progress | wp-theme-developer | Implementation committed; PHP and LocalWP integration, email delivery and visual QA pending. |
 
+| BL-017 | TBD | Unify visual components, simplify mobile navigation and lesson actions | ux-ui | High | In progress | ux-ui-agent | Implemented in theme; actual desktop/mobile LocalWP rendering and PHP lint pending. |
+
 ## Maintenance
 
 - Add new work as GitHub Issues first.

@@ -6,6 +6,18 @@
   --border: #e2d3c1;
   --orange: #f26b2f;
   --orange-soft: #fff0e6;
+  --sn-action: #b94f21;
+  --sn-action-hover: #963e19;
+  --sn-radius-card: 12px;
+  --sn-radius-control: 8px;
+  --sn-font-ui: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sn-font-heading: Georgia, "Times New Roman", serif;
+  --sn-category-grammar: #b94f21;
+  --sn-category-vocabulary: #416c7e;
+  --sn-category-conversation: #486d5d;
+  --sn-category-reading: #8b6b36;
+  --sn-category-practice: #6c5879;
+  --sn-category-resource: #6b635b;
   --shadow: 0 8px 20px rgba(62, 41, 20, 0.06);
   --dark: #1f1b18;
   --dark-soft: #2a2420;
@@ -32,7 +44,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--sn-font-ui);
   line-height: 1.6;
 }
 
@@ -41,7 +53,7 @@ h2,
 h3 {
   margin: 0;
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--sn-font-heading);
   line-height: 1.15;
 }
 
@@ -83,8 +95,8 @@ main {
   border-radius: 999px;
   padding: 5px 9px;
   background: #fff6ef;
-  color: var(--sn-orange);
-  font-size: 10px;
+  color: var(--sn-action);
+  font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -212,7 +224,7 @@ main {
 
 .sn-post-content details[open] summary {
   margin-bottom: 8px;
-  color: var(--sn-orange);
+  color:var(--sn-action);
 }
 
 .sn-post-content details p:last-child {
@@ -334,7 +346,7 @@ main {
 .explore-pill.is-active {
   border-color: var(--orange);
   background: var(--orange-soft);
-  color: var(--orange);
+  color: var(--sn-action);
 }
 
 .explore-result-count {
@@ -364,3 +376,23 @@ main {
     padding: 32px 18px 64px;
   }
 }
+
+/* Shared category accents: one hue per content type; podcast is a conversation. */
+[data-content-type="grammar"],[data-lesson-type="grammar"],.explore-result--grammar,.sn-catalog-grammar{--sn-category-accent:var(--sn-category-grammar)}
+[data-content-type="vocabulary"],[data-lesson-type="vocabulary"],.explore-result--vocabulary{--sn-category-accent:var(--sn-category-vocabulary)}
+[data-content-type="conversations"],[data-lesson-type="conversation"],[data-lesson-type="conversations"],[data-lesson-type="podcast"],.explore-result--conversations,.explore-result--podcast{--sn-category-accent:var(--sn-category-conversation)}
+[data-content-type="readings"],[data-lesson-type="reading"],[data-lesson-type="readings"],.explore-result--readings{--sn-category-accent:var(--sn-category-reading)}
+[data-content-type="practice"],[data-lesson-type="practice"],.explore-result--practice,.practice-catalog-card{--sn-category-accent:var(--sn-category-practice)}
+[data-content-type="resource"],[data-lesson-type="resource"],[data-lesson-type="resources"],.explore-result--resource,.explore-result--resources{--sn-category-accent:var(--sn-category-resource)}
+/* Focus is visible, and the content links read as links. */
+:where(a,button,input,select,textarea,summary):focus-visible{outline:2px solid var(--sn-action);outline-offset:3px}
+.sn-post-content a:not(.button):not(.sn-button):not(.wp-block-button__link){text-decoration:underline;text-underline-offset:3px}
+.sn-breadcrumb a:hover,.sn-breadcrumb a:focus-visible{text-decoration:underline}
+.screen-reader-text{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.screen-reader-text:focus{position:static!important;width:auto;height:auto;margin:0;clip-path:none;white-space:normal}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+.sn-meta-row:not(:has(.sn-pill)){display:none}
+.sn-meta-row .sn-pill{font-weight:650;color:var(--sn-action)}
+
+/* Keep brand orange for decorative lines, not small text or filled controls. */

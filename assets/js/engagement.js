@@ -55,8 +55,8 @@
         const active = Boolean(record[button.dataset.snAction]);
         button.setAttribute('aria-pressed', String(active));
         button.textContent = button.dataset.snAction === 'saved'
-          ? (active ? 'Saved ✓' : 'Save lesson')
-          : (active ? 'Completed ✓' : 'Mark completed');
+          ? (active ? 'Saved ✓' : 'Save')
+          : (active ? 'Completed ✓' : 'Mark complete');
       }
     }
     if (!update(true)) status.textContent = 'Study history is unavailable in this browser.';
@@ -149,12 +149,52 @@
     const result = test.querySelector('[data-sn-test-result]');
     const submit = test.querySelector('[data-sn-test-submit]');
     const groups = Array.from(test.querySelectorAll('[data-level]'));
-    submit.hidden = false;
+    const navigation = test.querySelector('[data-sn-test-nav]');
+    const progress = test.querySelector('[data-sn-test-progress]');
+    const back = test.querySelector('[data-sn-test-back]');
+    const next = test.querySelector('[data-sn-test-next]');
+    let step = 0;
+    test.noValidate = true;
+    navigation.hidden = false;
+    function displayStep(index, focus = false) {
+      step = index;
+      groups.forEach((group, i) => { group.hidden = i !== index; });
+      progress.textContent = 'Section ' + (index + 1) + ' of ' + groups.length;
+      back.hidden = index === 0;
+      next.hidden = index === groups.length - 1;
+      submit.hidden = index !== groups.length - 1;
+      if (focus) {
+        groups[index].focus();
+        groups[index].scrollIntoView({block:'start'});
+      }
+    }
+    function unanswered(group) {
+      return Array.from(group.querySelectorAll('[data-answer]')).find(question => !question.querySelector('input:checked'));
+    }
+    function validateStep(index) {
+      const missing = unanswered(groups[index]);
+      if (!missing) return true;
+      const input = missing.querySelector('input');
+      if (input) { input.focus(); input.reportValidity(); }
+      return false;
+    }
+    back.addEventListener('click', () => { if (step > 0) displayStep(step - 1, true); });
+    next.addEventListener('click', () => { if (validateStep(step) && step < groups.length - 1) displayStep(step + 1, true); });
+    displayStep(0);
     let urls = {};
     try { urls = JSON.parse(test.querySelector('[data-sn-level-urls]').textContent); } catch (_) {}
     test.addEventListener('submit', event => {
       event.preventDefault();
-      if (!test.reportValidity()) return;
+      if (step < groups.length - 1) {
+        if (validateStep(step)) displayStep(step + 1, true);
+        return;
+      }
+      const missingIndex = groups.findIndex(group => unanswered(group));
+      if (missingIndex !== -1) {
+        displayStep(missingIndex, true);
+        validateStep(missingIndex);
+        return;
+      }
       let correct = 0, total = 0, suggested = null;
       const scores = [];
       for (const group of groups) {
@@ -170,8 +210,10 @@
       result.querySelector('[data-sn-test-detail]').textContent = scores.join(' · ');
       const link = result.querySelector('[data-sn-test-link]');
       link.href = safeUrl(urls[suggested]) || link.href;
+      groups.forEach(group => { group.hidden = true; });
+      navigation.hidden = true;
       result.hidden = false; result.focus(); result.scrollIntoView({block:'nearest'});
     });
-    test.addEventListener('reset', () => { result.hidden = true; });
+    test.addEventListener('reset', () => { result.hidden = true; navigation.hidden = false; displayStep(0, true); });
   }
 })();
