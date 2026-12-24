@@ -1,0 +1,339 @@
+{
+  "intro": "State purpose, impose conditions and identify exceptions when negotiating.",
+  "overview": {
+    "body": "Para que introduces a purpose with subjunctive; with the same subject para + infinitive is often possible. Con tal de que introduces a sufficient condition or minimum requirement with subjunctive. A menos que introduces an exception or negative condition with subjunctive.",
+    "use_note": "State purpose, impose conditions and identify exceptions when negotiating."
+  },
+  "examples": [
+    {
+      "spanish": "Les envié el borrador para que pudieran revisarlo.",
+      "english": "I sent them the draft so they could review it."
+    },
+    {
+      "spanish": "Aceptaremos el cambio con tal de que respeten el presupuesto.",
+      "english": "We'll accept the change provided they respect the budget."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Purpose",
+      "body": "Para que plus subjunctive states the intended outcome, while para plus infinitive is often used with a shared subject.",
+      "examples": [
+        {
+          "spanish": "Les envié el borrador para que pudieran revisarlo.",
+          "english": "I sent them the draft so they could review it."
+        },
+        {
+          "spanish": "Solicita una copia para conservarla.",
+          "english": "Request a copy to keep it."
+        }
+      ]
+    },
+    {
+      "heading": "Minimum requirement",
+      "body": "Con tal de que plus subjunctive sets a sufficient or minimum condition.",
+      "examples": [
+        {
+          "spanish": "Aceptaremos el cambio con tal de que respeten el presupuesto.",
+          "english": "We'll accept the change provided they respect the budget."
+        },
+        {
+          "spanish": "Puedes usar el espacio con tal de que lo dejes limpio.",
+          "english": "You can use the space provided you leave it clean."
+        }
+      ]
+    },
+    {
+      "heading": "Exception",
+      "body": "A menos que plus subjunctive specifies circumstances under which the main statement no longer applies.",
+      "examples": [
+        {
+          "spanish": "La reunión se celebrará a menos que haya imprevistos.",
+          "english": "The meeting will take place unless something unforeseen happens."
+        },
+        {
+          "spanish": "No modificaremos el contrato a menos que ambas partes lo autoricen.",
+          "english": "We won't amend the contract unless both parties authorize it."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Solicita una copia para conservarla.",
+        "english": "Request a copy to keep it."
+      },
+      {
+        "spanish": "Puedes usar el espacio con tal de que lo dejes limpio.",
+        "english": "You can use the space provided you leave it clean."
+      },
+      {
+        "spanish": "No modificaremos el contrato a menos que ambas partes lo autoricen.",
+        "english": "We won't amend the contract unless both parties authorize it."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No lo envié para que lo publicaras sin permiso.",
+        "english": "I didn't send it so you could publish it without permission."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Aceptarías con tal de que ajustaran el horario?",
+        "english": "Would you accept provided they adjusted the schedule?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Te doy una copia para que la _____.",
+        "options": [
+          "revises",
+          "revisas",
+          "revisar"
+        ],
+        "answer": "Te doy una copia para que la revises."
+      },
+      {
+        "prompt": "Seguiremos adelante a menos que alguien se _____.",
+        "options": [
+          "opone",
+          "oponga",
+          "opondrá"
+        ],
+        "answer": "Seguiremos adelante a menos que alguien se oponga."
+      },
+      {
+        "prompt": "Firmaremos con tal de que _____ las condiciones.",
+        "options": [
+          "aclaran",
+          "aclarar",
+          "aclaren"
+        ],
+        "answer": "Firmaremos con tal de que aclaren las condiciones."
+      },
+      {
+        "prompt": "Lo redacté con claridad para que todos lo _____.",
+        "options": [
+          "entendieran",
+          "entendían",
+          "entenderán"
+        ],
+        "answer": "Lo redacté con claridad para que todos lo entendieran."
+      },
+      {
+        "prompt": "Aceptamos la oferta con tal de que _____ el precio.",
+        "options": [
+          "mantienen",
+          "mantengan",
+          "mantener"
+        ],
+        "answer": "Aceptamos la oferta con tal de que mantengan el precio."
+      },
+      {
+        "prompt": "El curso seguirá a menos que se _____ la reserva.",
+        "options": [
+          "cancela",
+          "canceló",
+          "cancele"
+        ],
+        "answer": "El curso seguirá a menos que se cancele la reserva."
+      },
+      {
+        "prompt": "Llamó para _____ una copia.",
+        "options": [
+          "solicitar",
+          "solicitara",
+          "solicita"
+        ],
+        "answer": "Llamó para solicitar una copia."
+      },
+      {
+        "prompt": "Dejaremos constancia para que nadie _____ dudas.",
+        "options": [
+          "tiene",
+          "tenga",
+          "tenía"
+        ],
+        "answer": "Dejaremos constancia para que nadie tenga dudas."
+      },
+      {
+        "prompt": "No cerraremos a menos que _____ una orden.",
+        "options": [
+          "recibimos",
+          "recibido",
+          "recibamos"
+        ],
+        "answer": "No cerraremos a menos que recibamos una orden."
+      },
+      {
+        "prompt": "Les prestaré el equipo con tal de que lo _____ mañana.",
+        "options": [
+          "devuelvan",
+          "devuelven",
+          "devolver"
+        ],
+        "answer": "Les prestaré el equipo con tal de que lo devuelvan mañana."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "No cambiaremos la fecha a menos que el salón _____ (estar) ocupado.",
+        "answer": "No cambiaremos la fecha a menos que el salón esté ocupado."
+      },
+      {
+        "prompt": "Reunimos los datos para que la comisión los _____ (evaluar).",
+        "answer": "evalúe"
+      },
+      {
+        "prompt": "No cambiaremos la norma a menos que _____ (existir) una razón fundada.",
+        "answer": "exista"
+      },
+      {
+        "prompt": "Podéis participar con tal de que _____ (respetar) los turnos.",
+        "answer": "respetéis"
+      },
+      {
+        "prompt": "Reescribí el texto para _____ (evitar) ambigüedades. (same subject)",
+        "answer": "evitar"
+      },
+      {
+        "prompt": "Les expliqué el procedimiento para que _____ (poder) completarlo.",
+        "answer": "pudieran"
+      },
+      {
+        "prompt": "El servicio abrirá a menos que _____ (surgir) un problema.",
+        "answer": "surja"
+      },
+      {
+        "prompt": "Firmaría con tal de que ustedes _____ (incluir) la cláusula.",
+        "answer": "incluyeran"
+      },
+      {
+        "prompt": "Dejaron un aviso para que nadie _____ (entrar) por error.",
+        "answer": "entrara"
+      },
+      {
+        "prompt": "No publicaremos el informe a menos que todos lo _____ (autorizar).",
+        "answer": "autoricen"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I sent them the draft so they could review it.",
+        "answer": "Les envié el borrador para que pudieran revisarlo."
+      },
+      {
+        "prompt": "We'll accept the change provided they respect the budget.",
+        "answer": "Aceptaremos el cambio con tal de que respeten el presupuesto."
+      },
+      {
+        "prompt": "The meeting will take place unless something unforeseen happens.",
+        "answer": "La reunión se celebrará a menos que haya imprevistos."
+      },
+      {
+        "prompt": "Request a copy to keep it.",
+        "answer": "Solicita una copia para conservarla."
+      },
+      {
+        "prompt": "You can use the space provided you leave it clean.",
+        "answer": "Puedes usar el espacio con tal de que lo dejes limpio."
+      },
+      {
+        "prompt": "We won't amend the contract unless both parties authorize it.",
+        "answer": "No modificaremos el contrato a menos que ambas partes lo autoricen."
+      },
+      {
+        "prompt": "I didn't send it so you could publish it without permission.",
+        "answer": "No lo envié para que lo publicaras sin permiso."
+      },
+      {
+        "prompt": "Would you accept provided they adjusted the schedule?",
+        "answer": "¿Aceptarías con tal de que ajustaran el horario?"
+      },
+      {
+        "prompt": "We will help you provided you notify us in advance.",
+        "answer": "Te ayudaremos con tal de que nos avises con antelación."
+      },
+      {
+        "prompt": "I'll attend so that we can discuss the proposal.",
+        "answer": "Asistiré para que podamos discutir la propuesta."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Purpose",
+      "example": "Les envié el borrador para que pudieran revisarlo.",
+      "translation": "I sent them the draft so they could review it."
+    },
+    {
+      "use": "Minimum requirement",
+      "example": "Aceptaremos el cambio con tal de que respeten el presupuesto.",
+      "translation": "We'll accept the change provided they respect the budget."
+    },
+    {
+      "use": "Exception",
+      "example": "La reunión se celebrará a menos que haya imprevistos.",
+      "translation": "The meeting will take place unless something unforeseen happens."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Purpose",
+      "example": "Les envié el borrador para que pudieran revisarlo.",
+      "translation": "I sent them the draft so they could review it."
+    },
+    {
+      "pattern": "Minimum requirement",
+      "example": "Aceptaremos el cambio con tal de que respeten el presupuesto.",
+      "translation": "We'll accept the change provided they respect the budget."
+    },
+    {
+      "pattern": "Exception",
+      "example": "La reunión se celebrará a menos que haya imprevistos.",
+      "translation": "The meeting will take place unless something unforeseen happens."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Te doy una copia para que la revises.",
+      "Seguiremos adelante a menos que alguien se oponga.",
+      "Firmaremos con tal de que aclaren las condiciones.",
+      "Lo redacté con claridad para que todos lo entendieran.",
+      "Aceptamos la oferta con tal de que mantengan el precio.",
+      "El curso seguirá a menos que se cancele la reserva.",
+      "Llamó para solicitar una copia.",
+      "Dejaremos constancia para que nadie tenga dudas.",
+      "No cerraremos a menos que recibamos una orden.",
+      "Les prestaré el equipo con tal de que lo devuelvan mañana."
+    ],
+    "complete": [
+      "No cambiaremos la fecha a menos que el salón esté ocupado.",
+      "evalúe",
+      "exista",
+      "respetéis",
+      "evitar",
+      "pudieran",
+      "surja",
+      "incluyeran",
+      "entrara",
+      "autoricen"
+    ],
+    "translate": [
+      "Les envié el borrador para que pudieran revisarlo.",
+      "Aceptaremos el cambio con tal de que respeten el presupuesto.",
+      "La reunión se celebrará a menos que haya imprevistos.",
+      "Solicita una copia para conservarla.",
+      "Puedes usar el espacio con tal de que lo dejes limpio.",
+      "No modificaremos el contrato a menos que ambas partes lo autoricen.",
+      "No lo envié para que lo publicaras sin permiso.",
+      "¿Aceptarías con tal de que ajustaran el horario?",
+      "Te ayudaremos con tal de que nos avises con antelación.",
+      "Asistiré para que podamos discutir la propuesta."
+    ]
+  }
+}

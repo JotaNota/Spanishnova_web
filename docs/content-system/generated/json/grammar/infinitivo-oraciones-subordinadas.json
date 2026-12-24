@@ -1,0 +1,339 @@
+{
+  "intro": "Use infinitival clauses to express time, sequence and unreal past conditions.",
+  "overview": {
+    "body": "Al + infinitive expresses time and can imply a cause; antes de + infinitive marks anteriority when the subject can be identified from context. When the dependent subject differs and needs expression, antes de que + subjunctive is normally used. De haber + participle can express an unreal past condition equivalent to si hubiera + participle.",
+    "use_note": "Use infinitival clauses to express time, sequence and unreal past conditions."
+  },
+  "examples": [
+    {
+      "spanish": "Al entrar en la sala, apagó el móvil.",
+      "english": "When she entered the room, she turned off her phone."
+    },
+    {
+      "spanish": "Revisa las cifras antes de enviar el informe.",
+      "english": "Check the figures before sending the report."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Time with al",
+      "body": "Al followed by an infinitive locates an event at the time of another action.",
+      "examples": [
+        {
+          "spanish": "Al entrar en la sala, apagó el móvil.",
+          "english": "When she entered the room, she turned off her phone."
+        },
+        {
+          "spanish": "Al recibir la noticia, llamó al equipo.",
+          "english": "Upon receiving the news, she called the team."
+        }
+      ]
+    },
+    {
+      "heading": "Sequence with antes de",
+      "body": "Antes de plus infinitive places the main action before another; use antes de que with a separately specified subject.",
+      "examples": [
+        {
+          "spanish": "Revisa las cifras antes de enviar el informe.",
+          "english": "Check the figures before sending the report."
+        },
+        {
+          "spanish": "Salimos antes de que terminara la reunión.",
+          "english": "We left before the meeting ended."
+        }
+      ]
+    },
+    {
+      "heading": "Unreal past condition",
+      "body": "De haber plus participle is a compact way to express an unreal condition in the past.",
+      "examples": [
+        {
+          "spanish": "De haber sabido el precio, habría presupuestado más.",
+          "english": "Had I known the price, I'd have budgeted more."
+        },
+        {
+          "spanish": "De haber contado con ayuda, habríamos acabado antes.",
+          "english": "Had we had help, we'd have finished earlier."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Al recibir la noticia, llamó al equipo.",
+        "english": "Upon receiving the news, she called the team."
+      },
+      {
+        "spanish": "Salimos antes de que terminara la reunión.",
+        "english": "We left before the meeting ended."
+      },
+      {
+        "spanish": "De haber contado con ayuda, habríamos acabado antes.",
+        "english": "Had we had help, we'd have finished earlier."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No firmes nada antes de leer las condiciones.",
+        "english": "Don't sign anything before reading the terms."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué hiciste al enterarte del cambio?",
+        "english": "What did you do upon learning about the change?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Al _____ la puerta, vio que la sala estaba vacía.",
+        "options": [
+          "abrir",
+          "abrió",
+          "abra"
+        ],
+        "answer": "Al abrir la puerta, vio que la sala estaba vacía."
+      },
+      {
+        "prompt": "Salimos antes de que _____ la sesión.",
+        "options": [
+          "terminar",
+          "terminara",
+          "terminó"
+        ],
+        "answer": "Salimos antes de que terminara la sesión."
+      },
+      {
+        "prompt": "De _____ antes, habríamos encontrado sitio.",
+        "options": [
+          "llegamos",
+          "habríamos llegado",
+          "haber llegado"
+        ],
+        "answer": "De haber llegado antes, habríamos encontrado sitio."
+      },
+      {
+        "prompt": "Al _____ el documento, detectó una omisión.",
+        "options": [
+          "leer",
+          "leyó",
+          "lea"
+        ],
+        "answer": "Al leer el documento, detectó una omisión."
+      },
+      {
+        "prompt": "Descansa antes de _____ el turno.",
+        "options": [
+          "empieza",
+          "empezar",
+          "empiece"
+        ],
+        "answer": "Descansa antes de empezar el turno."
+      },
+      {
+        "prompt": "De haber _____ la cifra, no la habría citado.",
+        "options": [
+          "comprobar",
+          "comprueba",
+          "comprobado"
+        ],
+        "answer": "De haber comprobado la cifra, no la habría citado."
+      },
+      {
+        "prompt": "Cerraré la sala antes de que _____ los invitados.",
+        "options": [
+          "lleguen",
+          "llegaron",
+          "llegar"
+        ],
+        "answer": "Cerraré la sala antes de que lleguen los invitados."
+      },
+      {
+        "prompt": "Al _____ de la noticia, pidió aclaraciones.",
+        "options": [
+          "se enteró",
+          "enterarse",
+          "se entera"
+        ],
+        "answer": "Al enterarse de la noticia, pidió aclaraciones."
+      },
+      {
+        "prompt": "De _____ más información, habríamos negociado mejor.",
+        "options": [
+          "habríamos tenido",
+          "tener ha",
+          "haber tenido"
+        ],
+        "answer": "De haber tenido más información, habríamos negociado mejor."
+      },
+      {
+        "prompt": "Guarda una copia antes de _____ la solicitud.",
+        "options": [
+          "enviar",
+          "envió",
+          "envíe"
+        ],
+        "answer": "Guarda una copia antes de enviar la solicitud."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "_____ (al + consultar) los datos, descubrimos una discrepancia.",
+        "answer": "Al consultar los datos, descubrimos una discrepancia."
+      },
+      {
+        "prompt": "Al _____ (acceder) al portal, apareció un error.",
+        "answer": "acceder"
+      },
+      {
+        "prompt": "Antes de _____ (salir), comprueba el itinerario.",
+        "answer": "salir"
+      },
+      {
+        "prompt": "De haber _____ (leer) el texto, habríamos detectado el problema.",
+        "answer": "leído"
+      },
+      {
+        "prompt": "Avisa antes de que se _____ (cerrar) las puertas.",
+        "answer": "cierren"
+      },
+      {
+        "prompt": "Al _____ (darse cuenta) del error, lo corrigió.",
+        "answer": "darse cuenta"
+      },
+      {
+        "prompt": "De _____ (haber, conocer) el contexto habría interpretado mejor la frase.",
+        "answer": "haber conocido"
+      },
+      {
+        "prompt": "Revisamos los documentos antes de que _____ (llegar) el auditor.",
+        "answer": "llegara"
+      },
+      {
+        "prompt": "Al _____ (terminar) el debate, votaron.",
+        "answer": "terminar"
+      },
+      {
+        "prompt": "Antes de _____ (firmar), solicita una explicación.",
+        "answer": "firmar"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "When she entered the room, she turned off her phone.",
+        "answer": "Al entrar en la sala, apagó el móvil."
+      },
+      {
+        "prompt": "Check the figures before sending the report.",
+        "answer": "Revisa las cifras antes de enviar el informe."
+      },
+      {
+        "prompt": "Had I known the price, I'd have budgeted more.",
+        "answer": "De haber sabido el precio, habría presupuestado más."
+      },
+      {
+        "prompt": "Upon receiving the news, she called the team.",
+        "answer": "Al recibir la noticia, llamó al equipo."
+      },
+      {
+        "prompt": "We left before the meeting ended.",
+        "answer": "Salimos antes de que terminara la reunión."
+      },
+      {
+        "prompt": "Had we had help, we'd have finished earlier.",
+        "answer": "De haber contado con ayuda, habríamos acabado antes."
+      },
+      {
+        "prompt": "Don't sign anything before reading the terms.",
+        "answer": "No firmes nada antes de leer las condiciones."
+      },
+      {
+        "prompt": "What did you do upon learning about the change?",
+        "answer": "¿Qué hiciste al enterarte del cambio?"
+      },
+      {
+        "prompt": "Had they checked the address, they would have arrived earlier.",
+        "answer": "De haber comprobado la dirección, habrían llegado antes."
+      },
+      {
+        "prompt": "On hearing the announcement, the workers asked for details.",
+        "answer": "Al escuchar el anuncio, los trabajadores pidieron detalles."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Time with al",
+      "example": "Al entrar en la sala, apagó el móvil.",
+      "translation": "When she entered the room, she turned off her phone."
+    },
+    {
+      "use": "Sequence with antes de",
+      "example": "Revisa las cifras antes de enviar el informe.",
+      "translation": "Check the figures before sending the report."
+    },
+    {
+      "use": "Unreal past condition",
+      "example": "De haber sabido el precio, habría presupuestado más.",
+      "translation": "Had I known the price, I'd have budgeted more."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Time with al",
+      "example": "Al entrar en la sala, apagó el móvil.",
+      "translation": "When she entered the room, she turned off her phone."
+    },
+    {
+      "pattern": "Sequence with antes de",
+      "example": "Revisa las cifras antes de enviar el informe.",
+      "translation": "Check the figures before sending the report."
+    },
+    {
+      "pattern": "Unreal past condition",
+      "example": "De haber sabido el precio, habría presupuestado más.",
+      "translation": "Had I known the price, I'd have budgeted more."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Al abrir la puerta, vio que la sala estaba vacía.",
+      "Salimos antes de que terminara la sesión.",
+      "De haber llegado antes, habríamos encontrado sitio.",
+      "Al leer el documento, detectó una omisión.",
+      "Descansa antes de empezar el turno.",
+      "De haber comprobado la cifra, no la habría citado.",
+      "Cerraré la sala antes de que lleguen los invitados.",
+      "Al enterarse de la noticia, pidió aclaraciones.",
+      "De haber tenido más información, habríamos negociado mejor.",
+      "Guarda una copia antes de enviar la solicitud."
+    ],
+    "complete": [
+      "Al consultar los datos, descubrimos una discrepancia.",
+      "acceder",
+      "salir",
+      "leído",
+      "cierren",
+      "darse cuenta",
+      "haber conocido",
+      "llegara",
+      "terminar",
+      "firmar"
+    ],
+    "translate": [
+      "Al entrar en la sala, apagó el móvil.",
+      "Revisa las cifras antes de enviar el informe.",
+      "De haber sabido el precio, habría presupuestado más.",
+      "Al recibir la noticia, llamó al equipo.",
+      "Salimos antes de que terminara la reunión.",
+      "De haber contado con ayuda, habríamos acabado antes.",
+      "No firmes nada antes de leer las condiciones.",
+      "¿Qué hiciste al enterarte del cambio?",
+      "De haber comprobado la dirección, habrían llegado antes.",
+      "Al escuchar el anuncio, los trabajadores pidieron detalles."
+    ]
+  }
+}

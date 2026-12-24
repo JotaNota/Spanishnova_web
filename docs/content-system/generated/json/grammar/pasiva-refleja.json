@@ -1,0 +1,339 @@
+{
+  "intro": "Use passive se to describe what happens to things without specifying the agent.",
+  "overview": {
+    "body": "In the passive reflexive construction, se combines with a transitive verb whose patient functions as the grammatical subject; the verb agrees in number with that subject. Contrast se aprobaron las medidas with se atendió a los vecinos, which is impersonal and remains singular.",
+    "use_note": "Use passive se to describe what happens to things without specifying the agent."
+  },
+  "examples": [
+    {
+      "spanish": "Se publicó el informe.",
+      "english": "The report was published."
+    },
+    {
+      "spanish": "Se alquilan viviendas amuebladas.",
+      "english": "Furnished homes are available for rent."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Singular and plural agreement",
+      "body": "In passive se the subject undergoes the action, so the verb agrees with it.",
+      "examples": [
+        {
+          "spanish": "Se publicó el informe.",
+          "english": "The report was published."
+        },
+        {
+          "spanish": "Se publicaron los resultados.",
+          "english": "The results were published."
+        }
+      ]
+    },
+    {
+      "heading": "Services and announcements",
+      "body": "Notices often use passive se to describe available services or a process without naming who performs it.",
+      "examples": [
+        {
+          "spanish": "Se alquilan viviendas amuebladas.",
+          "english": "Furnished homes are available for rent."
+        },
+        {
+          "spanish": "Se admiten solicitudes hasta el viernes.",
+          "english": "Applications are accepted until Friday."
+        }
+      ]
+    },
+    {
+      "heading": "Contrast with personal a",
+      "body": "With a personal a object the clause is impersonal, and plural agreement is not used.",
+      "examples": [
+        {
+          "spanish": "Se revisaron los expedientes.",
+          "english": "The files were reviewed."
+        },
+        {
+          "spanish": "Se entrevistó a los testigos.",
+          "english": "The witnesses were interviewed."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Se publicaron los resultados.",
+        "english": "The results were published."
+      },
+      {
+        "spanish": "Se admiten solicitudes hasta el viernes.",
+        "english": "Applications are accepted until Friday."
+      },
+      {
+        "spanish": "Se entrevistó a los testigos.",
+        "english": "The witnesses were interviewed."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No se han aprobado las nuevas tarifas.",
+        "english": "The new rates haven't been approved."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Se venden entradas en la taquilla?",
+        "english": "Are tickets sold at the box office?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Se _____ las propuestas ayer.",
+        "options": [
+          "aprobaron",
+          "aprobó",
+          "aprobaremos"
+        ],
+        "answer": "Se aprobaron las propuestas ayer."
+      },
+      {
+        "prompt": "Se _____ a los participantes de forma individual.",
+        "options": [
+          "entrevistaron",
+          "entrevistó",
+          "entrevistamos"
+        ],
+        "answer": "Se entrevistó a los participantes de forma individual."
+      },
+      {
+        "prompt": "Se _____ una plaza de asistente.",
+        "options": [
+          "ofrecen",
+          "ofrecemos",
+          "ofrece"
+        ],
+        "answer": "Se ofrece una plaza de asistente."
+      },
+      {
+        "prompt": "Se _____ dos salas para la jornada.",
+        "options": [
+          "reservaron",
+          "reservó",
+          "reservamos"
+        ],
+        "answer": "Se reservaron dos salas para la jornada."
+      },
+      {
+        "prompt": "Se _____ el presupuesto definitivo.",
+        "options": [
+          "aprobaron",
+          "aprobó",
+          "aprobamos"
+        ],
+        "answer": "Se aprobó el presupuesto definitivo."
+      },
+      {
+        "prompt": "Se _____ las reservas hasta el lunes.",
+        "options": [
+          "acepta",
+          "aceptamos",
+          "aceptan"
+        ],
+        "answer": "Se aceptan las reservas hasta el lunes."
+      },
+      {
+        "prompt": "Se _____ un curso nuevo el próximo mes.",
+        "options": [
+          "organizará",
+          "organizarán",
+          "organizaremos"
+        ],
+        "answer": "Se organizará un curso nuevo el próximo mes."
+      },
+      {
+        "prompt": "Se _____ varios caminos durante las obras.",
+        "options": [
+          "cerró",
+          "cerraron",
+          "cerramos"
+        ],
+        "answer": "Se cerraron varios caminos durante las obras."
+      },
+      {
+        "prompt": "Se _____ a los testigos después del incidente.",
+        "options": [
+          "citaron",
+          "citamos",
+          "citó"
+        ],
+        "answer": "Se citó a los testigos después del incidente."
+      },
+      {
+        "prompt": "Se _____ cinco formularios incompletos.",
+        "options": [
+          "recibieron",
+          "recibió",
+          "recibimos"
+        ],
+        "answer": "Se recibieron cinco formularios incompletos."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Se _____ (resolver) las incidencias pendientes ayer.",
+        "answer": "Se resolvieron las incidencias pendientes ayer."
+      },
+      {
+        "prompt": "Se _____ (publicar) las actas todos los viernes.",
+        "answer": "publican"
+      },
+      {
+        "prompt": "Se _____ (revisar) el reglamento ayer.",
+        "answer": "revisó"
+      },
+      {
+        "prompt": "Se _____ (ofrecer) plazas para el próximo curso.",
+        "answer": "ofrecen"
+      },
+      {
+        "prompt": "Se _____ (vender) el último local el mes pasado.",
+        "answer": "vendió"
+      },
+      {
+        "prompt": "Se _____ (entregar) los certificados mañana.",
+        "answer": "entregarán"
+      },
+      {
+        "prompt": "Se _____ (alquilar) oficinas amuebladas.",
+        "answer": "alquilan"
+      },
+      {
+        "prompt": "Se _____ (cerrar) la inscripción mañana.",
+        "answer": "cerrará"
+      },
+      {
+        "prompt": "Se _____ (atender) a los clientes por cita. (impersonal)",
+        "answer": "atiende"
+      },
+      {
+        "prompt": "Se _____ (aprobar) dos medidas durante la sesión.",
+        "answer": "aprobaron"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The report was published.",
+        "answer": "Se publicó el informe."
+      },
+      {
+        "prompt": "Furnished homes are available for rent.",
+        "answer": "Se alquilan viviendas amuebladas."
+      },
+      {
+        "prompt": "The files were reviewed.",
+        "answer": "Se revisaron los expedientes."
+      },
+      {
+        "prompt": "The results were published.",
+        "answer": "Se publicaron los resultados."
+      },
+      {
+        "prompt": "Applications are accepted until Friday.",
+        "answer": "Se admiten solicitudes hasta el viernes."
+      },
+      {
+        "prompt": "The witnesses were interviewed.",
+        "answer": "Se entrevistó a los testigos."
+      },
+      {
+        "prompt": "The new rates haven't been approved.",
+        "answer": "No se han aprobado las nuevas tarifas."
+      },
+      {
+        "prompt": "Are tickets sold at the box office?",
+        "answer": "¿Se venden entradas en la taquilla?"
+      },
+      {
+        "prompt": "The applications have been reviewed.",
+        "answer": "Se han revisado las solicitudes."
+      },
+      {
+        "prompt": "Several streetlights were repaired.",
+        "answer": "Se repararon varias farolas."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Singular and plural agreement",
+      "example": "Se publicó el informe.",
+      "translation": "The report was published."
+    },
+    {
+      "use": "Services and announcements",
+      "example": "Se alquilan viviendas amuebladas.",
+      "translation": "Furnished homes are available for rent."
+    },
+    {
+      "use": "Contrast with personal a",
+      "example": "Se revisaron los expedientes.",
+      "translation": "The files were reviewed."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Singular and plural agreement",
+      "example": "Se publicó el informe.",
+      "translation": "The report was published."
+    },
+    {
+      "pattern": "Services and announcements",
+      "example": "Se alquilan viviendas amuebladas.",
+      "translation": "Furnished homes are available for rent."
+    },
+    {
+      "pattern": "Contrast with personal a",
+      "example": "Se revisaron los expedientes.",
+      "translation": "The files were reviewed."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Se aprobaron las propuestas ayer.",
+      "Se entrevistó a los participantes de forma individual.",
+      "Se ofrece una plaza de asistente.",
+      "Se reservaron dos salas para la jornada.",
+      "Se aprobó el presupuesto definitivo.",
+      "Se aceptan las reservas hasta el lunes.",
+      "Se organizará un curso nuevo el próximo mes.",
+      "Se cerraron varios caminos durante las obras.",
+      "Se citó a los testigos después del incidente.",
+      "Se recibieron cinco formularios incompletos."
+    ],
+    "complete": [
+      "Se resolvieron las incidencias pendientes ayer.",
+      "publican",
+      "revisó",
+      "ofrecen",
+      "vendió",
+      "entregarán",
+      "alquilan",
+      "cerrará",
+      "atiende",
+      "aprobaron"
+    ],
+    "translate": [
+      "Se publicó el informe.",
+      "Se alquilan viviendas amuebladas.",
+      "Se revisaron los expedientes.",
+      "Se publicaron los resultados.",
+      "Se admiten solicitudes hasta el viernes.",
+      "Se entrevistó a los testigos.",
+      "No se han aprobado las nuevas tarifas.",
+      "¿Se venden entradas en la taquilla?",
+      "Se han revisado las solicitudes.",
+      "Se repararon varias farolas."
+    ]
+  }
+}

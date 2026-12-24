@@ -1,0 +1,339 @@
+{
+  "intro": "Distinguish reciprocal actions from verbs whose pronominal form has a particular meaning.",
+  "overview": {
+    "body": "Reciprocal se or nos may express actions between two or more participants, often clarified by mutuamente or el uno al otro. Pronominal verbs such as quejarse and darse cuenta use a clitic as part of their construction and may take fixed prepositions. Some verbs change meaning depending on whether they are pronominal.",
+    "use_note": "Distinguish reciprocal actions from verbs whose pronominal form has a particular meaning."
+  },
+  "examples": [
+    {
+      "spanish": "Los vecinos se ayudan mutuamente.",
+      "english": "The neighbors help each other."
+    },
+    {
+      "spanish": "Se quejó de la falta de información.",
+      "english": "He complained about the lack of information."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Reciprocal actions",
+      "body": "A plural subject can participate in a mutual action; adverbs such as mutuamente disambiguate it.",
+      "examples": [
+        {
+          "spanish": "Los vecinos se ayudan mutuamente.",
+          "english": "The neighbors help each other."
+        },
+        {
+          "spanish": "Nos conocimos en una conferencia.",
+          "english": "We met at a conference."
+        }
+      ]
+    },
+    {
+      "heading": "Lexically pronominal verbs",
+      "body": "In pronominal verbs the clitic belongs to the lexical expression; the complement may require de.",
+      "examples": [
+        {
+          "spanish": "Se quejó de la falta de información.",
+          "english": "He complained about the lack of information."
+        },
+        {
+          "spanish": "Me di cuenta de que faltaba una página.",
+          "english": "I realized a page was missing."
+        }
+      ]
+    },
+    {
+      "heading": "Contrasting meanings",
+      "body": "Adding a pronominal clitic can alter both the meaning and the required complement of the verb.",
+      "examples": [
+        {
+          "spanish": "Acordamos una fecha para la reunión.",
+          "english": "We agreed on a meeting date."
+        },
+        {
+          "spanish": "Nos acordamos de la reunión demasiado tarde.",
+          "english": "We remembered the meeting too late."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Nos conocimos en una conferencia.",
+        "english": "We met at a conference."
+      },
+      {
+        "spanish": "Me di cuenta de que faltaba una página.",
+        "english": "I realized a page was missing."
+      },
+      {
+        "spanish": "Nos acordamos de la reunión demasiado tarde.",
+        "english": "We remembered the meeting too late."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No nos pusimos de acuerdo sobre el presupuesto.",
+        "english": "We didn't agree on the budget."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿De qué se quejaron los participantes?",
+        "english": "What did the participants complain about?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Los socios se _____ mensajes todos los días.",
+        "options": [
+          "envían",
+          "envía",
+          "enviarse"
+        ],
+        "answer": "Los socios se envían mensajes todos los días."
+      },
+      {
+        "prompt": "Me di cuenta _____ que había un error.",
+        "options": [
+          "a",
+          "de",
+          "para"
+        ],
+        "answer": "Me di cuenta de que había un error."
+      },
+      {
+        "prompt": "Se quejaron _____ las condiciones del servicio.",
+        "options": [
+          "en",
+          "a",
+          "de"
+        ],
+        "answer": "Se quejaron de las condiciones del servicio."
+      },
+      {
+        "prompt": "Las colegas se _____ después de años sin verse.",
+        "options": [
+          "abrazaron",
+          "abrazó",
+          "abrazarse"
+        ],
+        "answer": "Las colegas se abrazaron después de años sin verse."
+      },
+      {
+        "prompt": "Nos acordamos _____ la cita al salir.",
+        "options": [
+          "a",
+          "de",
+          "en"
+        ],
+        "answer": "Nos acordamos de la cita al salir."
+      },
+      {
+        "prompt": "El gerente se quejó _____ la falta de personal.",
+        "options": [
+          "por que",
+          "a",
+          "de"
+        ],
+        "answer": "El gerente se quejó de la falta de personal."
+      },
+      {
+        "prompt": "Los dos equipos se _____ las pruebas el lunes.",
+        "options": [
+          "intercambiaron",
+          "intercambió",
+          "intercambiarse"
+        ],
+        "answer": "Los dos equipos se intercambiaron las pruebas el lunes."
+      },
+      {
+        "prompt": "Finalmente me enteré _____ que habían cambiado la hora.",
+        "options": [
+          "con",
+          "de",
+          "a"
+        ],
+        "answer": "Finalmente me enteré de que habían cambiado la hora."
+      },
+      {
+        "prompt": "¿Os pusisteis _____ acuerdo?",
+        "options": [
+          "en",
+          "a",
+          "de"
+        ],
+        "answer": "¿Os pusisteis de acuerdo?"
+      },
+      {
+        "prompt": "Las partes se _____ mutuamente.",
+        "options": [
+          "escucharon",
+          "escuchó",
+          "escuchar"
+        ],
+        "answer": "Las partes se escucharon mutuamente."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Al ver el informe, nos _____ (dar cuenta) de la contradicción.",
+        "answer": "Al ver el informe, nos dimos cuenta de la contradicción."
+      },
+      {
+        "prompt": "Mis primos se _____ (escribir) mensajes todos los días.",
+        "answer": "escriben"
+      },
+      {
+        "prompt": "Me _____ (dar cuenta, preterite) de que había duplicado la fila.",
+        "answer": "di cuenta"
+      },
+      {
+        "prompt": "Los vecinos se _____ (quejar, preterite) del ruido.",
+        "answer": "quejaron"
+      },
+      {
+        "prompt": "Nos _____ (acordar, preterite) de la llave demasiado tarde.",
+        "answer": "acordamos"
+      },
+      {
+        "prompt": "Las amigas se _____ (despedir, preterite) en la estación.",
+        "answer": "despidieron"
+      },
+      {
+        "prompt": "El administrador se enteró _____ la avería por correo.",
+        "answer": "de"
+      },
+      {
+        "prompt": "Ellos se _____ (mirar, preterite) el uno al otro.",
+        "answer": "miraron"
+      },
+      {
+        "prompt": "Me arrepiento _____ haber firmado sin leer.",
+        "answer": "de"
+      },
+      {
+        "prompt": "¿Os _____ (poner, preterite) de acuerdo sobre los gastos?",
+        "answer": "pusisteis"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The neighbors help each other.",
+        "answer": "Los vecinos se ayudan mutuamente."
+      },
+      {
+        "prompt": "He complained about the lack of information.",
+        "answer": "Se quejó de la falta de información."
+      },
+      {
+        "prompt": "We agreed on a meeting date.",
+        "answer": "Acordamos una fecha para la reunión."
+      },
+      {
+        "prompt": "We met at a conference.",
+        "answer": "Nos conocimos en una conferencia."
+      },
+      {
+        "prompt": "I realized a page was missing.",
+        "answer": "Me di cuenta de que faltaba una página."
+      },
+      {
+        "prompt": "We remembered the meeting too late.",
+        "answer": "Nos acordamos de la reunión demasiado tarde."
+      },
+      {
+        "prompt": "We didn't agree on the budget.",
+        "answer": "No nos pusimos de acuerdo sobre el presupuesto."
+      },
+      {
+        "prompt": "What did the participants complain about?",
+        "answer": "¿De qué se quejaron los participantes?"
+      },
+      {
+        "prompt": "They helped each other during the move.",
+        "answer": "Se ayudaron mutuamente durante la mudanza."
+      },
+      {
+        "prompt": "We realized that the date was wrong.",
+        "answer": "Nos dimos cuenta de que la fecha era incorrecta."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Reciprocal actions",
+      "example": "Los vecinos se ayudan mutuamente.",
+      "translation": "The neighbors help each other."
+    },
+    {
+      "use": "Lexically pronominal verbs",
+      "example": "Se quejó de la falta de información.",
+      "translation": "He complained about the lack of information."
+    },
+    {
+      "use": "Contrasting meanings",
+      "example": "Acordamos una fecha para la reunión.",
+      "translation": "We agreed on a meeting date."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Reciprocal actions",
+      "example": "Los vecinos se ayudan mutuamente.",
+      "translation": "The neighbors help each other."
+    },
+    {
+      "pattern": "Lexically pronominal verbs",
+      "example": "Se quejó de la falta de información.",
+      "translation": "He complained about the lack of information."
+    },
+    {
+      "pattern": "Contrasting meanings",
+      "example": "Acordamos una fecha para la reunión.",
+      "translation": "We agreed on a meeting date."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Los socios se envían mensajes todos los días.",
+      "Me di cuenta de que había un error.",
+      "Se quejaron de las condiciones del servicio.",
+      "Las colegas se abrazaron después de años sin verse.",
+      "Nos acordamos de la cita al salir.",
+      "El gerente se quejó de la falta de personal.",
+      "Los dos equipos se intercambiaron las pruebas el lunes.",
+      "Finalmente me enteré de que habían cambiado la hora.",
+      "¿Os pusisteis de acuerdo?",
+      "Las partes se escucharon mutuamente."
+    ],
+    "complete": [
+      "Al ver el informe, nos dimos cuenta de la contradicción.",
+      "escriben",
+      "di cuenta",
+      "quejaron",
+      "acordamos",
+      "despidieron",
+      "de",
+      "miraron",
+      "de",
+      "pusisteis"
+    ],
+    "translate": [
+      "Los vecinos se ayudan mutuamente.",
+      "Se quejó de la falta de información.",
+      "Acordamos una fecha para la reunión.",
+      "Nos conocimos en una conferencia.",
+      "Me di cuenta de que faltaba una página.",
+      "Nos acordamos de la reunión demasiado tarde.",
+      "No nos pusimos de acuerdo sobre el presupuesto.",
+      "¿De qué se quejaron los participantes?",
+      "Se ayudaron mutuamente durante la mudanza.",
+      "Nos dimos cuenta de que la fecha era incorrecta."
+    ]
+  }
+}

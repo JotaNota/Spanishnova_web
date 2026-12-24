@@ -1,0 +1,339 @@
+{
+  "intro": "Express unrealized possibilities, retrospective judgments and conjectures about the past.",
+  "overview": {
+    "body": "Form the perfect conditional with haber in the conditional plus an invariable past participle: habría hecho, habríamos escrito. It can indicate an unrealized outcome, express what someone would have preferred, or suggest a conjecture about an event anterior to a past reference point. Context distinguishes these readings.",
+    "use_note": "Express unrealized possibilities, retrospective judgments and conjectures about the past."
+  },
+  "examples": [
+    {
+      "spanish": "Con más tiempo, habríamos revisado el informe.",
+      "english": "With more time, we would have reviewed the report."
+    },
+    {
+      "spanish": "Me habría gustado asistir al seminario.",
+      "english": "I would have liked to attend the seminar."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Unrealized result",
+      "body": "The perfect conditional presents an outcome that did not occur under the stated circumstances.",
+      "examples": [
+        {
+          "spanish": "Con más tiempo, habríamos revisado el informe.",
+          "english": "With more time, we would have reviewed the report."
+        },
+        {
+          "spanish": "Sin tu ayuda, no habría terminado a tiempo.",
+          "english": "Without your help, I wouldn't have finished on time."
+        }
+      ]
+    },
+    {
+      "heading": "Retrospective preference",
+      "body": "Use it to evaluate past alternatives or express preferences that were not realized.",
+      "examples": [
+        {
+          "spanish": "Me habría gustado asistir al seminario.",
+          "english": "I would have liked to attend the seminar."
+        },
+        {
+          "spanish": "En tu lugar, habría pedido una aclaración.",
+          "english": "In your place, I would have asked for clarification."
+        }
+      ]
+    },
+    {
+      "heading": "Conjecture or reported uncertainty",
+      "body": "The perfect conditional sometimes marks conjecture about earlier events or attribution to an unconfirmed source.",
+      "examples": [
+        {
+          "spanish": "Cuando lo llamé, ya habría salido de casa.",
+          "english": "When I called him, he had probably already left home."
+        },
+        {
+          "spanish": "Según fuentes no confirmadas, el acuerdo se habría firmado ayer.",
+          "english": "According to unconfirmed sources, the agreement may have been signed yesterday."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Sin tu ayuda, no habría terminado a tiempo.",
+        "english": "Without your help, I wouldn't have finished on time."
+      },
+      {
+        "spanish": "En tu lugar, habría pedido una aclaración.",
+        "english": "In your place, I would have asked for clarification."
+      },
+      {
+        "spanish": "Según fuentes no confirmadas, el acuerdo se habría firmado ayer.",
+        "english": "According to unconfirmed sources, the agreement may have been signed yesterday."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No habríamos aceptado esas condiciones.",
+        "english": "We wouldn't have accepted those conditions."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué habrías hecho en mi lugar?",
+        "english": "What would you have done in my place?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Sin el aviso, _____ la cita.",
+        "options": [
+          "habríamos perdido",
+          "habíamos perdido",
+          "perderemos"
+        ],
+        "answer": "Sin el aviso, habríamos perdido la cita."
+      },
+      {
+        "prompt": "Me _____ gustado que me consultaran.",
+        "options": [
+          "hubo",
+          "habría",
+          "habré"
+        ],
+        "answer": "Me habría gustado que me consultaran."
+      },
+      {
+        "prompt": "En otra situación, ellos _____ una solución distinta.",
+        "options": [
+          "propondrán",
+          "han propuesto",
+          "habrían propuesto"
+        ],
+        "answer": "En otra situación, ellos habrían propuesto una solución distinta."
+      },
+      {
+        "prompt": "Con una advertencia previa, _____ otros planes.",
+        "options": [
+          "habría hecho",
+          "haré",
+          "habíamos hecho"
+        ],
+        "answer": "Con una advertencia previa, habría hecho otros planes."
+      },
+      {
+        "prompt": "En su lugar, _____ una segunda opinión.",
+        "options": [
+          "habremos solicitado",
+          "habríamos solicitado",
+          "solicitaremos"
+        ],
+        "answer": "En su lugar, habríamos solicitado una segunda opinión."
+      },
+      {
+        "prompt": "A esa hora ya se _____ marchado, supongo.",
+        "options": [
+          "haya",
+          "hubiera",
+          "habría"
+        ],
+        "answer": "A esa hora ya se habría marchado, supongo."
+      },
+      {
+        "prompt": "Sin el apoyo del equipo, la campaña _____ fracasado.",
+        "options": [
+          "habría",
+          "hubo",
+          "habrá"
+        ],
+        "answer": "Sin el apoyo del equipo, la campaña habría fracasado."
+      },
+      {
+        "prompt": "¿_____ preferido hablar en privado?",
+        "options": [
+          "Habías",
+          "Habrías",
+          "Habrás"
+        ],
+        "answer": "¿Habrías preferido hablar en privado?"
+      },
+      {
+        "prompt": "Con un mejor mapa, no nos _____ perdido.",
+        "options": [
+          "hubiéramos",
+          "perderemos",
+          "habríamos"
+        ],
+        "answer": "Con un mejor mapa, no nos habríamos perdido."
+      },
+      {
+        "prompt": "Ella _____ escrito la carta antes, según una fuente sin confirmar.",
+        "options": [
+          "habría",
+          "escribirá",
+          "había"
+        ],
+        "answer": "Ella habría escrito la carta antes, según una fuente sin confirmar."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "En tu situación, yo _____ (pedir) otra opinión.",
+        "answer": "En tu situación, yo habría pedido otra opinión."
+      },
+      {
+        "prompt": "De haberlo consultado, el comité _____ (cambiar) el orden del día.",
+        "answer": "habría cambiado"
+      },
+      {
+        "prompt": "Sin tu ayuda, no _____ (resolver, yo) la ecuación.",
+        "answer": "habría resuelto"
+      },
+      {
+        "prompt": "En esas circunstancias, ellos _____ (proponer) una moratoria.",
+        "answer": "habrían propuesto"
+      },
+      {
+        "prompt": "Me _____ (gustar) asistir, pero tenía otra cita.",
+        "answer": "habría gustado"
+      },
+      {
+        "prompt": "Con otra conexión, vosotros _____ (llegar) antes.",
+        "answer": "habríais llegado"
+      },
+      {
+        "prompt": "En el lugar de Ana, yo _____ (guardar) una copia.",
+        "answer": "habría guardado"
+      },
+      {
+        "prompt": "Según una versión sin verificar, los técnicos _____ (detectar) el defecto antes del cierre.",
+        "answer": "habrían detectado"
+      },
+      {
+        "prompt": "Sin subvención, no _____ (abrir, nosotros) el taller.",
+        "answer": "habríamos abierto"
+      },
+      {
+        "prompt": "¿Qué _____ (hacer, tú) ante aquella contradicción?",
+        "answer": "habrías hecho"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "With more time, we would have reviewed the report.",
+        "answer": "Con más tiempo, habríamos revisado el informe."
+      },
+      {
+        "prompt": "I would have liked to attend the seminar.",
+        "answer": "Me habría gustado asistir al seminario."
+      },
+      {
+        "prompt": "When I called him, he had probably already left home.",
+        "answer": "Cuando lo llamé, ya habría salido de casa."
+      },
+      {
+        "prompt": "Without your help, I wouldn't have finished on time.",
+        "answer": "Sin tu ayuda, no habría terminado a tiempo."
+      },
+      {
+        "prompt": "In your place, I would have asked for clarification.",
+        "answer": "En tu lugar, habría pedido una aclaración."
+      },
+      {
+        "prompt": "According to unconfirmed sources, the agreement may have been signed yesterday.",
+        "answer": "Según fuentes no confirmadas, el acuerdo se habría firmado ayer."
+      },
+      {
+        "prompt": "We wouldn't have accepted those conditions.",
+        "answer": "No habríamos aceptado esas condiciones."
+      },
+      {
+        "prompt": "What would you have done in my place?",
+        "answer": "¿Qué habrías hecho en mi lugar?"
+      },
+      {
+        "prompt": "We would have arrived earlier with a direct train.",
+        "answer": "Habríamos llegado antes con un tren directo."
+      },
+      {
+        "prompt": "With a larger budget, they would have hired another technician.",
+        "answer": "Con un presupuesto mayor, habrían contratado a otro técnico."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Unrealized result",
+      "example": "Con más tiempo, habríamos revisado el informe.",
+      "translation": "With more time, we would have reviewed the report."
+    },
+    {
+      "use": "Retrospective preference",
+      "example": "Me habría gustado asistir al seminario.",
+      "translation": "I would have liked to attend the seminar."
+    },
+    {
+      "use": "Conjecture or reported uncertainty",
+      "example": "Cuando lo llamé, ya habría salido de casa.",
+      "translation": "When I called him, he had probably already left home."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Unrealized result",
+      "example": "Con más tiempo, habríamos revisado el informe.",
+      "translation": "With more time, we would have reviewed the report."
+    },
+    {
+      "pattern": "Retrospective preference",
+      "example": "Me habría gustado asistir al seminario.",
+      "translation": "I would have liked to attend the seminar."
+    },
+    {
+      "pattern": "Conjecture or reported uncertainty",
+      "example": "Cuando lo llamé, ya habría salido de casa.",
+      "translation": "When I called him, he had probably already left home."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Sin el aviso, habríamos perdido la cita.",
+      "Me habría gustado que me consultaran.",
+      "En otra situación, ellos habrían propuesto una solución distinta.",
+      "Con una advertencia previa, habría hecho otros planes.",
+      "En su lugar, habríamos solicitado una segunda opinión.",
+      "A esa hora ya se habría marchado, supongo.",
+      "Sin el apoyo del equipo, la campaña habría fracasado.",
+      "¿Habrías preferido hablar en privado?",
+      "Con un mejor mapa, no nos habríamos perdido.",
+      "Ella habría escrito la carta antes, según una fuente sin confirmar."
+    ],
+    "complete": [
+      "En tu situación, yo habría pedido otra opinión.",
+      "habría cambiado",
+      "habría resuelto",
+      "habrían propuesto",
+      "habría gustado",
+      "habríais llegado",
+      "habría guardado",
+      "habrían detectado",
+      "habríamos abierto",
+      "habrías hecho"
+    ],
+    "translate": [
+      "Con más tiempo, habríamos revisado el informe.",
+      "Me habría gustado asistir al seminario.",
+      "Cuando lo llamé, ya habría salido de casa.",
+      "Sin tu ayuda, no habría terminado a tiempo.",
+      "En tu lugar, habría pedido una aclaración.",
+      "Según fuentes no confirmadas, el acuerdo se habría firmado ayer.",
+      "No habríamos aceptado esas condiciones.",
+      "¿Qué habrías hecho en mi lugar?",
+      "Habríamos llegado antes con un tren directo.",
+      "Con un presupuesto mayor, habrían contratado a otro técnico."
+    ]
+  }
+}

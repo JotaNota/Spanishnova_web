@@ -1,0 +1,339 @@
+{
+  "intro": "Choose a subjunctive tense according to the time of the reaction and the event that causes it.",
+  "overview": {
+    "body": "The present perfect subjunctive (haya + participle) commonly marks a completed event viewed from a current reaction. With a past reaction, imperfect subjunctive often expresses a simultaneous or subsequent event, while pluperfect (hubiera/hubiese + participle) expresses a prior event. The relationship is temporal and contextual; a current reaction can also refer to a finished past using imperfect subjunctive.",
+    "use_note": "Choose a subjunctive tense according to the time of the reaction and the event that causes it."
+  },
+  "examples": [
+    {
+      "spanish": "Me alegra que hayas resuelto el trámite.",
+      "english": "I'm glad you've sorted out the paperwork."
+    },
+    {
+      "spanish": "Me preocupaba que nadie contestara.",
+      "english": "I was worried that nobody was answering."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Current reaction to a completed event",
+      "body": "Use the perfect subjunctive to present completed actions within a current time frame.",
+      "examples": [
+        {
+          "spanish": "Me alegra que hayas resuelto el trámite.",
+          "english": "I'm glad you've sorted out the paperwork."
+        },
+        {
+          "spanish": "Es una lástima que hayan suspendido la función.",
+          "english": "It's a shame they've canceled the performance."
+        }
+      ]
+    },
+    {
+      "heading": "Past reaction to a simultaneous or later event",
+      "body": "Use imperfect subjunctive to describe an event simultaneous with or later than a past reaction.",
+      "examples": [
+        {
+          "spanish": "Me preocupaba que nadie contestara.",
+          "english": "I was worried that nobody was answering."
+        },
+        {
+          "spanish": "Nos alegró que vinieras al encuentro.",
+          "english": "We were glad you came to the meeting."
+        }
+      ]
+    },
+    {
+      "heading": "Past reaction to an earlier event",
+      "body": "Use the pluperfect subjunctive to place a completed event before a past reaction.",
+      "examples": [
+        {
+          "spanish": "Me sorprendió que hubieran cerrado antes de las seis.",
+          "english": "I was surprised they'd closed before six."
+        },
+        {
+          "spanish": "Le molestó que no le hubiésemos avisado.",
+          "english": "She was upset that we hadn't notified her."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Es una lástima que hayan suspendido la función.",
+        "english": "It's a shame they've canceled the performance."
+      },
+      {
+        "spanish": "Nos alegró que vinieras al encuentro.",
+        "english": "We were glad you came to the meeting."
+      },
+      {
+        "spanish": "Le molestó que no le hubiésemos avisado.",
+        "english": "She was upset that we hadn't notified her."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No me alegra que hayan rechazado tu propuesta.",
+        "english": "I'm not glad they've rejected your proposal."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Te sorprendió que hubieran cambiado el horario sin avisarte?",
+        "english": "Were you surprised they'd changed the schedule without telling you?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Me alegra que ya _____ la documentación.",
+        "options": [
+          "hayas recibido",
+          "recibes",
+          "recibirás"
+        ],
+        "answer": "Me alegra que ya hayas recibido la documentación."
+      },
+      {
+        "prompt": "En aquel momento temíamos que no _____ al último tren.",
+        "options": [
+          "llegamos",
+          "llegáramos",
+          "llegaremos"
+        ],
+        "answer": "En aquel momento temíamos que no llegáramos al último tren."
+      },
+      {
+        "prompt": "Al abrir el correo, le sorprendió que lo _____ el día anterior.",
+        "options": [
+          "seleccionarán",
+          "seleccionan",
+          "hubieran seleccionado"
+        ],
+        "answer": "Al abrir el correo, le sorprendió que lo hubieran seleccionado el día anterior."
+      },
+      {
+        "prompt": "Nos alegra que el equipo ya _____ el proyecto.",
+        "options": [
+          "haya terminado",
+          "terminará",
+          "termina"
+        ],
+        "answer": "Nos alegra que el equipo ya haya terminado el proyecto."
+      },
+      {
+        "prompt": "En 2020 deseaba que pronto _____ las fronteras.",
+        "options": [
+          "abrirían",
+          "abrieran",
+          "abren"
+        ],
+        "answer": "En 2020 deseaba que pronto abrieran las fronteras."
+      },
+      {
+        "prompt": "Ayer me indignó que ya _____ el expediente sin consultarme.",
+        "options": [
+          "archivarán",
+          "archivan",
+          "hubieran archivado"
+        ],
+        "answer": "Ayer me indignó que ya hubieran archivado el expediente sin consultarme."
+      },
+      {
+        "prompt": "Siento que no _____ todavía una respuesta.",
+        "options": [
+          "hayas recibido",
+          "recibieras",
+          "recibirás"
+        ],
+        "answer": "Siento que no hayas recibido todavía una respuesta."
+      },
+      {
+        "prompt": "Le daba miedo que el perro _____ durante la noche.",
+        "options": [
+          "ladraría",
+          "ladrara",
+          "ladrará"
+        ],
+        "answer": "Le daba miedo que el perro ladrara durante la noche."
+      },
+      {
+        "prompt": "Nos alivió que, antes del incendio, todos _____ del edificio.",
+        "options": [
+          "saldrán",
+          "salen",
+          "hubieran salido"
+        ],
+        "answer": "Nos alivió que, antes del incendio, todos hubieran salido del edificio."
+      },
+      {
+        "prompt": "Es una pena que esta mañana _____ la conexión.",
+        "options": [
+          "hayamos perdido",
+          "perderíamos",
+          "perdamos"
+        ],
+        "answer": "Es una pena que esta mañana hayamos perdido la conexión."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Me decepcionó que ya _____ (vender, ellos) las entradas antes de que llegáramos.",
+        "answer": "Me decepcionó que ya hubieran vendido las entradas antes de que llegáramos."
+      },
+      {
+        "prompt": "Le alegraba que sus alumnos _____ (participar) en aquella clase.",
+        "answer": "participaran"
+      },
+      {
+        "prompt": "Me preocupa que ya _____ (firmar, tú) sin leerlo.",
+        "answer": "hayas firmado"
+      },
+      {
+        "prompt": "Al llegar al despacho, le molestó que alguien ya _____ (mover) sus cosas.",
+        "answer": "hubiera movido"
+      },
+      {
+        "prompt": "Nos alegra que _____ (encontrar, ustedes) una vivienda esta semana.",
+        "answer": "hayan encontrado"
+      },
+      {
+        "prompt": "Me sorprendía que durante las entrevistas nadie _____ (preguntar) por el salario.",
+        "answer": "preguntara"
+      },
+      {
+        "prompt": "Era comprensible que el público _____ (estar) impaciente mientras esperaba.",
+        "answer": "estuviera"
+      },
+      {
+        "prompt": "Les extrañó que antes del accidente no _____ (revisar, nadie) los frenos.",
+        "answer": "hubiera revisado"
+      },
+      {
+        "prompt": "Es una suerte que _____ (volver, vosotros) sanos y salvos.",
+        "answer": "hayáis vuelto"
+      },
+      {
+        "prompt": "Me preocupaba que la entrega _____ (retrasarse) al día siguiente.",
+        "answer": "se retrasara"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I'm glad you've sorted out the paperwork.",
+        "answer": "Me alegra que hayas resuelto el trámite."
+      },
+      {
+        "prompt": "I was worried that nobody was answering.",
+        "answer": "Me preocupaba que nadie contestara."
+      },
+      {
+        "prompt": "I was surprised they'd closed before six.",
+        "answer": "Me sorprendió que hubieran cerrado antes de las seis."
+      },
+      {
+        "prompt": "It's a shame they've canceled the performance.",
+        "answer": "Es una lástima que hayan suspendido la función."
+      },
+      {
+        "prompt": "We were glad you came to the meeting.",
+        "answer": "Nos alegró que vinieras al encuentro."
+      },
+      {
+        "prompt": "She was upset that we hadn't notified her.",
+        "answer": "Le molestó que no le hubiésemos avisado."
+      },
+      {
+        "prompt": "I'm not glad they've rejected your proposal.",
+        "answer": "No me alegra que hayan rechazado tu propuesta."
+      },
+      {
+        "prompt": "Were you surprised they'd changed the schedule without telling you?",
+        "answer": "¿Te sorprendió que hubieran cambiado el horario sin avisarte?"
+      },
+      {
+        "prompt": "I'm sorry they've canceled your appointment.",
+        "answer": "Siento que hayan cancelado tu cita."
+      },
+      {
+        "prompt": "They were sorry that we had left before the meeting.",
+        "answer": "Sintieron que nos hubiéramos ido antes de la reunión."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Current reaction to a completed event",
+      "example": "Me alegra que hayas resuelto el trámite.",
+      "translation": "I'm glad you've sorted out the paperwork."
+    },
+    {
+      "use": "Past reaction to a simultaneous or later event",
+      "example": "Me preocupaba que nadie contestara.",
+      "translation": "I was worried that nobody was answering."
+    },
+    {
+      "use": "Past reaction to an earlier event",
+      "example": "Me sorprendió que hubieran cerrado antes de las seis.",
+      "translation": "I was surprised they'd closed before six."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Current reaction to a completed event",
+      "example": "Me alegra que hayas resuelto el trámite.",
+      "translation": "I'm glad you've sorted out the paperwork."
+    },
+    {
+      "pattern": "Past reaction to a simultaneous or later event",
+      "example": "Me preocupaba que nadie contestara.",
+      "translation": "I was worried that nobody was answering."
+    },
+    {
+      "pattern": "Past reaction to an earlier event",
+      "example": "Me sorprendió que hubieran cerrado antes de las seis.",
+      "translation": "I was surprised they'd closed before six."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Me alegra que ya hayas recibido la documentación.",
+      "En aquel momento temíamos que no llegáramos al último tren.",
+      "Al abrir el correo, le sorprendió que lo hubieran seleccionado el día anterior.",
+      "Nos alegra que el equipo ya haya terminado el proyecto.",
+      "En 2020 deseaba que pronto abrieran las fronteras.",
+      "Ayer me indignó que ya hubieran archivado el expediente sin consultarme.",
+      "Siento que no hayas recibido todavía una respuesta.",
+      "Le daba miedo que el perro ladrara durante la noche.",
+      "Nos alivió que, antes del incendio, todos hubieran salido del edificio.",
+      "Es una pena que esta mañana hayamos perdido la conexión."
+    ],
+    "complete": [
+      "Me decepcionó que ya hubieran vendido las entradas antes de que llegáramos.",
+      "participaran",
+      "hayas firmado",
+      "hubiera movido",
+      "hayan encontrado",
+      "preguntara",
+      "estuviera",
+      "hubiera revisado",
+      "hayáis vuelto",
+      "se retrasara"
+    ],
+    "translate": [
+      "Me alegra que hayas resuelto el trámite.",
+      "Me preocupaba que nadie contestara.",
+      "Me sorprendió que hubieran cerrado antes de las seis.",
+      "Es una lástima que hayan suspendido la función.",
+      "Nos alegró que vinieras al encuentro.",
+      "Le molestó que no le hubiésemos avisado.",
+      "No me alegra que hayan rechazado tu propuesta.",
+      "¿Te sorprendió que hubieran cambiado el horario sin avisarte?",
+      "Siento que hayan cancelado tu cita.",
+      "Sintieron que nos hubiéramos ido antes de la reunión."
+    ]
+  }
+}

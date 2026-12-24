@@ -1,0 +1,339 @@
+{
+  "intro": "Connect an unreal past decision with a present consequence, or a present condition with a past result.",
+  "overview": {
+    "body": "Mixed conditionals combine different time frames. Si + pluperfect subjunctive with simple conditional describes a past event that would change the present. Si + imperfect subjunctive with perfect conditional can describe a stable present characteristic or situation that would have affected a past event. Mark the time frames explicitly to avoid ambiguity.",
+    "use_note": "Connect an unreal past decision with a present consequence, or a present condition with a past result."
+  },
+  "examples": [
+    {
+      "spanish": "Si hubiera aceptado la beca, ahora viviría en Granada.",
+      "english": "If I'd accepted the scholarship, I'd live in Granada now."
+    },
+    {
+      "spanish": "Si fuera más paciente, no habría discutido ayer.",
+      "english": "If I were more patient, I wouldn't have argued yesterday."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Past cause, present result",
+      "body": "Simple conditional places the result in the present even though the condition belongs to the past.",
+      "examples": [
+        {
+          "spanish": "Si hubiera aceptado la beca, ahora viviría en Granada.",
+          "english": "If I'd accepted the scholarship, I'd live in Granada now."
+        },
+        {
+          "spanish": "Si no hubiéramos vendido el coche, hoy tendríamos transporte.",
+          "english": "If we hadn't sold the car, we'd have transportation today."
+        }
+      ]
+    },
+    {
+      "heading": "Present characteristic, past result",
+      "body": "A stable present characteristic can be imagined differently to explain an unreal past outcome.",
+      "examples": [
+        {
+          "spanish": "Si fuera más paciente, no habría discutido ayer.",
+          "english": "If I were more patient, I wouldn't have argued yesterday."
+        },
+        {
+          "spanish": "Si supiera alemán, habría entendido aquella entrevista.",
+          "english": "If I knew German, I would have understood that interview."
+        }
+      ]
+    },
+    {
+      "heading": "Distinguishing mixed and past-only results",
+      "body": "Compare now or today with a completed event in the past to identify the time of the result.",
+      "examples": [
+        {
+          "spanish": "Si hubiese estudiado derecho, hoy sería abogado.",
+          "english": "If I'd studied law, I'd be a lawyer today."
+        },
+        {
+          "spanish": "Si hubiese estudiado aquel tema, habría aprobado el examen.",
+          "english": "If I'd studied that topic, I would have passed the exam."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Si no hubiéramos vendido el coche, hoy tendríamos transporte.",
+        "english": "If we hadn't sold the car, we'd have transportation today."
+      },
+      {
+        "spanish": "Si supiera alemán, habría entendido aquella entrevista.",
+        "english": "If I knew German, I would have understood that interview."
+      },
+      {
+        "spanish": "Si hubiese estudiado aquel tema, habría aprobado el examen.",
+        "english": "If I'd studied that topic, I would have passed the exam."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No tendríamos este problema ahora si hubiéramos revisado las cuentas.",
+        "english": "We wouldn't have this problem now if we'd reviewed the accounts."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Dónde vivirías hoy si hubieras aceptado aquella oferta?",
+        "english": "Where would you live now if you'd accepted that offer?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Si hubieran construido el puente, ahora _____ menos tráfico.",
+        "options": [
+          "habría",
+          "haya",
+          "hubiera habido"
+        ],
+        "answer": "Si hubieran construido el puente, ahora habría menos tráfico."
+      },
+      {
+        "prompt": "Si _____ menos impulsivo, no habría renunciado ayer.",
+        "options": [
+          "fui",
+          "fuera",
+          "seré"
+        ],
+        "answer": "Si fuera menos impulsivo, no habría renunciado ayer."
+      },
+      {
+        "prompt": "Si hubieras guardado la copia, hoy no _____ que empezar de cero.",
+        "options": [
+          "habrías tenido",
+          "tendrás",
+          "tendrías"
+        ],
+        "answer": "Si hubieras guardado la copia, hoy no tendrías que empezar de cero."
+      },
+      {
+        "prompt": "Si hubieran restaurado el edificio, hoy _____ una biblioteca.",
+        "options": [
+          "tendríamos",
+          "habríamos tenido",
+          "tendremos"
+        ],
+        "answer": "Si hubieran restaurado el edificio, hoy tendríamos una biblioteca."
+      },
+      {
+        "prompt": "Si _____ más organizado en general, ayer no habría olvidado la cita.",
+        "options": [
+          "fui",
+          "fuera",
+          "será"
+        ],
+        "answer": "Si fuera más organizado en general, ayer no habría olvidado la cita."
+      },
+      {
+        "prompt": "Si hubiera elegido otra carrera, ahora _____ en otro sector.",
+        "options": [
+          "habría trabajado",
+          "trabajará",
+          "trabajaría"
+        ],
+        "answer": "Si hubiera elegido otra carrera, ahora trabajaría en otro sector."
+      },
+      {
+        "prompt": "Si _____ francés, habría entendido la carta que recibí ayer.",
+        "options": [
+          "supiera",
+          "habría sabido",
+          "sabrá"
+        ],
+        "answer": "Si supiera francés, habría entendido la carta que recibí ayer."
+      },
+      {
+        "prompt": "Si no hubiéramos perdido aquel vuelo, en este momento _____ en casa.",
+        "options": [
+          "habríamos estado",
+          "estaríamos",
+          "estaremos"
+        ],
+        "answer": "Si no hubiéramos perdido aquel vuelo, en este momento estaríamos en casa."
+      },
+      {
+        "prompt": "Si _____ más pacientes, no habrían abandonado la negociación ayer.",
+        "options": [
+          "serán",
+          "fueron",
+          "fueran"
+        ],
+        "answer": "Si fueran más pacientes, no habrían abandonado la negociación ayer."
+      },
+      {
+        "prompt": "Si se hubiese reparado el equipo, ahora _____ con normalidad.",
+        "options": [
+          "funcionaría",
+          "habría funcionado entonces",
+          "funcionaría ayer"
+        ],
+        "answer": "Si se hubiese reparado el equipo, ahora funcionaría con normalidad."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Si yo _____ (conocer, stable present) el sistema, habría detectado ayer el error.",
+        "answer": "Si yo conociera el sistema, habría detectado ayer el error."
+      },
+      {
+        "prompt": "Si hubiera aprendido a programar antes, hoy _____ (poder) automatizarlo.",
+        "answer": "podría"
+      },
+      {
+        "prompt": "Si mi hermano _____ (tener, stable present) mejor orientación, no se habría perdido ayer.",
+        "answer": "tuviera"
+      },
+      {
+        "prompt": "Si hubiéramos alquilado otro local el año pasado, ahora _____ (pagar) menos.",
+        "answer": "pagaríamos"
+      },
+      {
+        "prompt": "Si _____ (ser, stable present) menos reservado, habría hablado ayer.",
+        "answer": "fuera"
+      },
+      {
+        "prompt": "Si no hubieras perdido aquella beca, hoy _____ (estudiar) en el extranjero.",
+        "answer": "estudiarías"
+      },
+      {
+        "prompt": "Si _____ (conocer, stable present) las normas, habría evitado ese error la semana pasada.",
+        "answer": "conociera"
+      },
+      {
+        "prompt": "Si el archivo se hubiera respaldado, ahora no _____ (tener, nosotros) que reconstruirlo.",
+        "answer": "tendríamos"
+      },
+      {
+        "prompt": "Si _____ (saber, stable present) conducir, habría alquilado un coche ayer.",
+        "answer": "supiera"
+      },
+      {
+        "prompt": "Si el municipio hubiera invertido antes, hoy _____ (existir) más rutas.",
+        "answer": "existirían"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "If I'd accepted the scholarship, I'd live in Granada now.",
+        "answer": "Si hubiera aceptado la beca, ahora viviría en Granada."
+      },
+      {
+        "prompt": "If I were more patient, I wouldn't have argued yesterday.",
+        "answer": "Si fuera más paciente, no habría discutido ayer."
+      },
+      {
+        "prompt": "If I'd studied law, I'd be a lawyer today.",
+        "answer": "Si hubiese estudiado derecho, hoy sería abogado."
+      },
+      {
+        "prompt": "If we hadn't sold the car, we'd have transportation today.",
+        "answer": "Si no hubiéramos vendido el coche, hoy tendríamos transporte."
+      },
+      {
+        "prompt": "If I knew German, I would have understood that interview.",
+        "answer": "Si supiera alemán, habría entendido aquella entrevista."
+      },
+      {
+        "prompt": "If I'd studied that topic, I would have passed the exam.",
+        "answer": "Si hubiese estudiado aquel tema, habría aprobado el examen."
+      },
+      {
+        "prompt": "We wouldn't have this problem now if we'd reviewed the accounts.",
+        "answer": "No tendríamos este problema ahora si hubiéramos revisado las cuentas."
+      },
+      {
+        "prompt": "Where would you live now if you'd accepted that offer?",
+        "answer": "¿Dónde vivirías hoy si hubieras aceptado aquella oferta?"
+      },
+      {
+        "prompt": "If we'd taken that job, we'd be in another city now.",
+        "answer": "Si hubiéramos aceptado aquel trabajo, ahora estaríamos en otra ciudad."
+      },
+      {
+        "prompt": "If I knew Italian, I would have applied last month.",
+        "answer": "Si supiera italiano, habría presentado la candidatura el mes pasado."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Past cause, present result",
+      "example": "Si hubiera aceptado la beca, ahora viviría en Granada.",
+      "translation": "If I'd accepted the scholarship, I'd live in Granada now."
+    },
+    {
+      "use": "Present characteristic, past result",
+      "example": "Si fuera más paciente, no habría discutido ayer.",
+      "translation": "If I were more patient, I wouldn't have argued yesterday."
+    },
+    {
+      "use": "Distinguishing mixed and past-only results",
+      "example": "Si hubiese estudiado derecho, hoy sería abogado.",
+      "translation": "If I'd studied law, I'd be a lawyer today."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Past cause, present result",
+      "example": "Si hubiera aceptado la beca, ahora viviría en Granada.",
+      "translation": "If I'd accepted the scholarship, I'd live in Granada now."
+    },
+    {
+      "pattern": "Present characteristic, past result",
+      "example": "Si fuera más paciente, no habría discutido ayer.",
+      "translation": "If I were more patient, I wouldn't have argued yesterday."
+    },
+    {
+      "pattern": "Distinguishing mixed and past-only results",
+      "example": "Si hubiese estudiado derecho, hoy sería abogado.",
+      "translation": "If I'd studied law, I'd be a lawyer today."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Si hubieran construido el puente, ahora habría menos tráfico.",
+      "Si fuera menos impulsivo, no habría renunciado ayer.",
+      "Si hubieras guardado la copia, hoy no tendrías que empezar de cero.",
+      "Si hubieran restaurado el edificio, hoy tendríamos una biblioteca.",
+      "Si fuera más organizado en general, ayer no habría olvidado la cita.",
+      "Si hubiera elegido otra carrera, ahora trabajaría en otro sector.",
+      "Si supiera francés, habría entendido la carta que recibí ayer.",
+      "Si no hubiéramos perdido aquel vuelo, en este momento estaríamos en casa.",
+      "Si fueran más pacientes, no habrían abandonado la negociación ayer.",
+      "Si se hubiese reparado el equipo, ahora funcionaría con normalidad."
+    ],
+    "complete": [
+      "Si yo conociera el sistema, habría detectado ayer el error.",
+      "podría",
+      "tuviera",
+      "pagaríamos",
+      "fuera",
+      "estudiarías",
+      "conociera",
+      "tendríamos",
+      "supiera",
+      "existirían"
+    ],
+    "translate": [
+      "Si hubiera aceptado la beca, ahora viviría en Granada.",
+      "Si fuera más paciente, no habría discutido ayer.",
+      "Si hubiese estudiado derecho, hoy sería abogado.",
+      "Si no hubiéramos vendido el coche, hoy tendríamos transporte.",
+      "Si supiera alemán, habría entendido aquella entrevista.",
+      "Si hubiese estudiado aquel tema, habría aprobado el examen.",
+      "No tendríamos este problema ahora si hubiéramos revisado las cuentas.",
+      "¿Dónde vivirías hoy si hubieras aceptado aquella oferta?",
+      "Si hubiéramos aceptado aquel trabajo, ahora estaríamos en otra ciudad.",
+      "Si supiera italiano, habría presentado la candidatura el mes pasado."
+    ]
+  }
+}

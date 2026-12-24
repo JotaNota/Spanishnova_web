@@ -1,0 +1,339 @@
+{
+  "intro": "Explain how an unreal past condition could have led to a different outcome.",
+  "overview": {
+    "body": "Use si + pluperfect subjunctive (hubiera or hubiese + participle) for an unreal or contrary-to-fact past condition. The usual result uses perfect conditional (habría + participle). A pluperfect subjunctive in the result is also accepted in this construction. Do not use conditional or indicative after conditional si to express this meaning.",
+    "use_note": "Explain how an unreal past condition could have led to a different outcome."
+  },
+  "examples": [
+    {
+      "spanish": "Si hubiera leído el contrato, habría detectado la cláusula.",
+      "english": "If I had read the contract, I would have spotted the clause."
+    },
+    {
+      "spanish": "Si el aviso hubiera llegado, nadie habría perdido la cita.",
+      "english": "If the notice had arrived, nobody would have missed the appointment."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Regrets about decisions",
+      "body": "The pluperfect subjunctive marks a counterfactual condition in the past.",
+      "examples": [
+        {
+          "spanish": "Si hubiera leído el contrato, habría detectado la cláusula.",
+          "english": "If I had read the contract, I would have spotted the clause."
+        },
+        {
+          "spanish": "Si hubiésemos reservado antes, habríamos pagado menos.",
+          "english": "If we had booked earlier, we would have paid less."
+        }
+      ]
+    },
+    {
+      "heading": "Alternative outcomes",
+      "body": "The result can follow or precede the conditional clause without changing its temporal relation.",
+      "examples": [
+        {
+          "spanish": "Si el aviso hubiera llegado, nadie habría perdido la cita.",
+          "english": "If the notice had arrived, nobody would have missed the appointment."
+        },
+        {
+          "spanish": "Habrían cambiado el procedimiento si hubieran conocido los problemas.",
+          "english": "They would have changed the procedure if they'd known about the problems."
+        }
+      ]
+    },
+    {
+      "heading": "Alternative expressions and accepted results",
+      "body": "De haber + participle can replace the conditional clause; hubiera in the result is another accepted possibility.",
+      "examples": [
+        {
+          "spanish": "De haberlo sabido, no habría firmado.",
+          "english": "Had I known, I wouldn't have signed."
+        },
+        {
+          "spanish": "Si me hubieras llamado, te hubiera ayudado.",
+          "english": "If you had called me, I would have helped you."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Si hubiésemos reservado antes, habríamos pagado menos.",
+        "english": "If we had booked earlier, we would have paid less."
+      },
+      {
+        "spanish": "Habrían cambiado el procedimiento si hubieran conocido los problemas.",
+        "english": "They would have changed the procedure if they'd known about the problems."
+      },
+      {
+        "spanish": "Si me hubieras llamado, te hubiera ayudado.",
+        "english": "If you had called me, I would have helped you."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No habríamos discutido si hubiéramos aclarado el plazo.",
+        "english": "We wouldn't have argued if we'd clarified the deadline."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué habría ocurrido si no hubieras aceptado la oferta?",
+        "english": "What would have happened if you hadn't accepted the offer?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Si _____ antes, habría conseguido plaza.",
+        "options": [
+          "hubiera llegado",
+          "habría llegado",
+          "llegaría"
+        ],
+        "answer": "Si hubiera llegado antes, habría conseguido plaza."
+      },
+      {
+        "prompt": "Si nos hubieran consultado, _____ otra fecha.",
+        "options": [
+          "propondremos",
+          "habríamos propuesto",
+          "hemos propuesto"
+        ],
+        "answer": "Si nos hubieran consultado, habríamos propuesto otra fecha."
+      },
+      {
+        "prompt": "De _____ el error, habría llamado.",
+        "options": [
+          "habría visto",
+          "haber ver",
+          "haber visto"
+        ],
+        "answer": "De haber visto el error, habría llamado."
+      },
+      {
+        "prompt": "Si _____ los datos, no habrías difundido esa cifra.",
+        "options": [
+          "hubieras comprobado",
+          "habrías comprobado",
+          "compruebas"
+        ],
+        "answer": "Si hubieras comprobado los datos, no habrías difundido esa cifra."
+      },
+      {
+        "prompt": "Si ella hubiera pedido ayuda, alguien la _____ .",
+        "options": [
+          "orientará",
+          "habría orientado",
+          "orienta"
+        ],
+        "answer": "Si ella hubiera pedido ayuda, alguien la habría orientado ."
+      },
+      {
+        "prompt": "Si no _____ el aviso, habríamos salido más tarde.",
+        "options": [
+          "habríamos visto",
+          "vemos",
+          "hubiésemos visto"
+        ],
+        "answer": "Si no hubiésemos visto el aviso, habríamos salido más tarde."
+      },
+      {
+        "prompt": "De haber tenido acceso, _____ los archivos.",
+        "options": [
+          "habría consultado",
+          "consultaré",
+          "consulto"
+        ],
+        "answer": "De haber tenido acceso, habría consultado los archivos."
+      },
+      {
+        "prompt": "Si _____ una copia, no habrían perdido el documento.",
+        "options": [
+          "habrían guardado",
+          "hubieran guardado",
+          "guardan"
+        ],
+        "answer": "Si hubieran guardado una copia, no habrían perdido el documento."
+      },
+      {
+        "prompt": "Habría negociado el precio si _____ margen.",
+        "options": [
+          "habría tenido",
+          "tengo",
+          "hubiera tenido"
+        ],
+        "answer": "Habría negociado el precio si hubiera tenido margen."
+      },
+      {
+        "prompt": "Si se hubiera aprobado la propuesta, el proyecto _____ antes.",
+        "options": [
+          "habría empezado",
+          "empezará",
+          "empieza"
+        ],
+        "answer": "Si se hubiera aprobado la propuesta, el proyecto habría empezado antes."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Si los vecinos _____ (presentar) la propuesta a tiempo, la comisión la habría evaluado.",
+        "answer": "Si los vecinos hubieran presentado la propuesta a tiempo, la comisión la habría evaluado."
+      },
+      {
+        "prompt": "Si el autobús _____ (pasar) a tiempo, habríamos llegado antes.",
+        "answer": "hubiera pasado"
+      },
+      {
+        "prompt": "Si nos hubieran avisado, no _____ (reservar, nosotros) mesa.",
+        "answer": "habríamos reservado"
+      },
+      {
+        "prompt": "Si _____ (leer, tú) el correo, habrías visto el cambio.",
+        "answer": "hubieras leído"
+      },
+      {
+        "prompt": "De _____ (conocer) la situación, habría intervenido.",
+        "answer": "haber conocido"
+      },
+      {
+        "prompt": "No habrían discutido si _____ (escuchar, ellos) ambas versiones.",
+        "answer": "hubieran escuchado"
+      },
+      {
+        "prompt": "Si ella hubiera conservado el recibo, _____ (poder) reclamar.",
+        "answer": "habría podido"
+      },
+      {
+        "prompt": "Si _____ (haber) conexión, habría enviado la solicitud.",
+        "answer": "hubiera habido"
+      },
+      {
+        "prompt": "Si hubieras comprobado el mapa, no te _____ (perder).",
+        "answer": "habrías perdido"
+      },
+      {
+        "prompt": "¿Qué habríais hecho si _____ (saber, vosotros) la verdad?",
+        "answer": "hubierais sabido"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "If I had read the contract, I would have spotted the clause.",
+        "answer": "Si hubiera leído el contrato, habría detectado la cláusula."
+      },
+      {
+        "prompt": "If the notice had arrived, nobody would have missed the appointment.",
+        "answer": "Si el aviso hubiera llegado, nadie habría perdido la cita."
+      },
+      {
+        "prompt": "Had I known, I wouldn't have signed.",
+        "answer": "De haberlo sabido, no habría firmado."
+      },
+      {
+        "prompt": "If we had booked earlier, we would have paid less.",
+        "answer": "Si hubiésemos reservado antes, habríamos pagado menos."
+      },
+      {
+        "prompt": "They would have changed the procedure if they'd known about the problems.",
+        "answer": "Habrían cambiado el procedimiento si hubieran conocido los problemas."
+      },
+      {
+        "prompt": "If you had called me, I would have helped you.",
+        "answer": "Si me hubieras llamado, te hubiera ayudado."
+      },
+      {
+        "prompt": "We wouldn't have argued if we'd clarified the deadline.",
+        "answer": "No habríamos discutido si hubiéramos aclarado el plazo."
+      },
+      {
+        "prompt": "What would have happened if you hadn't accepted the offer?",
+        "answer": "¿Qué habría ocurrido si no hubieras aceptado la oferta?"
+      },
+      {
+        "prompt": "If you'd warned me, I wouldn't have bought the tickets.",
+        "answer": "Si me hubieras avisado, no habría comprado las entradas."
+      },
+      {
+        "prompt": "Had the meeting been recorded, we would have had evidence.",
+        "answer": "Si se hubiera grabado la reunión, habríamos tenido pruebas."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Regrets about decisions",
+      "example": "Si hubiera leído el contrato, habría detectado la cláusula.",
+      "translation": "If I had read the contract, I would have spotted the clause."
+    },
+    {
+      "use": "Alternative outcomes",
+      "example": "Si el aviso hubiera llegado, nadie habría perdido la cita.",
+      "translation": "If the notice had arrived, nobody would have missed the appointment."
+    },
+    {
+      "use": "Alternative expressions and accepted results",
+      "example": "De haberlo sabido, no habría firmado.",
+      "translation": "Had I known, I wouldn't have signed."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Regrets about decisions",
+      "example": "Si hubiera leído el contrato, habría detectado la cláusula.",
+      "translation": "If I had read the contract, I would have spotted the clause."
+    },
+    {
+      "pattern": "Alternative outcomes",
+      "example": "Si el aviso hubiera llegado, nadie habría perdido la cita.",
+      "translation": "If the notice had arrived, nobody would have missed the appointment."
+    },
+    {
+      "pattern": "Alternative expressions and accepted results",
+      "example": "De haberlo sabido, no habría firmado.",
+      "translation": "Had I known, I wouldn't have signed."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Si hubiera llegado antes, habría conseguido plaza.",
+      "Si nos hubieran consultado, habríamos propuesto otra fecha.",
+      "De haber visto el error, habría llamado.",
+      "Si hubieras comprobado los datos, no habrías difundido esa cifra.",
+      "Si ella hubiera pedido ayuda, alguien la habría orientado .",
+      "Si no hubiésemos visto el aviso, habríamos salido más tarde.",
+      "De haber tenido acceso, habría consultado los archivos.",
+      "Si hubieran guardado una copia, no habrían perdido el documento.",
+      "Habría negociado el precio si hubiera tenido margen.",
+      "Si se hubiera aprobado la propuesta, el proyecto habría empezado antes."
+    ],
+    "complete": [
+      "Si los vecinos hubieran presentado la propuesta a tiempo, la comisión la habría evaluado.",
+      "hubiera pasado",
+      "habríamos reservado",
+      "hubieras leído",
+      "haber conocido",
+      "hubieran escuchado",
+      "habría podido",
+      "hubiera habido",
+      "habrías perdido",
+      "hubierais sabido"
+    ],
+    "translate": [
+      "Si hubiera leído el contrato, habría detectado la cláusula.",
+      "Si el aviso hubiera llegado, nadie habría perdido la cita.",
+      "De haberlo sabido, no habría firmado.",
+      "Si hubiésemos reservado antes, habríamos pagado menos.",
+      "Habrían cambiado el procedimiento si hubieran conocido los problemas.",
+      "Si me hubieras llamado, te hubiera ayudado.",
+      "No habríamos discutido si hubiéramos aclarado el plazo.",
+      "¿Qué habría ocurrido si no hubieras aceptado la oferta?",
+      "Si me hubieras avisado, no habría comprado las entradas.",
+      "Si se hubiera grabado la reunión, habríamos tenido pruebas."
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "intro": "Present an unintended event while identifying the person affected.",
+  "overview": {
+    "body": "In constructions such as se me cayó el vaso, the clitic me/te/le/nos/os/les identifies the affected person. The verb agrees with the subject that fell, broke or was forgotten. This framing can emphasize lack of intention without proving that nobody was responsible; contrast rompí el vaso with se me rompió el vaso.",
+    "use_note": "Present an unintended event while identifying the person affected."
+  },
+  "examples": [
+    {
+      "spanish": "Se me perdieron las llaves.",
+      "english": "I lost my keys unintentionally."
+    },
+    {
+      "spanish": "Se nos olvidó confirmar la reserva.",
+      "english": "We forgot to confirm the reservation."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Lost or damaged objects",
+      "body": "The affected person appears as a dative clitic while the damaged or lost object is the subject.",
+      "examples": [
+        {
+          "spanish": "Se me perdieron las llaves.",
+          "english": "I lost my keys unintentionally."
+        },
+        {
+          "spanish": "A Clara se le rompió la pantalla del móvil.",
+          "english": "Clara's phone screen broke."
+        }
+      ]
+    },
+    {
+      "heading": "Forgetting and oversights",
+      "body": "A similar structure frames missed appointments or forgotten tasks as unintended events.",
+      "examples": [
+        {
+          "spanish": "Se nos olvidó confirmar la reserva.",
+          "english": "We forgot to confirm the reservation."
+        },
+        {
+          "spanish": "Se les pasó el plazo de inscripción.",
+          "english": "They missed the registration deadline."
+        }
+      ]
+    },
+    {
+      "heading": "Agreement and affected person",
+      "body": "The verb agrees with the affected thing, not with the person experiencing the event.",
+      "examples": [
+        {
+          "spanish": "Se te cayó el vaso.",
+          "english": "You dropped the glass."
+        },
+        {
+          "spanish": "Se te cayeron los vasos.",
+          "english": "You dropped the glasses."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "A Clara se le rompió la pantalla del móvil.",
+        "english": "Clara's phone screen broke."
+      },
+      {
+        "spanish": "Se les pasó el plazo de inscripción.",
+        "english": "They missed the registration deadline."
+      },
+      {
+        "spanish": "Se te cayeron los vasos.",
+        "english": "You dropped the glasses."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No se me olvidaron los documentos.",
+        "english": "I didn't forget the documents."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Se os quedó la maleta en el hotel?",
+        "english": "Did you leave your suitcase at the hotel?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "A Marcos se le _____ las gafas.",
+        "options": [
+          "rompieron",
+          "rompió",
+          "rompiste"
+        ],
+        "answer": "A Marcos se le rompieron las gafas."
+      },
+      {
+        "prompt": "Se _____ olvidó llamar. (a nosotros)",
+        "options": [
+          "se",
+          "nos",
+          "los"
+        ],
+        "answer": "Se nos olvidó llamar. (a nosotros)"
+      },
+      {
+        "prompt": "Ayer se me _____ el billete.",
+        "options": [
+          "perdieron",
+          "perdimos",
+          "perdió"
+        ],
+        "answer": "Ayer se me perdió el billete."
+      },
+      {
+        "prompt": "Se me _____ la fecha de entrega.",
+        "options": [
+          "olvidó",
+          "olvidaron",
+          "olvidé"
+        ],
+        "answer": "Se me olvidó la fecha de entrega."
+      },
+      {
+        "prompt": "A Lucía se le _____ los documentos en la calle.",
+        "options": [
+          "cayó",
+          "cayeron",
+          "caiste"
+        ],
+        "answer": "A Lucía se le cayeron los documentos en la calle."
+      },
+      {
+        "prompt": "Se _____ pasó la hora. (a ti)",
+        "options": [
+          "se",
+          "la",
+          "te"
+        ],
+        "answer": "Se te pasó la hora. (a ti)"
+      },
+      {
+        "prompt": "A los técnicos se les _____ el aparato.",
+        "options": [
+          "estropeó",
+          "estropearon",
+          "estropeaste"
+        ],
+        "answer": "A los técnicos se les estropeó el aparato."
+      },
+      {
+        "prompt": "Se nos _____ los billetes en casa.",
+        "options": [
+          "quedó",
+          "quedaron",
+          "quedamos"
+        ],
+        "answer": "Se nos quedaron los billetes en casa."
+      },
+      {
+        "prompt": "Ayer se le _____ la taza.",
+        "options": [
+          "rompieron",
+          "rompimos",
+          "rompió"
+        ],
+        "answer": "Ayer se le rompió la taza."
+      },
+      {
+        "prompt": "¿Se os _____ las contraseñas?",
+        "options": [
+          "olvidaron",
+          "olvidó",
+          "olvidáis"
+        ],
+        "answer": "¿Se os olvidaron las contraseñas?"
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "A mis compañeros se les _____ (caer) los papeles.",
+        "answer": "A mis compañeros se les cayeron los papeles."
+      },
+      {
+        "prompt": "Se me _____ (derramar) el café.",
+        "answer": "derramó"
+      },
+      {
+        "prompt": "A Rosa se le _____ (perder) los recibos.",
+        "answer": "perdieron"
+      },
+      {
+        "prompt": "Se te _____ (romper) el paraguas.",
+        "answer": "rompió"
+      },
+      {
+        "prompt": "A nuestros vecinos se les _____ (quedar) las llaves dentro.",
+        "answer": "quedaron"
+      },
+      {
+        "prompt": "Se nos _____ (olvidar) registrar la hora.",
+        "answer": "olvidó"
+      },
+      {
+        "prompt": "A ustedes se les _____ (soltar) las correas.",
+        "answer": "soltaron"
+      },
+      {
+        "prompt": "Se me _____ (caer) dos sobres.",
+        "answer": "cayeron"
+      },
+      {
+        "prompt": "A Julia se le _____ (atascar) la impresora.",
+        "answer": "atascó"
+      },
+      {
+        "prompt": "Se os _____ (pasar) el plazo de entrega.",
+        "answer": "pasó"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "I lost my keys unintentionally.",
+        "answer": "Se me perdieron las llaves."
+      },
+      {
+        "prompt": "We forgot to confirm the reservation.",
+        "answer": "Se nos olvidó confirmar la reserva."
+      },
+      {
+        "prompt": "You dropped the glass.",
+        "answer": "Se te cayó el vaso."
+      },
+      {
+        "prompt": "Clara's phone screen broke.",
+        "answer": "A Clara se le rompió la pantalla del móvil."
+      },
+      {
+        "prompt": "They missed the registration deadline.",
+        "answer": "Se les pasó el plazo de inscripción."
+      },
+      {
+        "prompt": "You dropped the glasses.",
+        "answer": "Se te cayeron los vasos."
+      },
+      {
+        "prompt": "I didn't forget the documents.",
+        "answer": "No se me olvidaron los documentos."
+      },
+      {
+        "prompt": "Did you leave your suitcase at the hotel?",
+        "answer": "¿Se os quedó la maleta en el hotel?"
+      },
+      {
+        "prompt": "We accidentally left the keys inside.",
+        "answer": "Se nos quedaron las llaves dentro."
+      },
+      {
+        "prompt": "The papers accidentally fell from their hands.",
+        "answer": "Se les cayeron los papeles."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Lost or damaged objects",
+      "example": "Se me perdieron las llaves.",
+      "translation": "I lost my keys unintentionally."
+    },
+    {
+      "use": "Forgetting and oversights",
+      "example": "Se nos olvidó confirmar la reserva.",
+      "translation": "We forgot to confirm the reservation."
+    },
+    {
+      "use": "Agreement and affected person",
+      "example": "Se te cayó el vaso.",
+      "translation": "You dropped the glass."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Lost or damaged objects",
+      "example": "Se me perdieron las llaves.",
+      "translation": "I lost my keys unintentionally."
+    },
+    {
+      "pattern": "Forgetting and oversights",
+      "example": "Se nos olvidó confirmar la reserva.",
+      "translation": "We forgot to confirm the reservation."
+    },
+    {
+      "pattern": "Agreement and affected person",
+      "example": "Se te cayó el vaso.",
+      "translation": "You dropped the glass."
+    }
+  ],
+  "answers": {
+    "select": [
+      "A Marcos se le rompieron las gafas.",
+      "Se nos olvidó llamar. (a nosotros)",
+      "Ayer se me perdió el billete.",
+      "Se me olvidó la fecha de entrega.",
+      "A Lucía se le cayeron los documentos en la calle.",
+      "Se te pasó la hora. (a ti)",
+      "A los técnicos se les estropeó el aparato.",
+      "Se nos quedaron los billetes en casa.",
+      "Ayer se le rompió la taza.",
+      "¿Se os olvidaron las contraseñas?"
+    ],
+    "complete": [
+      "A mis compañeros se les cayeron los papeles.",
+      "derramó",
+      "perdieron",
+      "rompió",
+      "quedaron",
+      "olvidó",
+      "soltaron",
+      "cayeron",
+      "atascó",
+      "pasó"
+    ],
+    "translate": [
+      "Se me perdieron las llaves.",
+      "Se nos olvidó confirmar la reserva.",
+      "Se te cayó el vaso.",
+      "A Clara se le rompió la pantalla del móvil.",
+      "Se les pasó el plazo de inscripción.",
+      "Se te cayeron los vasos.",
+      "No se me olvidaron los documentos.",
+      "¿Se os quedó la maleta en el hotel?",
+      "Se nos quedaron las llaves dentro.",
+      "Se les cayeron los papeles."
+    ]
+  }
+}

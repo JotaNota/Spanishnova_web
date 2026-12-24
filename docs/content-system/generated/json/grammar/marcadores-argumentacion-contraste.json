@@ -1,0 +1,339 @@
+{
+  "intro": "Connect claims, contrast positions, qualify assertions and reformulate arguments.",
+  "overview": {
+    "body": "Connectors indicate relations between ideas, not simply decorative transitions. Sin embargo introduces an obstacle or contrast; en cambio contrasts alternatives; de hecho introduces supporting evidence or a correction; no obstante grants a point before qualifying it; por tanto signals a consequence. Punctuation depends on position and structure.",
+    "use_note": "Connect claims, contrast positions, qualify assertions and reformulate arguments."
+  },
+  "examples": [
+    {
+      "spanish": "El plan es viable; sin embargo, requiere más recursos.",
+      "english": "The plan is feasible; however, it requires more resources."
+    },
+    {
+      "spanish": "La demanda creció; de hecho, se duplicó en un año.",
+      "english": "Demand grew; in fact, it doubled in one year."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Objection and contrast",
+      "body": "Contrast connectors mark a competing fact or objection, without necessarily rejecting the original point.",
+      "examples": [
+        {
+          "spanish": "El plan es viable; sin embargo, requiere más recursos.",
+          "english": "The plan is feasible; however, it requires more resources."
+        },
+        {
+          "spanish": "En la sede norte aumentó la demanda; en cambio, en la sede sur disminuyó.",
+          "english": "Demand increased at the northern branch; by contrast, it decreased at the southern branch."
+        }
+      ]
+    },
+    {
+      "heading": "Evidence and reformulation",
+      "body": "De hecho supports or corrects a claim; es decir restates it in different words.",
+      "examples": [
+        {
+          "spanish": "La demanda creció; de hecho, se duplicó en un año.",
+          "english": "Demand grew; in fact, it doubled in one year."
+        },
+        {
+          "spanish": "El dato es orientativo, es decir, no permite una conclusión definitiva.",
+          "english": "The figure is indicative; in other words, it doesn't allow a definitive conclusion."
+        }
+      ]
+    },
+    {
+      "heading": "Consequence and qualification",
+      "body": "Por tanto marks a conclusion from previous information; aun así and no obstante restrict the inference.",
+      "examples": [
+        {
+          "spanish": "Los resultados no son comparables; por tanto, conviene limitar la conclusión.",
+          "english": "The results aren't comparable; therefore, the conclusion should be limited."
+        },
+        {
+          "spanish": "La muestra es pequeña; aun así, permite formular hipótesis.",
+          "english": "The sample is small; even so, it allows hypotheses to be formulated."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "En la sede norte aumentó la demanda; en cambio, en la sede sur disminuyó.",
+        "english": "Demand increased at the northern branch; by contrast, it decreased at the southern branch."
+      },
+      {
+        "spanish": "El dato es orientativo, es decir, no permite una conclusión definitiva.",
+        "english": "The figure is indicative; in other words, it doesn't allow a definitive conclusion."
+      },
+      {
+        "spanish": "La muestra es pequeña; aun así, permite formular hipótesis.",
+        "english": "The sample is small; even so, it allows hypotheses to be formulated."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "El informe no demuestra causalidad; no obstante, identifica una asociación.",
+        "english": "The report doesn't demonstrate causation; nevertheless, it identifies an association."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿La cifra representa a todos los usuarios o, por el contrario, solo a los encuestados?",
+        "english": "Does the figure represent all users or, on the contrary, only respondents?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "El servicio cuesta menos; _____, tarda el doble.",
+        "options": [
+          "sin embargo",
+          "por tanto",
+          "es decir"
+        ],
+        "answer": "El servicio cuesta menos; sin embargo, tarda el doble."
+      },
+      {
+        "prompt": "La medición fue inexacta; _____, no puede usarse como prueba definitiva.",
+        "options": [
+          "por el contrario",
+          "por tanto",
+          "de hecho"
+        ],
+        "answer": "La medición fue inexacta; por tanto, no puede usarse como prueba definitiva."
+      },
+      {
+        "prompt": "La demanda no bajó; _____, subió considerablemente.",
+        "options": [
+          "por tanto",
+          "en resumen",
+          "de hecho"
+        ],
+        "answer": "La demanda no bajó; de hecho, subió considerablemente."
+      },
+      {
+        "prompt": "El estudio es breve; _____, ofrece datos relevantes.",
+        "options": [
+          "no obstante",
+          "por tanto",
+          "es decir"
+        ],
+        "answer": "El estudio es breve; no obstante, ofrece datos relevantes."
+      },
+      {
+        "prompt": "La encuesta solo incluye socios; _____, hay que limitar las inferencias.",
+        "options": [
+          "en cambio",
+          "por tanto",
+          "por el contrario"
+        ],
+        "answer": "La encuesta solo incluye socios; por tanto, hay que limitar las inferencias."
+      },
+      {
+        "prompt": "La sede central creció; _____, la sucursal perdió usuarios.",
+        "options": [
+          "por tanto",
+          "en efecto",
+          "en cambio"
+        ],
+        "answer": "La sede central creció; en cambio, la sucursal perdió usuarios."
+      },
+      {
+        "prompt": "El presupuesto aumentó; _____, pasó de diez a veinte mil.",
+        "options": [
+          "de hecho",
+          "sin embargo",
+          "por el contrario"
+        ],
+        "answer": "El presupuesto aumentó; de hecho, pasó de diez a veinte mil."
+      },
+      {
+        "prompt": "La tarifa es mensual, _____, se paga cada mes.",
+        "options": [
+          "sin embargo",
+          "es decir",
+          "en cambio"
+        ],
+        "answer": "La tarifa es mensual, es decir, se paga cada mes."
+      },
+      {
+        "prompt": "La prueba fue difícil; _____, todos la completaron.",
+        "options": [
+          "por tanto",
+          "es decir",
+          "aun así"
+        ],
+        "answer": "La prueba fue difícil; aun así, todos la completaron."
+      },
+      {
+        "prompt": "Hay una explicación alternativa; _____, conviene no concluir todavía.",
+        "options": [
+          "por consiguiente",
+          "por el contrario",
+          "de hecho"
+        ],
+        "answer": "Hay una explicación alternativa; por consiguiente, conviene no concluir todavía."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Hay dos muestras: una incluye adultos; _____, la otra incluye adolescentes. (contrast)",
+        "answer": "Hay dos muestras: una incluye adultos; en cambio, la otra incluye adolescentes."
+      },
+      {
+        "prompt": "Los gastos subieron; el transporte, _____, costó menos. (contrast)",
+        "answer": "en cambio"
+      },
+      {
+        "prompt": "El archivo está incompleto; _____, no podemos auditarlo. (consequence)",
+        "answer": "por tanto"
+      },
+      {
+        "prompt": "La tasa no disminuyó; _____, creció tres puntos. (correction/support)",
+        "answer": "de hecho"
+      },
+      {
+        "prompt": "Se trata de un piloto, _____, una prueba limitada. (reformulation)",
+        "answer": "es decir"
+      },
+      {
+        "prompt": "Había poca financiación; _____, acabaron la obra. (concession)",
+        "answer": "aun así"
+      },
+      {
+        "prompt": "El resultado es prometedor; _____, requiere más pruebas. (objection)",
+        "answer": "sin embargo"
+      },
+      {
+        "prompt": "Los dos indicadores miden fenómenos distintos; _____, no deben sumarse sin justificación. (consequence)",
+        "answer": "por consiguiente"
+      },
+      {
+        "prompt": "La primera sede abrió antes; _____, la segunda amplió sus servicios. (contrast)",
+        "answer": "en cambio"
+      },
+      {
+        "prompt": "No hay un consenso pleno; _____, ambas partes aceptan discutir. (qualification)",
+        "answer": "no obstante"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The plan is feasible; however, it requires more resources.",
+        "answer": "El plan es viable; sin embargo, requiere más recursos."
+      },
+      {
+        "prompt": "Demand grew; in fact, it doubled in one year.",
+        "answer": "La demanda creció; de hecho, se duplicó en un año."
+      },
+      {
+        "prompt": "The results aren't comparable; therefore, the conclusion should be limited.",
+        "answer": "Los resultados no son comparables; por tanto, conviene limitar la conclusión."
+      },
+      {
+        "prompt": "Demand increased at the northern branch; by contrast, it decreased at the southern branch.",
+        "answer": "En la sede norte aumentó la demanda; en cambio, en la sede sur disminuyó."
+      },
+      {
+        "prompt": "The figure is indicative; in other words, it doesn't allow a definitive conclusion.",
+        "answer": "El dato es orientativo, es decir, no permite una conclusión definitiva."
+      },
+      {
+        "prompt": "The sample is small; even so, it allows hypotheses to be formulated.",
+        "answer": "La muestra es pequeña; aun así, permite formular hipótesis."
+      },
+      {
+        "prompt": "The report doesn't demonstrate causation; nevertheless, it identifies an association.",
+        "answer": "El informe no demuestra causalidad; no obstante, identifica una asociación."
+      },
+      {
+        "prompt": "Does the figure represent all users or, on the contrary, only respondents?",
+        "answer": "¿La cifra representa a todos los usuarios o, por el contrario, solo a los encuestados?"
+      },
+      {
+        "prompt": "The results are limited; nevertheless, they are useful.",
+        "answer": "Los resultados son limitados; no obstante, son útiles."
+      },
+      {
+        "prompt": "The sample is small; therefore, we cannot generalize.",
+        "answer": "La muestra es pequeña; por tanto, no podemos generalizar."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Objection and contrast",
+      "example": "El plan es viable; sin embargo, requiere más recursos.",
+      "translation": "The plan is feasible; however, it requires more resources."
+    },
+    {
+      "use": "Evidence and reformulation",
+      "example": "La demanda creció; de hecho, se duplicó en un año.",
+      "translation": "Demand grew; in fact, it doubled in one year."
+    },
+    {
+      "use": "Consequence and qualification",
+      "example": "Los resultados no son comparables; por tanto, conviene limitar la conclusión.",
+      "translation": "The results aren't comparable; therefore, the conclusion should be limited."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Objection and contrast",
+      "example": "El plan es viable; sin embargo, requiere más recursos.",
+      "translation": "The plan is feasible; however, it requires more resources."
+    },
+    {
+      "pattern": "Evidence and reformulation",
+      "example": "La demanda creció; de hecho, se duplicó en un año.",
+      "translation": "Demand grew; in fact, it doubled in one year."
+    },
+    {
+      "pattern": "Consequence and qualification",
+      "example": "Los resultados no son comparables; por tanto, conviene limitar la conclusión.",
+      "translation": "The results aren't comparable; therefore, the conclusion should be limited."
+    }
+  ],
+  "answers": {
+    "select": [
+      "El servicio cuesta menos; sin embargo, tarda el doble.",
+      "La medición fue inexacta; por tanto, no puede usarse como prueba definitiva.",
+      "La demanda no bajó; de hecho, subió considerablemente.",
+      "El estudio es breve; no obstante, ofrece datos relevantes.",
+      "La encuesta solo incluye socios; por tanto, hay que limitar las inferencias.",
+      "La sede central creció; en cambio, la sucursal perdió usuarios.",
+      "El presupuesto aumentó; de hecho, pasó de diez a veinte mil.",
+      "La tarifa es mensual, es decir, se paga cada mes.",
+      "La prueba fue difícil; aun así, todos la completaron.",
+      "Hay una explicación alternativa; por consiguiente, conviene no concluir todavía."
+    ],
+    "complete": [
+      "Hay dos muestras: una incluye adultos; en cambio, la otra incluye adolescentes.",
+      "en cambio",
+      "por tanto",
+      "de hecho",
+      "es decir",
+      "aun así",
+      "sin embargo",
+      "por consiguiente",
+      "en cambio",
+      "no obstante"
+    ],
+    "translate": [
+      "El plan es viable; sin embargo, requiere más recursos.",
+      "La demanda creció; de hecho, se duplicó en un año.",
+      "Los resultados no son comparables; por tanto, conviene limitar la conclusión.",
+      "En la sede norte aumentó la demanda; en cambio, en la sede sur disminuyó.",
+      "El dato es orientativo, es decir, no permite una conclusión definitiva.",
+      "La muestra es pequeña; aun así, permite formular hipótesis.",
+      "El informe no demuestra causalidad; no obstante, identifica una asociación.",
+      "¿La cifra representa a todos los usuarios o, por el contrario, solo a los encuestados?",
+      "Los resultados son limitados; no obstante, son útiles.",
+      "La muestra es pequeña; por tanto, no podemos generalizar."
+    ]
+  }
+}

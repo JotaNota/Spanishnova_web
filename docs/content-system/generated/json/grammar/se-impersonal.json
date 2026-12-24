@@ -1,0 +1,339 @@
+{
+  "intro": "Describe general practices, permissions and obligations without naming the agent.",
+  "overview": {
+    "body": "Impersonal se has no grammatical subject; the verb stays in the third-person singular. It occurs with intransitive verbs, linking verbs and transitives with a person introduced by personal a. Se puede and se debe with infinitives often express general permission or obligation; with a thing as subject, a passive-reflexive reading may instead show agreement.",
+    "use_note": "Describe general practices, permissions and obligations without naming the agent."
+  },
+  "examples": [
+    {
+      "spanish": "En esta sala se trabaja en silencio.",
+      "english": "People work quietly in this room."
+    },
+    {
+      "spanish": "Se entrevistó a tres candidatos.",
+      "english": "Three candidates were interviewed."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "General conduct and rules",
+      "body": "Use the third-person singular for general conduct or rules when there is no grammatical subject.",
+      "examples": [
+        {
+          "spanish": "En esta sala se trabaja en silencio.",
+          "english": "People work quietly in this room."
+        },
+        {
+          "spanish": "Se debe presentar una identificación.",
+          "english": "You must present identification."
+        }
+      ]
+    },
+    {
+      "heading": "Impersonal transitive with personal a",
+      "body": "Personal a introduces a human direct object in this impersonal construction; the verb stays singular.",
+      "examples": [
+        {
+          "spanish": "Se entrevistó a tres candidatos.",
+          "english": "Three candidates were interviewed."
+        },
+        {
+          "spanish": "Se atiende a los usuarios por orden de llegada.",
+          "english": "Users are served in order of arrival."
+        }
+      ]
+    },
+    {
+      "heading": "Impersonal reporting and evaluation",
+      "body": "Impersonal reporting formulas do not identify the speaker or source unless another phrase supplies it.",
+      "examples": [
+        {
+          "spanish": "Se dice que habrá cambios.",
+          "english": "It is said there will be changes."
+        },
+        {
+          "spanish": "Se considera importante conservar los recibos.",
+          "english": "It is considered important to keep receipts."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Se debe presentar una identificación.",
+        "english": "You must present identification."
+      },
+      {
+        "spanish": "Se atiende a los usuarios por orden de llegada.",
+        "english": "Users are served in order of arrival."
+      },
+      {
+        "spanish": "Se considera importante conservar los recibos.",
+        "english": "It is considered important to keep receipts."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "Aquí no se permite fumar.",
+        "english": "Smoking is not permitted here."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Se puede entrar sin cita?",
+        "english": "Can you enter without an appointment?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Se _____ a los solicitantes por correo.",
+        "options": [
+          "informó",
+          "informaron",
+          "informaste"
+        ],
+        "answer": "Se informó a los solicitantes por correo."
+      },
+      {
+        "prompt": "En esta oficina se _____ hasta las cuatro.",
+        "options": [
+          "trabajan",
+          "trabaja",
+          "trabajamos"
+        ],
+        "answer": "En esta oficina se trabaja hasta las cuatro."
+      },
+      {
+        "prompt": "Se _____ que faltan documentos.",
+        "options": [
+          "creen",
+          "creemos",
+          "cree"
+        ],
+        "answer": "Se cree que faltan documentos."
+      },
+      {
+        "prompt": "Se _____ a los pacientes por turno.",
+        "options": [
+          "atiende",
+          "atienden",
+          "atendemos"
+        ],
+        "answer": "Se atiende a los pacientes por turno."
+      },
+      {
+        "prompt": "En esta zona no se _____.",
+        "options": [
+          "fuman",
+          "fuma",
+          "fumamos"
+        ],
+        "answer": "En esta zona no se fuma."
+      },
+      {
+        "prompt": "Se _____ que la oficina abrirá el lunes.",
+        "options": [
+          "saben",
+          "sabemos",
+          "sabe"
+        ],
+        "answer": "Se sabe que la oficina abrirá el lunes."
+      },
+      {
+        "prompt": "Aquí se _____ a los niños a leer.",
+        "options": [
+          "enseña",
+          "enseñan",
+          "enseñamos"
+        ],
+        "answer": "Aquí se enseña a los niños a leer."
+      },
+      {
+        "prompt": "Se _____ a las familias afectadas.",
+        "options": [
+          "escucharon",
+          "escuchó",
+          "escuchamos"
+        ],
+        "answer": "Se escuchó a las familias afectadas."
+      },
+      {
+        "prompt": "En invierno se _____ temprano.",
+        "options": [
+          "cenan",
+          "cenamos",
+          "cena"
+        ],
+        "answer": "En invierno se cena temprano."
+      },
+      {
+        "prompt": "Se _____ de una incidencia administrativa.",
+        "options": [
+          "trata",
+          "tratan",
+          "tratamos"
+        ],
+        "answer": "Se trata de una incidencia administrativa."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Se _____ (recibir) a los visitantes en la entrada.",
+        "answer": "Se recibe a los visitantes en la entrada."
+      },
+      {
+        "prompt": "Se _____ (buscar) a los responsables del incidente.",
+        "answer": "busca"
+      },
+      {
+        "prompt": "En esta sala se _____ (hablar) en voz baja.",
+        "answer": "habla"
+      },
+      {
+        "prompt": "Se _____ (informar) a los vecinos de los cambios ayer.",
+        "answer": "informó"
+      },
+      {
+        "prompt": "Se _____ (vivir) bien en esta localidad.",
+        "answer": "vive"
+      },
+      {
+        "prompt": "Se _____ (invitar) a los expertos a la sesión ayer.",
+        "answer": "invitó"
+      },
+      {
+        "prompt": "No se _____ (poder) acceder sin autorización.",
+        "answer": "puede"
+      },
+      {
+        "prompt": "Durante el descanso se _____ (salir) al patio.",
+        "answer": "sale"
+      },
+      {
+        "prompt": "Se _____ (considerar) conveniente pedir una copia.",
+        "answer": "considera"
+      },
+      {
+        "prompt": "Se _____ (avisar) a los inscritos de la modificación ayer.",
+        "answer": "avisó"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "People work quietly in this room.",
+        "answer": "En esta sala se trabaja en silencio."
+      },
+      {
+        "prompt": "Three candidates were interviewed.",
+        "answer": "Se entrevistó a tres candidatos."
+      },
+      {
+        "prompt": "It is said there will be changes.",
+        "answer": "Se dice que habrá cambios."
+      },
+      {
+        "prompt": "You must present identification.",
+        "answer": "Se debe presentar una identificación."
+      },
+      {
+        "prompt": "Users are served in order of arrival.",
+        "answer": "Se atiende a los usuarios por orden de llegada."
+      },
+      {
+        "prompt": "It is considered important to keep receipts.",
+        "answer": "Se considera importante conservar los recibos."
+      },
+      {
+        "prompt": "Smoking is not permitted here.",
+        "answer": "Aquí no se permite fumar."
+      },
+      {
+        "prompt": "Can you enter without an appointment?",
+        "answer": "¿Se puede entrar sin cita?"
+      },
+      {
+        "prompt": "You cannot park here.",
+        "answer": "Aquí no se puede estacionar."
+      },
+      {
+        "prompt": "Applicants are interviewed on Mondays.",
+        "answer": "Se entrevista a los solicitantes los lunes."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "General conduct and rules",
+      "example": "En esta sala se trabaja en silencio.",
+      "translation": "People work quietly in this room."
+    },
+    {
+      "use": "Impersonal transitive with personal a",
+      "example": "Se entrevistó a tres candidatos.",
+      "translation": "Three candidates were interviewed."
+    },
+    {
+      "use": "Impersonal reporting and evaluation",
+      "example": "Se dice que habrá cambios.",
+      "translation": "It is said there will be changes."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "General conduct and rules",
+      "example": "En esta sala se trabaja en silencio.",
+      "translation": "People work quietly in this room."
+    },
+    {
+      "pattern": "Impersonal transitive with personal a",
+      "example": "Se entrevistó a tres candidatos.",
+      "translation": "Three candidates were interviewed."
+    },
+    {
+      "pattern": "Impersonal reporting and evaluation",
+      "example": "Se dice que habrá cambios.",
+      "translation": "It is said there will be changes."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Se informó a los solicitantes por correo.",
+      "En esta oficina se trabaja hasta las cuatro.",
+      "Se cree que faltan documentos.",
+      "Se atiende a los pacientes por turno.",
+      "En esta zona no se fuma.",
+      "Se sabe que la oficina abrirá el lunes.",
+      "Aquí se enseña a los niños a leer.",
+      "Se escuchó a las familias afectadas.",
+      "En invierno se cena temprano.",
+      "Se trata de una incidencia administrativa."
+    ],
+    "complete": [
+      "Se recibe a los visitantes en la entrada.",
+      "busca",
+      "habla",
+      "informó",
+      "vive",
+      "invitó",
+      "puede",
+      "sale",
+      "considera",
+      "avisó"
+    ],
+    "translate": [
+      "En esta sala se trabaja en silencio.",
+      "Se entrevistó a tres candidatos.",
+      "Se dice que habrá cambios.",
+      "Se debe presentar una identificación.",
+      "Se atiende a los usuarios por orden de llegada.",
+      "Se considera importante conservar los recibos.",
+      "Aquí no se permite fumar.",
+      "¿Se puede entrar sin cita?",
+      "Aquí no se puede estacionar.",
+      "Se entrevista a los solicitantes los lunes."
+    ]
+  }
+}

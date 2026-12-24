@@ -1,0 +1,339 @@
+{
+  "intro": "Use word order and focus constructions to highlight new or contrasted information.",
+  "overview": {
+    "body": "Spanish allows flexible order but choices are guided by discourse. A topic commonly appears first, while new information or the focus can appear toward the end. Contrastive fronting, left dislocation with a resumptive clitic, and cleft structures highlight specific elements; they do not all carry the same pragmatic effect.",
+    "use_note": "Use word order and focus constructions to highlight new or contrasted information."
+  },
+  "examples": [
+    {
+      "spanish": "En la reunión intervino la directora.",
+      "english": "The director spoke at the meeting."
+    },
+    {
+      "spanish": "El informe, lo revisamos mañana.",
+      "english": "As for the report, we'll review it tomorrow."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Topic and rightward focus",
+      "body": "Order helps move from given information to new information, often placed after the verb.",
+      "examples": [
+        {
+          "spanish": "En la reunión intervino la directora.",
+          "english": "The director spoke at the meeting."
+        },
+        {
+          "spanish": "Lo que falta es una copia certificada.",
+          "english": "What's missing is a certified copy."
+        }
+      ]
+    },
+    {
+      "heading": "Contrast and left dislocation",
+      "body": "A left-dislocated direct object is usually resumed with a matching clitic; contrastive focus highlights a distinction.",
+      "examples": [
+        {
+          "spanish": "El informe, lo revisamos mañana.",
+          "english": "As for the report, we'll review it tomorrow."
+        },
+        {
+          "spanish": "A Clara le enviaron el borrador, no a Luis.",
+          "english": "They sent the draft to Clara, not to Luis."
+        }
+      ]
+    },
+    {
+      "heading": "Clefts and emphasis",
+      "body": "Cleft constructions isolate one constituent and identify it as the important contrast.",
+      "examples": [
+        {
+          "spanish": "Fue el plazo lo que causó el problema.",
+          "english": "It was the deadline that caused the problem."
+        },
+        {
+          "spanish": "Es en el anexo donde aparece la cifra.",
+          "english": "It's in the appendix that the figure appears."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Lo que falta es una copia certificada.",
+        "english": "What's missing is a certified copy."
+      },
+      {
+        "spanish": "A Clara le enviaron el borrador, no a Luis.",
+        "english": "They sent the draft to Clara, not to Luis."
+      },
+      {
+        "spanish": "Es en el anexo donde aparece la cifra.",
+        "english": "It's in the appendix that the figure appears."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No fue el presupuesto lo que cambió, sino el calendario.",
+        "english": "It wasn't the budget that changed, but the schedule."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Qué fue lo que te hizo cambiar de opinión?",
+        "english": "What made you change your mind?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "El contrato, _____ firmamos ayer.",
+        "options": [
+          "lo",
+          "le",
+          "se"
+        ],
+        "answer": "El contrato, lo firmamos ayer."
+      },
+      {
+        "prompt": "Fue Marta _____ detectó el error.",
+        "options": [
+          "donde",
+          "quien",
+          "cuyo"
+        ],
+        "answer": "Fue Marta quien detectó el error."
+      },
+      {
+        "prompt": "Es en esta tabla _____ figuran los resultados.",
+        "options": [
+          "quien",
+          "cuyo",
+          "donde"
+        ],
+        "answer": "Es en esta tabla donde figuran los resultados."
+      },
+      {
+        "prompt": "Los recibos, ya _____ he archivado.",
+        "options": [
+          "los",
+          "les",
+          "las"
+        ],
+        "answer": "Los recibos, ya los he archivado."
+      },
+      {
+        "prompt": "Fue la directora _____ propuso la enmienda.",
+        "options": [
+          "donde",
+          "quien",
+          "cuyo"
+        ],
+        "answer": "Fue la directora quien propuso la enmienda."
+      },
+      {
+        "prompt": "Lo _____ interesa es el resultado, no el plazo.",
+        "options": [
+          "quien",
+          "donde",
+          "que"
+        ],
+        "answer": "Lo que interesa es el resultado, no el plazo."
+      },
+      {
+        "prompt": "Es por esa razón _____ nos retiramos.",
+        "options": [
+          "por la que",
+          "donde",
+          "quien"
+        ],
+        "answer": "Es por esa razón por la que nos retiramos."
+      },
+      {
+        "prompt": "A los vecinos _____ explicaron la decisión.",
+        "options": [
+          "los documentos",
+          "les",
+          "la"
+        ],
+        "answer": "A los vecinos les explicaron la decisión."
+      },
+      {
+        "prompt": "Fue el lunes _____ empezó el curso.",
+        "options": [
+          "quien",
+          "cuyo",
+          "cuando"
+        ],
+        "answer": "Fue el lunes cuando empezó el curso."
+      },
+      {
+        "prompt": "La documentación, _____ entregaré en persona.",
+        "options": [
+          "la",
+          "le",
+          "lo"
+        ],
+        "answer": "La documentación, la entregaré en persona."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Reformulate to focus on the date: Cambiaron la fecha, no el lugar.",
+        "answer": "Fue la fecha lo que cambiaron, no el lugar."
+      },
+      {
+        "prompt": "Estas cifras, _____ hemos comprobado dos veces.",
+        "answer": "las"
+      },
+      {
+        "prompt": "Fue la secretaria _____ resolvió la incidencia.",
+        "answer": "quien"
+      },
+      {
+        "prompt": "Lo _____ preocupa al equipo es la falta de datos.",
+        "answer": "que"
+      },
+      {
+        "prompt": "Es en mayo _____ se publicarán las bases.",
+        "answer": "cuando"
+      },
+      {
+        "prompt": "A Marta _____ concedieron la beca, no a su compañero.",
+        "answer": "le"
+      },
+      {
+        "prompt": "El expediente, _____ guardé en el armario.",
+        "answer": "lo"
+      },
+      {
+        "prompt": "Fue la falta de tiempo _____ impidió el acuerdo.",
+        "answer": "lo que"
+      },
+      {
+        "prompt": "Es en este barrio _____ quieren abrir la biblioteca.",
+        "answer": "donde"
+      },
+      {
+        "prompt": "Los formularios, _____ enviamos por correo.",
+        "answer": "los"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The director spoke at the meeting.",
+        "answer": "En la reunión intervino la directora."
+      },
+      {
+        "prompt": "As for the report, we'll review it tomorrow.",
+        "answer": "El informe, lo revisamos mañana."
+      },
+      {
+        "prompt": "It was the deadline that caused the problem.",
+        "answer": "Fue el plazo lo que causó el problema."
+      },
+      {
+        "prompt": "What's missing is a certified copy.",
+        "answer": "Lo que falta es una copia certificada."
+      },
+      {
+        "prompt": "They sent the draft to Clara, not to Luis.",
+        "answer": "A Clara le enviaron el borrador, no a Luis."
+      },
+      {
+        "prompt": "It's in the appendix that the figure appears.",
+        "answer": "Es en el anexo donde aparece la cifra."
+      },
+      {
+        "prompt": "It wasn't the budget that changed, but the schedule.",
+        "answer": "No fue el presupuesto lo que cambió, sino el calendario."
+      },
+      {
+        "prompt": "What made you change your mind?",
+        "answer": "¿Qué fue lo que te hizo cambiar de opinión?"
+      },
+      {
+        "prompt": "What we need is a clear explanation.",
+        "answer": "Lo que necesitamos es una explicación clara."
+      },
+      {
+        "prompt": "It was the residents who proposed the change.",
+        "answer": "Fueron los vecinos quienes propusieron el cambio."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Topic and rightward focus",
+      "example": "En la reunión intervino la directora.",
+      "translation": "The director spoke at the meeting."
+    },
+    {
+      "use": "Contrast and left dislocation",
+      "example": "El informe, lo revisamos mañana.",
+      "translation": "As for the report, we'll review it tomorrow."
+    },
+    {
+      "use": "Clefts and emphasis",
+      "example": "Fue el plazo lo que causó el problema.",
+      "translation": "It was the deadline that caused the problem."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Topic and rightward focus",
+      "example": "En la reunión intervino la directora.",
+      "translation": "The director spoke at the meeting."
+    },
+    {
+      "pattern": "Contrast and left dislocation",
+      "example": "El informe, lo revisamos mañana.",
+      "translation": "As for the report, we'll review it tomorrow."
+    },
+    {
+      "pattern": "Clefts and emphasis",
+      "example": "Fue el plazo lo que causó el problema.",
+      "translation": "It was the deadline that caused the problem."
+    }
+  ],
+  "answers": {
+    "select": [
+      "El contrato, lo firmamos ayer.",
+      "Fue Marta quien detectó el error.",
+      "Es en esta tabla donde figuran los resultados.",
+      "Los recibos, ya los he archivado.",
+      "Fue la directora quien propuso la enmienda.",
+      "Lo que interesa es el resultado, no el plazo.",
+      "Es por esa razón por la que nos retiramos.",
+      "A los vecinos les explicaron la decisión.",
+      "Fue el lunes cuando empezó el curso.",
+      "La documentación, la entregaré en persona."
+    ],
+    "complete": [
+      "Fue la fecha lo que cambiaron, no el lugar.",
+      "las",
+      "quien",
+      "que",
+      "cuando",
+      "le",
+      "lo",
+      "lo que",
+      "donde",
+      "los"
+    ],
+    "translate": [
+      "En la reunión intervino la directora.",
+      "El informe, lo revisamos mañana.",
+      "Fue el plazo lo que causó el problema.",
+      "Lo que falta es una copia certificada.",
+      "A Clara le enviaron el borrador, no a Luis.",
+      "Es en el anexo donde aparece la cifra.",
+      "No fue el presupuesto lo que cambió, sino el calendario.",
+      "¿Qué fue lo que te hizo cambiar de opinión?",
+      "Lo que necesitamos es una explicación clara.",
+      "Fueron los vecinos quienes propusieron el cambio."
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "intro": "Distinguish an action or process from its resulting state with ser and estar plus participle.",
+  "overview": {
+    "body": "Ser + participle forms a verbal passive: the subject receives the action, the participle agrees with it, and the agent can be introduced by por. Estar + participle describes a state, often resulting from an earlier action. Time expressions and context help distinguish a completed event from its continuing result.",
+    "use_note": "Distinguish an action or process from its resulting state with ser and estar plus participle."
+  },
+  "examples": [
+    {
+      "spanish": "La propuesta fue aprobada por la comisión.",
+      "english": "The proposal was approved by the committee."
+    },
+    {
+      "spanish": "La propuesta ya está aprobada.",
+      "english": "The proposal is already approved."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Passive action",
+      "body": "Ser plus participle describes an event, optionally identifying an agent with por.",
+      "examples": [
+        {
+          "spanish": "La propuesta fue aprobada por la comisión.",
+          "english": "The proposal was approved by the committee."
+        },
+        {
+          "spanish": "Los expedientes serán revisados mañana.",
+          "english": "The files will be reviewed tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Resulting state",
+      "body": "Estar plus participle highlights the condition of the subject at a given time.",
+      "examples": [
+        {
+          "spanish": "La propuesta ya está aprobada.",
+          "english": "The proposal is already approved."
+        },
+        {
+          "spanish": "Las puertas estaban cerradas cuando llegamos.",
+          "english": "The doors were closed when we arrived."
+        }
+      ]
+    },
+    {
+      "heading": "Contrast in a report",
+      "body": "Use temporal markers to distinguish what was done and the status that followed.",
+      "examples": [
+        {
+          "spanish": "El puente fue reparado el mes pasado.",
+          "english": "The bridge was repaired last month."
+        },
+        {
+          "spanish": "El puente está reparado y abierto al tráfico.",
+          "english": "The bridge is repaired and open to traffic."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Los expedientes serán revisados mañana.",
+        "english": "The files will be reviewed tomorrow."
+      },
+      {
+        "spanish": "Las puertas estaban cerradas cuando llegamos.",
+        "english": "The doors were closed when we arrived."
+      },
+      {
+        "spanish": "El puente está reparado y abierto al tráfico.",
+        "english": "The bridge is repaired and open to traffic."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "El informe no ha sido publicado todavía.",
+        "english": "The report hasn't been published yet."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Están firmadas todas las copias?",
+        "english": "Are all the copies signed?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "La carta _____ enviada ayer por la secretaria.",
+        "options": [
+          "fue",
+          "estaba",
+          "estará"
+        ],
+        "answer": "La carta fue enviada ayer por la secretaria."
+      },
+      {
+        "prompt": "Las cuentas ya _____ revisadas; podemos cerrar el ejercicio.",
+        "options": [
+          "son",
+          "están",
+          "fueron"
+        ],
+        "answer": "Las cuentas ya están revisadas; podemos cerrar el ejercicio."
+      },
+      {
+        "prompt": "El edificio _____ construido por una cooperativa en 1980.",
+        "options": [
+          "está",
+          "estaba",
+          "fue"
+        ],
+        "answer": "El edificio fue construido por una cooperativa en 1980."
+      },
+      {
+        "prompt": "La puerta _____ cerrada cuando llegamos.",
+        "options": [
+          "estaba",
+          "fue",
+          "será"
+        ],
+        "answer": "La puerta estaba cerrada cuando llegamos."
+      },
+      {
+        "prompt": "Los documentos _____ firmados ayer por la rectora.",
+        "options": [
+          "están",
+          "fueron",
+          "estaban"
+        ],
+        "answer": "Los documentos fueron firmados ayer por la rectora."
+      },
+      {
+        "prompt": "El camino ya _____ despejado.",
+        "options": [
+          "es",
+          "fue",
+          "está"
+        ],
+        "answer": "El camino ya está despejado."
+      },
+      {
+        "prompt": "Las propuestas _____ evaluadas la próxima semana por el jurado.",
+        "options": [
+          "serán",
+          "estuvieron",
+          "están"
+        ],
+        "answer": "Las propuestas serán evaluadas la próxima semana por el jurado."
+      },
+      {
+        "prompt": "La sala _____ decorada para la recepción y luce lista.",
+        "options": [
+          "es",
+          "está",
+          "será"
+        ],
+        "answer": "La sala está decorada para la recepción y luce lista."
+      },
+      {
+        "prompt": "El cuadro _____ restaurado en 1998 por una especialista.",
+        "options": [
+          "está",
+          "estaba",
+          "fue"
+        ],
+        "answer": "El cuadro fue restaurado en 1998 por una especialista."
+      },
+      {
+        "prompt": "Tras la operación, los archivos siguen _____ cifrados (state).",
+        "options": [
+          "estando",
+          "siendo publicados",
+          "ser"
+        ],
+        "answer": "Tras la operación, los archivos siguen estando cifrados (state)."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Las ventanas _____ (estar, present) abiertas desde esta mañana.",
+        "answer": "Las ventanas están abiertas desde esta mañana."
+      },
+      {
+        "prompt": "Las candidaturas _____ (ser, preterite) evaluadas por un comité.",
+        "answer": "fueron"
+      },
+      {
+        "prompt": "El museo _____ (estar, present) cerrado por reformas.",
+        "answer": "está"
+      },
+      {
+        "prompt": "La medida _____ (ser, future) anunciada mañana.",
+        "answer": "será"
+      },
+      {
+        "prompt": "Los estantes ya _____ (estar, present) ordenados.",
+        "answer": "están"
+      },
+      {
+        "prompt": "La sede _____ (ser, preterite) inaugurada por el alcalde.",
+        "answer": "fue"
+      },
+      {
+        "prompt": "Cuando llegué, las ventanas _____ (estar, imperfect) abiertas.",
+        "answer": "estaban"
+      },
+      {
+        "prompt": "El aviso _____ (ser, perfect present) publicado por la oficina técnica.",
+        "answer": "ha sido"
+      },
+      {
+        "prompt": "Las solicitudes _____ (estar, present) registradas en el sistema.",
+        "answer": "están"
+      },
+      {
+        "prompt": "Los expedientes _____ (ser, future) archivados el lunes por la secretaria.",
+        "answer": "serán"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The proposal was approved by the committee.",
+        "answer": "La propuesta fue aprobada por la comisión."
+      },
+      {
+        "prompt": "The proposal is already approved.",
+        "answer": "La propuesta ya está aprobada."
+      },
+      {
+        "prompt": "The bridge was repaired last month.",
+        "answer": "El puente fue reparado el mes pasado."
+      },
+      {
+        "prompt": "The files will be reviewed tomorrow.",
+        "answer": "Los expedientes serán revisados mañana."
+      },
+      {
+        "prompt": "The doors were closed when we arrived.",
+        "answer": "Las puertas estaban cerradas cuando llegamos."
+      },
+      {
+        "prompt": "The bridge is repaired and open to traffic.",
+        "answer": "El puente está reparado y abierto al tráfico."
+      },
+      {
+        "prompt": "The report hasn't been published yet.",
+        "answer": "El informe no ha sido publicado todavía."
+      },
+      {
+        "prompt": "Are all the copies signed?",
+        "answer": "¿Están firmadas todas las copias?"
+      },
+      {
+        "prompt": "The decision was communicated by the director.",
+        "answer": "La decisión fue comunicada por la directora."
+      },
+      {
+        "prompt": "The windows were repaired yesterday and are now sealed.",
+        "answer": "Las ventanas fueron reparadas ayer y ahora están selladas."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Passive action",
+      "example": "La propuesta fue aprobada por la comisión.",
+      "translation": "The proposal was approved by the committee."
+    },
+    {
+      "use": "Resulting state",
+      "example": "La propuesta ya está aprobada.",
+      "translation": "The proposal is already approved."
+    },
+    {
+      "use": "Contrast in a report",
+      "example": "El puente fue reparado el mes pasado.",
+      "translation": "The bridge was repaired last month."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Passive action",
+      "example": "La propuesta fue aprobada por la comisión.",
+      "translation": "The proposal was approved by the committee."
+    },
+    {
+      "pattern": "Resulting state",
+      "example": "La propuesta ya está aprobada.",
+      "translation": "The proposal is already approved."
+    },
+    {
+      "pattern": "Contrast in a report",
+      "example": "El puente fue reparado el mes pasado.",
+      "translation": "The bridge was repaired last month."
+    }
+  ],
+  "answers": {
+    "select": [
+      "La carta fue enviada ayer por la secretaria.",
+      "Las cuentas ya están revisadas; podemos cerrar el ejercicio.",
+      "El edificio fue construido por una cooperativa en 1980.",
+      "La puerta estaba cerrada cuando llegamos.",
+      "Los documentos fueron firmados ayer por la rectora.",
+      "El camino ya está despejado.",
+      "Las propuestas serán evaluadas la próxima semana por el jurado.",
+      "La sala está decorada para la recepción y luce lista.",
+      "El cuadro fue restaurado en 1998 por una especialista.",
+      "Tras la operación, los archivos siguen estando cifrados (state)."
+    ],
+    "complete": [
+      "Las ventanas están abiertas desde esta mañana.",
+      "fueron",
+      "está",
+      "será",
+      "están",
+      "fue",
+      "estaban",
+      "ha sido",
+      "están",
+      "serán"
+    ],
+    "translate": [
+      "La propuesta fue aprobada por la comisión.",
+      "La propuesta ya está aprobada.",
+      "El puente fue reparado el mes pasado.",
+      "Los expedientes serán revisados mañana.",
+      "Las puertas estaban cerradas cuando llegamos.",
+      "El puente está reparado y abierto al tráfico.",
+      "El informe no ha sido publicado todavía.",
+      "¿Están firmadas todas las copias?",
+      "La decisión fue comunicada por la directora.",
+      "Las ventanas fueron reparadas ayer y ahora están selladas."
+    ]
+  }
+}

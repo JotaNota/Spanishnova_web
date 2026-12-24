@@ -1,0 +1,339 @@
+{
+  "intro": "Choose indicative or subjunctive after aunque according to how the concession is presented.",
+  "overview": {
+    "body": "Aunque + indicative usually presents the concessive information as asserted or established. Aunque + subjunctive can present a possibility, unknown fact, or known information treated as irrelevant to the conclusion. Compare a confirmed obstacle with a hypothetical one; the same situation may allow different moods if the speaker's stance changes.",
+    "use_note": "Choose indicative or subjunctive after aunque according to how the concession is presented."
+  },
+  "examples": [
+    {
+      "spanish": "Aunque el trayecto es largo, merece la pena.",
+      "english": "Although the journey is long, it's worth it."
+    },
+    {
+      "spanish": "Aunque llueva mañana, iremos.",
+      "english": "Even if it rains tomorrow, we'll go."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Asserted fact",
+      "body": "Indicative usually presents the obstacle as a fact that the speaker asserts.",
+      "examples": [
+        {
+          "spanish": "Aunque el trayecto es largo, merece la pena.",
+          "english": "Although the journey is long, it's worth it."
+        },
+        {
+          "spanish": "Aunque no obtuvieron financiación, continuaron el proyecto.",
+          "english": "Although they did not obtain funding, they continued the project."
+        }
+      ]
+    },
+    {
+      "heading": "Hypothetical concession",
+      "body": "Subjunctive is used when the obstacle is hypothetical or not established.",
+      "examples": [
+        {
+          "spanish": "Aunque llueva mañana, iremos.",
+          "english": "Even if it rains tomorrow, we'll go."
+        },
+        {
+          "spanish": "Aunque ofrecieran más dinero, no aceptaría.",
+          "english": "Even if they offered more money, I wouldn't accept."
+        }
+      ]
+    },
+    {
+      "heading": "Known but irrelevant information",
+      "body": "Subjunctive can also downplay a known obstacle as irrelevant to the conclusion.",
+      "examples": [
+        {
+          "spanish": "Aunque tengas razón, no podemos cambiar el plazo.",
+          "english": "Even if you're right, we can't change the deadline."
+        },
+        {
+          "spanish": "Aunque sea caro, es la única opción que queda.",
+          "english": "Expensive though it is, it's the only option left."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "Aunque no obtuvieron financiación, continuaron el proyecto.",
+        "english": "Although they did not obtain funding, they continued the project."
+      },
+      {
+        "spanish": "Aunque ofrecieran más dinero, no aceptaría.",
+        "english": "Even if they offered more money, I wouldn't accept."
+      },
+      {
+        "spanish": "Aunque sea caro, es la única opción que queda.",
+        "english": "Expensive though it is, it's the only option left."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No desistiré aunque surjan obstáculos.",
+        "english": "I won't give up even if obstacles arise."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Vendrías aunque tuvieras que esperar?",
+        "english": "Would you come even if you had to wait?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "Aunque _____ tarde ahora mismo (fact), la oficina sigue abierta.",
+        "options": [
+          "es",
+          "sea",
+          "será"
+        ],
+        "answer": "Aunque es tarde ahora mismo (fact), la oficina sigue abierta."
+      },
+      {
+        "prompt": "Aunque mañana _____ (possibility), saldré.",
+        "options": [
+          "llovía",
+          "llueva",
+          "llueve"
+        ],
+        "answer": "Aunque mañana llueva (possibility), saldré."
+      },
+      {
+        "prompt": "Aunque me _____ un aumento (hypothetical), no aceptaría.",
+        "options": [
+          "ofrecieron",
+          "ofrecen",
+          "ofrecieran"
+        ],
+        "answer": "Aunque me ofrecieran un aumento (hypothetical), no aceptaría."
+      },
+      {
+        "prompt": "Aunque la cifra _____ exacta (known fact), no incluye todos los casos.",
+        "options": [
+          "es",
+          "sea",
+          "sería"
+        ],
+        "answer": "Aunque la cifra es exacta (known fact), no incluye todos los casos."
+      },
+      {
+        "prompt": "Aunque _____ una oferta mañana (uncertain), no cambiaré de opinión.",
+        "options": [
+          "recibí",
+          "reciba",
+          "recibía"
+        ],
+        "answer": "Aunque reciba una oferta mañana (uncertain), no cambiaré de opinión."
+      },
+      {
+        "prompt": "Aunque el comité _____ el texto (confirmed), quedan dudas.",
+        "options": [
+          "apruebe",
+          "aprobaría",
+          "aprobó"
+        ],
+        "answer": "Aunque el comité aprobó el texto (confirmed), quedan dudas."
+      },
+      {
+        "prompt": "Aunque ellos _____ en contra (hypothetical), lo debatiríamos.",
+        "options": [
+          "estuvieran",
+          "estuvieron",
+          "están"
+        ],
+        "answer": "Aunque ellos estuvieran en contra (hypothetical), lo debatiríamos."
+      },
+      {
+        "prompt": "Aunque el camino _____ largo (as a fact), fuimos andando.",
+        "options": [
+          "sea",
+          "era",
+          "será"
+        ],
+        "answer": "Aunque el camino era largo (as a fact), fuimos andando."
+      },
+      {
+        "prompt": "Aunque te _____ (irrelevant possibility), mantendremos el acuerdo.",
+        "options": [
+          "molestó",
+          "molestaba",
+          "moleste"
+        ],
+        "answer": "Aunque te moleste (irrelevant possibility), mantendremos el acuerdo."
+      },
+      {
+        "prompt": "Aunque no _____ disponibilidad mañana (uncertain), llamaremos.",
+        "options": [
+          "haya",
+          "hubo",
+          "había"
+        ],
+        "answer": "Aunque no haya disponibilidad mañana (uncertain), llamaremos."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "Aunque el presupuesto _____ (ser, asserted fact) limitado, el equipo terminó el trabajo.",
+        "answer": "Aunque el presupuesto era limitado, el equipo terminó el trabajo."
+      },
+      {
+        "prompt": "Aunque la reunión _____ (ser, confirmed past fact) larga, participaron todos.",
+        "answer": "fue"
+      },
+      {
+        "prompt": "Aunque los precios _____ (subir, hypothetical future), mantendremos la reserva.",
+        "answer": "suban"
+      },
+      {
+        "prompt": "Aunque los datos _____ (ser, current asserted fact) incompletos, indican una tendencia.",
+        "answer": "son"
+      },
+      {
+        "prompt": "Aunque ella _____ (discrepar, hypothetical), podríamos hablar.",
+        "answer": "discrepara"
+      },
+      {
+        "prompt": "Aunque nos _____ (ofrecer, uncertain future) otro local, preferimos este.",
+        "answer": "ofrezcan"
+      },
+      {
+        "prompt": "Aunque el equipo _____ (ganar, confirmed past fact), no celebraron.",
+        "answer": "ganó"
+      },
+      {
+        "prompt": "Aunque la entrega _____ (retrasarse, possibility), hay margen.",
+        "answer": "se retrase"
+      },
+      {
+        "prompt": "Aunque los informes _____ (coincidir, asserted present fact), revisaremos la metodología.",
+        "answer": "coinciden"
+      },
+      {
+        "prompt": "Aunque ustedes no _____ (estar, hypothetical) disponibles, buscaríamos una solución.",
+        "answer": "estuvieran"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "Although the journey is long, it's worth it.",
+        "answer": "Aunque el trayecto es largo, merece la pena."
+      },
+      {
+        "prompt": "Even if it rains tomorrow, we'll go.",
+        "answer": "Aunque llueva mañana, iremos."
+      },
+      {
+        "prompt": "Even if you're right, we can't change the deadline.",
+        "answer": "Aunque tengas razón, no podemos cambiar el plazo."
+      },
+      {
+        "prompt": "Although they did not obtain funding, they continued the project.",
+        "answer": "Aunque no obtuvieron financiación, continuaron el proyecto."
+      },
+      {
+        "prompt": "Even if they offered more money, I wouldn't accept.",
+        "answer": "Aunque ofrecieran más dinero, no aceptaría."
+      },
+      {
+        "prompt": "Expensive though it is, it's the only option left.",
+        "answer": "Aunque sea caro, es la única opción que queda."
+      },
+      {
+        "prompt": "I won't give up even if obstacles arise.",
+        "answer": "No desistiré aunque surjan obstáculos."
+      },
+      {
+        "prompt": "Would you come even if you had to wait?",
+        "answer": "¿Vendrías aunque tuvieras que esperar?"
+      },
+      {
+        "prompt": "Even if they disagree, we'll present the proposal.",
+        "answer": "Aunque no estén de acuerdo, presentaremos la propuesta."
+      },
+      {
+        "prompt": "Even if the deadline is extended, the team won't finish on time.",
+        "answer": "Aunque se amplíe el plazo, el equipo no terminará a tiempo."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Asserted fact",
+      "example": "Aunque el trayecto es largo, merece la pena.",
+      "translation": "Although the journey is long, it's worth it."
+    },
+    {
+      "use": "Hypothetical concession",
+      "example": "Aunque llueva mañana, iremos.",
+      "translation": "Even if it rains tomorrow, we'll go."
+    },
+    {
+      "use": "Known but irrelevant information",
+      "example": "Aunque tengas razón, no podemos cambiar el plazo.",
+      "translation": "Even if you're right, we can't change the deadline."
+    }
+  ],
+  "comparison": [
+    {
+      "pattern": "Asserted fact",
+      "example": "Aunque el trayecto es largo, merece la pena.",
+      "translation": "Although the journey is long, it's worth it."
+    },
+    {
+      "pattern": "Hypothetical concession",
+      "example": "Aunque llueva mañana, iremos.",
+      "translation": "Even if it rains tomorrow, we'll go."
+    },
+    {
+      "pattern": "Known but irrelevant information",
+      "example": "Aunque tengas razón, no podemos cambiar el plazo.",
+      "translation": "Even if you're right, we can't change the deadline."
+    }
+  ],
+  "answers": {
+    "select": [
+      "Aunque es tarde ahora mismo (fact), la oficina sigue abierta.",
+      "Aunque mañana llueva (possibility), saldré.",
+      "Aunque me ofrecieran un aumento (hypothetical), no aceptaría.",
+      "Aunque la cifra es exacta (known fact), no incluye todos los casos.",
+      "Aunque reciba una oferta mañana (uncertain), no cambiaré de opinión.",
+      "Aunque el comité aprobó el texto (confirmed), quedan dudas.",
+      "Aunque ellos estuvieran en contra (hypothetical), lo debatiríamos.",
+      "Aunque el camino era largo (as a fact), fuimos andando.",
+      "Aunque te moleste (irrelevant possibility), mantendremos el acuerdo.",
+      "Aunque no haya disponibilidad mañana (uncertain), llamaremos."
+    ],
+    "complete": [
+      "Aunque el presupuesto era limitado, el equipo terminó el trabajo.",
+      "fue",
+      "suban",
+      "son",
+      "discrepara",
+      "ofrezcan",
+      "ganó",
+      "se retrase",
+      "coinciden",
+      "estuvieran"
+    ],
+    "translate": [
+      "Aunque el trayecto es largo, merece la pena.",
+      "Aunque llueva mañana, iremos.",
+      "Aunque tengas razón, no podemos cambiar el plazo.",
+      "Aunque no obtuvieron financiación, continuaron el proyecto.",
+      "Aunque ofrecieran más dinero, no aceptaría.",
+      "Aunque sea caro, es la única opción que queda.",
+      "No desistiré aunque surjan obstáculos.",
+      "¿Vendrías aunque tuvieras que esperar?",
+      "Aunque no estén de acuerdo, presentaremos la propuesta.",
+      "Aunque se amplíe el plazo, el equipo no terminará a tiempo."
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "intro": "Retell statements and questions while preserving their meaning and source.",
+  "overview": {
+    "body": "With statements, use a reporting verb plus que; for yes/no questions, use si, and for open questions retain the interrogative word and its accent. In a past report, tense, pronouns and deictic expressions depend on the reporter's perspective. Maintain distinctions between facts, claims and uncertainty by choosing a suitable reporting verb.",
+    "use_note": "Retell statements and questions while preserving their meaning and source."
+  },
+  "examples": [
+    {
+      "spanish": "La directora afirmó que el presupuesto había aumentado.",
+      "english": "The director stated that the budget had increased."
+    },
+    {
+      "spanish": "Nos preguntaron si habíamos presentado la solicitud.",
+      "english": "They asked whether we had submitted the application."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Statements and source attribution",
+      "body": "Choose a reporting verb that preserves the speaker’s degree of certainty; negar que normally selects subjunctive.",
+      "examples": [
+        {
+          "spanish": "La directora afirmó que el presupuesto había aumentado.",
+          "english": "The director stated that the budget had increased."
+        },
+        {
+          "spanish": "El portavoz negó que se hubiera alcanzado un acuerdo.",
+          "english": "The spokesperson denied that an agreement had been reached."
+        }
+      ]
+    },
+    {
+      "heading": "Yes/no questions",
+      "body": "Use si to report yes/no questions without direct question punctuation.",
+      "examples": [
+        {
+          "spanish": "Nos preguntaron si habíamos presentado la solicitud.",
+          "english": "They asked whether we had submitted the application."
+        },
+        {
+          "spanish": "Quiso saber si todavía quedaban plazas.",
+          "english": "She wanted to know whether spaces remained."
+        }
+      ]
+    },
+    {
+      "heading": "Open questions and viewpoint",
+      "body": "Preserve the interrogative accent in indirect questions and adapt temporal expressions where needed.",
+      "examples": [
+        {
+          "spanish": "Le pregunté cuándo se publicaría la resolución.",
+          "english": "I asked when the decision would be published."
+        },
+        {
+          "spanish": "El periodista quiso saber por qué se había retrasado la obra.",
+          "english": "The journalist wanted to know why the construction had been delayed."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "El portavoz negó que se hubiera alcanzado un acuerdo.",
+        "english": "The spokesperson denied that an agreement had been reached."
+      },
+      {
+        "spanish": "Quiso saber si todavía quedaban plazas.",
+        "english": "She wanted to know whether spaces remained."
+      },
+      {
+        "spanish": "El periodista quiso saber por qué se había retrasado la obra.",
+        "english": "The journalist wanted to know why the construction had been delayed."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No explicó por qué había cambiado de opinión.",
+        "english": "He didn't explain why he had changed his mind."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Te preguntó qué documentos faltaban?",
+        "english": "Did she ask which documents were missing?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "El entrevistador preguntó _____ habían revisado los datos.",
+        "options": [
+          "si",
+          "que",
+          "aunque"
+        ],
+        "answer": "El entrevistador preguntó si habían revisado los datos."
+      },
+      {
+        "prompt": "La autora sostuvo _____ su conclusión seguía siendo válida.",
+        "options": [
+          "si",
+          "que",
+          "porque"
+        ],
+        "answer": "La autora sostuvo que su conclusión seguía siendo válida."
+      },
+      {
+        "prompt": "Quiso saber _____ habían excluido del estudio. (person)",
+        "options": [
+          "a quien",
+          "donde",
+          "a quién"
+        ],
+        "answer": "Quiso saber a quién habían excluido del estudio. (person)"
+      },
+      {
+        "prompt": "Le preguntaron _____ había obtenido la información.",
+        "options": [
+          "cómo",
+          "como",
+          "que"
+        ],
+        "answer": "Le preguntaron cómo había obtenido la información."
+      },
+      {
+        "prompt": "La gestora confirmó _____ habían recibido la solicitud.",
+        "options": [
+          "si",
+          "que",
+          "cuando"
+        ],
+        "answer": "La gestora confirmó que habían recibido la solicitud."
+      },
+      {
+        "prompt": "Quería saber _____ quedaban plazas disponibles.",
+        "options": [
+          "que",
+          "por que",
+          "si"
+        ],
+        "answer": "Quería saber si quedaban plazas disponibles."
+      },
+      {
+        "prompt": "El entrevistador preguntó _____ documentos faltaban.",
+        "options": [
+          "qué",
+          "que",
+          "cuya"
+        ],
+        "answer": "El entrevistador preguntó qué documentos faltaban."
+      },
+      {
+        "prompt": "El testigo negó que _____ visto el accidente.",
+        "options": [
+          "había",
+          "hubiera",
+          "habrá"
+        ],
+        "answer": "El testigo negó que hubiera visto el accidente."
+      },
+      {
+        "prompt": "Nos informaron _____ la medida entraría en vigor en junio.",
+        "options": [
+          "de si",
+          "de cuando",
+          "de que"
+        ],
+        "answer": "Nos informaron de que la medida entraría en vigor en junio."
+      },
+      {
+        "prompt": "Quiso saber _____ habría una nueva reunión.",
+        "options": [
+          "cuándo",
+          "cuando",
+          "cuyo"
+        ],
+        "answer": "Quiso saber cuándo habría una nueva reunión."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "«¿A qué hora se publicará?», preguntó. Report from later.",
+        "answer": "Preguntó a qué hora se publicaría."
+      },
+      {
+        "prompt": "«¿Has recibido la carta?». Me preguntó _____ había recibido la carta.",
+        "answer": "si"
+      },
+      {
+        "prompt": "«¿Quién firmó el acta?». Preguntó _____ había firmado el acta.",
+        "answer": "quién"
+      },
+      {
+        "prompt": "«La oficina cerrará mañana». Informó de que la oficina _____ (cerrar) al día siguiente.",
+        "answer": "cerraría"
+      },
+      {
+        "prompt": "«No vi el incidente». Negó que _____ (ver) el incidente.",
+        "answer": "hubiera visto"
+      },
+      {
+        "prompt": "«¿Qué buscas?». Me preguntó _____ buscaba.",
+        "answer": "qué"
+      },
+      {
+        "prompt": "«Vivo aquí desde enero». Desde otra ciudad, explicó que vivía _____ desde enero.",
+        "answer": "allí"
+      },
+      {
+        "prompt": "«¿Cuánto costará?». Quisieron saber _____ costaría.",
+        "answer": "cuánto"
+      },
+      {
+        "prompt": "«Ya hemos entregado la copia». Confirmaron que ya _____ (entregar) la copia.",
+        "answer": "habían entregado"
+      },
+      {
+        "prompt": "«¿Por qué cambiaste de opinión?». Me preguntó _____ había cambiado de opinión.",
+        "answer": "por qué"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The director stated that the budget had increased.",
+        "answer": "La directora afirmó que el presupuesto había aumentado."
+      },
+      {
+        "prompt": "They asked whether we had submitted the application.",
+        "answer": "Nos preguntaron si habíamos presentado la solicitud."
+      },
+      {
+        "prompt": "I asked when the decision would be published.",
+        "answer": "Le pregunté cuándo se publicaría la resolución."
+      },
+      {
+        "prompt": "The spokesperson denied that an agreement had been reached.",
+        "answer": "El portavoz negó que se hubiera alcanzado un acuerdo."
+      },
+      {
+        "prompt": "She wanted to know whether spaces remained.",
+        "answer": "Quiso saber si todavía quedaban plazas."
+      },
+      {
+        "prompt": "The journalist wanted to know why the construction had been delayed.",
+        "answer": "El periodista quiso saber por qué se había retrasado la obra."
+      },
+      {
+        "prompt": "He didn't explain why he had changed his mind.",
+        "answer": "No explicó por qué había cambiado de opinión."
+      },
+      {
+        "prompt": "Did she ask which documents were missing?",
+        "answer": "¿Te preguntó qué documentos faltaban?"
+      },
+      {
+        "prompt": "She denied that she had received the notice.",
+        "answer": "Negó que hubiera recibido el aviso."
+      },
+      {
+        "prompt": "The journalist asked whether the data had been verified.",
+        "answer": "El periodista preguntó si se habían verificado los datos."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Statements and source attribution",
+      "example": "La directora afirmó que el presupuesto había aumentado.",
+      "translation": "The director stated that the budget had increased."
+    },
+    {
+      "use": "Yes/no questions",
+      "example": "Nos preguntaron si habíamos presentado la solicitud.",
+      "translation": "They asked whether we had submitted the application."
+    },
+    {
+      "use": "Open questions and viewpoint",
+      "example": "Le pregunté cuándo se publicaría la resolución.",
+      "translation": "I asked when the decision would be published."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Statements and source attribution",
+      "example": "La directora afirmó que el presupuesto había aumentado.",
+      "translation": "The director stated that the budget had increased."
+    },
+    {
+      "pattern": "Yes/no questions",
+      "example": "Nos preguntaron si habíamos presentado la solicitud.",
+      "translation": "They asked whether we had submitted the application."
+    },
+    {
+      "pattern": "Open questions and viewpoint",
+      "example": "Le pregunté cuándo se publicaría la resolución.",
+      "translation": "I asked when the decision would be published."
+    }
+  ],
+  "answers": {
+    "select": [
+      "El entrevistador preguntó si habían revisado los datos.",
+      "La autora sostuvo que su conclusión seguía siendo válida.",
+      "Quiso saber a quién habían excluido del estudio. (person)",
+      "Le preguntaron cómo había obtenido la información.",
+      "La gestora confirmó que habían recibido la solicitud.",
+      "Quería saber si quedaban plazas disponibles.",
+      "El entrevistador preguntó qué documentos faltaban.",
+      "El testigo negó que hubiera visto el accidente.",
+      "Nos informaron de que la medida entraría en vigor en junio.",
+      "Quiso saber cuándo habría una nueva reunión."
+    ],
+    "complete": [
+      "Preguntó a qué hora se publicaría.",
+      "si",
+      "quién",
+      "cerraría",
+      "hubiera visto",
+      "qué",
+      "allí",
+      "cuánto",
+      "habían entregado",
+      "por qué"
+    ],
+    "translate": [
+      "La directora afirmó que el presupuesto había aumentado.",
+      "Nos preguntaron si habíamos presentado la solicitud.",
+      "Le pregunté cuándo se publicaría la resolución.",
+      "El portavoz negó que se hubiera alcanzado un acuerdo.",
+      "Quiso saber si todavía quedaban plazas.",
+      "El periodista quiso saber por qué se había retrasado la obra.",
+      "No explicó por qué había cambiado de opinión.",
+      "¿Te preguntó qué documentos faltaban?",
+      "Negó que hubiera recibido el aviso.",
+      "El periodista preguntó si se habían verificado los datos."
+    ]
+  }
+}

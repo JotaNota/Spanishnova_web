@@ -1,0 +1,339 @@
+{
+  "intro": "Report commands, requests, recommendations and prohibitions without direct quotation.",
+  "overview": {
+    "body": "Use pedir, ordenar, exigir, recomendar or prohibir plus que and subjunctive. A present reporting verb usually selects present subjunctive; a past reporting verb often selects imperfect subjunctive. Adjust the person of the subordinate verb and object pronouns. An infinitive may work when the recipient is clear (me pidió salir).",
+    "use_note": "Report commands, requests, recommendations and prohibitions without direct quotation."
+  },
+  "examples": [
+    {
+      "spanish": "El tutor me pidió que revisara las referencias.",
+      "english": "The tutor asked me to review the references."
+    },
+    {
+      "spanish": "El inspector ordenó que cerraran la sala.",
+      "english": "The inspector ordered them to close the room."
+    }
+  ],
+  "uses": [
+    {
+      "heading": "Requests and recommendations",
+      "body": "Use que plus subjunctive after pedir or recomendar to report a desired action.",
+      "examples": [
+        {
+          "spanish": "El tutor me pidió que revisara las referencias.",
+          "english": "The tutor asked me to review the references."
+        },
+        {
+          "spanish": "La asesora recomendó que solicitáramos una copia.",
+          "english": "The adviser recommended that we request a copy."
+        }
+      ]
+    },
+    {
+      "heading": "Commands and prohibitions",
+      "body": "Commands, prohibitions and demands also take subjunctive in the reported clause.",
+      "examples": [
+        {
+          "spanish": "El inspector ordenó que cerraran la sala.",
+          "english": "The inspector ordered them to close the room."
+        },
+        {
+          "spanish": "La coordinadora prohibió que se publicaran los datos personales.",
+          "english": "The coordinator forbade personal data from being published."
+        }
+      ]
+    },
+    {
+      "heading": "Pronouns and present reporting",
+      "body": "Adjust object pronouns to the reporter’s relationship to the original speaker and recipient.",
+      "examples": [
+        {
+          "spanish": "Me pide que le envíe el documento.",
+          "english": "He asks me to send him the document."
+        },
+        {
+          "spanish": "La jefa nos aconsejó no divulgar el borrador.",
+          "english": "The boss advised us not to disclose the draft."
+        }
+      ]
+    }
+  ],
+  "sentences": {
+    "affirmative": [
+      {
+        "spanish": "La asesora recomendó que solicitáramos una copia.",
+        "english": "The adviser recommended that we request a copy."
+      },
+      {
+        "spanish": "La coordinadora prohibió que se publicaran los datos personales.",
+        "english": "The coordinator forbade personal data from being published."
+      },
+      {
+        "spanish": "La jefa nos aconsejó no divulgar el borrador.",
+        "english": "The boss advised us not to disclose the draft."
+      }
+    ],
+    "negative": [
+      {
+        "spanish": "No nos exigieron que entregáramos la solicitud ese día.",
+        "english": "They didn't require us to submit the application that day."
+      }
+    ],
+    "questions": [
+      {
+        "spanish": "¿Te pidió que no lo comentaras con nadie?",
+        "english": "Did she ask you not to mention it to anyone?"
+      }
+    ]
+  },
+  "exercises": {
+    "select": [
+      {
+        "prompt": "«No me llames», me pidió Ana. Me pidió que no _____.",
+        "options": [
+          "la llamara",
+          "me llamaba",
+          "la llamaré"
+        ],
+        "answer": "«No me llames», me pidió Ana. Me pidió que no la llamara."
+      },
+      {
+        "prompt": "La oficina exige que los interesados _____ el formulario.",
+        "options": [
+          "firman",
+          "firmen",
+          "firmarán"
+        ],
+        "answer": "La oficina exige que los interesados firmen el formulario."
+      },
+      {
+        "prompt": "El director ordenó que _____ las ventanas.",
+        "options": [
+          "cerraban",
+          "cerrarán",
+          "cerraran"
+        ],
+        "answer": "El director ordenó que cerraran las ventanas."
+      },
+      {
+        "prompt": "La responsable nos pide que _____ puntuales.",
+        "options": [
+          "seamos",
+          "somos",
+          "seremos"
+        ],
+        "answer": "La responsable nos pide que seamos puntuales."
+      },
+      {
+        "prompt": "Le rogaron que no _____ el borrador.",
+        "options": [
+          "difundía",
+          "difundiera",
+          "difundirá"
+        ],
+        "answer": "Le rogaron que no difundiera el borrador."
+      },
+      {
+        "prompt": "El médico recomendó que _____ una segunda consulta.",
+        "options": [
+          "solicitábamos",
+          "solicitaremos",
+          "solicitáramos"
+        ],
+        "answer": "El médico recomendó que solicitáramos una segunda consulta."
+      },
+      {
+        "prompt": "Me aconsejaron _____ una copia.",
+        "options": [
+          "guardar",
+          "guardé",
+          "guardo"
+        ],
+        "answer": "Me aconsejaron guardar una copia."
+      },
+      {
+        "prompt": "La comisión exigió que _____ las fuentes.",
+        "options": [
+          "identificaban",
+          "identificaran",
+          "identificarán"
+        ],
+        "answer": "La comisión exigió que identificaran las fuentes."
+      },
+      {
+        "prompt": "«No entres». Me pidió que no _____.",
+        "options": [
+          "entraba",
+          "entraré",
+          "entrara"
+        ],
+        "answer": "«No entres». Me pidió que no entrara."
+      },
+      {
+        "prompt": "«Envíeme el recibo». El cliente me pide que _____ envíe el recibo.",
+        "options": [
+          "le",
+          "me",
+          "se lo le"
+        ],
+        "answer": "«Envíeme el recibo». El cliente me pide que le envíe el recibo."
+      }
+    ],
+    "complete": [
+      {
+        "prompt": "«Tráiganme las copias», nos pidió el director.",
+        "answer": "El director nos pidió que le lleváramos las copias."
+      },
+      {
+        "prompt": "«Esperen fuera». Les ordenaron que _____ (esperar) fuera.",
+        "answer": "esperaran"
+      },
+      {
+        "prompt": "«Devuélveme el libro». Me pidió que _____ devolviera el libro.",
+        "answer": "le"
+      },
+      {
+        "prompt": "«No firmen». Les aconsejó que no _____ (firmar).",
+        "answer": "firmaran"
+      },
+      {
+        "prompt": "«Explíquenlo». Nos pide que lo _____ (explicar).",
+        "answer": "expliquemos"
+      },
+      {
+        "prompt": "«Trae una copia mañana». Me solicitó que _____ (llevar) una copia al día siguiente.",
+        "answer": "llevara"
+      },
+      {
+        "prompt": "«No compartan datos». La institución exige que no _____ (compartir) datos.",
+        "answer": "compartan"
+      },
+      {
+        "prompt": "«Comprueba el saldo». Me sugirieron que _____ (comprobar) el saldo.",
+        "answer": "comprobara"
+      },
+      {
+        "prompt": "«Hagan una pausa». El profesor ordenó que _____ (hacer) una pausa.",
+        "answer": "hicieran"
+      },
+      {
+        "prompt": "«No hablen de esto». Nos pidió que no _____ (hablar) de eso.",
+        "answer": "habláramos"
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The tutor asked me to review the references.",
+        "answer": "El tutor me pidió que revisara las referencias."
+      },
+      {
+        "prompt": "The inspector ordered them to close the room.",
+        "answer": "El inspector ordenó que cerraran la sala."
+      },
+      {
+        "prompt": "He asks me to send him the document.",
+        "answer": "Me pide que le envíe el documento."
+      },
+      {
+        "prompt": "The adviser recommended that we request a copy.",
+        "answer": "La asesora recomendó que solicitáramos una copia."
+      },
+      {
+        "prompt": "The coordinator forbade personal data from being published.",
+        "answer": "La coordinadora prohibió que se publicaran los datos personales."
+      },
+      {
+        "prompt": "The boss advised us not to disclose the draft.",
+        "answer": "La jefa nos aconsejó no divulgar el borrador."
+      },
+      {
+        "prompt": "They didn't require us to submit the application that day.",
+        "answer": "No nos exigieron que entregáramos la solicitud ese día."
+      },
+      {
+        "prompt": "Did she ask you not to mention it to anyone?",
+        "answer": "¿Te pidió que no lo comentaras con nadie?"
+      },
+      {
+        "prompt": "They recommended that I request an extension.",
+        "answer": "Me recomendaron que solicitara una prórroga."
+      },
+      {
+        "prompt": "The committee asked us not to disclose the documents.",
+        "answer": "La comisión nos pidió que no divulgáramos los documentos."
+      }
+    ]
+  },
+  "wrap_up": [
+    {
+      "use": "Requests and recommendations",
+      "example": "El tutor me pidió que revisara las referencias.",
+      "translation": "The tutor asked me to review the references."
+    },
+    {
+      "use": "Commands and prohibitions",
+      "example": "El inspector ordenó que cerraran la sala.",
+      "translation": "The inspector ordered them to close the room."
+    },
+    {
+      "use": "Pronouns and present reporting",
+      "example": "Me pide que le envíe el documento.",
+      "translation": "He asks me to send him the document."
+    }
+  ],
+  "structure": [
+    {
+      "pattern": "Requests and recommendations",
+      "example": "El tutor me pidió que revisara las referencias.",
+      "translation": "The tutor asked me to review the references."
+    },
+    {
+      "pattern": "Commands and prohibitions",
+      "example": "El inspector ordenó que cerraran la sala.",
+      "translation": "The inspector ordered them to close the room."
+    },
+    {
+      "pattern": "Pronouns and present reporting",
+      "example": "Me pide que le envíe el documento.",
+      "translation": "He asks me to send him the document."
+    }
+  ],
+  "answers": {
+    "select": [
+      "«No me llames», me pidió Ana. Me pidió que no la llamara.",
+      "La oficina exige que los interesados firmen el formulario.",
+      "El director ordenó que cerraran las ventanas.",
+      "La responsable nos pide que seamos puntuales.",
+      "Le rogaron que no difundiera el borrador.",
+      "El médico recomendó que solicitáramos una segunda consulta.",
+      "Me aconsejaron guardar una copia.",
+      "La comisión exigió que identificaran las fuentes.",
+      "«No entres». Me pidió que no entrara.",
+      "«Envíeme el recibo». El cliente me pide que le envíe el recibo."
+    ],
+    "complete": [
+      "El director nos pidió que le lleváramos las copias.",
+      "esperaran",
+      "le",
+      "firmaran",
+      "expliquemos",
+      "llevara",
+      "compartan",
+      "comprobara",
+      "hicieran",
+      "habláramos"
+    ],
+    "translate": [
+      "El tutor me pidió que revisara las referencias.",
+      "El inspector ordenó que cerraran la sala.",
+      "Me pide que le envíe el documento.",
+      "La asesora recomendó que solicitáramos una copia.",
+      "La coordinadora prohibió que se publicaran los datos personales.",
+      "La jefa nos aconsejó no divulgar el borrador.",
+      "No nos exigieron que entregáramos la solicitud ese día.",
+      "¿Te pidió que no lo comentaras con nadie?",
+      "Me recomendaron que solicitara una prórroga.",
+      "La comisión nos pidió que no divulgáramos los documentos."
+    ]
+  }
+}
