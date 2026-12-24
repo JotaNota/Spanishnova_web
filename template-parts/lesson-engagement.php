@@ -1,0 +1,43 @@
+<?php
+if (!defined('ABSPATH')) exit;
+$url = get_permalink($post_id);
+if (post_password_required($post_id)) return;
+?>
+<section class="sn-engagement" aria-label="Lesson actions" data-sn-lesson data-id="<?php echo esc_attr($post_id); ?>" data-title="<?php echo esc_attr(get_the_title($post_id)); ?>" data-url="<?php echo esc_url($url); ?>">
+  <div class="sn-engagement-actions" data-sn-js hidden>
+    <button type="button" data-sn-action="saved" aria-pressed="false">Save</button>
+    <button type="button" data-sn-action="completed" aria-pressed="false">Mark complete</button>
+    <button type="button" data-sn-share>Share</button>
+    <button type="button" data-sn-print>Print</button>
+  </div>
+  <p class="sn-engagement-status" data-sn-status role="status"></p>
+  <?php if ($related) : $suggestions = spanishnova_related_lessons($post_id); ?>
+    <?php if ($suggestions) : ?>
+      <nav class="sn-engagement-related" aria-label="Related lessons">
+        <h2>Explore more lessons</h2>
+        <ul><?php foreach ($suggestions as $suggestion) : ?>
+          <li><a href="<?php echo esc_url(get_permalink($suggestion)); ?>"><?php echo esc_html(get_the_title($suggestion)); ?> →</a></li>
+        <?php endforeach; ?></ul>
+      </nav>
+    <?php endif; ?>
+  <?php endif; ?>
+  <?php $archive = get_post_type_archive_link(get_post_type($post_id)); if ($archive) : ?>
+    <a href="<?php echo esc_url($archive); ?>">Browse more lessons →</a>
+  <?php endif; ?>
+  <?php $report_status = $_GET['sn_report'] ?? ''; ?>
+  <details class="sn-engagement-report" id="sn-report" <?php if (in_array($report_status, ['sent','error'], true)) echo 'open'; ?>>
+    <summary>Report an error</summary>
+    <?php if ($report_status === 'sent') : ?><p role="status">Your report was submitted. Thank you.</p>
+    <?php elseif ($report_status === 'error') : ?><p role="status">Unable to send the report. Please try again or contact us.</p><?php endif; ?>
+    <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
+      <input type="hidden" name="action" value="sn_report">
+      <input type="hidden" name="lesson_id" value="<?php echo esc_attr($post_id); ?>">
+      <?php wp_nonce_field('sn_report_' . $post_id, 'sn_report_nonce'); ?>
+      <div class="sn-engagement-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label for="sn-report-detail">What needs correcting?</label>
+      <textarea id="sn-report-detail" name="detail" required maxlength="3000" rows="4"></textarea>
+      <button type="submit">Send report</button>
+    </form>
+  </details>
+  <?php comments_template(); ?>
+</section>

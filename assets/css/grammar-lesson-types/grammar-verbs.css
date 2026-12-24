@@ -2,7 +2,7 @@
 .sn-grammar-page .sn-post-content .sn-grammar-verb-lesson {
   --gv-ink: #192a34;
   --gv-muted: #53666d;
-  --gv-accent: #0e6160;
+  --gv-accent:var(--sn-category-grammar);
   --gv-line: #d9e0e3;
   --gv-pale: #f3f7f7;
   --gv-warm: #fff3eb;

@@ -76,7 +76,7 @@ $sn_skills = [
   ['Readings','Reading','Texts and reading comprehension','Short stories, news, dialogues','readings'],
   ['Conversations','Speaking','Learn to communicate in context','At a restaurant, meeting people','conversations'],
   ['Practice','Exercises',"Exercises to apply what you've learned",'Quizzes, matching, fill in the blanks','practice'],
-  ['Resources','Teachers','Worksheets and teaching materials','Printable PDFs, lesson plans','resources'],
+  ['Resources','Teachers','Worksheets and teaching materials','Printable PDFs, lesson plans','resource'],
 ];
 ?>
 <main class="sn-home">
@@ -137,7 +137,7 @@ $sn_skills = [
   ?>
   <section class="sn-home-section" aria-labelledby="sn-level-heading">
     <h2 id="sn-level-heading">Learn by level</h2>
-    <p class="sn-home-section-intro">Browse learning routes by level.</p>
+    <p class="sn-home-section-intro">Browse learning routes by level. <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Find your level →</a></p>
     <div class="sn-home-levels">
       <?php foreach ($sn_levels as $sn_level) : ?>
         <?php
@@ -184,12 +184,10 @@ $sn_skills = [
     <div class="sn-home-skill-grid">
       <?php foreach ($sn_skills as $sn_skill) : ?>
         <?php [$sn_title,$sn_tag,$sn_desc,$sn_example,$sn_type] = $sn_skill; ?>
-        <a class="sn-home-skill" href="<?php echo esc_url(get_post_type_archive_link($sn_type) ?: home_url('/' . $sn_type . '/')); ?>">
-          <span class="sn-home-skill-tag"><?php echo esc_html($sn_tag); ?></span>
+        <a class="sn-home-skill" data-content-type="<?php echo esc_attr($sn_type); ?>" href="<?php echo esc_url(get_post_type_archive_link($sn_type) ?: home_url('/' . ($sn_type === 'resource' ? 'resources' : $sn_type) . '/')); ?>">
           <h3><?php echo esc_html($sn_title); ?></h3>
           <p><?php echo esc_html($sn_desc); ?></p>
           <span class="sn-home-skill-example">e.g. <?php echo esc_html($sn_example); ?></span>
-          <span class="sn-home-skill-go">Explore →</span>
         </a>
       <?php endforeach; ?>
     </div>

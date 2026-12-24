@@ -5,7 +5,7 @@
 .panel {
   background: var(--paper);
   border: 1px solid var(--border);
-  border-radius: 24px;
+  border-radius:var(--sn-radius-card);
   padding: 28px;
   box-shadow: 0 8px 20px rgba(31, 27, 24, 0.05);
   margin-bottom: 18px;
@@ -262,7 +262,7 @@ body.single-conversations {
 
 .sn-lesson-cta {
   padding: 28px;
-  border-radius: 12px;
+  border-radius:var(--sn-radius-card);
   background: #1f5e59;
   color: #fff;
 }
@@ -589,3 +589,6 @@ body.single-conversations {
     grid-template-columns: 1fr;
   }
 }
+
+@media(max-width:700px){.sn-post-content table:not(.sn-conj-table){display:block;max-width:100%;overflow-x:auto}.sn-post-content :where(td,th){overflow-wrap:break-word}.sn-conj-table{display:block;max-width:100%;overflow-x:auto}.sn-conj-table th{width:auto;white-space:normal}.sn-conj-table input{max-width:100%;width:105px}.sn-conj-feedback{min-width:65px}}
+.sn-grammar-page .sn-meta-row .sn-pill{font-size:12px;color:var(--sn-action)}

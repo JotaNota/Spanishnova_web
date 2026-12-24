@@ -23,6 +23,7 @@
       $flashcard_meaning = get_post_meta($post_id, '_sn_flashcard_meaning', true);
       $next_lesson_id = absint(get_post_meta($post_id, '_sn_next_lesson_id', true));
       $next_lesson = $next_lesson_id ? get_post($next_lesson_id) : null;
+      if ($next_lesson && ($next_lesson->post_status !== 'publish' || (int)$next_lesson->ID === (int)$post_id || !in_array($next_lesson->post_type, spanishnova_lesson_types(), true))) $next_lesson = null;
 
       $youtube_id = '';
 
@@ -122,7 +123,7 @@
       };
 
       $continue_practicing = $get_topic_recommendations('practice', 1, array());
-      $related_lessons = $get_topic_recommendations('grammar', 3, array($post_id));
+      $related_lessons = spanishnova_related_lessons($post_id, 3, $next_lesson_id ? [$next_lesson_id] : []);
       $has_resources = $pdf_url || $audio_url || $slides_url;
       $has_sidebar = $video_url || $has_resources || $flashcard_word || $next_lesson || $related_lessons;
     ?>
@@ -141,7 +142,7 @@
 
       <header class="sn-lesson-header">
         <div class="sn-meta-row">
-          <span class="sn-pill"><a href="<?php echo esc_url($grammar_url); ?>">Grammar</a></span>
+
           <?php foreach ($level_terms as $term) : ?>
             <?php $term_link = get_term_link($term); ?>
             <?php if (!is_wp_error($term_link)) : ?>
@@ -213,7 +214,8 @@
                 <h2>Continue learning</h2>
                 <?php if ($next_lesson && $next_lesson->post_status === 'publish') : ?>
                   <a class="sn-next-lesson-link" href="<?php echo esc_url(get_permalink($next_lesson)); ?>">Next lesson: <?php echo esc_html(get_the_title($next_lesson)); ?> →</a>
-                <?php else : ?>
+                <?php endif; ?>
+                <?php if ($related_lessons) : ?>
                   <nav class="sn-related-list">
                     <?php foreach ($related_lessons as $lesson) : ?>
                       <a href="<?php echo esc_url(get_permalink($lesson)); ?>"><?php echo esc_html(get_the_title($lesson)); ?></a>
@@ -226,6 +228,7 @@
         <?php endif; ?>
       </div>
     </article>
+    <?php spanishnova_render_lesson_engagement(false); ?>
   <?php endwhile; ?>
 </main>
 

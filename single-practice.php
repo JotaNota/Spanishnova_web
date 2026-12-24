@@ -24,14 +24,8 @@
     </div>
 
     <div class="sn-meta-row">
-      <span class="sn-pill"><a href="<?php echo esc_url($practice_url); ?>">Practice</a></span>
+
       <?php foreach ($level_terms as $term) : ?>
-        <?php $term_link = get_term_link($term); ?>
-        <?php if (!is_wp_error($term_link)) : ?>
-          <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
-        <?php endif; ?>
-      <?php endforeach; ?>
-      <?php foreach ($topic_terms as $term) : ?>
         <?php $term_link = get_term_link($term); ?>
         <?php if (!is_wp_error($term_link)) : ?>
           <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
@@ -45,6 +39,7 @@
     <div class="sn-post-content">
       <?php the_content(); ?>
     </div>
+    <?php spanishnova_render_lesson_engagement(); ?>
   <?php endwhile; ?>
 </main>
 

@@ -1,5 +1,12 @@
 <footer class="site-footer">
+  <?php if (spanishnova_active_tool() !== 'newsletter') : ?>
+    <section class="sn-footer-newsletter" aria-label="Newsletter">
+      <h2>Get new Spanish lessons by email</h2>
+      <?php spanishnova_newsletter_form(); ?>
+    </section>
+  <?php endif; ?>
   <div class="footer-links">
+    <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Level test</a>
     <a href="<?php echo esc_url(home_url('/about/')); ?>">About</a>
     <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>">Privacy policy and cookies</a>
     <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>">Terms and conditions</a>

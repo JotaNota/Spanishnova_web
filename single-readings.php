@@ -21,22 +21,19 @@
           <?php endforeach; ?>
         </div>
         <div class="sn-meta-row">
-          <span class="sn-pill"><a href="<?php echo esc_url($readings_url); ?>">Readings</a></span>
+
           <?php foreach ($level_terms as $term) : ?>
             <?php $term_link = get_term_link($term); ?>
             <?php if (!is_wp_error($term_link)) : ?>
               <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
             <?php endif; ?>
           <?php endforeach; ?>
-          <?php foreach ($topic_terms as $term) : ?>
-            <?php $term_link = add_query_arg(array('type' => 'readings', 'topic' => $term->slug), home_url('/explore/')); ?>
-            <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
-          <?php endforeach; ?>
         </div>
         <h1 class="sn-post-title"><?php the_title(); ?></h1>
         <div class="sn-post-content">
           <?php the_content(); ?>
         </div>
+    <?php spanishnova_render_lesson_engagement(); ?>
   <?php endwhile; ?>
 </main>
 

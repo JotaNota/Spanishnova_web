@@ -3,6 +3,9 @@
 <head>
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <?php if (spanishnova_active_tool() === 'newsletter') : ?>
+    <script>(function(){var match=location.hash.match(/^#sn_token=([A-Za-z0-9]{48})$/);if(match){window.snNewsletterToken=match[1];history.replaceState(null,'',location.pathname+location.search);}})();</script>
+  <?php endif; ?>
   <?php wp_head(); ?>
 </head>
 
@@ -101,7 +104,8 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
       <span><?php bloginfo('name'); ?></span>
     </a>
 
-    <nav class="center-nav" aria-label="Primary navigation">
+    <button class="sn-nav-toggle" type="button" aria-expanded="false" aria-controls="sn-primary-navigation" hidden>Menu</button>
+    <nav class="center-nav" id="sn-primary-navigation" aria-label="Primary navigation">
       <ul class="sn-main-menu">
         <?php foreach ([
           'grammar' => ['Grammar', 'grammar_tax', true],
@@ -112,13 +116,17 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
         ] as $sn_type => $sn_config) : ?>
           <li class="menu-item has-submenu">
             <a href="<?php echo $sn_archive_url($sn_type); ?>"><?php echo esc_html($sn_config[0]); ?></a>
-            <ul class="submenu">
+            <button type="button" class="sn-submenu-toggle" aria-expanded="false" aria-controls="sn-menu-<?php echo esc_attr($sn_type); ?>" aria-label="<?php echo esc_attr('Topics in ' . $sn_config[0]); ?>" hidden><span aria-hidden="true">⌄</span></button>
+            <ul class="submenu" id="sn-menu-<?php echo esc_attr($sn_type); ?>">
               <li><a href="<?php echo $sn_archive_url($sn_type); ?>">All <?php echo esc_html(strtolower($sn_config[0])); ?></a></li>
               <?php $sn_render_taxonomy_menu($sn_type, $sn_config[1], $sn_config[2]); ?>
             </ul>
           </li>
         <?php endforeach; ?>
-        <li class="menu-item header-search-item">
+
+      </ul>
+    </nav>
+    <div class="header-search-item">
           <form class="header-search-form" role="search" method="get" action="<?php echo $sn_home_link('/'); ?>" onsubmit="if (!this.s.value.trim()) { window.location.href='<?php echo $sn_home_link('/explore/'); ?>'; return false; }">
             <label class="screen-reader-text" for="header-search-field">Search SpanishNova</label>
             <input
@@ -130,12 +138,11 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
             >
             <button type="submit" aria-label="Search">⌕</button>
           </form>
-        </li>
-      </ul>
-    </nav>
+    </div>
 
     <div class="top-actions">
-      <a href="<?php echo $sn_home_link('/classes/'); ?>">Classes</a>
+      <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
+      <a class="sn-primary-action" href="<?php echo $sn_home_link('/classes/'); ?>">Classes</a>
       <a class="donate" href="<?php echo $sn_home_link('/donations/'); ?>">Donate</a>
       <a href="<?php echo $sn_home_link('/contact/'); ?>">Contact</a>
     </div>
