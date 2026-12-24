@@ -19,8 +19,9 @@ if (is_post_type_archive(['vocabulary', 'readings', 'conversations'])) {
         </a>
       <?php endwhile; ?>
       </div>
+      <?php the_posts_pagination(); ?>
     <?php else : ?>
-      <p>No content yet.</p>
+      <p>No content yet. <a href="<?php echo esc_url(home_url('/')); ?>">Explore other lessons →</a></p>
     <?php endif; ?>
   </section>
 </main>

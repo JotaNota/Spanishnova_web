@@ -37,6 +37,7 @@
         <div class="sn-post-content">
           <?php the_content(); ?>
         </div>
+    <?php spanishnova_render_lesson_engagement(); ?>
   <?php endwhile; ?>
 </main>
 

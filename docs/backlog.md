@@ -77,6 +77,8 @@ Recommended labels:
 
 | BL-015 | TBD | Correct Explore topic links and add level filters; improve lesson search | ux-ui | High | In progress | wp-theme-developer | Code implemented; PHP lint and LocalWP integration pending. |
 
+| BL-016 | TBD | Visitor navigation recovery, moderated questions, lesson actions, diagnostic, local study and newsletter | ux-ui | High | In progress | wp-theme-developer | Implementation committed; PHP and LocalWP integration, email delivery and visual QA pending. |
+
 ## Maintenance
 
 - Add new work as GitHub Issues first.

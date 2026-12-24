@@ -3,6 +3,9 @@
 <head>
   <meta charset="<?php bloginfo('charset'); ?>">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <?php if (spanishnova_active_tool() === 'newsletter') : ?>
+    <script>(function(){var match=location.hash.match(/^#sn_token=([A-Za-z0-9]{48})$/);if(match){window.snNewsletterToken=match[1];history.replaceState(null,'',location.pathname+location.search);}})();</script>
+  <?php endif; ?>
   <?php wp_head(); ?>
 </head>
 
@@ -135,6 +138,7 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     </nav>
 
     <div class="top-actions">
+      <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
       <a href="<?php echo $sn_home_link('/classes/'); ?>">Classes</a>
       <a class="donate" href="<?php echo $sn_home_link('/donations/'); ?>">Donate</a>
       <a href="<?php echo $sn_home_link('/contact/'); ?>">Contact</a>

@@ -12,7 +12,7 @@ function spanishnova_register_cpts() {
     ];
 
     foreach ($post_types as $slug => $labels) {
-        $supports = ['title', 'editor', 'excerpt', 'thumbnail', 'revisions'];
+        $supports = ['title', 'editor', 'excerpt', 'thumbnail', 'revisions', 'comments'];
 
         if ($slug === 'grammar') {
             $supports[] = 'page-attributes';
