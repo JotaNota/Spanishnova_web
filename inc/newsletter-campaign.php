@@ -50,8 +50,23 @@ function sn_weekly_template($ids,$unsubscribe=''){
     if(!$posts)return '';
     $main=array_shift($posts);
     $url=esc_url(get_permalink($main));
-    $excerpt=wp_trim_words(wp_strip_all_tags(strip_shortcodes($main->post_excerpt?:$main->post_content)),55,'…');
-    $html='<div style="background:#f5f1eb;padding:24px;font-family:Arial,sans-serif;color:#30251f"><div style="max-width:560px;margin:auto;background:white;padding:24px"><div style="background:#241d17;color:white;padding:20px;font-size:24px">SpanishNova<br><span style="font-size:14px">Weekly Read</span></div><h1 style="font-size:24px">'.esc_html(get_the_title($main)).'</h1><p style="line-height:1.6">'.esc_html($excerpt).'</p><p><a style="color:#a34d25" href="'.$url.'">Continue reading &rarr;</a></p>';
+    $source=strip_shortcodes($main->post_excerpt?:$main->post_content);
+    $source=preg_replace('/<!--.*?-->/s','',$source);
+    $paragraphs=[];
+    if(preg_match_all('/<p(?:\s[^>]*)?>(.*?)<\/p>/is',$source,$matches)){
+        foreach($matches[1] as $p){$plain=trim(wp_strip_all_tags($p));if($plain!=='')$paragraphs[]=$plain;}
+    }else{
+        $paragraphs=preg_split('/\R\s*\R/',trim(wp_strip_all_tags($source)));
+    }
+    $excerpt='';$remaining=70;
+    foreach(array_slice($paragraphs,0,3) as $p){
+        $p=trim($p);if(!$p||$remaining<=0)continue;
+        $words=preg_split('/\s+/u',$p,-1,PREG_SPLIT_NO_EMPTY);
+        $limit=min(35,$remaining);
+        $excerpt.='<p style="line-height:1.65;margin:0 0 16px">'.esc_html(wp_trim_words($p,$limit,'…')).'</p>';
+        $remaining-=min(count($words),$limit);
+    }
+    $html='<div style="background:#f5f1eb;padding:24px;font-family:Arial,sans-serif;color:#30251f"><div style="max-width:560px;margin:auto;background:white;padding:24px"><div style="background:#241d17;color:white;padding:20px;font-size:24px">SpanishNova<br><span style="font-size:14px">Weekly Read</span></div><h1 style="font-size:24px">'.esc_html(get_the_title($main)).'</h1>'.$excerpt.'<p><a style="color:#a34d25" href="'.$url.'">Continue reading &rarr;</a></p>';
     if($posts){$html.='<hr><h3>More to explore</h3>';foreach($posts as $p)$html.='<p><a style="color:#a34d25" href="'.esc_url(get_permalink($p)).'">'.esc_html(get_the_title($p)).'</a></p>';}
     return $html.'<hr><p style="font-size:12px"><a href="'.esc_url(home_url('/')).'">SpanishNova</a>'.($unsubscribe?' · <a href="'.esc_url($unsubscribe).'">Unsubscribe</a>':' · Test email').'</p></div></div>';
 }
