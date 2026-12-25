@@ -110,4 +110,59 @@ function spanishnova_render_classes_content() {
     if (!is_string($html) || $html === '') { the_content(); return; }
     // The trusted theme fragment uses portable root-relative links.
     echo str_replace('href="/contact/', 'href="' . esc_url(home_url('/contact/')), $html);
+    spanishnova_render_booking_form();
 }
+
+function spanishnova_booking_plans() {
+    return ['single'=>'Single class — USD 15','monthly-2'=>'Monthly: 2 classes per week — USD 100','monthly-4'=>'Monthly: 4 classes per week — USD 180','quarterly-2'=>'Quarterly: 2 classes per week — USD 280','quarterly-4'=>'Quarterly: 4 classes per week — USD 500','promotion'=>'4 × 2 promotion — USD 30'];
+}
+function spanishnova_booking_options($promo) {
+    return $promo ? [['Friday','Saturday'],['09:00','10:00','11:00','17:00','18:00','19:00']] : [['Monday','Tuesday','Wednesday','Thursday'],['09:00','11:00','12:00','17:00','18:00','20:30','21:00']];
+}
+add_action('template_redirect', function(){ if (spanishnova_is_classes_page()) nocache_headers(); });
+function spanishnova_render_booking_form() {
+    $status = isset($_GET['booking']) && is_string($_GET['booking']) ? sanitize_key(wp_unslash($_GET['booking'])) : '';
+    ?>
+    <section id="sn-booking" class="sn-inquiry-section" aria-labelledby="sn-booking-title">
+      <h2>Weekly availability</h2>
+      <p>Buenos Aires time (UTC−3)</p>
+      <p><strong>Monday – Thursday:</strong> 09:00–10:00 · 11:00–13:00 · 17:00–19:00 · 20:30–22:00</p>
+      <p><strong>Friday – Saturday (4 × 2 promotion only):</strong> 09:00–12:00 · 17:00–20:00</p>
+      <h2 id="sn-booking-title">Book your classes</h2>
+      <?php if ($status === 'sent'): ?><p role="status">Booking request sent. Thank you!</p><?php elseif ($status === 'error'): ?><p role="alert">Your request could not be sent. Please check your details and try again.</p><?php endif; ?>
+      <form class="sn-inquiry-form" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
+        <input type="hidden" name="action" value="spanishnova_booking">
+        <?php wp_nonce_field('spanishnova_contact','nonce',false); ?>
+        <div class="sn-contact-hp" aria-hidden="true"><label for="sn-book-website">Website</label><input id="sn-book-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label for="sn-book-plan">Selected plan</label>
+        <select id="sn-book-plan" name="plan" required><?php foreach (spanishnova_booking_plans() as $key=>$label): ?><option value="<?php echo esc_attr($key); ?>"><?php echo esc_html($label); ?></option><?php endforeach; ?></select>
+        <div class="sn-book-grid">
+        <div><label for="sn-book-name">Name</label><input id="sn-book-name" name="name" autocomplete="name" maxlength="120" required></div>
+        <div><label for="sn-book-email">Email</label><input id="sn-book-email" type="email" name="email" autocomplete="email" maxlength="254" required></div>
+        <div><label for="sn-book-zone">Country / Time zone</label><input id="sn-book-zone" name="zone" maxlength="120" required></div>
+        <div><label for="sn-book-level">Spanish level</label><select id="sn-book-level" name="level"><?php foreach (['Not sure','Complete beginner','A1','A2','B1','B2','C1','C2'] as $level): ?><option><?php echo esc_html($level); ?></option><?php endforeach; ?></select></div>
+        <div><label for="sn-book-day">Preferred day</label><select id="sn-book-day" name="day" required><option value="">Select a day</option><?php foreach (array_merge(spanishnova_booking_options(false)[0],spanishnova_booking_options(true)[0]) as $day): ?><option><?php echo esc_html($day); ?></option><?php endforeach; ?></select></div>
+        <div><label for="sn-book-hour">Preferred time (UTC−3)</label><select id="sn-book-hour" name="hour" required><option value="">Select a time</option><?php foreach (array_unique(array_merge(spanishnova_booking_options(false)[1],spanishnova_booking_options(true)[1])) as $hour): ?><option><?php echo esc_html($hour); ?></option><?php endforeach; ?></select></div>
+        </div>
+        <label for="sn-book-goals">Additional availability and learning goals (optional)</label><textarea id="sn-book-goals" name="goals" maxlength="1800" rows="4"></textarea>
+        <button type="submit">Request booking</button>
+        <p>All bookings are subject to confirmation. No payment is required at this stage.</p>
+      </form>
+    </section>
+    <?php
+}
+function spanishnova_handle_booking() {
+    $get = function($key) { return isset($_POST[$key]) && is_string($_POST[$key]) ? sanitize_text_field(wp_unslash($_POST[$key])) : ''; };
+    $plan=$get('plan'); $plans=spanishnova_booking_plans(); $options=spanishnova_booking_options($plan==='promotion');
+    $ok=isset($plans[$plan]) && in_array($get('day'),$options[0],true) && in_array($get('hour'),$options[1],true) && $get('name')!=='' && $get('zone')!=='';
+    $status='error';
+    if ($ok) {
+        $_POST['message']=wp_slash("Booking request: ".$plans[$plan]."\nPreferred day: ".$get('day')."\nPreferred time (UTC−3): ".$get('hour')."\nCountry / time zone: ".$get('zone')."\nSpanish level: ".$get('level')."\nAdditional availability and goals: ".$get('goals'));
+        $result=spanishnova_contact_result();
+        if ($result['status']===200) $status='sent';
+    }
+    wp_safe_redirect(add_query_arg('booking',$status,spanishnova_classes_url()).'#sn-booking',303);
+    exit;
+}
+add_action('admin_post_spanishnova_booking','spanishnova_handle_booking');
+add_action('admin_post_nopriv_spanishnova_booking','spanishnova_handle_booking');
