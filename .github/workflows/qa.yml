@@ -1,0 +1,37 @@
+name: SpanishNova QA
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check available runtimes
+        run: |
+          php --version
+          node --version
+          python3 --version
+
+      - name: Lint tracked PHP files
+        run: git ls-files -z -- '*.php' | xargs -0 -r -n 1 php -l
+
+      - name: Check tracked JavaScript syntax
+        run: git ls-files -z -- '*.js' | xargs -0 -r -n 1 node --check
+
+      - name: Validate roadmap and route CSV structure
+        run: python3 scripts/qa_check.py
+
+      - name: Run offline unit and regression tests
+        run: python3 -m unittest discover -s tests -v

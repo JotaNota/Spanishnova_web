@@ -498,3 +498,20 @@ python scripts/upload_posts.py --upload-one --slug hacer-presente
 * No pegar credenciales en el chat.
 * No pegar credenciales en GitHub.
 * No correr comandos masivos antes de probar con un solo post.
+
+
+## Selección de archivos y filas (issue #22)
+
+El importador exige que el slug solicitado identifique una sola fila del roadmap y valida su PK cuando existe. Un slug único puede procesarse aunque haya duplicados en otras filas. Las operaciones globales que no pueden resolver duplicados de forma inequívoca se detienen antes de modificar WordPress o el CSV.
+
+El HTML debe ser una coincidencia exacta de `base_slug` dentro del CPT y, para Grammar, de la carpeta de formato correspondiente o la raíz legacy. Dos archivos exactos, o variantes de nombre relacionadas sin fila propia, bloquean la importación. No se eliminan archivos ni se elige una versión por fecha. Resolver las fuentes primero.
+
+Comprobaciones offline (sin WordPress, sin credenciales y sin editar los roadmaps):
+
+```bash
+python scripts/qa_check.py
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions ejecuta esas comprobaciones y el lint de PHP y JavaScript en los archivos versionados.
+

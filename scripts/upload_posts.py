@@ -4,7 +4,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 from spanishnova_upload.config import ROADMAPS, ROOT, load_env
-from spanishnova_upload.roadmap import find_row_by_slug, ensure_can_upload, load_roadmap, read_roadmap_rows, write_roadmap_rows
+from spanishnova_upload.roadmap import find_row_by_slug, ensure_can_upload, load_roadmap, read_roadmap_rows, select_roadmap_row, write_roadmap_rows
 from spanishnova_upload.uploader import audit_grammar, find_html, grammar_order, route_payload, sync_statuses, taxonomy_payload
 from spanishnova_upload.wordpress import wp_request
 
@@ -43,36 +43,42 @@ def normalize_wp_status(status):
 def request_post_by_id(env, cpt, post_id):
     if not post_id:
         return None
-    try:
-        return wp_request(env, f"/wp-json/wp/v2/{cpt}/{post_id}?context=edit")
-    except SystemExit:
-        return None
+    return wp_request(env, f"/wp-json/wp/v2/{cpt}/{post_id}?context=edit")
 
 
 def find_existing_post(env, row):
     cpt = row.get("cpt", "").strip()
-    slug = row.get("base_slug", "").strip()
-    if cpt == "vocabulary":
-        slug = row.get("wp_slug", "").strip() or slug
+    slug = row.get("wp_slug", "").strip() or row.get("base_slug", "").strip()
     title = row.get("public_title", "").strip()
     post_id = row.get("wp_post_id", "").strip()
 
     by_id = request_post_by_id(env, cpt, post_id)
-    if by_id:
+    if post_id:
+        expected_slug = row.get("wp_slug", "").strip() or slug
+        if not by_id or str(by_id.get("id")) != post_id or (expected_slug and by_id.get("slug") != expected_slug):
+            raise SystemExit(f"Blocked upload: tracked WordPress ID or slug does not match {post_id} / {expected_slug}")
         return by_id
 
     if slug:
         query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 100, "context": "edit"})
         posts = wp_request(env, f"/wp-json/wp/v2/{cpt}?{query}")
+        if len(posts) > 1:
+            raise SystemExit(f"Ambiguous WordPress slug: {slug}")
         if posts:
+            if posts[0].get("slug") != slug:
+                raise SystemExit(f"WordPress returned a nonmatching slug for {slug}")
             return posts[0]
 
     if title:
         query = urllib.parse.urlencode({"search": title, "status": "any", "per_page": 100, "context": "edit"})
         posts = wp_request(env, f"/wp-json/wp/v2/{cpt}?{query}")
-        for post in posts:
-            if post.get("title", {}).get("rendered", "").strip() == title:
-                return post
+        exact = [post for post in posts if post.get("title", {}).get("rendered", "").strip() == title]
+        if len(exact) > 1:
+            raise SystemExit(f"Ambiguous WordPress title: {title}")
+        if exact:
+            if exact[0].get("slug") != slug:
+                raise SystemExit(f"WordPress title matches but slug differs from roadmap: {title}")
+            return exact[0]
 
     return None
 
@@ -83,6 +89,8 @@ def ensure_no_wp_overwrite_conflict(row, post):
 
     slug = row.get("base_slug", "").strip()
     wp_post_id = post.get("id")
+    if post.get("status") in {"publish", "published"}:
+        raise SystemExit(f"Blocked upload: existing WordPress post is published ({slug}, ID {wp_post_id}).")
     wp_modified = parse_wp_datetime(post.get("modified_gmt") or post.get("modified"))
     last_upload = parse_wp_datetime(row.get("last_wp_upload_modified_gmt", ""))
 
@@ -101,7 +109,7 @@ def ensure_no_wp_overwrite_conflict(row, post):
         )
 
 
-def update_roadmap_upload_tracking(slug, result, roadmap_path):
+def update_roadmap_upload_tracking(slug, result, roadmap_path, *, expected_row=None):
     fieldnames, rows = read_roadmap_rows(roadmap_path)
     if not fieldnames:
         raise SystemExit("Missing roadmap header")
@@ -111,31 +119,25 @@ def update_roadmap_upload_tracking(slug, result, roadmap_path):
         if column not in updated_fieldnames:
             updated_fieldnames.append(column)
 
-    updated = False
-    for row in rows:
-        if row.get("base_slug", "").strip() != slug:
-            continue
-        row["status"] = "draft"
-        row["wp_post_id"] = str(result.get("id") or "")
-        row["wp_slug"] = str(result.get("slug") or slug)
-        row["wp_status"] = normalize_wp_status(result.get("status"))
-        row["last_wp_upload_modified_gmt"] = str(result.get("modified_gmt") or result.get("modified") or "")
-        updated = True
-        break
-
-    if not updated:
-        raise SystemExit(f"Could not update roadmap upload tracking for: {slug}")
+    row = select_roadmap_row(rows, slug, expected_row=expected_row)
+    row["status"] = "draft"
+    row["wp_post_id"] = str(result.get("id") or "")
+    row["wp_slug"] = str(result.get("slug") or slug)
+    row["wp_status"] = normalize_wp_status(result.get("status"))
+    row["last_wp_upload_modified_gmt"] = str(result.get("modified_gmt") or result.get("modified") or "")
 
     write_roadmap_rows(updated_fieldnames, rows, roadmap_path)
 
 
 def protected_upload_one(env, row, roadmap_path):
+    slug = row.get("base_slug", "").strip()
+    _, rows = read_roadmap_rows(roadmap_path)
+    row = select_roadmap_row(rows, slug, expected_row=row)
     ensure_can_upload(row)
 
-    slug = row.get("base_slug", "").strip()
-    html_path = find_html(row)
-    if not html_path.exists():
-        raise SystemExit(f"Missing HTML file: {html_path}")
+    html_path = find_html(row, known_slugs={item.get("base_slug", "").strip() for item in rows})
+    if not html_path.is_file() or not html_path.read_text(encoding="utf-8").strip():
+        raise SystemExit(f"Missing or empty HTML file: {html_path}")
 
     cpt = row.get("cpt", "").strip()
     title = row.get("public_title", "").strip()
@@ -143,9 +145,7 @@ def protected_upload_one(env, row, roadmap_path):
     existing = find_existing_post(env, row)
     ensure_no_wp_overwrite_conflict(row, existing)
 
-    target_slug = slug
-    if cpt == "vocabulary":
-        target_slug = (existing or {}).get("slug") or row.get("wp_slug", "").strip() or slug
+    target_slug = (existing or {}).get("slug") or row.get("wp_slug", "").strip() or slug
     payload = {
         "title": title,
         "slug": target_slug,
@@ -162,24 +162,20 @@ def protected_upload_one(env, row, roadmap_path):
         result = wp_request(env, f"/wp-json/wp/v2/{cpt}", method="POST", data=payload)
         print(f"Created draft: {result.get('id')} {result.get('link')}")
 
-    update_roadmap_upload_tracking(slug, result, roadmap_path)
+    update_roadmap_upload_tracking(slug, result, roadmap_path, expected_row=row)
     print(f"Updated roadmap upload tracking: {slug} -> draft")
 
 
 def dry_run_type(content_type, roadmap_path, slug=None):
-    rows = load_roadmap(roadmap_path)
-    selected = rows.values()
-
-    if slug:
-        if slug not in rows:
-            raise SystemExit(f"Slug not found in {content_type} roadmap: {slug}")
-        selected = [rows[slug]]
+    _, all_rows = read_roadmap_rows(roadmap_path)
+    known_slugs = {item.get("base_slug", "").strip() for item in all_rows}
+    selected = [find_row_by_slug(slug, roadmap_path)] if slug else load_roadmap(roadmap_path).values()
 
     for row in selected:
         if row.get("cpt", "").strip() != content_type:
             continue
 
-        html_path = find_html(row)
+        html_path = find_html(row, known_slugs=known_slugs)
         if not html_path.exists():
             continue
 
@@ -209,7 +205,18 @@ def sync_route_meta(env, content_type, roadmap_path, dry_run=False):
     if content_type != "grammar":
         raise SystemExit("--sync-route-meta currently supports --type grammar only")
 
-    rows = load_roadmap(roadmap_path).values()
+    rows = list(load_roadmap(roadmap_path).values())
+    for row in rows:
+        select_roadmap_row(rows, row.get("base_slug"))
+    targets = {}
+    for row in rows:
+        slug = row.get("base_slug", "").strip()
+        if row.get("cpt", "").strip() == content_type and row.get("route_tax", "").strip() and slug:
+            query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 100, "context": "edit"})
+            posts = wp_request(env, f"/wp-json/wp/v2/{content_type}?{query}")
+            if len(posts) > 1 or (posts and posts[0].get("slug") != slug):
+                raise SystemExit(f"Ambiguous WordPress slug: {slug}")
+            targets[slug] = posts[0] if posts else None
     updated = 0
     skipped = 0
     missing = 0
@@ -235,15 +242,13 @@ def sync_route_meta(env, content_type, roadmap_path, dry_run=False):
             skipped += 1
             continue
 
-        query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 1, "context": "edit"})
-        posts = wp_request(env, f"/wp-json/wp/v2/{content_type}?{query}")
-        if not posts:
+        post = targets.get(slug)
+        if not post:
             missing += 1
             print(f"missing slug={slug}")
             continue
 
-        post = posts[0]
-        payload = route_payload(env, row)
+        payload = route_payload(env, row, create_tags=not dry_run)
         if not payload:
             skipped += 1
             continue
@@ -331,7 +336,7 @@ def main():
 
     if args.sync_status:
         env = load_env()
-        sync_statuses(env)
+        sync_statuses(env, roadmap_path)
         return
 
     if args.audit_grammar:

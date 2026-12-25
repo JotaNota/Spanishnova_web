@@ -83,6 +83,9 @@ Recommended labels:
 
 | BL-018 | TBD | Shared catalog, learner progress, route navigation, account study, contact and newsletter campaign | ux-ui | High | In progress | wp-theme-developer | Theme implementation; PHP/runtime, account registration settings, mail delivery and podcast media pending. |
 
+| BL-019 | [#22](https://github.com/JotaNota/Spanishnova_web/issues/22) | Reject ambiguous importer rows and generated HTML | theme/content | High | In progress | wp-theme-developer | Regression tests offline; LocalWP verification pending. |
+| BL-020 | TBD | Automate PHP, JS, CSV and offline regression checks | qa | High | In progress | qa-verifier | GitHub Actions workflow added; hosted run and LocalWP runtime checks pending. |
+
 ## Maintenance
 
 - Add new work as GitHub Issues first.
@@ -139,3 +142,4 @@ Acceptance criteria:
 - `header.php` links do not fall back to `/grammar/` because of missing taxonomy registration.
 - No documentation recommends `vocabulary_tax` or `reading_tax`.
 - No code registers generic `level` or `topic` taxonomies.
+

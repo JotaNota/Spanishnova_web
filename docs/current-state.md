@@ -238,3 +238,11 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Guest study remains in browser; signed-in WordPress users sync account study. Registration follows the existing site setting. Guest data is not automatically copied to an account.
 - Audio player reads the existing lesson audio URL fields; actual recordings must be attached in WordPress Media, not committed to the theme. Admin newsletter campaign sends manually in batches of 20 to confirmed subscribers, with unsubscribe links. No emails sent by this change.
 - PHP lint, runtime rendering, mail delivery and registration settings require verification in WordPress. No production settings or data edited.
+
+
+## Importer safety and automated QA (2026-12-25)
+
+- Importer resolves one roadmap row and one exact approved HTML source before upload. Ambiguous selected slugs, identity conflicts, multiple exact files and unregistered filename variants block the operation; existing content and CSV files are retained. The same row identity is checked before tracking updates. Read-only audit remains available.
+- GitHub Actions checks tracked PHP and JavaScript syntax, CSV structure and route references, and offline Python unit/regression tests. Current inventory duplicate base slugs and pending route links are warnings rather than automatic changes. No database access or credentials are required.
+- Offline regression tests use temporary fixture files and mocked WordPress requests. LocalWP and production were not modified. Hosted workflow execution and actual WordPress runtime behavior remain to be verified.
+

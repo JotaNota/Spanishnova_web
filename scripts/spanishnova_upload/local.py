@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 
 from .config import ROOT
-from .roadmap import read_roadmap_rows
+from .roadmap import read_roadmap_rows, select_roadmap_row
 from .uploader import find_html, split_terms
 
 RESULT_PREFIX = "SN_UPLOAD_RESULT "
@@ -85,13 +85,12 @@ def local_batch(content_type, roadmap_path, slugs, replace_drafts=False, reconci
     selected = {}
     payload = []
     for slug in slugs:
-        matches = [row for row in rows if row.get("base_slug") == slug and row.get("cpt") == content_type]
-        if len(matches) != 1:
-            raise SystemExit("Missing or ambiguous roadmap row: " + slug)
-        row = matches[0]
+        row = select_roadmap_row(rows, slug)
+        if row.get("cpt") != content_type:
+            raise SystemExit("Roadmap content type mismatch: " + slug)
         if row.get("status") not in ({"not-created", "planned", "draft", "published"} if reconcile_starter else {"not-created", "planned", "draft"}):
             raise SystemExit("Protected roadmap status: " + slug)
-        html = find_html(row)
+        html = find_html(row, known_slugs={item.get("base_slug", "").strip() for item in rows})
         if not html.is_file() or not html.read_text(encoding="utf-8").strip():
             raise SystemExit("Missing or empty HTML: " + str(html))
         selected[slug] = row

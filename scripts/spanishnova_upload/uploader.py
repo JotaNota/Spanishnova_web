@@ -1,8 +1,10 @@
 import urllib.parse
 
-from .config import HTML_ROOT, ROOT
+from .config import HTML_ROOT, ROOT, ROADMAPS
 from .roadmap import (
-    ensure_can_upload,
+    assert_unique_slugs,
+    find_row_by_slug,
+    select_roadmap_row,
     load_roadmap,
     read_roadmap_rows,
     update_roadmap_status,
@@ -11,22 +13,42 @@ from .roadmap import (
 from .wordpress import get_term_id, wp_request
 
 
-def find_html(row):
-    cpt = row.get("cpt", "").strip()
-    slug = row.get("base_slug", "").strip()
+def find_html(row, *, known_slugs=None):
+    """Resolve one exact generated file, never a similarly named substitute."""
+    cpt = str(row.get("cpt") or "").strip()
+    slug = str(row.get("base_slug") or "").strip()
+    if not cpt or not slug or any(part in (".", "..") or "/" in part or "\\" in part or ":" in part for part in (cpt, slug)):
+        raise SystemExit("Invalid content type or base_slug for HTML selection.")
     base = HTML_ROOT / cpt
-    if cpt == "grammar":
-        grammar_folders = {
-            "verb-usage": "verbs",
-            "tense": "tenses",
-            "particle-set": "particles",
-        }
-        folder = grammar_folders.get(row.get("lesson_type", "").strip())
-        if folder:
-            structured = base / folder / f"{slug}.html"
-            if structured.exists():
-                return structured
-    return base / f"{slug}.html"
+    if base.resolve() != HTML_ROOT.resolve() / cpt:
+        raise SystemExit(f"Invalid HTML content directory: {base}")
+    grammar_folders = {"verb-usage": "verbs", "tense": "tenses", "particle-set": "particles"}
+    folder = grammar_folders.get(str(row.get("lesson_type") or "").strip()) if cpt == "grammar" else None
+    expected = base / folder / f"{slug}.html" if folder else base / f"{slug}.html"
+    candidates = sorted(path for path in base.rglob("*.html") if path.is_file() and path.stem == slug)
+    if any(not path.resolve().is_relative_to(base.resolve()) for path in candidates):
+        raise SystemExit(f"HTML source escapes its content directory: {slug}")
+    if len(candidates) > 1:
+        raise SystemExit(f"Ambiguous HTML for {slug}: " + ", ".join(str(path) for path in candidates))
+    if not candidates:
+        if not expected.resolve().is_relative_to(base.resolve()):
+            raise SystemExit(f"HTML source escapes its content directory: {slug}")
+        return expected
+    allowed = {base / f"{slug}.html", expected}
+    if candidates[0] not in allowed:
+        raise SystemExit(f"Unexpected HTML location for {slug}: {candidates[0]}")
+    if known_slugs is None:
+        roadmap_path = ROADMAPS.get(cpt)
+        known_slugs = set()
+        if roadmap_path and roadmap_path.is_file():
+            _, rows = read_roadmap_rows(roadmap_path)
+            known_slugs = {str(item.get("base_slug") or "").strip() for item in rows}
+    related = sorted(path for path in base.rglob("*.html") if path.is_file()
+                     and path.stem != slug and path.stem not in known_slugs
+                     and (path.stem.startswith(slug + "-") or path.stem.endswith("-" + slug)))
+    if related:
+        raise SystemExit(f"Ambiguous HTML variants for {slug}: " + ", ".join(str(path) for path in related))
+    return candidates[0]
 
 
 def split_terms(value):
@@ -45,7 +67,7 @@ def get_route_term_id(env, name_or_slug):
     return get_term_id(env, "route_tax", name_or_slug)
 
 
-def taxonomy_payload(env, row):
+def taxonomy_payload(env, row, *, create_tags=True):
     payload = {}
 
     level_terms = split_terms(row.get("level_tax", ""))
@@ -63,7 +85,7 @@ def taxonomy_payload(env, row):
     if route_terms:
         payload["route_tax"] = [get_route_term_id(env, name) for name in route_terms]
     if tag_terms:
-        payload["tags"] = [get_term_id(env, "tags", name, create=True) for name in tag_terms]
+        payload["tags"] = [get_term_id(env, "tags", name, create=create_tags) for name in tag_terms]
 
     return payload
 
@@ -84,57 +106,32 @@ def route_meta_payload(row):
     return {"meta": meta} if meta else {}
 
 
-def route_payload(env, row):
+def route_payload(env, row, *, create_tags=True):
     payload = {}
-    payload.update(taxonomy_payload(env, row))
+    payload.update(taxonomy_payload(env, row, create_tags=create_tags))
     payload.update(route_meta_payload(row))
     return payload
 
 
 def upload_one(env, row):
-    ensure_can_upload(row)
-
-    slug = row.get("base_slug", "").strip()
-    html_path = find_html(row)
-    if not html_path.exists():
-        raise SystemExit(f"Missing HTML file: {html_path}")
-
+    from upload_posts import protected_upload_one
     cpt = row.get("cpt", "").strip()
-    title = row.get("public_title", "").strip()
-    content = html_path.read_text(encoding="utf-8").strip()
-
-    existing = wp_request(env, f"/wp-json/wp/v2/{cpt}?{urllib.parse.urlencode({'search': title, 'status': 'any', 'per_page': 100})}")
-    existing = [
-        post for post in existing
-        if post.get("title", {}).get("rendered", "").strip() == title
-    ]
-    payload = {
-        "title": title,
-        "slug": slug,
-        "status": "draft",
-        "content": content,
-    }
-    payload.update(route_payload(env, row))
-
-    if existing:
-        post_id = existing[0]["id"]
-        result = wp_request(env, f"/wp-json/wp/v2/{cpt}/{post_id}", method="POST", data=payload)
-        print(f"Updated draft: {result.get('id')} {result.get('link')}")
-    else:
-        result = wp_request(env, f"/wp-json/wp/v2/{cpt}", method="POST", data=payload)
-        print(f"Created draft: {result.get('id')} {result.get('link')}")
-
-    update_roadmap_status(slug, "draft")
-    print(f"Updated roadmap status: {slug} -> draft")
+    if cpt not in ROADMAPS:
+        raise SystemExit(f"Unsupported roadmap content type: {cpt}")
+    return protected_upload_one(env, row, ROADMAPS[cpt])
 
 
-def roadmap_status_for(env, row):
+def roadmap_status_for(env, row, *, known_slugs=None):
     cpt = row.get("cpt", "").strip()
-    slug = row.get("base_slug", "").strip()
+    slug = row.get("wp_slug", "").strip() or row.get("base_slug", "").strip()
     query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 100})
     existing = wp_request(env, f"/wp-json/wp/v2/{cpt}?{query}")
 
+    if len(existing) > 1:
+        raise SystemExit(f"Ambiguous WordPress slug: {slug}")
     if existing:
+        if existing[0].get("slug") != slug:
+            raise SystemExit(f"WordPress returned a nonmatching slug for {slug}")
         wp_status = existing[0].get("status", "")
         if wp_status == "publish":
             return "published"
@@ -142,28 +139,33 @@ def roadmap_status_for(env, row):
             return "draft"
         return wp_status or "planned"
 
-    html_path = find_html(row)
+    html_path = find_html(row, known_slugs=known_slugs)
     if html_path.exists():
         return "planned"
     return "not-created"
 
 
-def sync_statuses(env):
-    fieldnames, rows = read_roadmap_rows()
+def sync_statuses(env, roadmap_path=None):
+    fieldnames, rows = read_roadmap_rows(roadmap_path)
 
     if not fieldnames or "status" not in fieldnames:
         raise SystemExit("Missing status column in roadmap")
 
+    assert_unique_slugs(rows)
+    known_slugs = {str(row.get("base_slug") or "").strip() for row in rows}
+    for row in rows:
+        select_roadmap_row(rows, row.get("base_slug"))
+        find_html(row, known_slugs=known_slugs)
     changed = 0
     for row in rows:
         old_status = row.get("status", "").strip()
-        new_status = roadmap_status_for(env, row)
+        new_status = roadmap_status_for(env, row, known_slugs=known_slugs)
         if old_status != new_status:
             print(f"{row.get('base_slug')}: {old_status} -> {new_status}")
             row["status"] = new_status
             changed += 1
 
-    write_roadmap_rows(fieldnames, rows)
+    write_roadmap_rows(fieldnames, rows, roadmap_path)
     print(f"Updated statuses: {changed}")
 
 
@@ -216,11 +218,6 @@ def audit_grammar(env):
         for slug, paths in html_paths_by_slug.items():
             if len(paths) < 2:
                 continue
-            # A legacy root HTML and its replacement in a format folder
-            # can coexist while other tools are being migrated.
-            legacy_path = html_dir / f"{slug}.html"
-            if len(paths) == 2 and legacy_path in paths:
-                continue
             duplicate_html_slugs.add(slug)
     else:
         suspicious.append(f"Generated HTML folder missing: {html_dir.relative_to(ROOT)}")
@@ -269,10 +266,14 @@ def parse_priority(value):
 
 
 def find_grammar_post_by_slug(env, slug):
-    query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 1})
+    query = urllib.parse.urlencode({"slug": slug, "status": "any", "per_page": 100})
     posts = wp_request(env, f"/wp-json/wp/v2/grammar?{query}")
+    if len(posts) > 1:
+        raise SystemExit(f"Ambiguous WordPress slug: {slug}")
     if not posts:
         return None
+    if posts[0].get("slug") != slug:
+        raise SystemExit(f"WordPress returned a nonmatching slug for {slug}")
     return posts[0]
 
 
@@ -283,6 +284,15 @@ def grammar_order(sync=False, env=None):
     fieldnames, rows = read_roadmap_rows()
     if not fieldnames:
         raise SystemExit("Missing grammar roadmap header")
+
+    eligible = [row for row in rows if row.get("cpt", "").strip() == "grammar" and row.get("status", "").strip() != "not-created"]
+    assert_unique_slugs(rows)
+    for row in eligible:
+        if row.get("base_slug", "").strip():
+            select_roadmap_row(rows, row.get("base_slug"))
+    # Resolve every WordPress target before the first write.
+    posts_by_slug = {row.get("base_slug", "").strip(): find_grammar_post_by_slug(env, row.get("base_slug", "").strip())
+                     for row in eligible if row.get("base_slug", "").strip()}
 
     changed = 0
     unchanged = 0
@@ -323,7 +333,7 @@ def grammar_order(sync=False, env=None):
             continue
 
         target_menu_order = max_priority + 1 - priority
-        post = find_grammar_post_by_slug(env, slug)
+        post = posts_by_slug.get(slug)
         if post is None:
             print(f"missing slug={slug} priority={priority} target_menu_order={target_menu_order}")
             missing += 1
@@ -353,13 +363,7 @@ def grammar_order(sync=False, env=None):
 
 
 def dry_run(slug=None):
-    rows = load_roadmap()
-    selected = rows.values()
-
-    if slug:
-        if slug not in rows:
-            raise SystemExit(f"Slug not found in roadmap: {slug}")
-        selected = [rows[slug]]
+    selected = [find_row_by_slug(slug)] if slug else load_roadmap().values()
 
     for row in selected:
         html_path = find_html(row)

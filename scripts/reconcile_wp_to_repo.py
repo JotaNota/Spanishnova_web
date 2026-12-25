@@ -5,7 +5,7 @@ import json
 
 from spanishnova_upload.config import HTML_ROOT, ROOT
 from spanishnova_upload.uploader import find_html
-from spanishnova_upload.roadmap import load_roadmap
+from spanishnova_upload.roadmap import find_row_by_slug
 
 
 DATA_ROOT = ROOT / "docs/content-system/generated/json"
@@ -105,7 +105,7 @@ def main():
     snapshot_html_path = SNAPSHOT_ROOT / args.type / f"{args.slug}.html"
     snapshot_json_path = SNAPSHOT_ROOT / args.type / f"{args.slug}.json"
     current_json_path = DATA_ROOT / args.type / f"{args.slug}.json"
-    roadmap_row = load_roadmap().get(args.slug, {"cpt": args.type, "base_slug": args.slug})
+    roadmap_row = find_row_by_slug(args.slug, missing_ok=True) or {"cpt": args.type, "base_slug": args.slug}
     generated_html_path = find_html(roadmap_row)
 
     if not snapshot_html_path.exists():
