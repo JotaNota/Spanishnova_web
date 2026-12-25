@@ -32,6 +32,7 @@
          }
        }
        rows.forEach((row,i)=>{
+         row.hidden=i===6&&!grouped[i].length;
          const target=row.querySelector('div');target.replaceChildren();
          if(!grouped[i].length){const s=document.createElement('span');s.textContent='Unavailable';target.append(s);}
          grouped[i].forEach(item=>{const s=document.createElement('span');s.textContent=item.label+(item.promo?' · 4 × 2 only':'');target.append(s);});
