@@ -26,8 +26,9 @@
      const selector=document.createElement('select');
      selector.id='sn-book-display-zone';
      const label=document.createElement('label');label.htmlFor=selector.id;label.textContent='Your time zone';
-     const zones=[...new Set([zone,'America/Argentina/Buenos_Aires','Europe/Paris','Europe/London','America/New_York','America/Los_Angeles',...(typeof Intl.supportedValuesOf==='function'?Intl.supportedValuesOf('timeZone'):[])])];
-     zones.sort().forEach(z=>selector.add(new Option(z.replace(/_/g,' '),z)));
+     const common=[['Los Angeles','America/Los_Angeles'],['Denver','America/Denver'],['Chicago','America/Chicago'],['New York','America/New_York'],['Mexico City','America/Mexico_City'],['Buenos Aires','America/Argentina/Buenos_Aires'],['London','Europe/London'],['Paris / Berlin / Madrid','Europe/Paris'],['Athens / Helsinki','Europe/Athens'],['Dubai','Asia/Dubai'],['New Delhi','Asia/Kolkata'],['Singapore','Asia/Singapore'],['Tokyo','Asia/Tokyo'],['Sydney','Australia/Sydney']];
+     selector.add(new Option('My local time ('+zone.replace(/_/g,' ')+')',zone));
+     common.filter(x=>x[1]!==zone).forEach(([name,z])=>selector.add(new Option(name,z)));
      selector.value=zone;
      if(timezone){timezone.before(label,selector);}
      const renderAvailability=()=>{
@@ -39,13 +40,22 @@
            grouped[d].push({label:localFormat.format(a)+'–'+localFormat.format(b)+(localDay.format(a)!==localDay.format(b)?' (+1 day)':''),promo:i>=4});
          }
        }
+       let previous=null;
        rows.forEach((row,i)=>{
          row.style.display=i===6&&!grouped[i].length?'none':'';
          const target=row.querySelector('div');target.replaceChildren();
          if(!grouped[i].length){const s=document.createElement('span');s.textContent='Unavailable';target.append(s);}
-         grouped[i].forEach(item=>{const s=document.createElement('span');s.textContent=item.label+(item.promo?' · 4 × 2 only':'');target.append(s);});
+         const regular=grouped[i].filter(x=>!x.promo).map(x=>x.label);
+         const promo=grouped[i].filter(x=>x.promo).map(x=>x.label);
+         target.replaceChildren();
+         for(const values of [regular,promo]){if(values.length){const s=document.createElement('span');s.textContent=values.join(' · ');target.append(s);if(values===promo){const small=document.createElement('small');small.textContent='4 × 2 only';target.append(small);}}}
+         if(!grouped[i].length)target.textContent='Unavailable';
+         row.querySelector('strong').textContent=names[i];
+         const signature=JSON.stringify(grouped[i]);
+         if(previous&&previous.signature===signature&&grouped[i].length){row.style.display='none';previous.row.querySelector('strong').textContent=names[previous.start]+'–'+names[i];}
+         else previous={signature,row,start:i};
        });
-       timezone.textContent='All times shown in '+zone.replace(/_/g,' ')+' · This week';
+       timezone.textContent='Times in your selected zone · This week';
      }
      };
      renderAvailability();
