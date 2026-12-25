@@ -64,7 +64,7 @@ function spanishnova_render_donations_content() {
       <section class="sn-donate-card" aria-labelledby="sn-bank-heading">
         <svg class="sn-payment-icon" viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" fill="#514a44"><path d="M2 11 16 3l14 8v3H2zm3 5h4v10H5zm9 0h4v10h-4zm9 0h4v10h-4zM2 28h28v3H2z"/></svg><h2 id="sn-bank-heading">Bank transfer</h2>
         <p>Request bank details for a USD transfer.</p>
-        <a class="sn-donate-button" href="mailto:info@spanishnova.com?subject=Donation%20-%20Bank%20transfer">Request bank details</a>
+        <a class="sn-donate-button" href="<?php echo esc_url(add_query_arg('inquiry', 'bank-transfer', home_url('/contact/'))); ?>">Request bank details</a>
       </section>
     </div>
     <?php
