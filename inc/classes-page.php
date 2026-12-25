@@ -134,7 +134,6 @@ function spanishnova_render_booking_form() {
             <div><?php if ($i < 4): ?><span>09:00–10:00 · 11:00–13:00</span><span>17:00–19:00 · 20:30–22:00</span><?php elseif ($i < 6): ?><span>09:00–12:00 · 17:00–20:00</span><small>4 × 2 promotion only</small><?php else: ?><span>Unavailable</span><?php endif; ?></div>
           </div>
         <?php endforeach; ?>
-        <p>Bookings are subject to confirmation.</p>
       </aside>
       <div class="sn-book-form-panel">
       <h2 id="sn-booking-title">Book your classes</h2>
@@ -155,7 +154,7 @@ function spanishnova_render_booking_form() {
         </div>
         <label for="sn-book-goals">Additional availability and learning goals (optional)</label><textarea id="sn-book-goals" name="goals" maxlength="1800" rows="4"></textarea>
         <button type="submit">Request booking</button>
-        <p>All bookings are subject to confirmation. No payment is required at this stage.</p>
+        <p>No payment is required at this stage.</p>
       </form>
       </div></div>
     </section>
