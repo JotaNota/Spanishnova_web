@@ -134,8 +134,8 @@ $sn_skills = [
   ?>
   <section class="sn-home-section" aria-labelledby="sn-level-heading">
     <h2 id="sn-level-heading">Learn by level</h2>
-    <div class="sn-home-section-intro" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
-      <div>Choose your Spanish level.<br><strong>Not sure about your level?</strong></div>
+    <div class="sn-home-section-intro" style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:16px">
+      <strong>Not sure about your level?</strong>
       <a class="sn-home-feature-link" href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Take the placement test →</a>
     </div>
     <div class="sn-home-levels">
@@ -180,7 +180,6 @@ $sn_skills = [
 
   <section class="sn-home-section" aria-labelledby="sn-skills-heading">
     <h2 id="sn-skills-heading">Or go straight to a skill</h2>
-    <p class="sn-home-section-intro">Looking for something specific? Choose a type of content.</p>
     <div class="sn-home-skill-grid">
       <?php foreach ($sn_skills as $sn_skill) : ?>
         <?php [$sn_title,$sn_tag,$sn_desc,$sn_example,$sn_type] = $sn_skill; ?>
