@@ -40,3 +40,66 @@ add_action('admin_post_sn_campaign_batch',function(){
       }
     }finally{delete_option('sn_campaign_lock');}sn_campaign_return();
 });
+
+/** Weekly reading digest: opt-in scheduling and test delivery. */
+function sn_weekly_readings(){
+    return get_posts(['post_type'=>'readings','post_status'=>'publish','numberposts'=>-1,'orderby'=>'date','order'=>'DESC']);
+}
+function sn_weekly_template($ids,$unsubscribe=''){
+    $posts=array_filter(array_map('get_post',$ids));
+    if(!$posts)return '';
+    $main=array_shift($posts);
+    $url=esc_url(get_permalink($main));
+    $excerpt=wp_trim_words(wp_strip_all_tags(strip_shortcodes($main->post_excerpt?:$main->post_content)),55,'…');
+    $html='<div style="background:#f5f1eb;padding:24px;font-family:Arial,sans-serif;color:#30251f"><div style="max-width:560px;margin:auto;background:white;padding:24px"><div style="background:#241d17;color:white;padding:20px;font-size:24px">SpanishNova<br><span style="font-size:14px">Weekly Read</span></div><h1 style="font-size:24px">'.esc_html(get_the_title($main)).'</h1><p style="line-height:1.6">'.esc_html($excerpt).'</p><p><a style="color:#a34d25" href="'.$url.'">Continue reading &rarr;</a></p>';
+    if($posts){$html.='<hr><h3>More to explore</h3>';foreach($posts as $p)$html.='<p><a style="color:#a34d25" href="'.esc_url(get_permalink($p)).'">'.esc_html(get_the_title($p)).'</a></p>';}
+    return $html.'<hr><p style="font-size:12px"><a href="'.esc_url(home_url('/')).'">SpanishNova</a>'.($unsubscribe?' · <a href="'.esc_url($unsubscribe).'">Unsubscribe</a>':' · Test email').'</p></div></div>';
+}
+add_action('admin_menu',function(){add_submenu_page('edit.php?post_type=sn_subscriber','Weekly Read','Weekly Read','manage_options','sn-weekly','sn_weekly_screen');});
+function sn_weekly_screen(){
+    if(!current_user_can('manage_options'))return;
+    $ids=get_option('sn_weekly_ids',[]);$enabled=get_option('sn_weekly_enabled',false);
+    echo '<div class="wrap"><h1>SpanishNova Weekly Read</h1><p>Wednesday, 10:00 Buenos Aires. Choose three published readings.</p><form method="post" action="'.esc_url(admin_url('admin-post.php')).'">';
+    wp_nonce_field('sn_weekly_save');echo '<input type="hidden" name="action" value="sn_weekly_save">';
+    $posts=sn_weekly_readings();
+    for($i=0;$i<3;$i++){echo '<p><label>'.($i?'Recommended reading':'Main reading').' <select name="ids[]"><option value="">Select reading</option>';foreach($posts as $p)echo '<option value="'.$p->ID.'" '.selected($ids[$i]??0,$p->ID,false).'>'.esc_html(get_the_title($p)).'</option>';echo '</select></label></p>';}
+    echo '<p><label><input type="checkbox" name="enabled" value="1" '.checked($enabled,true,false).'> Enable Wednesday delivery</label></p><p><label>Test email <input type="email" name="test_email" value="'.esc_attr(wp_get_current_user()->user_email).'"></label></p><button class="button button-primary" name="mode" value="save">Save / Preview</button> <button class="button" name="mode" value="test">Send test email</button></form>';
+    if(isset($_GET['test']))echo '<p>'.($_GET['test']==='sent'?'Test accepted by mail system.':'Test failed.').'</p>';
+    echo sn_weekly_template($ids).'</div>';
+}
+add_action('admin_post_sn_weekly_save',function(){
+    if(!current_user_can('manage_options'))wp_die('Forbidden');check_admin_referer('sn_weekly_save');
+    $allowed=array_map(function($p){return $p->ID;},sn_weekly_readings());
+    $ids=array_values(array_unique(array_intersect(array_map('absint',(array)($_POST['ids']??[])),$allowed)));
+    update_option('sn_weekly_ids',$ids);update_option('sn_weekly_enabled',!empty($_POST['enabled']));
+    $url=admin_url('edit.php?post_type=sn_subscriber&page=sn-weekly');
+    if(($_POST['mode']??'')==='test'){
+        $email=sanitize_email(wp_unslash($_POST['test_email']??''));
+        $ok=$ids&&is_email($email)&&wp_mail($email,'[TEST] SpanishNova Weekly Read: '.get_the_title($ids[0]),sn_weekly_template($ids),['Content-Type: text/html; charset=UTF-8']);
+        $url=add_query_arg('test',$ok?'sent':'failed',$url);
+    }
+    wp_safe_redirect($url);exit;
+});
+add_action('init',function(){
+    if(!wp_next_scheduled('sn_weekly_tick'))wp_schedule_event(time()+60,'hourly','sn_weekly_tick');
+});
+add_action('sn_weekly_tick',function(){
+    if(!get_option('sn_weekly_enabled'))return;
+    $now=new DateTimeImmutable('now',new DateTimeZone('America/Argentina/Buenos_Aires'));
+    if($now->format('N')!=='3'||(int)$now->format('G')<10)return;
+    $week=$now->format('o-W');$history=get_option('sn_weekly_history',[]);
+    if(isset($history[$week]))return;
+    $ids=get_option('sn_weekly_ids',[]);$used=array_column($history,'main');
+    if(!$ids||in_array($ids[0],$used)){
+        $available=array_values(array_filter(sn_weekly_readings(),function($p)use($used){return !in_array($p->ID,$used);}));
+        $ids=array_map(function($p){return $p->ID;},array_slice($available,0,3));
+    }
+    if(!$ids||!add_option('sn_weekly_lock_'.$week,1,'',false))return;
+    $history[$week]=['main'=>$ids[0],'sent'=>0,'failed'=>0];update_option('sn_weekly_history',$history,false);
+    foreach(get_posts(['post_type'=>'sn_subscriber','post_status'=>'publish','numberposts'=>-1]) as $p){
+        $hash=get_post_meta($p->ID,'_sn_token_hash',true);if(!$hash||!is_email($p->post_title))continue;
+        $token=substr(hash_hmac('sha256','unsubscribe:'.$p->ID.':'.$hash,wp_salt('auth')),0,48);
+        $ok=wp_mail($p->post_title,'SpanishNova Weekly Read: '.get_the_title($ids[0]),sn_weekly_template($ids,spanishnova_newsletter_link($p->ID,'unsubscribe',$token)),['Content-Type: text/html; charset=UTF-8']);
+        $history[$week][$ok?'sent':'failed']++;update_option('sn_weekly_history',$history,false);
+    }
+});
