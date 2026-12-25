@@ -3,6 +3,7 @@ if (!defined('ABSPATH')) { exit; }
 
 require_once get_template_directory() . '/inc/setup.php';
 require_once get_template_directory() . '/inc/classes-page.php';
+require_once get_template_directory() . '/inc/donations-page.php';
 require_once get_template_directory() . '/inc/engagement.php';
 require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/lesson-navigation.php';
@@ -113,7 +114,7 @@ function spanishnova_filter_lesson_search($query) {
 add_action('pre_get_posts', 'spanishnova_filter_lesson_search');
 
 /** Validate and send both the existing widget and class inquiry forms. */
-function spanishnova_contact_result($inquiry = null) {
+function spanishnova_contact_result($inquiry = null, $message_override = null) {
     if (!check_ajax_referer('spanishnova_contact', 'nonce', false)) {
         return ['message'=>'Please refresh the page and try again.', 'status'=>403];
     }
@@ -121,7 +122,8 @@ function spanishnova_contact_result($inquiry = null) {
 
     $name = isset($_POST['name']) && is_string($_POST['name']) ? sanitize_text_field(wp_unslash($_POST['name'])) : '';
     $email = isset($_POST['email']) && is_string($_POST['email']) ? sanitize_email(wp_unslash($_POST['email'])) : '';
-    $message = isset($_POST['message']) && is_string($_POST['message']) ? sanitize_textarea_field(wp_unslash($_POST['message'])) : '';
+    $message = is_string($message_override) ? sanitize_textarea_field($message_override) :
+        (isset($_POST['message']) && is_string($_POST['message']) ? sanitize_textarea_field(wp_unslash($_POST['message'])) : '');
     if ((!$inquiry && !$name) || strlen($name) > 120 || !is_email($email) ||
         strlen($email) > 254 || !$message || strlen($message) > 3000) {
         return ['message'=>'Please check the required fields.', 'status'=>400];

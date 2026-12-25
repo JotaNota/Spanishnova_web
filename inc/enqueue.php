@@ -68,7 +68,7 @@ function spanishnova_enqueue_assets() {
     }
 
     // Donations-specific styles retained alongside the shared info-page assets.
-    if (is_page('donations')) {
+    if (spanishnova_is_donations_page()) {
         $donations_css = get_template_directory() . '/assets/css/donations.css';
         if (is_file($donations_css)) {
             wp_enqueue_style('spanishnova-donations', get_template_directory_uri() . '/assets/css/donations.css', ['spanishnova-main'], filemtime($donations_css));

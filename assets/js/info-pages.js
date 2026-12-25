@@ -9,7 +9,7 @@
    content.classList.add('sn-info-classes-custom');
    return;
  }
- if(content.querySelector('.sn-inquiry-section'))return;
+ if(content.querySelector('.sn-inquiry-section, #sn-donate-layout'))return;
  const children=[...content.children];
  if(!children.length)return;
  // Existing section wrappers already express content boundaries.

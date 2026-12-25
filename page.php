@@ -2,7 +2,7 @@
 $sn_info_slug = '';
 if (spanishnova_is_classes_page()) {
   $sn_info_slug = 'classes';
-} elseif (is_page(['donations', 'donate'])) {
+} elseif (spanishnova_is_donations_page()) {
   $sn_info_slug = 'donations';
 } elseif (is_page('contact')) {
   $sn_info_slug = 'contact';
@@ -30,6 +30,8 @@ if ($sn_info_slug) {
       <div class="sn-info-content sn-post-content" id="sn-info-content">
         <?php if ($sn_info_slug === 'classes') : ?>
           <?php spanishnova_render_classes_content(); ?>
+        <?php elseif ($sn_info_slug === 'donations') : ?>
+          <?php spanishnova_render_donations_content(); ?>
         <?php else : ?>
           <?php $sn_inquiry = $sn_info_slug === 'contact' && !post_password_required() ? spanishnova_requested_class_inquiry() : ''; ?>
           <?php if ($sn_inquiry) : ?>

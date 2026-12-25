@@ -28,6 +28,7 @@ function spanishnova_seo_topic_args($topic, $topic_key) {
 
 function spanishnova_seo_noindex() {
     if (is_404() || is_search()) return true;
+    if (function_exists('spanishnova_is_donations_page') && spanishnova_is_donations_page() && isset($_GET['sn_donation_status'])) return true;
     if (function_exists('spanishnova_requested_class_inquiry') && is_page('contact') && (spanishnova_requested_class_inquiry() || isset($_GET['sn_contact_status']))) return true;
     if (in_array(spanishnova_active_tool(), ['my-study', 'newsletter'], true)) return true;
 
