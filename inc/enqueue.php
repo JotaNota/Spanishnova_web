@@ -83,7 +83,7 @@ function spanishnova_enqueue_assets() {
         wp_enqueue_style('spanishnova-level-route', get_template_directory_uri() . '/assets/css/level-route.css', ['spanishnova-archives'], filemtime(get_template_directory() . '/assets/css/level-route.css'));
     }
 
-    if (is_page(['classes', 'donations', 'donate', 'contact'])) {
+    if (spanishnova_is_classes_page() || is_page(['donations', 'donate', 'contact'])) {
         $info_css = get_template_directory() . '/assets/css/info-pages.css';
         $info_js = get_template_directory() . '/assets/js/info-pages.js';
         wp_enqueue_style(

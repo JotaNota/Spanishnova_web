@@ -77,8 +77,6 @@ document.addEventListener('click', function (event) {
   toggle.addEventListener('keydown',event=>{
     if(event.key===' '){event.preventDefault();toggle.click();}
   });
-  document.querySelectorAll('#sn-classes-layout .snc-price-card').forEach(card=>{const name=card.querySelector('h4')?.textContent,price=card.querySelector('.snc-price-summary')?.textContent;if(!name||!price)return;const link=document.createElement('a');link.href=toggle.href;link.className='sn-plan-inquiry';link.dataset.snContactPlan=name+' ('+price.trim()+')';link.textContent='Ask about this plan →';card.append(link);});
-  document.querySelectorAll('#sn-classes-layout .snc-promotion a[href*="contact"]').forEach(a=>a.dataset.snContactPlan='4 × 2 promotion');
   document.querySelectorAll('.sn-lesson-contact-button,[data-sn-contact-plan]').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();const plan=button.dataset.snContactPlan;if(plan)form.elements.message.value='I am interested in '+plan+'. What times are available?';openPanel(button);}));
   panelClose.addEventListener('click',()=>closePanel(true));
   document.addEventListener('click',event=>{if(!contact.contains(event.target)&&!event.target.closest('.sn-lesson-contact-button,[data-sn-contact-plan]'))closePanel(false);});

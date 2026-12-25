@@ -29,7 +29,28 @@ $sn_menu_terms = function ($post_type, $taxonomy, $parent = 0) {
     'orderby' => 'name',
     'order' => 'ASC',
   ]);
-  return is_wp_error($terms) ? [] : $terms;
+  if (is_wp_error($terms)) return [];
+
+  // Grammar follows the learning taxonomy order rather than the English alphabet.
+  // Rank only existing terms returned by the public index; do not add empty links.
+  if ($post_type === 'grammar' && $taxonomy === 'grammar_tax') {
+    $order = array_flip([
+      'tenses', 'verbs', 'moods', 'parts-of-speech', 'sentence-structure',
+      'present', 'past', 'preterite', 'imperfect', 'future', 'conditional',
+      'progressive', 'perfect-tenses',
+      'ser', 'estar', 'tener', 'ir', 'haber', 'gustar-type-verbs',
+      'reflexive-verbs', 'irregular-verbs',
+      'indicative', 'subjunctive', 'imperative',
+      'articles', 'nouns', 'adjectives', 'pronouns', 'adverbs', 'prepositions', 'conjunctions',
+      'questions', 'negation', 'comparisons', 'word-order', 'direct-and-indirect-speech',
+    ]);
+    usort($terms, static function ($a, $b) use ($order) {
+      $rank = ($order[$a->slug] ?? PHP_INT_MAX) <=> ($order[$b->slug] ?? PHP_INT_MAX);
+      return $rank ?: strnatcasecmp($a->name, $b->name) ?: strcmp($a->slug, $b->slug);
+    });
+  }
+
+  return $terms;
 };
 
 $sn_archive_url = function ($post_type, $taxonomy = '', $term = null) {
@@ -122,10 +143,11 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
 
     <div class="top-actions">
       <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
-      <a class="sn-primary-action" href="<?php echo $sn_home_link('/classes/'); ?>">Classes</a>
+      <a class="sn-primary-action" href="<?php echo esc_url(spanishnova_classes_url()); ?>">Classes</a>
       <a href="<?php echo $sn_home_link('/contact/'); ?>">Contact</a>
     </div>
   </div>
 </header>
+
 
 

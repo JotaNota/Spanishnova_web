@@ -197,7 +197,7 @@ $sn_skills = [
       <h2>Ready to speak Spanish?</h2>
       <p>Practice with a Spanish teacher.</p>
     </div>
-    <a href="<?php echo esc_url(home_url('/classes/')); ?>">Explore classes →</a>
+    <a href="<?php echo esc_url(spanishnova_classes_url()); ?>">Explore classes →</a>
   </section>
 </main>
 <script>

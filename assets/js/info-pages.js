@@ -4,6 +4,12 @@
  const main=document.getElementById('sn-info-page');
  const content=document.getElementById('sn-info-content');
  if(!main||!content)return;
+ // Classes contains its own responsive layout and native billing controls.
+ if(main.classList.contains('sn-info-page--classes')&&content.querySelector('#sn-classes-layout')){
+   content.classList.add('sn-info-classes-custom');
+   return;
+ }
+ if(content.querySelector('.sn-inquiry-section'))return;
  const children=[...content.children];
  if(!children.length)return;
  // Existing section wrappers already express content boundaries.
@@ -45,3 +51,4 @@
  content.append(grid);
  content.classList.add('sn-info-enhanced');
 })();
+

@@ -41,4 +41,26 @@
 @media(max-width:900px){.sn-info-page--classes .sn-info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.sn-info-page{padding:26px 16px 62px}.sn-info-hero{padding:26px 21px;border-radius:var(--sn-radius-card)}.sn-info-grid,.sn-info-page--classes .sn-info-grid{grid-template-columns:1fr}.sn-info-card{padding:21px}.sn-info-page .sn-info-hero h1{font-size:36px}}
 
-#sn-classes-layout .snc-period-tabs .snc-price-card:has(.sn-plan-inquiry){height:auto!important;min-height:244px!important}
+/* Classes has its own layout; avoid nesting it in the generic info-page card. */
+.sn-info-page--classes .sn-info-content.sn-info-classes-custom,
+.sn-info-page--classes .sn-info-content:has(#sn-classes-layout){padding:0;background:transparent;border:0;border-radius:0}
+
+
+/* Contact inquiry form, including the no-JavaScript fallback. */
+.sn-info-page--contact .sn-inquiry-section{margin:0 0 24px;padding:clamp(18px,3vw,27px);border:1px solid #e5d4c5;border-radius:15px;background:#fff}
+.sn-info-page--contact .sn-inquiry-section h2{margin:0 0 14px;color:#1f1b18;font-size:23px;line-height:1.3}
+.sn-info-page--contact .sn-inquiry-form{display:grid;gap:9px;max-width:680px}
+.sn-info-page--contact .sn-inquiry-form label{font-weight:650;color:#1f1b18}
+.sn-info-page--contact .sn-inquiry-form input[type=email],
+.sn-info-page--contact .sn-inquiry-form textarea{display:block;box-sizing:border-box;width:100%;min-height:44px;padding:10px 12px;margin:0 0 7px;border:1px solid #b9aa9f;border-radius:8px;background:#fff;color:#1f1b18;font:inherit}
+.sn-info-page--contact .sn-inquiry-form textarea{min-height:130px;resize:vertical}
+.sn-info-page--contact .sn-inquiry-form button[type=submit]{justify-self:start;min-height:44px;padding:11px 17px;border:1px solid #b7491d;border-radius:9px;background:#b7491d;color:#fff;font:700 14px/1.35 Inter,system-ui,sans-serif;cursor:pointer}
+.sn-info-page--contact .sn-inquiry-form button[type=submit]:hover{background:#993a15;border-color:#993a15}
+.sn-info-page--contact .sn-inquiry-form :is(input,textarea,button):focus-visible{outline:2px solid #1f1b18;outline-offset:2px}
+@media(max-width:620px){.sn-info-page--contact .sn-inquiry-form button[type=submit]{justify-self:stretch}}
+
+/* Keep the page title and the designated inquiry form compact. */
+.sn-info-page--classes .sn-info-hero{background:transparent;border:0;padding:0;margin-bottom:20px}
+.sn-info-page--classes .sn-info-hero h1{margin:0}
+.sn-info-page--contact .sn-info-content:has(.sn-inquiry-section){padding:0;background:transparent;border:0}
+.sn-info-page--contact .sn-inquiry-section>p:last-child{margin:14px 0 0}

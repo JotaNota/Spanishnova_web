@@ -1,6 +1,6 @@
 <?php
 $sn_info_slug = '';
-if (is_page('classes')) {
+if (spanishnova_is_classes_page()) {
   $sn_info_slug = 'classes';
 } elseif (is_page(['donations', 'donate'])) {
   $sn_info_slug = 'donations';
@@ -23,12 +23,21 @@ if ($sn_info_slug) {
   <main class="sn-info-page sn-info-page--<?php echo esc_attr($sn_info_slug); ?>" id="sn-info-page">
     <?php while (have_posts()) : the_post(); ?>
       <header class="sn-info-hero">
-        <p class="sn-info-eyebrow"><?php echo esc_html($sn_info_kickers[$sn_info_slug]); ?></p>
+        <?php if ($sn_info_slug !== 'classes') : ?><p class="sn-info-eyebrow"><?php echo esc_html($sn_info_kickers[$sn_info_slug]); ?></p><?php endif; ?>
         <h1><?php the_title(); ?></h1>
-        <p class="sn-info-subtitle"><?php echo esc_html($sn_info_descriptions[$sn_info_slug]); ?></p>
+        <?php if ($sn_info_slug !== 'classes') : ?><p class="sn-info-subtitle"><?php echo esc_html($sn_info_descriptions[$sn_info_slug]); ?></p><?php endif; ?>
       </header>
       <div class="sn-info-content sn-post-content" id="sn-info-content">
-        <?php the_content(); ?>
+        <?php if ($sn_info_slug === 'classes') : ?>
+          <?php spanishnova_render_classes_content(); ?>
+        <?php else : ?>
+          <?php $sn_inquiry = $sn_info_slug === 'contact' && !post_password_required() ? spanishnova_requested_class_inquiry() : ''; ?>
+          <?php if ($sn_inquiry) : ?>
+            <?php spanishnova_render_class_inquiry($sn_inquiry); ?>
+          <?php else : ?>
+            <?php the_content(); ?>
+          <?php endif; ?>
+        <?php endif; ?>
       </div>
     <?php endwhile; ?>
   </main>
