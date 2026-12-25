@@ -64,3 +64,17 @@
 .sn-info-page--classes .sn-info-hero h1{margin:0}
 .sn-info-page--contact .sn-info-content:has(.sn-inquiry-section){padding:0;background:transparent;border:0}
 .sn-info-page--contact .sn-inquiry-section>p:last-child{margin:14px 0 0}
+
+/* Contact page: one heading, inline contact form and a compact information card. */
+.sn-info-page--contact .sn-info-hero{padding:0;background:transparent;border:0;margin-bottom:20px}
+.sn-info-page--contact .sn-info-hero h1{margin:0}
+.sn-info-page--contact .sn-info-content:has(#sn-contact-layout){padding:0;background:transparent;border:0}
+#sn-contact-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:16px;align-items:start}
+#sn-contact-layout .sn-inquiry-section,#sn-contact-layout .sn-contact-card{min-width:0;margin:0;padding:clamp(20px,3vw,28px);background:#fff;border:1px solid #e2d3c1;border-radius:var(--sn-radius-card,16px)}
+#sn-contact-layout .sn-contact-card h2{font:700 clamp(21px,2.4vw,27px)/1.2 var(--sn-font-heading,Georgia,serif);margin:20px 0 12px;padding:0;border:0}
+#sn-contact-layout .sn-contact-card p,#sn-contact-layout .sn-contact-card li{font-size:15px;line-height:1.6;color:#514a44}
+#sn-contact-layout .sn-contact-card ul{padding-left:20px;margin:0 0 14px}
+#sn-contact-layout .sn-contact-address{display:inline-block;font-weight:700;color:#a44720;overflow-wrap:anywhere}
+#sn-contact-layout .sn-contact-class-link{margin-bottom:0}
+.sn-info-page--contact .sn-inquiry-form input[type=text]{display:block;box-sizing:border-box;width:100%;min-height:44px;padding:10px 12px;margin:0 0 7px;border:1px solid #b9aa9f;border-radius:8px;background:#fff;color:#1f1b18;font:inherit}
+@media(max-width:720px){#sn-contact-layout{grid-template-columns:1fr}}

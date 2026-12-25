@@ -265,3 +265,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## Donations page (2026-12-25)
 
 - Retains the existing page heading and consolidates repeated content into one support list. Shared heading/body typography and a local, keyboard-accessible donation inquiry form (USD amount and email). No payment processor is configured: the visitor requests payment instructions by email, and no card details or payment are collected. Uses the existing nonce, mail destination and rate limit. The theme fragment renders directly on the Donations page. No messages were sent from the development environment.
+
+## Contact page (2026-12-25)
+
+- Uses one Contact heading and a direct form, with the email address and compact topic information alongside. The floating contact widget is hidden on Contact to avoid duplicate controls. Class-specific prefilled inquiries remain separate. The generic form uses the existing validation, nonce, rate limit and email handler. No mail was sent from development.

@@ -13,6 +13,7 @@
   </div>
   <div>© 2025 Spanish Nova – All rights reserved</div>
 </footer>
+<?php if (!is_page('contact')) : ?>
 <div class="sn-contact" data-sn-contact>
   <section class="sn-contact-panel" id="sn-contact-form-panel" role="dialog" aria-label="Contact SpanishNova" hidden>
     <div class="sn-contact-panel-header">
@@ -41,6 +42,7 @@
     <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 3H13a8.5 8.5 0 0 1 8 8.5Z"/></svg>
   </a>
 </div>
+<?php endif; ?>
 <?php wp_footer(); ?>
 </body>
 </html>

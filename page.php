@@ -11,21 +11,19 @@ if ($sn_info_slug) {
   $sn_info_kickers = [
     'classes' => 'Learn with SpanishNova',
     'donations' => 'Support SpanishNova',
-    'contact' => 'Get in touch',
   ];
   $sn_info_descriptions = [
     'classes' => 'Explore Spanish classes and learning options.',
     'donations' => 'Help support SpanishNova lessons and resources.',
-    'contact' => 'Questions about classes, lessons or the website? Contact SpanishNova.',
   ];
   get_header();
   ?>
   <main class="sn-info-page sn-info-page--<?php echo esc_attr($sn_info_slug); ?>" id="sn-info-page">
     <?php while (have_posts()) : the_post(); ?>
       <header class="sn-info-hero">
-        <?php if ($sn_info_slug !== 'classes') : ?><p class="sn-info-eyebrow"><?php echo esc_html($sn_info_kickers[$sn_info_slug]); ?></p><?php endif; ?>
+        <?php if ($sn_info_slug === 'donations') : ?><p class="sn-info-eyebrow"><?php echo esc_html($sn_info_kickers[$sn_info_slug]); ?></p><?php endif; ?>
         <h1><?php the_title(); ?></h1>
-        <?php if ($sn_info_slug !== 'classes') : ?><p class="sn-info-subtitle"><?php echo esc_html($sn_info_descriptions[$sn_info_slug]); ?></p><?php endif; ?>
+        <?php if ($sn_info_slug === 'donations') : ?><p class="sn-info-subtitle"><?php echo esc_html($sn_info_descriptions[$sn_info_slug]); ?></p><?php endif; ?>
       </header>
       <div class="sn-info-content sn-post-content" id="sn-info-content">
         <?php if ($sn_info_slug === 'classes') : ?>
@@ -37,7 +35,7 @@ if ($sn_info_slug) {
           <?php if ($sn_inquiry) : ?>
             <?php spanishnova_render_class_inquiry($sn_inquiry); ?>
           <?php else : ?>
-            <?php the_content(); ?>
+            <?php spanishnova_render_contact_content(); ?>
           <?php endif; ?>
         <?php endif; ?>
       </div>
