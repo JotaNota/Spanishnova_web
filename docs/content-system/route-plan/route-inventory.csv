@@ -1,32 +1,35 @@
 pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CPT,Slug,Estado
-route-324,,A1 · Starter,1,Identity and descriptions,Introducing yourself,Unidad,,,,Agrupador
+route-324,,A1 · Starter,1,Identity and descriptions,Vocabulary for describing people,Unidad,,,,Agrupador
 route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Existe
 route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,professions,Existe
 route-605,193,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Existe
+route-004,91,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe
+route-332,,A1 · Starter,1,Identity and descriptions,Introducing and describing people,Unidad,,,,Agrupador
 route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe
 route-098,80,A1 · Starter,1,Identity and descriptions,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe
-route-606,basic-verbs,A1 · Starter,1,Identity and descriptions,,Lección,Vocabulario. To start!,Practice,basic-verbs,Existe
-route-332,,A1 · Starter,1,Identity and descriptions,Describing people,Unidad,,,,Agrupador
-route-004,91,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe
 route-007,practice-verb-ser,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe
+route-335,,A1 · Starter,1,Identity and descriptions,States and feelings,Unidad,,,,Agrupador
+route-336,006,A1 · Starter,1,Identity and descriptions,,Lección,Feelings and states,Vocabulary,feelings,Existe
+route-607,191,A1 · Starter,1,Identity and descriptions,,Lección,Places,Vocabulary,places,Existe
+route-010,3,A1 · Starter,1,Identity and descriptions,,Lección,ESTAR,Grammar,estar-presente,Existe
+route-013,ser-estar,A1 · Starter,1,Identity and descriptions,,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Existe
 route-328,,A1 · Starter,2,"Objects, states and locations",Identifying and describing objects,Unidad,,,,Agrupador
 route-353,021,A1 · Starter,2,"Objects, states and locations",,Lección,Classroom objects,Vocabulary,utiles-escolares-school-supplies,Existe
 route-329,066,A1 · Starter,2,"Objects, states and locations",,Lección,Colors,Vocabulary,colors,Existe
 route-002,92,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
 route-003,93,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe
-route-335,,A1 · Starter,2,"Objects, states and locations",States and locations,Unidad,,,,Agrupador
-route-336,006,A1 · Starter,2,"Objects, states and locations",,Lección,Feelings and states,Vocabulary,feelings,Existe
-route-607,191,A1 · Starter,2,"Objects, states and locations",,Lección,Places,Vocabulary,places,Existe
-route-010,3,A1 · Starter,2,"Objects, states and locations",,Lección,ESTAR,Grammar,estar-presente,Existe
-route-013,ser-estar,A1 · Starter,2,"Objects, states and locations",,Lección,Describir de dónde es y dónde está,Practice,ser-estar,Existe
-route-341,,A1 · Starter,3,Actions in progress,Everyday actions in progress,Unidad,,,,Agrupador
-route-339,124,A1 · Starter,3,Actions in progress,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Existe
-route-017,87,A1 · Starter,3,Actions in progress,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe
-route-018,present-progressive-practice,A1 · Starter,3,Actions in progress,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Existe
+route-a1-basic-verbs-unit,,A1 · Starter,3,Everyday communication,Basic verbs,Unidad,,,,Agrupador
+route-606,basic-verbs,A1 · Starter,3,Everyday communication,,Lección,Basic Spanish verbs,Practice,basic-verbs,Existe
+route-021,7,A1 · Starter,3,Everyday communication,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
+route-034,13,A1 · Starter,3,Everyday communication,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe
+route-049,96,A1 · Starter,3,Everyday communication,,Lección,IR + lugar,Grammar,ir-lugar,Existe
+route-341,,A1 · Starter,3,Everyday communication,Everyday actions in progress,Unidad,,,,Agrupador
+route-339,124,A1 · Starter,3,Everyday communication,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Existe
+route-017,87,A1 · Starter,3,Everyday communication,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe
+route-018,present-progressive-practice,A1 · Starter,3,Everyday communication,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Existe
 route-345,,A1 · Starter,4,Possession and descriptions,Possession and belongings,Unidad,,,,Agrupador
 route-601,192,A1 · Starter,4,Possession and descriptions,,Lección,Numbers,Vocabulary,numbers,Existe
 route-346,125,A1 · Starter,4,Possession and descriptions,,Lección,Personal belongings,Vocabulary,a1-vocabulary-personal-belongings,Existe
-route-021,7,A1 · Starter,4,Possession and descriptions,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
 route-349,,A1 · Starter,4,Possession and descriptions,Family and ownership,Unidad,,,,Agrupador
 route-024,004,A1 · Starter,4,Possession and descriptions,,Lección,Family members,Vocabulary,familia-family,Existe
 route-023,86,A1 · Starter,4,Possession and descriptions,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe
@@ -41,7 +44,6 @@ route-360,068,A1 · Starter,6,Needs and preferences,,Lección,Work and workplace
 route-031,8,A1 · Starter,6,Needs and preferences,,Lección,TENER QUE / DEBER,Grammar,tener-que-deber,Existe
 route-362,,A1 · Starter,6,Needs and preferences,Food and preferences,Unidad,,,,Agrupador
 route-035,126,A1 · Starter,6,Needs and preferences,,Lección,Food and drinks,Vocabulary,food-drinks-comida-bebida,Existe
-route-034,13,A1 · Starter,6,Needs and preferences,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe
 route-037,94,A1 · Starter,6,Needs and preferences,,Lección,GUSTAR,Grammar,gustar-presente,Existe
 route-039,025,A1 · Starter,6,Needs and preferences,,Lección,Ordering food,Conversation,ordering-food,Existe
 route-364,,A1 · Starter,7,Abilities,Skills and abilities,Unidad,,,,Agrupador
@@ -53,7 +55,6 @@ route-369,127,A1 · Starter,7,Abilities,,Lección,Household activities,Vocabular
 route-043,9,A1 · Starter,7,Abilities,,Lección,HACER,Grammar,hacer-presente,Existe
 route-372,,A1 · Starter,8,Places and movement,Places and directions,Unidad,,,,Agrupador
 route-602,070,A1 · Starter,8,Places and movement,,Lección,Directions and locations - Places in the city (question donde),Vocabulary,directions-and-locations,Existe
-route-049,96,A1 · Starter,8,Places and movement,,Lección,IR + lugar,Grammar,ir-lugar,Existe
 route-375,,A1 · Starter,8,Places and movement,Plans and transport,Unidad,,,,Agrupador
 route-376,071,A1 · Starter,8,Places and movement,,Lección,Transportation,Vocabulary,a1-vocabulary-transportation,Existe
 route-053,11,A1 · Starter,8,Places and movement,,Lección,IR A + infinitive,Grammar,ir-presente,Existe
