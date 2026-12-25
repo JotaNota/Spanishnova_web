@@ -32,7 +32,7 @@ function spanishnova_render_contact_content() {
             <label for="sn-page-contact-email">Email</label>
             <input id="sn-page-contact-email" type="email" name="email" autocomplete="email" maxlength="254" required>
             <label for="sn-page-contact-message">Message</label>
-            <textarea id="sn-page-contact-message" name="message" rows="5" maxlength="3000" required></textarea>
+            <textarea id="sn-page-contact-message" name="message" rows="5" maxlength="3000" required><?php if (isset($_GET['inquiry']) && $_GET['inquiry'] === 'bank-transfer') echo esc_textarea('Hello, I would like to request the bank details to make a donation in USD.'); ?></textarea>
             <button type="submit">Send message</button>
           </form>
         <?php endif; ?>
