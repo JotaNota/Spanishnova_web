@@ -20,3 +20,14 @@
 #sn-donate-layout .sn-donate-form .sn-donate-button{justify-self:start;margin-top:6px}
 #sn-donate-layout .sn-donate-note{font-size:13px;margin:12px 0 0}
 @media(max-width:720px){#sn-donate-layout{grid-template-columns:1fr}#sn-donate-layout .sn-donate-button{width:100%}#sn-donate-layout .sn-donate-form .sn-donate-button{justify-self:stretch}}
+
+/* One support introduction, followed by equal payment options. */
+#sn-donate-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+#sn-donate-layout>.sn-donate-card:first-child{grid-column:1/-1;background:transparent;border:0;padding:8px 0 16px}
+#sn-donate-layout>.sn-donate-card:first-child .sn-donate-features{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 24px;margin-bottom:0}
+#sn-donate-layout>.sn-donate-card:first-child>.sn-donate-button{display:none}
+#sn-donate-layout>.sn-donate-card:not(:first-child){display:flex;flex-direction:column;padding:22px;background:#fff}
+#sn-donate-layout>.sn-donate-card:not(:first-child) h2{font-size:22px}
+#sn-donate-layout>.sn-donate-card:not(:first-child) .sn-donate-button{width:100%;margin-top:auto}
+#sn-donate-layout #sn-binance-email{font-size:13px;margin-bottom:12px}
+@media(max-width:900px){#sn-donate-layout{grid-template-columns:1fr}#sn-donate-layout>.sn-donate-card:first-child .sn-donate-features{grid-template-columns:1fr}}
