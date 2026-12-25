@@ -132,10 +132,12 @@ $sn_skills = [
     require_once get_template_directory() . '/inc/level-route-curriculum.php';
     $sn_curricula = spanishnova_level_curriculum();
   ?>
-  <section class="sn-home-section sn-resume" data-sn-resume hidden><h2>Continue learning</h2><a data-sn-resume-link href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study →</a></section>
   <section class="sn-home-section" aria-labelledby="sn-level-heading">
     <h2 id="sn-level-heading">Learn by level</h2>
-    <p class="sn-home-section-intro">Browse learning routes by level. <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Find your level →</a></p>
+    <div class="sn-home-section-intro" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
+      <div>Choose your Spanish level.<br><strong>Not sure about your level?</strong></div>
+      <a class="sn-home-feature-link" href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Take the placement test →</a>
+    </div>
     <div class="sn-home-levels">
       <?php foreach ($sn_levels as $sn_level) : ?>
         <?php
