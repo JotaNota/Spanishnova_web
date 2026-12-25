@@ -158,12 +158,3 @@ Use expressions from the lesson to complete these tasks.
 
 - Ana: Tengo que irme. ¡Hasta mañana!
 - Julia: ¡Nos vemos! Cuídate.
-
-## Preguntas – Questions
-
-1. ¿Cómo te llamas?
-2. ¿De dónde eres?
-3. ¿Dónde vives?
-4. ¿Cuántos años tienes?
-5. ¿A qué te dedicas?
-6. ¿Qué idiomas hablas?
