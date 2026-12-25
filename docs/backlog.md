@@ -86,6 +86,8 @@ Recommended labels:
 | BL-019 | [#22](https://github.com/JotaNota/Spanishnova_web/issues/22) | Reject ambiguous importer rows and generated HTML | theme/content | High | In progress | wp-theme-developer | Regression tests offline; LocalWP verification pending. |
 | BL-020 | TBD | Automate PHP, JS, CSV and offline regression checks | qa | High | In progress | qa-verifier | GitHub Actions workflow added; hosted run and LocalWP runtime checks pending. |
 
+| BL-021 | TBD | Pre-release functional, SEO and performance remediation | qa/seo/theme | High | In progress | project-coordinator | Code and offline tests; LocalWP runtime, actual redirects and plugin metadata, mail and performance measurements remain pending before release. |
+
 ## Maintenance
 
 - Add new work as GitHub Issues first.

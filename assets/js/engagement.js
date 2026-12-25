@@ -9,7 +9,12 @@
     delete window.snNewsletterToken;
   }
   const KEY = 'spanishnova.study.v1';
+  // Account synchronization remains disabled unless explicitly enabled server-side.
   const account=window.snStudyAccount||null;let remote=account?.initial||{lessons:{}};
+  const DIRECTORY_KEY = 'spanishnova.lesson-directory.v1';
+  const DIRECTORY_TTL = 60 * 1000;
+  let directory=null,directoryPromise=null,directoryError=false,directoryFetchedAt=0;
+  let refreshStudy=()=>{};
   async function accountUpdate(kind,id,value){
     try{const body=new URLSearchParams({action:'sn_study_update',nonce:account.nonce,kind,id:String(id||''),value:value?'1':'0'});
     const response=await fetch(account.endpoint,{method:'POST',body,credentials:'same-origin'});const result=await response.json();
@@ -28,10 +33,51 @@
     catch (_) { return false; }
   }
   function safeUrl(value) {
+    if (typeof value !== 'string' || !value.trim()) return null;
     try {
       const url = new URL(value, location.href);
       return url.origin === location.origin && /^https?:$/.test(url.protocol) ? url.href : null;
     } catch (_) { return null; }
+  }
+  // Read a public lesson directory, never upload the browser's study history.
+  function resolveLesson(id, item) {
+    if (!item) return null;
+    const current = account ? item : directory?.[id];
+    const url = current && safeUrl(current.url);
+    return url ? { title: current.title || 'Lesson', url } : null;
+  }
+  function ensureDirectory() {
+    if (account || directoryPromise || directoryError) return;
+    if (directory && Date.now()-directoryFetchedAt < DIRECTORY_TTL) return;
+    directory=null;
+    // Short-lived public data only; never use it beyond the freshness window.
+    try {
+      const cached = JSON.parse(sessionStorage.getItem(DIRECTORY_KEY) || 'null');
+      const age = cached && Date.now() - cached.fetchedAt;
+      if (cached && age >= 0 && age < DIRECTORY_TTL && cached.lessons && typeof cached.lessons === 'object') {
+        directory = cached.lessons;
+        directoryFetchedAt = cached.fetchedAt;
+        return;
+      }
+    } catch (_) {}
+    const endpoint = safeUrl(window.snLessonDirectory?.endpoint);
+    if (!endpoint || !window.fetch) {
+      directoryError = true;
+      return;
+    }
+    directoryPromise = fetch(endpoint, { credentials: 'omit', cache: 'no-cache', referrerPolicy: 'no-referrer' })
+      .then(response => {
+        if (!response.ok) throw Error('Lesson directory unavailable');
+        return response.json();
+      })
+      .then(data => {
+        if (!data || !data.lessons || typeof data.lessons !== 'object') throw Error('Invalid lesson directory');
+        directory = data.lessons;
+        directoryFetchedAt = Date.now();
+        try { sessionStorage.setItem(DIRECTORY_KEY, JSON.stringify({fetchedAt: directoryFetchedAt, lessons: directory})); } catch (_) {}
+      })
+      .catch(() => { directoryError = true; })
+      .finally(() => { directoryPromise=null; refreshStudy(); refreshProgress(); });
   }
   function prune(data) {
     const recentOnly = Object.entries(data.lessons).filter(([, item]) => item && !item.saved && !item.completed)
@@ -114,10 +160,13 @@
   if (study) {
     const status = study.querySelector('[data-sn-study-status]');
     const clear = study.querySelector('[data-sn-clear-study]');
+    const linkStatus = study.querySelector('[data-sn-study-link-status]');
     clear.hidden = false;
     function renderStudy() {
-      const data = Object.entries(load().lessons).filter(([id, item]) => /^\d+$/.test(id) && item && safeUrl(item.url))
+      const data = Object.entries(load().lessons).filter(([id, item]) => /^\d+$/.test(id) && item && typeof item === 'object')
         .sort((a,b) => (b[1].visited || 0) - (a[1].visited || 0));
+      if (data.length) ensureDirectory();
+      if (linkStatus) linkStatus.textContent = account || !data.length || directory ? '' : directoryError ? 'Unable to check lesson links. Your study history remains in this browser.' : 'Checking lesson links…';
       for (const kind of ['saved','completed','recent']) {
         const list = study.querySelector('[data-sn-list="' + kind + '"]');
         const items = (kind === 'recent' ? data.filter(([,v])=>v.visited).slice(0, 30) : data.filter(([,v])=>v[kind]));
@@ -129,12 +178,20 @@
         }
         items.forEach(([id, item]) => {
           const row = document.createElement('li');
-          const link = document.createElement('a'); link.href = safeUrl(item.url); link.textContent = item.title || 'Lesson';
-          row.append(link);
+          const current = resolveLesson(id, item);
+          const label = document.createElement(current ? 'a' : 'span');
+          label.textContent = current?.title || item.title || 'Lesson';
+          if (current) label.href = current.url;
+          row.append(label);
+          if (!current && (directory || account)) {
+            const unavailable = document.createElement('span');
+            unavailable.textContent = ' (Unavailable)';
+            row.append(unavailable);
+          }
           if (kind !== 'recent') {
             const remove = document.createElement('button');
             remove.type = 'button'; remove.textContent = 'Remove';
-            remove.setAttribute('aria-label', 'Remove ' + link.textContent + ' from ' + kind);
+            remove.setAttribute('aria-label', 'Remove ' + label.textContent + ' from ' + kind);
             remove.addEventListener('click',async()=>{
               if(account){remove.disabled=true;if(!await accountUpdate(kind,id,false)){remove.disabled=false;status.textContent='Unable to save changes.';return;}renderStudy();return;}
               const store = load();
@@ -148,6 +205,7 @@
         });
       }
     }
+    refreshStudy = renderStudy;
     renderStudy();
     clear.addEventListener('click',async()=>{
       if(!window.confirm(account?'Clear study data from your account?':'Clear your saved, completed and recent lessons in this browser?'))return;
@@ -171,10 +229,22 @@
       const bar=block.querySelector('[role=progressbar]');bar.setAttribute('aria-valuemax',String(ids.length));bar.setAttribute('aria-valuenow',String(count));bar.firstElementChild.style.width=(100*count/ids.length)+'%';block.querySelector('[data-sn-module-count]').textContent=count+' of '+ids.length+' available lessons completed';
     }
     const resume=document.querySelector('[data-sn-resume]');
-    if(resume){const recent=Object.values(records).filter(v=>v&&!v.completed&&v.visited&&safeUrl(v.url)).sort((a,b)=>b.visited-a.visited)[0];resume.hidden=!recent;if(recent){const a=resume.querySelector('[data-sn-resume-link]');a.href=safeUrl(recent.url);a.textContent=recent.title+' →';}}
+    if (resume) {
+      const candidates = Object.entries(records).filter(([id, v]) => /^\d+$/.test(id) && v && !v.completed && v.visited)
+        .sort((a,b) => b[1].visited-a[1].visited);
+      if (candidates.length) ensureDirectory();
+      const recent = candidates.map(([id, item]) => resolveLesson(id,item)).find(Boolean);
+      resume.hidden = !recent;
+      if (recent) {
+        const a = resume.querySelector('[data-sn-resume-link]');
+        a.href = recent.url;
+        a.textContent = recent.title + ' →';
+      }
+    }
   }
   refreshProgress();
   document.addEventListener('sn:catalog-updated',refreshProgress);window.addEventListener('storage',e=>{if(e.key===KEY&&!account)refreshProgress();});
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshStudy();refreshProgress();}});
   const content=document.querySelector('.sn-single-page .sn-post-content');
   if(content){
     const headings=[...content.querySelectorAll('h2')].filter(h=>!h.closest('.sn-lesson-cta,.sn-lesson-audio'));

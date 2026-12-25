@@ -10,7 +10,12 @@
       return;
     }
 
+    var isVerb = Boolean(question.closest('.sn-grammar-verb-lesson'));
+    feedback.setAttribute('role', 'status');
+    feedback.setAttribute('aria-atomic', 'true');
     options.forEach(function (option) {
+      option.setAttribute('aria-pressed', 'false');
+      if (isVerb) option.classList.remove('correct', 'incorrect');
       option.classList.remove(
         'grammar-lesson-option--correct',
         'grammar-lesson-option--incorrect',
@@ -18,6 +23,7 @@
       );
     });
     feedback.textContent = '';
+    if (isVerb) delete feedback.dataset.result;
 
     options.forEach(function (option) {
       option.addEventListener('click', function () {
@@ -28,6 +34,8 @@
           option.classList.contains('grammar-lesson-option--selected');
 
         options.forEach(function (item) {
+          item.setAttribute('aria-pressed', 'false');
+          if (isVerb) item.classList.remove('correct', 'incorrect');
           item.classList.remove(
             'grammar-lesson-option--correct',
             'grammar-lesson-option--incorrect',
@@ -35,11 +43,16 @@
           );
         });
 
-        if (wasMarked) {
+        if (wasMarked && !isVerb) {
           feedback.textContent = '';
           return;
         }
 
+        option.setAttribute('aria-pressed', 'true');
+        if (isVerb) {
+          option.classList.add(isCorrect ? 'correct' : 'incorrect');
+          feedback.dataset.result = isCorrect ? 'correct' : 'incorrect';
+        }
         if (isCorrect) {
           option.classList.add('grammar-lesson-option--correct');
           feedback.textContent = 'Correct!';
@@ -57,15 +70,21 @@
   checkableBlocks.forEach(function (block) {
     var checkButton = block.querySelector('[data-grammar-check]');
     var resetButton = block.querySelector('[data-grammar-reset]');
-    var inputs = block.querySelectorAll('input[type="text"][data-answer]');
+    var isVerb = Boolean(block.closest('.sn-grammar-verb-lesson'));
+    var inputs = block.querySelectorAll('input[type="text"][data-answer], input:not([type])[data-answer]');
 
     if (!inputs.length) {
       return;
     }
 
     var normalizeAnswer = function (value) {
-      return value.trim().toLocaleLowerCase();
+      return value.trim().normalize('NFC').toLocaleLowerCase('es');
     };
+
+    block.querySelectorAll('[data-feedback]').forEach(function (feedback) {
+      feedback.setAttribute('role', 'status');
+      feedback.setAttribute('aria-atomic', 'true');
+    });
 
     if (checkButton) {
       checkButton.addEventListener('click', function () {
@@ -79,7 +98,21 @@
             return;
           }
 
-          feedback.textContent = currentAnswer && currentAnswer === expectedAnswer ? 'Correct!' : 'Try again.';
+          var correct = Boolean(currentAnswer && currentAnswer === expectedAnswer);
+          input.setAttribute('aria-invalid', String(!correct));
+          if (isVerb) {
+            feedback.textContent = '';
+            var symbol = document.createElement('span');
+            symbol.setAttribute('aria-hidden', 'true');
+            symbol.textContent = correct ? '✓' : '✕';
+            var message = document.createElement('span');
+            message.className = 'screen-reader-text';
+            message.textContent = correct ? 'Correct!' : 'Try again.';
+            feedback.append(symbol, message);
+            feedback.style.color = correct ? '#16734e' : '#ac3030';
+          } else {
+            feedback.textContent = correct ? 'Correct!' : 'Try again.';
+          }
         });
       });
     }
@@ -91,9 +124,11 @@
           var feedback = row ? row.querySelector('[data-feedback]') : null;
 
           input.value = '';
+          input.removeAttribute('aria-invalid');
 
           if (feedback) {
             feedback.textContent = '';
+            if (isVerb) feedback.style.removeProperty('color');
           }
         });
       });

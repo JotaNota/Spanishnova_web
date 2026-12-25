@@ -17,39 +17,19 @@ $sn_home_link = function ($path = '/') {
   return esc_url(home_url($path));
 };
 
-// Show only terms with published posts belonging to the target CPT.
-$sn_has_content = function ($post_type, $taxonomy, $term_id) {
-  static $cache = [];
-  $key = $post_type . ':' . $taxonomy . ':' . $term_id;
-  if (isset($cache[$key])) return $cache[$key];
-  $query = new WP_Query([
-    'post_type' => $post_type,
-    'post_status' => 'publish',
-    'posts_per_page' => 1,
-    'fields' => 'ids',
-    'no_found_rows' => true,
-    'tax_query' => [[
-      'taxonomy' => $taxonomy,
-      'field' => 'term_id',
-      'terms' => (int) $term_id,
-      'include_children' => true,
-    ]],
-  ]);
-  return $cache[$key] = $query->have_posts();
-};
-
-$sn_menu_terms = function ($post_type, $taxonomy, $parent = 0) use ($sn_has_content) {
+// The shared index includes only terms with public content, plus their ancestors.
+$sn_menu_terms = function ($post_type, $taxonomy, $parent = 0) {
+  $ids = sn_public_term_ids($taxonomy, [$post_type]);
+  if (!$ids) return [];
   $terms = get_terms([
     'taxonomy' => $taxonomy,
     'parent' => $parent,
+    'include' => $ids,
     'hide_empty' => false,
     'orderby' => 'name',
     'order' => 'ASC',
   ]);
-  if (is_wp_error($terms) || !$terms) return [];
-  return array_values(array_filter($terms, function ($term) use ($post_type, $taxonomy, $sn_has_content) {
-    return $sn_has_content($post_type, $taxonomy, $term->term_id);
-  }));
+  return is_wp_error($terms) ? [] : $terms;
 };
 
 $sn_archive_url = function ($post_type, $taxonomy = '', $term = null) {
@@ -147,4 +127,5 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     </div>
   </div>
 </header>
+
 

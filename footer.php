@@ -20,7 +20,7 @@
       <button class="sn-contact-panel-close" type="button" aria-label="Close contact form">×</button>
     </div>
     <p>Have a question? Send us a message.</p>
-    <form class="sn-contact-form" data-endpoint="<?php echo esc_url(admin_url('admin-ajax.php')); ?>">
+    <form class="sn-contact-form" method="post" action="<?php echo esc_url(admin_url('admin-ajax.php')); ?>">
       <input type="hidden" name="action" value="spanishnova_contact">
       <input type="hidden" name="nonce" value="<?php echo esc_attr(wp_create_nonce('spanishnova_contact')); ?>">
       <div class="sn-contact-hp" aria-hidden="true">
@@ -37,9 +37,9 @@
       <button class="sn-contact-submit" type="submit">Send message</button>
     </form>
   </section>
-  <button class="sn-contact-toggle" type="button" aria-label="Open contact form" aria-expanded="false" aria-controls="sn-contact-form-panel">
+  <a class="sn-contact-toggle" href="<?php echo esc_url(home_url('/contact/')); ?>" aria-label="Contact SpanishNova">
     <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a9 9 0 0 1-.9-4A8.5 8.5 0 0 1 12.5 3H13a8.5 8.5 0 0 1 8 8.5Z"/></svg>
-  </button>
+  </a>
 </div>
 <?php wp_footer(); ?>
 </body>

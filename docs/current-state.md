@@ -246,3 +246,11 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - GitHub Actions checks tracked PHP and JavaScript syntax, CSV structure and route references, and offline Python unit/regression tests. Current inventory duplicate base slugs and pending route links are warnings rather than automatic changes. No database access or credentials are required.
 - Offline regression tests use temporary fixture files and mocked WordPress requests. LocalWP and production were not modified. Hosted workflow execution and actual WordPress runtime behavior remain to be verified.
 
+
+## Pre-release functional QA, SEO and performance corrections (2026-12-25)
+
+- Study is local to the browser by default. Account synchronization code is retained behind an explicit disabled-by-default feature flag; the public study page no longer promotes registration/sign-in for launch. Existing user metadata is not deleted. WordPress's own registration setting remains a deployment check.
+- Saved/recent lesson links are resolved against a public directory of published, unprotected lessons; browser study history is not sent to that directory. Unavailable records and failures retain a recovery path. Exercise comparisons normalize Unicode NFC without removing accents, and contact has a non-JavaScript fallback.
+- Catalog returns a fragment for live filtering and cancels stale requests, preserves the public GET URLs, loads full post bodies for the visible page only, and distinguishes out-of-range pages from empty searches. Header and curriculum rely on compact, versioned public indexes; level roadmaps remain expanded and all curricular CSVs are unchanged.
+- Core SEO metadata and canonical handling for catalog/Level Test, indexability policy for filtered searches and private study/newsletter views, stable homepage H1, and exclusion of redirected grammar taxonomy URLs from the native sitemap. Existing permalink and taxonomy redirects are preserved. Active SEO plugin output and the historical URL inventory require staging validation.
+- Regression checklist: `docs/checklists/qa.md`. Offline checks are separate from actual WordPress behavior; mail delivery, real links/status/HTML, responsive rendering, plugin/sitemap output and performance measurements must be verified on the synchronized site. No production deployment or setting change.

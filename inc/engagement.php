@@ -10,14 +10,23 @@ function spanishnova_tool($tool, $args = []) {
 function spanishnova_active_tool() {
     $raw = $_GET['sn_tool'] ?? '';
     $tool = is_string($raw) ? sanitize_key(wp_unslash($raw)) : '';
-    return in_array($tool, ['level-test', 'my-study', 'newsletter'], true) ? $tool : '';
+    if (!in_array($tool, ['level-test', 'my-study', 'newsletter'], true)) return '';
+
+    // The public tools live at the site's home URL only. Never mask another route or a 404.
+    $request = isset($_SERVER['REQUEST_URI']) && is_string($_SERVER['REQUEST_URI'])
+        ? wp_parse_url(wp_unslash($_SERVER['REQUEST_URI']), PHP_URL_PATH) : null;
+    $home = wp_parse_url(home_url('/'), PHP_URL_PATH);
+    if (!is_string($request) || !is_string($home) ||
+        untrailingslashit($request) !== untrailingslashit($home) ||
+        is_404() || !is_front_page()) return '';
+
+    return $tool;
 }
 add_filter('redirect_canonical', function ($redirect) {
     return spanishnova_active_tool() ? false : $redirect;
 });
 add_filter('template_include', function ($template) {
     if (!spanishnova_active_tool()) return $template;
-    status_header(200);
     if (spanishnova_active_tool() === 'newsletter') nocache_headers();
     return get_template_directory() . '/page-study-tools.php';
 });
@@ -25,10 +34,6 @@ add_filter('pre_get_document_title', function ($title) {
     $titles = ['level-test'=>'Free Spanish level test', 'my-study'=>'My study', 'newsletter'=>'SpanishNova newsletter'];
     $tool = spanishnova_active_tool();
     return $tool ? $titles[$tool] . ' | ' . get_bloginfo('name') : $title;
-});
-add_filter('wp_robots', function ($robots) {
-    if (in_array(spanishnova_active_tool(), ['my-study','newsletter'], true)) $robots['noindex'] = true;
-    return $robots;
 });
 add_action('wp_enqueue_scripts', function () {
     $base = get_template_directory();

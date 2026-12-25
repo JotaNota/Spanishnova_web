@@ -55,23 +55,15 @@ if (in_array($level_slug, ['starter', 'beginner', 'intermediate', 'upper-interme
   $curricula = spanishnova_level_curriculum();
 }
 if (isset($curricula[$level_slug])) {
-  $published_posts = get_posts([
-    'post_type' => ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'],
-    'post_status' => 'publish',
-    'has_password' => false,
-    'numberposts' => -1,
-  ]);
+  // Use the shared compact public index; hydrate only lessons in this level.
   $posts_by_slug = [];
   $posts_by_title = [];
-  foreach ($published_posts as $published_post) {
-    $published_type = get_post_type($published_post);
-    $posts_by_slug[$published_type . ':' . $published_post->post_name] = $published_post;
-    $title_key = $published_type . ':' . sanitize_title(get_the_title($published_post));
-    if (!isset($posts_by_title[$title_key])) {
-      $posts_by_title[$title_key] = [$published_post];
-    } else {
-      $posts_by_title[$title_key][] = $published_post;
-    }
+  foreach (sn_public_lesson_rows() as $row) {
+    $published_type = $row['post_type'];
+    $id = (int)$row['ID'];
+    $posts_by_slug[$published_type . ':' . $row['post_name']] = $id;
+    $title_key = $published_type . ':' . sanitize_title($row['post_title']);
+    $posts_by_title[$title_key][] = $id;
   }
 
   // The curriculum uses "Conversation"; its registered CPT is "conversations".
@@ -112,6 +104,23 @@ if (isset($curricula[$level_slug])) {
     return count($matches) === 1 ? $matches[0] : null;
   };
 
+  $level_ids = [];
+  foreach ($curricula[$level_slug] as $module) foreach ($module['units'] as $unit) foreach ($unit['lessons'] as $entry) {
+    $id = $resolve_route_post($entry);
+    if ($id) $level_ids[$id] = $id;
+  }
+  $level_posts = [];
+  if ($level_ids) {
+    foreach (get_posts([
+      'post_type' => ['grammar', 'vocabulary', 'readings', 'conversations', 'practice', 'resource'],
+      'post_status' => 'publish',
+      'has_password' => false,
+      'post__in' => array_values($level_ids),
+      'numberposts' => count($level_ids),
+      'orderby' => 'post__in',
+    ]) as $lesson_post) $level_posts[$lesson_post->ID] = $lesson_post;
+  }
+
   foreach ($curricula[$level_slug] as $module) {
     $units = [];
     $module_published = 0;
@@ -120,7 +129,7 @@ if (isset($curricula[$level_slug])) {
       $lessons = [];
       $unit_published = 0;
       foreach ($unit['lessons'] as $entry) {
-        $post = $resolve_route_post($entry);
+        $post = $level_posts[$resolve_route_post($entry)] ?? null;
         $lessons[] = [
           'title' => $entry['title'],
           'type' => $entry['type'],
@@ -156,6 +165,7 @@ $level_query = new WP_Query([
   'post_type' => 'grammar',
   'post_status' => 'publish',
   'posts_per_page' => -1,
+  'no_found_rows' => true,
   'ignore_sticky_posts' => true,
   'orderby' => 'title',
   'order' => 'ASC',
@@ -372,3 +382,4 @@ unset($level_module);
 </main>
 
 <?php get_footer(); ?>
+

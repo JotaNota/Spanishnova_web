@@ -80,6 +80,7 @@ $sn_skills = [
 ];
 ?>
 <main class="sn-home">
+  <h1>Learn Spanish with SpanishNova</h1>
   <section class="sn-home-feature" aria-label="Featured Spanish lessons" data-sn-carousel>
     <?php if ($sn_featured_posts) : ?>
       <?php foreach ($sn_featured_posts as $index => $sn_post) : ?>
@@ -98,11 +99,7 @@ $sn_skills = [
         <article class="sn-home-feature-slide" data-sn-slide <?php echo $index ? 'hidden' : ''; ?>>
           <div class="sn-home-feature-copy">
             <p class="sn-home-kicker"><?php echo $sn_has_special ? 'Featured special' : 'Featured lesson'; ?></p>
-            <?php if ($index === 0) : ?>
-              <h1><?php echo esc_html(get_the_title($sn_id)); ?></h1>
-            <?php else : ?>
-              <h2><?php echo esc_html(get_the_title($sn_id)); ?></h2>
-            <?php endif; ?>
+            <h2><?php echo esc_html(get_the_title($sn_id)); ?></h2>
             <p class="sn-home-feature-desc"><?php echo esc_html($sn_text); ?></p>
             <a class="sn-home-feature-link" href="<?php echo esc_url(get_permalink($sn_id)); ?>">Explore <?php echo $sn_has_special ? 'special' : 'lesson'; ?> <span aria-hidden="true">→</span></a>
           </div>
@@ -122,7 +119,7 @@ $sn_skills = [
       <div class="sn-home-feature-slide">
         <div class="sn-home-feature-copy">
           <p class="sn-home-kicker">SpanishNova</p>
-          <h1>Explore Spanish at your own pace.</h1>
+          <h2>Explore Spanish at your own pace.</h2>
           <p class="sn-home-feature-desc">Browse grammar, vocabulary, readings and practice materials.</p>
           <a class="sn-home-feature-link" href="<?php echo esc_url(home_url('/grammar/')); ?>">Explore grammar →</a>
         </div>
