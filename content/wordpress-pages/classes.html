@@ -59,6 +59,11 @@
 @media(max-width:620px){#sn-classes-layout .snc-pricing,#sn-classes-layout .snc-panel-quarterly .snc-pricing{grid-template-columns:1fr}#sn-classes-layout .snc-price-card{min-height:0;padding:18px}#sn-classes-layout .snc-promotion,#sn-classes-layout .snc-final{flex-direction:column;align-items:stretch;padding:19px}#sn-classes-layout .snc-promo-action{min-width:0}#sn-classes-layout .snc-pricing-cta .snc-button,#sn-classes-layout .snc-promotion .snc-button,#sn-classes-layout .snc-final .snc-button{width:100%}}
 #sn-classes-layout a.snc-plan-button{min-height:34px;padding:7px 11px;font-size:12px;margin-top:auto;align-self:flex-start}
 #sn-classes-layout .snc-price-card .snc-class-breakdown{margin-bottom:16px}
+#sn-booking{scroll-margin-top:100px;margin-top:24px;padding:24px;border:1px solid #e2d3c1;border-radius:14px}
+#sn-booking .sn-book-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#sn-booking .sn-book-grid>div{display:flex;flex-direction:column;gap:6px}
+#sn-booking select,#sn-booking input:not([type=hidden]),#sn-booking textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid #e2d3c1;border-radius:8px;font:inherit;background:#fff;color:#211c19}
+@media(max-width:620px){#sn-booking .sn-book-grid{grid-template-columns:1fr}}
 </style>
 <div id="sn-classes-layout">
   <div class="snc-intro">
@@ -81,21 +86,21 @@
             <h4>Single class</h4>
             <div class="snc-price-summary"><strong class="snc-price">$15</strong><span class="snc-price-period">USD / class</span></div>
             <p class="snc-class-breakdown"><strong>$15.00 per class</strong> · <strong>1 class</strong></p>
-            <a class="snc-button snc-plan-button" href="/contact/?sn_inquiry=classes&amp;sn_plan=single">Ask about this plan →</a>
+            <a class="snc-button snc-plan-button" href="#sn-booking" data-book-plan="single">Book this plan →</a>
           </article>
           <article class="snc-price-card">
             <span class="snc-plan-label">Monthly price</span>
             <h4>2 classes per week</h4>
             <div class="snc-price-summary"><strong class="snc-price">$100</strong><span class="snc-price-period">USD / 4 weeks</span></div>
             <p class="snc-class-breakdown"><strong>$12.50 per class</strong> · <strong>8 classes</strong></p>
-            <a class="snc-button snc-plan-button" href="/contact/?sn_inquiry=classes&amp;sn_plan=monthly-2">Ask about this plan →</a>
+            <a class="snc-button snc-plan-button" href="#sn-booking" data-book-plan="monthly-2">Book this plan →</a>
           </article>
           <article class="snc-price-card">
             <span class="snc-plan-label">Monthly price</span>
             <h4>4 classes per week</h4>
             <div class="snc-price-summary"><strong class="snc-price">$180</strong><span class="snc-price-period">USD / 4 weeks</span></div>
             <p class="snc-class-breakdown"><strong>$11.25 per class</strong> · <strong>16 classes</strong></p>
-            <a class="snc-button snc-plan-button" href="/contact/?sn_inquiry=classes&amp;sn_plan=monthly-4">Ask about this plan →</a>
+            <a class="snc-button snc-plan-button" href="#sn-booking" data-book-plan="monthly-4">Book this plan →</a>
           </article>
         </div>
       </div>
@@ -106,14 +111,14 @@
             <h4>2 classes per week</h4>
             <div class="snc-price-summary"><strong class="snc-price">$280</strong><span class="snc-price-period">USD / 12 weeks</span></div>
             <p class="snc-class-breakdown"><strong>$11.67 per class</strong> · <strong>24 classes</strong></p>
-            <a class="snc-button snc-plan-button" href="/contact/?sn_inquiry=classes&amp;sn_plan=quarterly-2">Ask about this plan →</a>
+            <a class="snc-button snc-plan-button" href="#sn-booking" data-book-plan="quarterly-2">Book this plan →</a>
           </article>
           <article class="snc-price-card">
             <span class="snc-plan-label">Quarterly price</span>
             <h4>4 classes per week</h4>
             <div class="snc-price-summary"><strong class="snc-price">$500</strong><span class="snc-price-period">USD / 12 weeks</span></div>
             <p class="snc-class-breakdown"><strong>$10.42 per class</strong> · <strong>48 classes</strong></p>
-            <a class="snc-button snc-plan-button" href="/contact/?sn_inquiry=classes&amp;sn_plan=quarterly-4">Ask about this plan →</a>
+            <a class="snc-button snc-plan-button" href="#sn-booking" data-book-plan="quarterly-4">Book this plan →</a>
           </article>
         </div>
       </div>
@@ -121,7 +126,7 @@
     <div class="snc-promotion">
       <div><span class="snc-plan-label">Private classes promotion</span><h4>4 × 2 promotion</h4>
         <p>4 classes per month · 1 class per week · USD 7.50 per class.</p><p>Available once per month.</p></div>
-      <div class="snc-promo-action"><div class="snc-promo-price">USD 30</div><a class="snc-button" href="/contact/?sn_inquiry=promotion">Ask about promotion →</a></div>
+      <div class="snc-promo-action"><div class="snc-promo-price">USD 30</div><a class="snc-button" href="#sn-booking" data-book-plan="promotion">Book promotion →</a></div>
     </div>
   </section>
   <section class="snc-final" aria-labelledby="snc-questions-heading">
