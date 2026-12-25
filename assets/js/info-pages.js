@@ -7,6 +7,24 @@
  // Classes contains its own responsive layout and native billing controls.
  if(main.classList.contains('sn-info-page--classes')&&content.querySelector('#sn-classes-layout')){
    content.classList.add('sn-info-classes-custom');
+   const form=document.getElementById('sn-booking');
+   if(form){
+     const plan=document.getElementById('sn-book-plan'),day=document.getElementById('sn-book-day'),hour=document.getElementById('sn-book-hour');
+     const update=()=>{
+       const promo=plan.value==='promotion';
+       const days=promo?['Friday','Saturday']:['Monday','Tuesday','Wednesday','Thursday'];
+       const hours=promo?['09:00','10:00','11:00','17:00','18:00','19:00']:['09:00','11:00','12:00','17:00','18:00','20:30','21:00'];
+       for(const [field,values,label] of [[day,days,'Select a day'],[hour,hours,'Select a time']]){
+         const old=field.value;field.replaceChildren(new Option(label,''),...values.map(v=>new Option(v,v)));field.value=values.includes(old)?old:'';
+       }
+     };
+     plan.addEventListener('change',update);update();
+     content.querySelectorAll('[data-book-plan]').forEach(link=>link.addEventListener('click',event=>{
+       event.preventDefault();plan.value=link.dataset.bookPlan;update();
+       form.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+       plan.focus({preventScroll:true});
+     }));
+   }
    return;
  }
  if(content.querySelector('.sn-inquiry-section, #sn-donate-layout'))return;
