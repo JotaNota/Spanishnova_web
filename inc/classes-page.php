@@ -124,10 +124,19 @@ function spanishnova_render_booking_form() {
     $status = isset($_GET['booking']) && is_string($_GET['booking']) ? sanitize_key(wp_unslash($_GET['booking'])) : '';
     ?>
     <section id="sn-booking" class="sn-inquiry-section" aria-labelledby="sn-booking-title">
-      <h2>Weekly availability</h2>
-      <p>Buenos Aires time (UTC−3)</p>
-      <p><strong>Monday – Thursday:</strong> 09:00–10:00 · 11:00–13:00 · 17:00–19:00 · 20:30–22:00</p>
-      <p><strong>Friday – Saturday (4 × 2 promotion only):</strong> 09:00–12:00 · 17:00–20:00</p>
+      <div class="sn-book-layout">
+      <aside class="sn-book-availability" aria-label="Weekly availability">
+        <h2>Weekly availability</h2>
+        <p id="sn-book-timezone">Buenos Aires time (UTC−3)</p>
+        <?php foreach (['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'] as $i=>$day): ?>
+          <div class="sn-book-availability-row" data-weekday="<?php echo $i; ?>">
+            <strong><?php echo esc_html($day); ?></strong>
+            <div><?php if ($i < 4): ?><span>09:00–10:00 · 11:00–13:00</span><span>17:00–19:00 · 20:30–22:00</span><?php elseif ($i < 6): ?><span>09:00–12:00 · 17:00–20:00</span><small>4 × 2 promotion only</small><?php else: ?><span>Unavailable</span><?php endif; ?></div>
+          </div>
+        <?php endforeach; ?>
+        <p>Bookings are subject to confirmation.</p>
+      </aside>
+      <div class="sn-book-form-panel">
       <h2 id="sn-booking-title">Book your classes</h2>
       <?php if ($status === 'sent'): ?><p role="status">Booking request sent. Thank you!</p><?php elseif ($status === 'error'): ?><p role="alert">Your request could not be sent. Please check your details and try again.</p><?php endif; ?>
       <form class="sn-inquiry-form" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
@@ -148,6 +157,7 @@ function spanishnova_render_booking_form() {
         <button type="submit">Request booking</button>
         <p>All bookings are subject to confirmation. No payment is required at this stage.</p>
       </form>
+      </div></div>
     </section>
     <?php
 }
