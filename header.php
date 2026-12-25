@@ -144,6 +144,7 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     <div class="top-actions">
       <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
       <a class="sn-primary-action" href="<?php echo esc_url(spanishnova_classes_url()); ?>">Classes</a>
+      <a href="<?php echo $sn_home_link('/donations/'); ?>">Donate</a>
       <a href="<?php echo $sn_home_link('/contact/'); ?>">Contact</a>
     </div>
   </div>
