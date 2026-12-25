@@ -7,17 +7,16 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 
 class DonationsPageTests(unittest.TestCase):
-    def test_content_and_form_contract(self):
+    def test_content_and_payment_link(self):
         html = (ROOT / "content/wordpress-pages/donations.html").read_text()
         php = (ROOT / "inc/donations-page.php").read_text()
         self.assertNotIn("Buy Me a Coffee", html)
         self.assertNotIn("/contact/", html)
         self.assertIn('href="#sn-donate-form"', html)
         self.assertIn('id="sn-donate-form"', php)
-        self.assertIn('name="sn_donation_amount"', php)
-        self.assertIn('type="email"', php)
-        self.assertIn("No payment is charged", php)
-        self.assertIn("wp_nonce_field('spanishnova_contact'", php)
+        self.assertIn('https://www.paypal.com/donate/?hosted_button_id=UXNAM9H875R5Y', php)
+        self.assertIn('Donate with PayPal', php)
+        self.assertNotIn('<form', php)
         self.assertNotIn('name="card', php)
         self.assertIn("admin_post_nopriv_spanishnova_donation_request", php)
         self.assertIn("spanishnova_render_donations_content()", (ROOT / "page.php").read_text())
