@@ -48,6 +48,17 @@ function spanishnova_render_donations_content() {
         <p>Choose your donation amount on PayPal.</p>
         <a class="sn-donate-button" href="https://www.paypal.com/donate/?hosted_button_id=UXNAM9H875R5Y">Donate with PayPal</a>
       </section>
+      <section class="sn-donate-card" aria-labelledby="sn-binance-heading">
+        <h2 id="sn-binance-heading">Binance Pay</h2>
+        <p>Send USDT through Binance Pay using the recipient email below. This is not a blockchain wallet address.</p>
+        <input id="sn-binance-email" type="email" value="dzespina@gmail.com" readonly aria-label="Binance Pay recipient email">
+        <button type="button" class="sn-donate-button" onclick="navigator.clipboard.writeText(document.getElementById('sn-binance-email').value).then(() => { this.textContent = 'Copied'; }).catch(() => { document.getElementById('sn-binance-email').select(); })">Copy email</button>
+      </section>
+      <section class="sn-donate-card" aria-labelledby="sn-bank-heading">
+        <h2 id="sn-bank-heading">Bank transfer</h2>
+        <p>Request bank details for a USD transfer.</p>
+        <a class="sn-donate-button" href="mailto:info@spanishnova.com?subject=Donation%20-%20Bank%20transfer">Request bank details</a>
+      </section>
     </div>
     <?php
 }
