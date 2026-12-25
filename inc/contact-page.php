@@ -15,6 +15,20 @@ function spanishnova_render_contact_content() {
     $file = get_template_directory() . '/content/wordpress-pages/contact.html';
     if (post_password_required() || !is_readable($file)) { the_content(); return; }
     $status = isset($_GET['sn_contact_status']) && is_string($_GET['sn_contact_status']) ? sanitize_key(wp_unslash($_GET['sn_contact_status'])) : '';
+    $messages = [
+        'single' => 'Hello, I am interested in booking a single Spanish class (USD 15).',
+        'monthly-2' => 'Hello, I am interested in the monthly plan of 2 Spanish classes per week (USD 100).',
+        'monthly-4' => 'Hello, I am interested in the monthly plan of 4 Spanish classes per week (USD 180).',
+        'quarterly-2' => 'Hello, I am interested in the quarterly plan of 2 Spanish classes per week (USD 280).',
+        'quarterly-4' => 'Hello, I am interested in the quarterly plan of 4 Spanish classes per week (USD 500).',
+        'monthly' => 'Hello, I would like information about monthly Spanish class plans.',
+        'quarterly' => 'Hello, I would like information about quarterly Spanish class plans.',
+    ];
+    $prefill = '';
+    $plan = isset($_GET['sn_plan']) && is_string($_GET['sn_plan']) ? sanitize_key(wp_unslash($_GET['sn_plan'])) : '';
+    if (($_GET['sn_inquiry'] ?? '') === 'classes') $prefill = $messages[$plan] ?? '';
+    if (($_GET['sn_inquiry'] ?? '') === 'promotion') $prefill = 'Hello, I am interested in the 4 × 2 Spanish classes promotion (USD 30).';
+    if (($_GET['inquiry'] ?? '') === 'bank-transfer') $prefill = 'Hello, I would like to request the bank details to make a donation in USD.';
     ?>
     <div id="sn-contact-layout">
       <section class="sn-inquiry-section" aria-label="Contact form">
@@ -32,7 +46,7 @@ function spanishnova_render_contact_content() {
             <label for="sn-page-contact-email">Email</label>
             <input id="sn-page-contact-email" type="email" name="email" autocomplete="email" maxlength="254" required>
             <label for="sn-page-contact-message">Message</label>
-            <textarea id="sn-page-contact-message" name="message" rows="5" maxlength="3000" required><?php if (isset($_GET['inquiry']) && $_GET['inquiry'] === 'bank-transfer') echo esc_textarea('Hello, I would like to request the bank details to make a donation in USD.'); ?></textarea>
+            <textarea id="sn-page-contact-message" name="message" rows="5" maxlength="3000" required><?php echo esc_textarea($prefill); ?></textarea>
             <button type="submit">Send message</button>
           </form>
         <?php endif; ?>
