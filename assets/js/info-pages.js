@@ -10,9 +10,9 @@
    const form=document.getElementById('sn-booking');
    if(form){
      const plan=document.getElementById('sn-book-plan'),day=document.getElementById('sn-book-day'),hour=document.getElementById('sn-book-hour');
-     const zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
-     const localFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-     const localDay=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long'});
+     let zone=Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Argentina/Buenos_Aires';
+     let localFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+     let localDay=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long'});
      const baDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
      const part=k=>Number(baDate.find(p=>p.type===k).value);
      const today=new Date(Date.UTC(part('year'),part('month')-1,part('day')));
@@ -23,6 +23,14 @@
      const promoRanges=[['09:00','12:00'],['17:00','20:00']];
      const rows=[...form.querySelectorAll('[data-weekday]')];
      const timezone=document.getElementById('sn-book-timezone');
+     const selector=document.createElement('select');
+     selector.id='sn-book-display-zone';
+     const label=document.createElement('label');label.htmlFor=selector.id;label.textContent='Your time zone';
+     const zones=[...new Set([zone,'America/Argentina/Buenos_Aires','Europe/Paris','Europe/London','America/New_York','America/Los_Angeles',...(typeof Intl.supportedValuesOf==='function'?Intl.supportedValuesOf('timeZone'):[])])];
+     zones.sort().forEach(z=>selector.add(new Option(z.replace(/_/g,' '),z)));
+     selector.value=zone;
+     if(timezone){timezone.before(label,selector);}
+     const renderAvailability=()=>{
      if(rows.length===7&&timezone){
        const grouped=names.map(()=>[]);
        for(let i=0;i<6;i++){
@@ -32,13 +40,15 @@
          }
        }
        rows.forEach((row,i)=>{
-         row.hidden=i===6&&!grouped[i].length;
+         row.style.display=i===6&&!grouped[i].length?'none':'';
          const target=row.querySelector('div');target.replaceChildren();
          if(!grouped[i].length){const s=document.createElement('span');s.textContent='Unavailable';target.append(s);}
          grouped[i].forEach(item=>{const s=document.createElement('span');s.textContent=item.label+(item.promo?' · 4 × 2 only':'');target.append(s);});
        });
-       timezone.textContent='Your time zone: '+zone.replace(/_/g,' ')+' · This week';
+       timezone.textContent='All times shown in '+zone.replace(/_/g,' ')+' · This week';
      }
+     };
+     renderAvailability();
      const update=()=>{
        const promo=plan.value==='promotion';
        const days=promo?['Friday','Saturday']:['Monday','Tuesday','Wednesday','Thursday'];
@@ -55,6 +65,12 @@
      };
      plan.addEventListener('change',()=>{update();relabelHours();});
      day.addEventListener('change',relabelHours);update();relabelHours();
+     selector.addEventListener('change',()=>{
+       zone=selector.value;
+       localFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+       localDay=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long'});
+       renderAvailability();relabelHours();
+     });
      content.querySelectorAll('[data-book-plan]').forEach(link=>link.addEventListener('click',event=>{
        event.preventDefault();plan.value=link.dataset.bookPlan;update();relabelHours();
        form.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
