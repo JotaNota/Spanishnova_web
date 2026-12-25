@@ -30,6 +30,7 @@
      selector.add(new Option('My local time ('+zone.replace(/_/g,' ')+')',zone));
      common.filter(x=>x[1]!==zone).forEach(([name,z])=>selector.add(new Option(name,z)));
      selector.value=zone;
+     const zoneField=document.getElementById('sn-book-zone');if(zoneField)zoneField.value=zone;
      if(timezone){timezone.before(label,selector);}
      const renderAvailability=()=>{
      if(rows.length===7&&timezone){
@@ -76,7 +77,7 @@
      plan.addEventListener('change',()=>{update();relabelHours();});
      day.addEventListener('change',relabelHours);update();relabelHours();
      selector.addEventListener('change',()=>{
-       zone=selector.value;
+       zone=selector.value;if(zoneField)zoneField.value=zone;
        localFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
        localDay=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long'});
        renderAvailability();relabelHours();
