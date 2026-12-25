@@ -10,6 +10,34 @@
    const form=document.getElementById('sn-booking');
    if(form){
      const plan=document.getElementById('sn-book-plan'),day=document.getElementById('sn-book-day'),hour=document.getElementById('sn-book-hour');
+     const zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
+     const localFormat=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+     const localDay=new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'long'});
+     const baDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+     const part=k=>Number(baDate.find(p=>p.type===k).value);
+     const today=new Date(Date.UTC(part('year'),part('month')-1,part('day')));
+     const monday=new Date(today);monday.setUTCDate(today.getUTCDate()-((today.getUTCDay()+6)%7));
+     const instant=(i,t)=>{const [h,m]=t.split(':').map(Number);return new Date(monday.getTime()+i*86400000+(h+3)*3600000+m*60000);};
+     const names=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+     const ranges=[['09:00','10:00'],['11:00','13:00'],['17:00','19:00'],['20:30','22:00']];
+     const promoRanges=[['09:00','12:00'],['17:00','20:00']];
+     const rows=[...form.querySelectorAll('[data-weekday]')];
+     const timezone=document.getElementById('sn-book-timezone');
+     if(rows.length===7&&timezone){
+       const grouped=names.map(()=>[]);
+       for(let i=0;i<6;i++){
+         for(const [start,end] of (i<4?ranges:promoRanges)){
+           const a=instant(i,start),b=instant(i,end),d=names.indexOf(localDay.format(a));
+           grouped[d].push({label:localFormat.format(a)+'–'+localFormat.format(b)+(localDay.format(a)!==localDay.format(b)?' (+1 day)':''),promo:i>=4});
+         }
+       }
+       rows.forEach((row,i)=>{
+         const target=row.querySelector('div');target.replaceChildren();
+         if(!grouped[i].length){const s=document.createElement('span');s.textContent='Unavailable';target.append(s);}
+         grouped[i].forEach(item=>{const s=document.createElement('span');s.textContent=item.label+(item.promo?' · 4 × 2 only':'');target.append(s);});
+       });
+       timezone.textContent='Your time zone: '+zone.replace(/_/g,' ')+' · This week';
+     }
      const update=()=>{
        const promo=plan.value==='promotion';
        const days=promo?['Friday','Saturday']:['Monday','Tuesday','Wednesday','Thursday'];
@@ -18,9 +46,16 @@
          const old=field.value;field.replaceChildren(new Option(label,''),...values.map(v=>new Option(v,v)));field.value=values.includes(old)?old:'';
        }
      };
-     plan.addEventListener('change',update);update();
+     const relabelHours=()=>{
+       const i=names.indexOf(day.value);
+       const label=form.querySelector('label[for="sn-book-hour"]');
+       if(label)label.textContent=i<0?'Preferred time (select a day first)':'Preferred time (your local time)';
+       for(const opt of hour.options){if(opt.value){const date=i<0?null:instant(i,opt.value);opt.textContent=date?localDay.format(date)+' '+localFormat.format(date)+' ('+opt.value+' Buenos Aires)':opt.value+' Buenos Aires';}}
+     };
+     plan.addEventListener('change',()=>{update();relabelHours();});
+     day.addEventListener('change',relabelHours);update();relabelHours();
      content.querySelectorAll('[data-book-plan]').forEach(link=>link.addEventListener('click',event=>{
-       event.preventDefault();plan.value=link.dataset.bookPlan;update();
+       event.preventDefault();plan.value=link.dataset.bookPlan;update();relabelHours();
        form.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
        plan.focus({preventScroll:true});
      }));
