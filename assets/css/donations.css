@@ -31,3 +31,14 @@
 #sn-donate-layout>.sn-donate-card:not(:first-child) .sn-donate-button{width:100%;margin-top:auto}
 #sn-donate-layout #sn-binance-email{font-size:13px;margin-bottom:12px}
 @media(max-width:900px){#sn-donate-layout{grid-template-columns:1fr}#sn-donate-layout>.sn-donate-card:first-child .sn-donate-features{grid-template-columns:1fr}}
+
+#sn-donate-layout{gap:20px}
+#sn-donate-layout>.sn-donate-card:not(:first-child){padding:24px;gap:10px}
+#sn-donate-layout .sn-payment-icon{display:block;flex:none;margin-bottom:4px}
+#sn-donate-layout>.sn-donate-card:not(:first-child) h2{margin:0}
+#sn-donate-layout>.sn-donate-card:not(:first-child)>p{margin:0 0 12px}
+#sn-donate-layout #sn-binance-dialog{width:min(440px,calc(100% - 32px));max-height:85vh;overflow:auto;padding:28px;border:1px solid #e2d3c1;border-radius:16px;background:#fff;color:#1f1b18}
+#sn-donate-layout #sn-binance-dialog::backdrop{background:rgba(31,27,24,.55)}
+#sn-donate-layout #sn-binance-dialog h2{margin-bottom:14px}
+#sn-donate-layout .sn-donate-close{display:block;margin:14px auto 0;padding:8px 16px;border:0;background:transparent;color:#514a44;font:inherit;cursor:pointer;text-decoration:underline}
+@media(min-width:721px) and (max-width:900px){#sn-donate-layout{grid-template-columns:repeat(3,minmax(0,1fr))}#sn-donate-layout>.sn-donate-card:not(:first-child){padding:16px}}
