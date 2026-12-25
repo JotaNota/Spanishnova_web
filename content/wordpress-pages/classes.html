@@ -64,6 +64,16 @@
 #sn-booking .sn-book-grid>div{display:flex;flex-direction:column;gap:6px}
 #sn-booking select,#sn-booking input:not([type=hidden]),#sn-booking textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid #e2d3c1;border-radius:8px;font:inherit;background:#fff;color:#211c19}
 @media(max-width:620px){#sn-booking .sn-book-grid{grid-template-columns:1fr}}
+#sn-booking .sn-book-layout{display:grid;grid-template-columns:minmax(260px,0.85fr) minmax(0,1.15fr);gap:24px;align-items:start}
+#sn-booking .sn-book-availability{background:#f8f5f0;border:1px solid #e2d3c1;border-radius:12px;padding:18px;color:#30251f}
+#sn-booking .sn-book-availability h2{font-size:1.15rem;margin:0 0 6px}
+#sn-booking .sn-book-availability p{font-size:.82rem;margin:8px 0}
+#sn-booking .sn-book-availability-row{display:grid;grid-template-columns:82px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid #e2d3c1;font-size:.86rem}
+#sn-booking .sn-book-availability-row span,#sn-booking .sn-book-availability-row small{display:block}
+#sn-booking .sn-book-availability-row span{font-variant-numeric:tabular-nums}
+#sn-booking .sn-book-availability-row small{color:#94502e;margin-top:4px}
+#sn-booking .sn-book-form-panel{min-width:0}
+@media(max-width:850px){#sn-booking .sn-book-layout{grid-template-columns:1fr}}
 </style>
 <div id="sn-classes-layout">
   <div class="snc-intro">
