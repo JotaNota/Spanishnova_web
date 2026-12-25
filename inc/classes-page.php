@@ -147,7 +147,7 @@ function spanishnova_render_booking_form() {
         <div class="sn-book-grid">
         <div><label for="sn-book-name">Name</label><input id="sn-book-name" name="name" autocomplete="name" maxlength="120" required></div>
         <div><label for="sn-book-email">Email</label><input id="sn-book-email" type="email" name="email" autocomplete="email" maxlength="254" required></div>
-        <div><label for="sn-book-zone">Country / Time zone</label><input id="sn-book-zone" name="zone" maxlength="120" required></div>
+        <input type="hidden" id="sn-book-zone" name="zone" value="America/Argentina/Buenos_Aires">
         <div><label for="sn-book-level">Spanish level</label><select id="sn-book-level" name="level"><?php foreach (['Not sure','Complete beginner','A1','A2','B1','B2','C1','C2'] as $level): ?><option><?php echo esc_html($level); ?></option><?php endforeach; ?></select></div>
         <div><label for="sn-book-day">Preferred day</label><select id="sn-book-day" name="day" required><option value="">Select a day</option><?php foreach (array_merge(spanishnova_booking_options(false)[0],spanishnova_booking_options(true)[0]) as $day): ?><option><?php echo esc_html($day); ?></option><?php endforeach; ?></select></div>
         <div><label for="sn-book-hour">Preferred time (UTC−3)</label><select id="sn-book-hour" name="hour" required><option value="">Select a time</option><?php foreach (array_unique(array_merge(spanishnova_booking_options(false)[1],spanishnova_booking_options(true)[1])) as $hour): ?><option><?php echo esc_html($hour); ?></option><?php endforeach; ?></select></div>
