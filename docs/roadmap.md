@@ -101,6 +101,8 @@ Acceptance gate:
 
 ## Phase 4 - Content Production
 
+A1 sequencing: Places → ESTAR → Feelings; expressions with TENER belong after its introduction.
+
 Goal: produce structured content at a sustainable pace.
 
 Status: Not started

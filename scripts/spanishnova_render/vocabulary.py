@@ -75,6 +75,9 @@ def exercise_groups(data):
 
 
 def exercise_title(key, data):
+    custom_titles = data.get("exercise_titles")
+    if isinstance(custom_titles, dict) and custom_titles.get(key):
+        return str(custom_titles[key])
     if data.get("layout") == "word-grid":
         return {"select": "Choose the correct word", "translate": "Translation"}.get(key, key.replace("_", " ").title())
     return key.replace("_", " ").title()

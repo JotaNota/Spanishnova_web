@@ -1,7 +1,7 @@
 {
-  "title": "Feelings Vocabulary in Spanish",
+  "title": "🔤 Feelings and states in Spanish",
   "layout": "word-grid",
-  "intro": "Feelings, states and physical sensations in Spanish.",
+  "intro": "Use estar with feelings and states to say how you or someone else feels.",
   "vocabulary": [
     {
       "heading": "Emotions",
@@ -80,173 +80,151 @@
           "english": "unwell"
         }
       ]
-    },
-    {
-      "heading": "Physical sensations",
-      "items": [
-        {
-          "spanish": "hambre",
-          "english": "hunger"
-        },
-        {
-          "spanish": "sed",
-          "english": "thirst"
-        },
-        {
-          "spanish": "sueño",
-          "english": "sleepiness"
-        },
-        {
-          "spanish": "frío",
-          "english": "cold"
-        },
-        {
-          "spanish": "calor",
-          "english": "heat"
-        },
-        {
-          "spanish": "miedo",
-          "english": "fear"
-        }
-      ]
     }
   ],
   "phrases": [
     {
-      "spanish": "Estoy feliz hoy.",
-      "english": "I am happy today."
+      "spanish": "Estoy feliz.",
+      "english": "I am happy."
     },
     {
       "spanish": "Ella está preocupada.",
       "english": "She is worried."
+    },
+    {
+      "spanish": "¿Estás bien?",
+      "english": "Are you well?"
+    },
+    {
+      "spanish": "Los profesores están cansados.",
+      "english": "The teachers are tired."
+    },
+    {
+      "spanish": "No estamos nerviosas.",
+      "english": "We are not nervous (female group)."
     }
   ],
   "exercises": {
     "select": [
       {
-        "prompt": "happy",
+        "prompt": "Ana is tired.",
         "options": [
-          "feliz",
-          "triste",
-          "enfermo"
+          "Ana está cansada.",
+          "Ana está nerviosa.",
+          "Ana está orgullosa."
         ],
-        "answer": "feliz"
+        "answer": "Ana está cansada."
       },
       {
-        "prompt": "sad",
+        "prompt": "The students are bored.",
         "options": [
-          "ocupado",
-          "triste",
-          "libre"
+          "Los estudiantes están enfermos.",
+          "Los estudiantes están aburridos.",
+          "Los estudiantes están tranquilos."
         ],
-        "answer": "triste"
+        "answer": "Los estudiantes están aburridos."
       },
       {
-        "prompt": "angry (female)",
+        "prompt": "Are you busy, Pablo?",
         "options": [
-          "tranquila",
-          "cansada",
-          "enojada"
+          "¿Estás enojado, Pablo?",
+          "¿Estás cansado, Pablo?",
+          "¿Estás ocupado, Pablo?"
         ],
-        "answer": "enojada"
+        "answer": "¿Estás ocupado, Pablo?"
       },
       {
-        "prompt": "tired (male)",
+        "prompt": "Laura is worried.",
         "options": [
-          "cansado",
-          "nervioso",
-          "orgulloso"
+          "Laura está preocupada.",
+          "Laura está sorprendida.",
+          "Laura está emocionada."
         ],
-        "answer": "cansado"
+        "answer": "Laura está preocupada."
       },
       {
-        "prompt": "worried (female)",
+        "prompt": "We are happy.",
         "options": [
-          "sorprendida",
-          "preocupada",
-          "aburrida"
+          "Estamos tristes.",
+          "Estamos felices.",
+          "Estamos mal."
         ],
-        "answer": "preocupada"
+        "answer": "Estamos felices."
       },
       {
-        "prompt": "calm (male)",
+        "prompt": "Luis is sick.",
         "options": [
-          "enojado",
-          "confundido",
-          "tranquilo"
+          "Luis está confundido.",
+          "Luis está libre.",
+          "Luis está enfermo."
         ],
-        "answer": "tranquilo"
+        "answer": "Luis está enfermo."
       },
       {
-        "prompt": "sick (female)",
+        "prompt": "I am not well.",
         "options": [
-          "enferma",
-          "feliz",
-          "ocupada"
+          "No estoy bien.",
+          "Estoy bien.",
+          "Estoy feliz."
         ],
-        "answer": "enferma"
+        "answer": "No estoy bien."
       },
       {
-        "prompt": "thirst",
+        "prompt": "Ana and Marta are calm.",
         "options": [
-          "hambre",
-          "sed",
-          "sueño"
+          "Ana y Marta están nerviosas.",
+          "Ana y Marta están tranquilas.",
+          "Ana y Marta están enojadas."
         ],
-        "answer": "sed"
+        "answer": "Ana y Marta están tranquilas."
       },
       {
-        "prompt": "fear",
+        "prompt": "The teacher is proud (female).",
         "options": [
-          "frío",
-          "calor",
-          "miedo"
+          "La profesora está triste.",
+          "La profesora está aburrida.",
+          "La profesora está orgullosa."
         ],
-        "answer": "miedo"
-      },
-      {
-        "prompt": "busy (male)",
-        "options": [
-          "ocupado",
-          "libre",
-          "emocionado"
-        ],
-        "answer": "ocupado"
+        "answer": "La profesora está orgullosa."
       }
     ],
     "translate": [
       {
-        "prompt": "sad",
-        "answer": "triste"
+        "prompt": "I am sad.",
+        "answer": "Estoy triste."
       },
       {
-        "prompt": "nervous (female)",
-        "answer": "nerviosa"
+        "prompt": "Carlos is tired.",
+        "answer": "Carlos está cansado."
       },
       {
-        "prompt": "bored (male)",
-        "answer": "aburrido"
+        "prompt": "Are you nervous, Laura?",
+        "answer": "¿Estás nerviosa, Laura?"
       },
       {
-        "prompt": "well",
-        "answer": "bien"
+        "prompt": "Carlos and Eva are happy.",
+        "answer": "Carlos y Eva están felices."
       },
       {
-        "prompt": "sick (female)",
-        "answer": "enferma"
+        "prompt": "We are not busy (male group).",
+        "answer": "No estamos ocupados."
       },
       {
-        "prompt": "hunger",
-        "answer": "hambre"
+        "prompt": "The doctor is worried (female).",
+        "answer": "La médica está preocupada."
       },
       {
-        "prompt": "cold",
-        "answer": "frío"
+        "prompt": "Are you well? (singular, informal)",
+        "answer": "¿Estás bien?"
       },
       {
-        "prompt": "fear",
-        "answer": "miedo"
+        "prompt": "Ana and Julia are excited.",
+        "answer": "Ana y Julia están emocionadas."
       }
     ]
+  },
+  "exercise_titles": {
+    "select": "Choose the correct translation",
+    "translate": "Translate into Spanish"
   }
 }

@@ -13,23 +13,34 @@ class EditorialRevisions(unittest.TestCase):
         data = json.loads((GEN / "json/vocabulary/feelings.json").read_text(encoding="utf-8"))
         validate_vocabulary_data(data)
         words = [item["spanish"] for group in data["vocabulary"] for item in group["items"]]
-        self.assertEqual(len(words), 23)
-        lexicon = {form for word in words for form in word.split(" / ")}
+        self.assertEqual(len(words), 17)
+        forbidden = r"\b(?:hambre|sed|sueño|frío|calor|miedo|tener|tengo|tienes|tiene|tenemos|tienen)\b"
         selection, translation = data["exercises"]["select"], data["exercises"]["translate"]
-        self.assertEqual((len(selection), len(translation)), (10, 8))
+        self.assertEqual((len(selection), len(translation)), (9, 8))
         for index, item in enumerate(selection):
             self.assertEqual(len(set(item["options"])), 3)
             self.assertEqual(item["options"].index(item["answer"]), index % 3)
-            self.assertTrue(set(item["options"]) <= lexicon)
+            for option in item["options"]:
+                self.assertRegex(option, r"(?i)\b(?:estoy|estás|está|estamos|están)\b")
         for item in translation:
-            self.assertIn(item["answer"], lexicon)
+            self.assertRegex(item["answer"], r"(?i)\b(?:estoy|estás|está|estamos|están)\b")
         html = (GEN / "html/vocabulary/feelings.html").read_text(encoding="utf-8")
         self.assertEqual(html, render_html({}, data))
-        self.assertEqual(html.count("<details>"), 18)
-        self.assertEqual(html.count('class="sn-vocab-grid-list"'), 3)
+        self.assertEqual(html.count("<details>"), 17)
+        self.assertEqual(html.count('class="sn-vocab-grid-list"'), 2)
+        self.assertNotRegex(html, forbidden)
+        self.assertIn("Translate into Spanish", html)
         self.assertEqual((GEN / "markdown/vocabulary/feelings.md").read_text(encoding="utf-8"), render_markdown({}, data))
         self.assertNotIn("est?", html)
         self.assertNotIn("�", html)
+
+    def test_a1_feelings_follow_estar(self):
+        import csv
+        with (ROOT / "docs/content-system/route-plan/route-inventory.csv").open(encoding="utf-8", newline="") as source:
+            rows = list(csv.DictReader(source))
+        slugs = [row["Slug"] for row in rows if row["Nivel"] == "A1 · Starter"]
+        index = slugs.index("places")
+        self.assertEqual(slugs[index:index+3], ["places", "estar-presente", "feelings"])
 
     def test_places_exercises_stay_lexical(self):
         html = (GEN / "html/vocabulary/places.html").read_text(encoding="utf-8")

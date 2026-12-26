@@ -27,6 +27,7 @@ Track what exists, what is in progress, and what still needs work.
 ### Grammar and practice relationships
 
 - Explicit Grammar → Practice slug assignments are maintained in `docs/content-system/route-plan/grammar-practice-links.csv`. The Grammar Lesson details editor can override or disable an assignment. Unassigned, unpublished, or password-protected practices do not appear in Lesson materials or Practice this lesson.
+- A1 States and feelings follows Places → ESTAR → Feelings. Feelings practices ESTAR in context and excludes expressions that require TENER.
 - A1 Basic Spanish verbs is placed before the first question-word lesson, retaining its existing Practice CPT and URL.
 
 ### Theme foundation

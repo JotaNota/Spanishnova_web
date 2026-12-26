@@ -1,6 +1,6 @@
-# Feelings Vocabulary in Spanish
+# 🔤 Feelings and states in Spanish
 
-Feelings, states and physical sensations in Spanish.
+Use estar with feelings and states to say how you or someone else feels.
 
 ## Vocabulary
 
@@ -27,124 +27,111 @@ Feelings, states and physical sensations in Spanish.
 - **bien** -> well
 - **mal** -> unwell
 
-### Physical sensations
-
-- **hambre** -> hunger
-- **sed** -> thirst
-- **sueño** -> sleepiness
-- **frío** -> cold
-- **calor** -> heat
-- **miedo** -> fear
-
 ## Common Phrases
 
-- **Estoy feliz hoy.** -> I am happy today.
+- **Estoy feliz.** -> I am happy.
 - **Ella está preocupada.** -> She is worried.
+- **¿Estás bien?** -> Are you well?
+- **Los profesores están cansados.** -> The teachers are tired.
+- **No estamos nerviosas.** -> We are not nervous (female group).
 
 ## Exercises
 
-### Choose the correct word
+### Choose the correct translation
 
-1. happy
-   - a) feliz
-   - b) triste
-   - c) enfermo
+1. Ana is tired.
+   - a) Ana está cansada.
+   - b) Ana está nerviosa.
+   - c) Ana está orgullosa.
 
-   feliz
+   Ana está cansada.
 
-2. sad
-   - a) ocupado
-   - b) triste
-   - c) libre
+2. The students are bored.
+   - a) Los estudiantes están enfermos.
+   - b) Los estudiantes están aburridos.
+   - c) Los estudiantes están tranquilos.
 
-   triste
+   Los estudiantes están aburridos.
 
-3. angry (female)
-   - a) tranquila
-   - b) cansada
-   - c) enojada
+3. Are you busy, Pablo?
+   - a) ¿Estás enojado, Pablo?
+   - b) ¿Estás cansado, Pablo?
+   - c) ¿Estás ocupado, Pablo?
 
-   enojada
+   ¿Estás ocupado, Pablo?
 
-4. tired (male)
-   - a) cansado
-   - b) nervioso
-   - c) orgulloso
+4. Laura is worried.
+   - a) Laura está preocupada.
+   - b) Laura está sorprendida.
+   - c) Laura está emocionada.
 
-   cansado
+   Laura está preocupada.
 
-5. worried (female)
-   - a) sorprendida
-   - b) preocupada
-   - c) aburrida
+5. We are happy.
+   - a) Estamos tristes.
+   - b) Estamos felices.
+   - c) Estamos mal.
 
-   preocupada
+   Estamos felices.
 
-6. calm (male)
-   - a) enojado
-   - b) confundido
-   - c) tranquilo
+6. Luis is sick.
+   - a) Luis está confundido.
+   - b) Luis está libre.
+   - c) Luis está enfermo.
 
-   tranquilo
+   Luis está enfermo.
 
-7. sick (female)
-   - a) enferma
-   - b) feliz
-   - c) ocupada
+7. I am not well.
+   - a) No estoy bien.
+   - b) Estoy bien.
+   - c) Estoy feliz.
 
-   enferma
+   No estoy bien.
 
-8. thirst
-   - a) hambre
-   - b) sed
-   - c) sueño
+8. Ana and Marta are calm.
+   - a) Ana y Marta están nerviosas.
+   - b) Ana y Marta están tranquilas.
+   - c) Ana y Marta están enojadas.
 
-   sed
+   Ana y Marta están tranquilas.
 
-9. fear
-   - a) frío
-   - b) calor
-   - c) miedo
+9. The teacher is proud (female).
+   - a) La profesora está triste.
+   - b) La profesora está aburrida.
+   - c) La profesora está orgullosa.
 
-   miedo
+   La profesora está orgullosa.
 
-10. busy (male)
-   - a) ocupado
-   - b) libre
-   - c) emocionado
+### Translate into Spanish
 
-   ocupado
+1. I am sad.
 
-### Translation
+   Estoy triste.
 
-1. sad
+2. Carlos is tired.
 
-   triste
+   Carlos está cansado.
 
-2. nervous (female)
+3. Are you nervous, Laura?
 
-   nerviosa
+   ¿Estás nerviosa, Laura?
 
-3. bored (male)
+4. Carlos and Eva are happy.
 
-   aburrido
+   Carlos y Eva están felices.
 
-4. well
+5. We are not busy (male group).
 
-   bien
+   No estamos ocupados.
 
-5. sick (female)
+6. The doctor is worried (female).
 
-   enferma
+   La médica está preocupada.
 
-6. hunger
+7. Are you well? (singular, informal)
 
-   hambre
+   ¿Estás bien?
 
-7. cold
+8. Ana and Julia are excited.
 
-   frío
-
-8. fear
-
-   miedo
+   Ana y Julia están emocionadas.

@@ -218,8 +218,12 @@ if (!empty($input['editorial_revision'])) {
             sn_result(['base_slug' => $base, 'action' => 'already-correct', 'id' => $id]);
             exit(0);
         }
-        if ($transform === '' && !hash_equals((string) ($revision['previous_sha256'] ?? ''), hash('sha256', $existing))) {
-            throw new RuntimeException('Local publication differs from the previous repository HTML; no change made.');
+        if ($transform === '') {
+            $approved_hashes = array_merge([(string) ($revision['previous_sha256'] ?? '')],
+                (array) ($revision['previous_sha256_alternates'] ?? []));
+            if (!in_array(hash('sha256', $existing), $approved_hashes, true)) {
+                throw new RuntimeException('Local publication differs from the previous repository HTML; no change made.');
+            }
         }
         sn_backup($post, $input['backup_dir']);
         clean_post_cache($id);

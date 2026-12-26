@@ -27,7 +27,10 @@
     "wp_post_id": 8810,
     "wp_slug": "feelings",
     "previous_sha256": "aa24056084a919224a8e83f266efd73bbb5f345934fea4fd0aee726d6fd33b50",
-    "html": "docs/content-system/generated/html/vocabulary/feelings.html"
+    "html": "docs/content-system/generated/html/vocabulary/feelings.html",
+    "previous_sha256_alternates": [
+      "0e3f9ad7ce9bb7492407f1184625e22027dd7be77e2d9bcb5415d55ed7676747"
+    ]
   },
   "places": {
     "cpt": "vocabulary",
