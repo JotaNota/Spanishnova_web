@@ -134,6 +134,39 @@ function sn_lesson_route($id) {
     $ids=array_map('intval',get_posts($args));$i=array_search($id,$ids,true);
     return $memo[$key] = ['previous'=>$i!==false&&$i>0?$ids[$i-1]:0,'next'=>$i!==false?($ids[$i+1]??0):0,'related'=>[]];
 }
+/**
+ * A practice is an explicit curriculum assignment, never a topic or unit guess.
+ * An editor can override the assignment (including selecting no practice).
+ */
+function sn_valid_lesson_practice($post) {
+    return $post instanceof WP_Post && $post->post_type === 'practice'
+        && $post->post_status === 'publish' && $post->post_password === '' ? $post : null;
+}
+function sn_curriculum_practice($grammar_id) {
+    static $links = null;
+    if ($links === null) {
+        $links = [];
+        $path = get_template_directory() . '/docs/content-system/route-plan/grammar-practice-links.csv';
+        if (is_readable($path) && ($handle = fopen($path, 'r'))) {
+            fgetcsv($handle, 0, ',', '"', '');
+            while (($row = fgetcsv($handle, 0, ',', '"', '')) !== false) {
+                if (count($row) === 2 && $row[0] !== '' && $row[1] !== '') $links[$row[0]] = $row[1];
+            }
+            fclose($handle);
+        }
+    }
+    $slug = $links[get_post_field('post_name', $grammar_id)] ?? '';
+    return $slug !== '' ? sn_valid_lesson_practice(get_page_by_path($slug, OBJECT, 'practice')) : null;
+}
+function sn_assigned_lesson_practice($grammar_id) {
+    if (get_post_type($grammar_id) !== 'grammar') return null;
+    if (metadata_exists('post', $grammar_id, '_sn_lesson_practice_id')) {
+        $practice_id = absint(get_post_meta($grammar_id, '_sn_lesson_practice_id', true));
+        return $practice_id ? sn_valid_lesson_practice(get_post($practice_id)) : null;
+    }
+    return sn_curriculum_practice($grammar_id);
+}
+
 function sn_render_lesson_navigation($id) {
     $route=sn_lesson_route($id);
     if(!$route['previous']&&!$route['next'])return;

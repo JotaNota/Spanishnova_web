@@ -24,6 +24,11 @@ Track what exists, what is in progress, and what still needs work.
 - `upload_posts.py --local-batch --slugs ...` supports selected drafts on Windows LocalWP without REST application passwords. Existing REST modes remain available. Windows runtime integration has not yet been tested on the user's site.
 
 
+### Grammar and practice relationships
+
+- Explicit Grammar → Practice slug assignments are maintained in `docs/content-system/route-plan/grammar-practice-links.csv`. The Grammar Lesson details editor can override or disable an assignment. Unassigned, unpublished, or password-protected practices do not appear in Lesson materials or Practice this lesson.
+- A1 Basic Spanish verbs is placed before the first question-word lesson, retaining its existing Practice CPT and URL.
+
 ### Theme foundation
 
 - Theme setup file exists: `inc/setup.php`

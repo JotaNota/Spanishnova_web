@@ -6,11 +6,9 @@
       $post_id = get_the_ID();
       $grammar_terms = get_the_terms($post_id, 'grammar_tax');
       $level_terms = get_the_terms($post_id, 'level_tax');
-      $topic_terms = get_the_terms($post_id, 'topic_tax');
 
       $grammar_terms = (!is_wp_error($grammar_terms) && $grammar_terms) ? $grammar_terms : array();
       $level_terms = (!is_wp_error($level_terms) && $level_terms) ? $level_terms : array();
-      $topic_terms = (!is_wp_error($topic_terms) && $topic_terms) ? $topic_terms : array();
 
       $grammar_url = get_post_type_archive_link('grammar');
       $grammar_url = $grammar_url ? $grammar_url : home_url('/grammar/');
@@ -71,64 +69,12 @@
         $breadcrumb_terms[] = $primary_grammar_term;
       }
 
-      $topic_term_ids = wp_list_pluck($topic_terms, 'term_id');
-      $level_term_ids = wp_list_pluck($level_terms, 'term_id');
-
-      $get_topic_recommendations = static function ($post_type, $limit, $excluded_ids) use ($topic_term_ids, $level_term_ids) {
-        if (!$topic_term_ids) {
-          return array();
-        }
-
-        $base_args = array(
-          'post_type' => $post_type,
-          'post_status' => 'publish',
-          'posts_per_page' => $limit,
-          'post__not_in' => $excluded_ids,
-          'orderby' => array('menu_order' => 'ASC', 'title' => 'ASC'),
-          'tax_query' => array(array(
-            'taxonomy' => 'topic_tax',
-            'field' => 'term_id',
-            'terms' => $topic_term_ids,
-          )),
-        );
-
-        $recommendations = array();
-
-        if ($level_term_ids) {
-          $same_level_args = $base_args;
-          $same_level_args['tax_query'] = array(
-            'relation' => 'AND',
-            $base_args['tax_query'][0],
-            array(
-              'taxonomy' => 'level_tax',
-              'field' => 'term_id',
-              'terms' => $level_term_ids,
-            ),
-          );
-          $same_level_query = new WP_Query($same_level_args);
-          $recommendations = $same_level_query->posts;
-        }
-
-        $remaining = $limit - count($recommendations);
-
-        if ($remaining > 0) {
-          $fallback_args = $base_args;
-          $fallback_args['posts_per_page'] = $remaining;
-          $fallback_args['post__not_in'] = array_merge($excluded_ids, wp_list_pluck($recommendations, 'ID'));
-          $fallback_query = new WP_Query($fallback_args);
-          $recommendations = array_merge($recommendations, $fallback_query->posts);
-        }
-
-        return $recommendations;
-      };
-
-      $continue_practicing = $get_topic_recommendations('practice', 1, array());
-      $route=sn_lesson_route($post_id);
-      if($route['next'])$next_lesson=null;
-      foreach($route['related'] as $peer)if(get_post_type($peer)==='practice'){$continue_practicing=[get_post($peer)];break;}
+      $assigned_practice = sn_assigned_lesson_practice($post_id);
+      $route = sn_lesson_route($post_id);
+      if ($route['next']) $next_lesson = null;
       $related_lessons=spanishnova_related_lessons($post_id,3,array_filter([$next_lesson_id,$route['previous'],$route['next']]));
       $has_resources = $pdf_url || $audio_url || $slides_url;
-      $has_sidebar = $video_url || $has_resources || $flashcard_word || $next_lesson || $related_lessons;
+      $has_sidebar = $video_url || $has_resources || $assigned_practice || $flashcard_word || $next_lesson || $related_lessons;
     ?>
 
     <article class="sn-lesson<?php echo $has_sidebar ? '' : ' sn-lesson--single-column'; ?>">
@@ -160,11 +106,11 @@
         <div class="sn-content sn-post-content">
           <?php the_content(); ?>
 
-          <?php if ($continue_practicing) : ?>
+          <?php if ($assigned_practice) : ?>
             <section class="sn-lesson-cta">
               <h2>Practice this lesson</h2>
               <p>Complete exercises and check your answers.</p>
-              <a class="sn-button" href="<?php echo esc_url(get_permalink($continue_practicing[0])); ?>">Go to practice</a>
+              <a class="sn-button" href="<?php echo esc_url(get_permalink($assigned_practice)); ?>">Go to practice</a>
             </section>
           <?php endif; ?>
         </div>
@@ -188,11 +134,11 @@
               </section>
             <?php endif; ?>
 
-            <?php if ($has_resources || $continue_practicing) : ?>
+            <?php if ($has_resources || $assigned_practice) : ?>
               <section class="sn-sidebar-box">
                 <h2>Lesson materials</h2>
                 <nav class="sn-resource-list">
-                  <?php if ($continue_practicing) : ?><a href="<?php echo esc_url(get_permalink($continue_practicing[0])); ?>">Practice exercises</a><?php endif; ?>
+                  <?php if ($assigned_practice) : ?><a href="<?php echo esc_url(get_permalink($assigned_practice)); ?>">Practice exercises</a><?php endif; ?>
                   <?php if ($audio_url) : ?><audio controls preload="none" src="<?php echo esc_url($audio_url); ?>"></audio><?php endif; ?>
                   <?php if ($pdf_url) : ?><a href="<?php echo esc_url($pdf_url); ?>">Download PDF</a><?php endif; ?>
                   <?php if ($slides_url) : ?><a href="<?php echo esc_url($slides_url); ?>">View slides</a><?php endif; ?>

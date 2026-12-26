@@ -58,6 +58,8 @@ add_filter('the_content', function ($content) {
 
 function spanishnova_related_lessons($post_id, $limit = 3, $exclude = []) {
     $types = spanishnova_lesson_types();
+    // Grammar has a dedicated, explicitly assigned practice link.
+    if (get_post_type($post_id) === 'grammar') $types = array_values(array_diff($types, ['practice']));
     $taxonomies = ['topic_tax','grammar_tax'];
     $shared = ['relation'=>'OR'];
     foreach ($taxonomies as $taxonomy) {
@@ -74,7 +76,7 @@ function spanishnova_related_lessons($post_id, $limit = 3, $exclude = []) {
     $results = [];
     foreach(sn_lesson_route($post_id)['related'] as $id) {
         if(in_array($id,$exclude,true))continue;
-        $candidate=get_post($id);if($candidate)$results[]=$candidate;
+        $candidate=get_post($id);if($candidate && in_array($candidate->post_type, $types, true))$results[]=$candidate;
         if(count($results)>=$limit)return $results;
     }
     foreach ($filters as $tax_query) {
