@@ -12,6 +12,12 @@ La ruta de aprendizaje es una selección ordenada de lecciones registradas en lo
 
 No duplicar la secuencia curricular en Markdown ni generar nuevos inventarios o documentos intermediarios. Este README registra el procedimiento, no el contenido de la ruta. Actualizar documentación, sin actualizar el CSV que consume la web, no completa la tarea.
 
+## Títulos públicos
+
+- Para una lección publicada, mostrar `get_the_title()` de WordPress en el roadmap, la navegación y las tarjetas. El título de la publicación es la referencia.
+- Para una lección pendiente, mostrar `Lección` del inventario. Al publicarla, su título de WordPress sustituye al planificado en la interfaz.
+- No cambiar slugs, identificadores ni relaciones para normalizar el título visible.
+
 ## Archivos
 
 - `route-inventory.csv`: inventario de niveles, módulos, unidades y lecciones. Lo lee `inc/level-route-curriculum.php`.

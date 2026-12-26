@@ -131,7 +131,8 @@ if (isset($curricula[$level_slug])) {
       foreach ($unit['lessons'] as $entry) {
         $post = $level_posts[$resolve_route_post($entry)] ?? null;
         $lessons[] = [
-          'title' => $entry['title'],
+          // A published lesson has a single public title, shared with its H1 and navigation.
+          'title' => $post ? get_the_title($post) : $entry['title'],
           'type' => $entry['type'],
           'url' => $post ? get_permalink($post) : '',
           'id' => $post ? $post->ID : 0,
