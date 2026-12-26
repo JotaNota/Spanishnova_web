@@ -49,6 +49,27 @@ if (!$admins) {
 }
 wp_set_current_user((int) $admins[0]);
 
+/* Read-only title inventory for editorial normalization. No content or metadata writes. */
+if (!empty($input['export_titles'])) {
+    try {
+        $types = ['grammar','vocabulary','practice','readings','conversations','resource'];
+        $placeholders = implode(',', array_fill(0, count($types), '%s'));
+        $rows = $wpdb->get_results($wpdb->prepare(
+            "SELECT ID AS post_id, post_type AS cpt, post_name AS slug, post_title AS current_title
+             FROM {$wpdb->posts}
+             WHERE post_status = 'publish' AND post_type IN ($placeholders)
+             ORDER BY post_type, post_name, ID",
+            $types
+        ), ARRAY_A);
+        if (!is_array($rows)) throw new RuntimeException('Unable to read published titles.');
+        sn_result(['titles' => $rows]);
+        exit(0);
+    } catch (Throwable $error) {
+        sn_result(['error' => $error->getMessage()]);
+        exit(1);
+    }
+}
+
 function sn_find_post($row, $ignored_ids = []) {
     global $wpdb;
     $type = $row['cpt'];
