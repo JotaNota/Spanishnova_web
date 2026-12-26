@@ -132,28 +132,26 @@
     ?>
 
     <article class="sn-lesson<?php echo $has_sidebar ? '' : ' sn-lesson--single-column'; ?>">
-      <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+      <nav class="sn-breadcrumb" aria-label="Lesson navigation">
         <a class="sn-breadcrumb-category" href="<?php echo esc_url($grammar_url); ?>">Grammar</a>
         <?php foreach ($breadcrumb_terms as $term) : ?>
           <?php $term_link = get_term_link($term); ?>
           <?php if (!is_wp_error($term_link)) : ?>
-            <span>/</span>
+            <span aria-hidden="true">/</span>
             <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
           <?php endif; ?>
         <?php endforeach; ?>
+
+        <?php foreach ($level_terms as $term) : ?>
+          <?php $term_link = get_term_link($term); ?>
+          <?php if (!is_wp_error($term_link)) : ?>
+            <a class="sn-breadcrumb-level" href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
+          <?php endif; ?>
+        <?php endforeach; ?>
+        <?php if ($duration) : ?><span class="sn-breadcrumb-duration"><?php echo esc_html($duration); ?></span><?php endif; ?>
       </nav>
 
       <header class="sn-lesson-header">
-        <div class="sn-meta-row">
-
-          <?php foreach ($level_terms as $term) : ?>
-            <?php $term_link = get_term_link($term); ?>
-            <?php if (!is_wp_error($term_link)) : ?>
-              <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
-            <?php endif; ?>
-          <?php endforeach; ?>
-          <?php if ($duration) : ?><span class="sn-pill"><?php echo esc_html($duration); ?></span><?php endif; ?>
-        </div>
         <h1 class="sn-post-title"><?php the_title(); ?></h1>
       </header>
       <hr class="sn-lesson-divider" />

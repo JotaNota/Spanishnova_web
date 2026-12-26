@@ -3,32 +3,22 @@
 <main class="sn-single-page sn-readings-page" data-content-type="readings">
   <?php while (have_posts()) : the_post(); ?>
     <?php
-      $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
       $level_terms = get_the_terms(get_the_ID(), 'level_tax');
 
-      $topic_terms = (!is_wp_error($topic_terms) && $topic_terms) ? $topic_terms : array();
       $level_terms = (!is_wp_error($level_terms) && $level_terms) ? $level_terms : array();
       $readings_url = get_post_type_archive_link('readings');
       $readings_url = $readings_url ? $readings_url : home_url('/readings/');
 
     ?>
-        <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+        <nav class="sn-breadcrumb" aria-label="Lesson navigation">
           <a class="sn-breadcrumb-category" href="<?php echo esc_url($readings_url); ?>">Readings</a>
-          <?php foreach ($topic_terms as $term) : ?>
-            <?php $term_link = add_query_arg(array('type' => 'readings', 'topic' => $term->slug), home_url('/explore/')); ?>
-            <span>/</span>
-            <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
-          <?php endforeach; ?>
-        </nav>
-        <div class="sn-meta-row">
-
           <?php foreach ($level_terms as $term) : ?>
             <?php $term_link = get_term_link($term); ?>
             <?php if (!is_wp_error($term_link)) : ?>
-              <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
+              <a class="sn-breadcrumb-level" href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
             <?php endif; ?>
           <?php endforeach; ?>
-        </div>
+        </nav>
         <h1 class="sn-post-title"><?php the_title(); ?></h1>
         <div class="sn-post-content">
 <?php sn_render_lesson_audio(get_the_ID()); ?>

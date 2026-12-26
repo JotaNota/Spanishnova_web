@@ -3,35 +3,22 @@
 <main class="sn-single-page sn-practice-page" data-content-type="practice">
   <?php while (have_posts()) : the_post(); ?>
     <?php
-      $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
       $level_terms = get_the_terms(get_the_ID(), 'level_tax');
 
-      $topic_terms = (!is_wp_error($topic_terms) && $topic_terms) ? $topic_terms : array();
       $level_terms = (!is_wp_error($level_terms) && $level_terms) ? $level_terms : array();
       $practice_url = get_post_type_archive_link('practice');
       $practice_url = $practice_url ? $practice_url : home_url('/practice/');
     ?>
 
-    <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+    <nav class="sn-breadcrumb" aria-label="Lesson navigation">
       <a class="sn-breadcrumb-category" href="<?php echo esc_url($practice_url); ?>">Practice</a>
-      <?php foreach ($topic_terms as $term) : ?>
-        <?php $term_link = get_term_link($term); ?>
-        <?php if (!is_wp_error($term_link)) : ?>
-          <span>/</span>
-          <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
-        <?php endif; ?>
-      <?php endforeach; ?>
-    </nav>
-
-    <div class="sn-meta-row">
-
       <?php foreach ($level_terms as $term) : ?>
         <?php $term_link = get_term_link($term); ?>
         <?php if (!is_wp_error($term_link)) : ?>
-          <span class="sn-pill"><a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a></span>
+          <a class="sn-breadcrumb-level" href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
         <?php endif; ?>
       <?php endforeach; ?>
-    </div>
+    </nav>
 
     <?php $is_profile_drill = strpos((string) get_the_content(null, false), 'sv-profile-drill') !== false; ?>
     <h1 class="sn-post-title"><?php echo $is_profile_drill ? esc_html('Practice: Where is he from? Where is he?') : esc_html(get_the_title()); ?></h1>
