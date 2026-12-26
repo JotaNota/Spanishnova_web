@@ -1,0 +1,81 @@
+"""A1 module names, grammar grouping and level assignment for moved lessons."""
+import csv
+import json
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from sync_lesson_levels import assignments  # noqa: E402
+
+PROGRESSIVE = ["a1-vocabulary-everyday-activities", "present-progressive", "present-progressive-practice"]
+
+
+def lessons():
+    with (ROOT / "docs/content-system/route-plan/route-inventory.csv").open(encoding="utf-8-sig", newline="") as handle:
+        return [row for row in csv.DictReader(handle) if row["Tipo"] == "Lección"]
+
+
+class A1ModuleSequence(unittest.TestCase):
+    def test_modules(self):
+        names = dict.fromkeys((r["Módulo"], r["Nombre del módulo"]) for r in lessons() if r["Nivel"].startswith("A1"))
+        self.assertEqual(list(names), [
+            ("1", "Identity and descriptions"), ("2", "Places and feelings"), ("3", "Objects and spaces"),
+            ("4", "Family and responsibilities"), ("5", "Likes and needs"), ("6", "Abilities and activities"),
+            ("7", "Plans and places")])
+
+    def test_related_grammar_shares_a_module(self):
+        module = {r["Slug"]: r["Módulo"] for r in lessons() if r["Nivel"].startswith("A1")}
+        for group in (["tener-presente", "tener-que-deber", "adjetivos-posesivos"],
+                      ["gustar-presente", "querer-preferir-necesitar"],
+                      ["demostrativos-este-ese", "hay", "utiles-escolares-school-supplies"],
+                      ["ir-lugar", "ir-presente"]):
+            self.assertEqual(len({module[slug] for slug in group}), 1, group)
+        self.assertNotEqual(module["hay"], module["estar-presente"])
+
+    def test_progressive_is_taught_in_a2_before_the_contrast(self):
+        a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
+        start = a2.index(PROGRESSIVE[0])
+        self.assertEqual(a2[start:start + 4], [*PROGRESSIVE, "presente-vs-progressive"])
+        self.assertGreater(start, a2.index("presente-indicativo-regulares"))
+        self.assertEqual({row["level"] for row in assignments(PROGRESSIVE)}, {"beginner"})
+
+    @unittest.skipUnless(shutil.which("php"), "PHP CLI unavailable")
+    def test_level_assignment_with_wordpress_stubs(self):
+        source = (ROOT / "scripts/spanishnova_upload/local_upload.php").read_text(encoding="utf-8")
+        block = re.search(r"/\* Match the level term.*?(?=/\* Explicit publication)", source, re.S).group(0)
+        stubs = r"""<?php
+class DB { public $posts='posts';
+  function prepare($sql,...$a){return $a;}
+  function get_col($a){return $a[1]==='missing'?[]:[7];} }
+$wpdb=new DB(); $terms=['starter']; $backups=0;
+function sn_result($v){echo json_encode($v),"\n";}
+function sn_backup($p,$d){global $backups;$backups++;}
+function get_term_by($f,$v,$t){return $v==='beginner'?(object)['term_id'=>2]:false;}
+function is_wp_error($v){return false;}
+function get_post($id){return (object)['ID'=>$id];}
+function current_user_can(...$a){return true;}
+function wp_get_object_terms(...$a){global $terms;return $terms;}
+function wp_set_object_terms($id,$t,$tax,$append){global $terms;$terms=['beginner'];return $t;}
+$ok=['slug'=>'present-progressive','cpt'=>'grammar','level'=>'beginner'];
+$input=['backup_dir'=>'x','level_assignments'=>[$ok,$ok,['slug'=>'missing']+$ok,['level'=>'none']+$ok]];
+register_shutdown_function(function(){global $backups;echo json_encode($backups),"\n";});
+"""
+        with tempfile.NamedTemporaryFile("w", suffix=".php", encoding="utf-8") as script:
+            script.write(stubs + block)
+            script.flush()
+            result = subprocess.run(["php", script.name], text=True, capture_output=True)
+        out = [json.loads(line) for line in result.stdout.splitlines()]
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertEqual([item.get("action") for item in out[:4]],
+                         ["level-updated: beginner", "already-correct", None, None])
+        self.assertEqual(out[4], 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

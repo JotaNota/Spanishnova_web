@@ -282,3 +282,9 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Study actions and lesson contents use the right sidebar on desktop and appear before the article on smaller screens. Category links use button styling; navigation and feedback use shared cards.
 - Imported exercises use two columns when the reading area permits, with single-column fallback. Duplicate section dividers and redundant “in context” heading text are removed in the frontend without changing stored lesson content.
 - LocalWP visual and functional verification remains pending.
+
+## A1 module sequence (2026-12-26)
+
+- A1 now has seven modules: Identity and descriptions; Places and feelings; Objects and spaces; Family and responsibilities; Likes and needs; Abilities and activities; Plans and places. Slugs, lesson identifiers and lesson text are unchanged.
+- Everyday activities, Present progressive and its practice moved to A2 module 1, before Present vs. progressive. Their `level_tax` in WordPress is updated with `scripts/sync_lesson_levels.py`; the script has been tested with WordPress stubs only.
+- The demonstratives and possessives practice requires both structures, so it follows Possessive adjectives in module 4 and is assigned to that lesson.

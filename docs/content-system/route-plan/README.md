@@ -12,6 +12,8 @@ La ruta de aprendizaje es una selección ordenada de lecciones registradas en lo
 
 No duplicar la secuencia curricular en Markdown ni generar nuevos inventarios o documentos intermediarios. Este README registra el procedimiento, no el contenido de la ruta. Actualizar documentación, sin actualizar el CSV que consume la web, no completa la tarea.
 
+Si una lección cambia de nivel, actualizar también su término `level_tax` en LocalWP con `python scripts/sync_lesson_levels.py [slug]`. Lee el nivel en `route-inventory.csv`, guarda una copia y no modifica el contenido.
+
 ## Títulos públicos
 
 - Para una lección publicada, mostrar `get_the_title()` de WordPress en el roadmap, la navegación y las tarjetas. El título de la publicación es la referencia.

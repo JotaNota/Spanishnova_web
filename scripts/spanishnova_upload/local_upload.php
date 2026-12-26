@@ -396,6 +396,49 @@ if (!empty($input['study_title_revisions'])) {
     exit($failed ? 1 : 0);
 }
 
+/* Match the level term of the named existing lessons to the curriculum route. No content changes. */
+if (!empty($input['level_assignments'])) {
+    $failed = false;
+    foreach ($input['level_assignments'] as $row) {
+        $slug = (string)($row['slug'] ?? '');
+        try {
+            $type = (string)($row['cpt'] ?? '');
+            $level = (string)($row['level'] ?? '');
+            if (!in_array($type, ['grammar', 'vocabulary', 'practice', 'readings', 'conversations', 'resource'], true) || !$slug) {
+                throw new RuntimeException('Invalid level assignment.');
+            }
+            $term = get_term_by('slug', $level, 'level_tax');
+            if (!$term || is_wp_error($term)) throw new RuntimeException('Level term not found: ' . $level);
+            $matches = $wpdb->get_col($wpdb->prepare(
+                "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s AND post_name = %s AND post_status = 'publish'",
+                $type, $slug
+            ));
+            $post = count($matches) === 1 ? get_post((int)$matches[0]) : null;
+            if (!$post || !current_user_can('edit_post', $post->ID)) {
+                throw new RuntimeException('Expected published lesson not found.');
+            }
+            $id = (int)$post->ID;
+            $current = wp_get_object_terms($id, 'level_tax', ['fields' => 'slugs']);
+            if (is_wp_error($current)) throw new RuntimeException($current->get_error_message());
+            if ($current === [$level]) {
+                sn_result(['base_slug' => $slug, 'action' => 'already-correct', 'id' => $id]);
+                continue;
+            }
+            sn_backup($post, $input['backup_dir']);
+            $result = wp_set_object_terms($id, [(int)$term->term_id], 'level_tax', false);
+            if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
+            if (wp_get_object_terms($id, 'level_tax', ['fields' => 'slugs']) !== [$level]) {
+                throw new RuntimeException('Level could not be verified; local backup available.');
+            }
+            sn_result(['base_slug' => $slug, 'action' => 'level-updated: ' . $level, 'id' => $id]);
+        } catch (Throwable $error) {
+            $failed = true;
+            sn_result(['base_slug' => $slug, 'error' => $error->getMessage()]);
+        }
+    }
+    exit($failed ? 1 : 0);
+}
+
 /* Explicit publication of the selected local posts. Never create or replace content. */
 if (!empty($input['publish_selected'])) {
     $errors = [];
