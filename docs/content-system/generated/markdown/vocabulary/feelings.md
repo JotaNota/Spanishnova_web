@@ -1,107 +1,150 @@
 # Feelings Vocabulary in Spanish
 
-Learn to describe your emotions, physical needs and how you feel in Spanish.
+Feelings, states and physical sensations in Spanish.
 
-## Vocabulario
+## Vocabulary
 
-### Emociones – Emotions
+### Emotions
 
-- **feliz** – happy
-- **triste** – sad
-- **enojado / enojada** – angry
-- **nervioso / nerviosa** – nervous
-- **tranquilo / tranquila** – calm
-- **preocupado / preocupada** – worried
-- **aburrido / aburrida** – bored
-- **emocionado / emocionada** – excited
+- **feliz** -> happy
+- **triste** -> sad
+- **enojado / enojada** -> angry
+- **nervioso / nerviosa** -> nervous
+- **tranquilo / tranquila** -> calm
+- **preocupado / preocupada** -> worried
+- **aburrido / aburrida** -> bored
+- **emocionado / emocionada** -> excited
+- **orgulloso / orgullosa** -> proud
+- **sorprendido / sorprendida** -> surprised
+- **confundido / confundida** -> confused
 
-### Estados – States
+### States
 
-- **cansado / cansada** – tired
-- **enfermo / enferma** – sick
-- **ocupado / ocupada** – busy
-- **libre** – free
-- **bien** – well
-- **mal** – unwell
+- **cansado / cansada** -> tired
+- **enfermo / enferma** -> sick
+- **ocupado / ocupada** -> busy
+- **libre** -> free / available
+- **bien** -> well
+- **mal** -> unwell
 
-### Sensaciones – Physical sensations
+### Physical sensations
 
-- **tener hambre** – to be hungry
-- **tener sed** – to be thirsty
-- **tener sueño** – to be sleepy
-- **tener frío** – to be cold
-- **tener calor** – to be hot
-- **tener miedo** – to be afraid
+- **hambre** -> hunger
+- **sed** -> thirst
+- **sueño** -> sleepiness
+- **frío** -> cold
+- **calor** -> heat
+- **miedo** -> fear
 
-Use estar with emotions and states, and tener with hambre, sed, sueño, frío, calor and miedo.
+## Common Phrases
 
-## Frases comunes
+- **Estoy feliz hoy.** -> I am happy today.
+- **Ella está preocupada.** -> She is worried.
 
-- **Estoy feliz hoy.** – I am happy today.
-- **Ana está cansada.** – Ana is tired.
-- **Estoy un poco nervioso.** – I am a little nervous.
-- **Tengo hambre.** – I am hungry.
-- **¿Tienes sed?** – Are you thirsty?
-- **Tengo mucho sueño.** – I am very sleepy.
-- **Mi hermano está enfermo.** – My brother is sick.
-- **Hoy estoy ocupado.** – I am busy today.
-- **Me siento bien.** – I feel well.
-- **No tengo frío.** – I am not cold.
+## Exercises
 
-## Ejercicios
+### Choose the correct word
 
-### Traducir
+1. happy
+   - a) feliz
+   - b) triste
+   - c) enfermo
 
-1. I am happy today.
+   feliz
 
-   Estoy feliz hoy.
+2. sad
+   - a) ocupado
+   - b) triste
+   - c) libre
 
-2. Ana is tired.
+   triste
 
-   Ana está cansada.
+3. angry (female)
+   - a) tranquila
+   - b) cansada
+   - c) enojada
 
-3. I am a little nervous.
+   enojada
 
-   Estoy un poco nervioso.
+4. tired (male)
+   - a) cansado
+   - b) nervioso
+   - c) orgulloso
 
-4. I am hungry.
+   cansado
 
-   Tengo hambre.
+5. worried (female)
+   - a) sorprendida
+   - b) preocupada
+   - c) aburrida
 
-5. Are you thirsty?
+   preocupada
 
-   ¿Tienes sed?
+6. calm (male)
+   - a) enojado
+   - b) confundido
+   - c) tranquilo
 
-6. I am very sleepy.
+   tranquilo
 
-   Tengo mucho sueño.
+7. sick (female)
+   - a) enferma
+   - b) feliz
+   - c) ocupada
 
-7. My brother is sick.
+   enferma
 
-   Mi hermano está enfermo.
+8. thirst
+   - a) hambre
+   - b) sed
+   - c) sueño
 
-8. I am busy today.
+   sed
 
-   Hoy estoy ocupado.
+9. fear
+   - a) frío
+   - b) calor
+   - c) miedo
 
-9. I feel well.
+   miedo
 
-   Me siento bien.
+10. busy (male)
+   - a) ocupado
+   - b) libre
+   - c) emocionado
 
-10. I am not cold.
+   ocupado
 
-   No tengo frío.
+### Translation
 
-### Complete these tasks.
+1. sad
 
-- **Emociones:** Describe how you feel today.
-- **Estados:** Describe how two people feel.
-- **Sensaciones:** Say which physical needs you have now.
+   triste
 
-## Preguntas – Questions
+2. nervous (female)
 
-1. ¿Cómo te sientes hoy?
-2. ¿Estás cansado o cansada?
-3. ¿Tienes hambre?
-4. ¿Cuándo tienes sueño?
-5. ¿Estás ocupado u ocupada hoy?
+   nerviosa
+
+3. bored (male)
+
+   aburrido
+
+4. well
+
+   bien
+
+5. sick (female)
+
+   enferma
+
+6. hunger
+
+   hambre
+
+7. cold
+
+   frío
+
+8. fear
+
+   miedo

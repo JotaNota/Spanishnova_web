@@ -1,9 +1,10 @@
 {
   "title": "Feelings Vocabulary in Spanish",
-  "intro": "Learn Spanish words for feelings and emotions so you can describe your mood and understand others.",
+  "layout": "word-grid",
+  "intro": "Feelings, states and physical sensations in Spanish.",
   "vocabulary": [
     {
-      "heading": "Basic Feelings",
+      "heading": "Emotions",
       "items": [
         {
           "spanish": "feliz",
@@ -14,45 +15,98 @@
           "english": "sad"
         },
         {
-          "spanish": "enojado",
+          "spanish": "enojado / enojada",
           "english": "angry"
         },
         {
-          "spanish": "nervioso",
+          "spanish": "nervioso / nerviosa",
           "english": "nervous"
         },
         {
-          "spanish": "tranquilo",
+          "spanish": "tranquilo / tranquila",
           "english": "calm"
         },
         {
-          "spanish": "cansado",
-          "english": "tired"
+          "spanish": "preocupado / preocupada",
+          "english": "worried"
+        },
+        {
+          "spanish": "aburrido / aburrida",
+          "english": "bored"
+        },
+        {
+          "spanish": "emocionado / emocionada",
+          "english": "excited"
+        },
+        {
+          "spanish": "orgulloso / orgullosa",
+          "english": "proud"
+        },
+        {
+          "spanish": "sorprendido / sorprendida",
+          "english": "surprised"
+        },
+        {
+          "spanish": "confundido / confundida",
+          "english": "confused"
         }
       ]
     },
     {
-      "heading": "More Emotions",
+      "heading": "States",
       "items": [
         {
-          "spanish": "preocupado",
-          "english": "worried"
+          "spanish": "cansado / cansada",
+          "english": "tired"
         },
         {
-          "spanish": "orgulloso",
-          "english": "proud"
+          "spanish": "enfermo / enferma",
+          "english": "sick"
         },
         {
-          "spanish": "sorprendido",
-          "english": "surprised"
+          "spanish": "ocupado / ocupada",
+          "english": "busy"
         },
         {
-          "spanish": "aburrido",
-          "english": "bored"
+          "spanish": "libre",
+          "english": "free / available"
         },
         {
-          "spanish": "confundido",
-          "english": "confused"
+          "spanish": "bien",
+          "english": "well"
+        },
+        {
+          "spanish": "mal",
+          "english": "unwell"
+        }
+      ]
+    },
+    {
+      "heading": "Physical sensations",
+      "items": [
+        {
+          "spanish": "hambre",
+          "english": "hunger"
+        },
+        {
+          "spanish": "sed",
+          "english": "thirst"
+        },
+        {
+          "spanish": "sueño",
+          "english": "sleepiness"
+        },
+        {
+          "spanish": "frío",
+          "english": "cold"
+        },
+        {
+          "spanish": "calor",
+          "english": "heat"
+        },
+        {
+          "spanish": "miedo",
+          "english": "fear"
         }
       ]
     }
@@ -63,46 +117,136 @@
       "english": "I am happy today."
     },
     {
-      "spanish": "Me siento un poco nervioso.",
-      "english": "I feel a little nervous."
-    },
-    {
-      "spanish": "Ella est? preocupada.",
+      "spanish": "Ella está preocupada.",
       "english": "She is worried."
-    },
-    {
-      "spanish": "Necesito estar tranquilo.",
-      "english": "I need to be calm."
     }
   ],
-  "fun_phrase": {
-    "spanish": "Tengo muchas emociones y solo una taza de caf?.",
-    "english": "I have many emotions and only one cup of coffee."
-  },
   "exercises": {
-    "translate": [
+    "select": [
       {
-        "prompt": "I am happy today.",
-        "answer": "Estoy feliz hoy."
+        "prompt": "happy",
+        "options": [
+          "feliz",
+          "triste",
+          "enfermo"
+        ],
+        "answer": "feliz"
       },
       {
-        "prompt": "I feel a little nervous.",
-        "answer": "Me siento un poco nervioso."
+        "prompt": "sad",
+        "options": [
+          "ocupado",
+          "triste",
+          "libre"
+        ],
+        "answer": "triste"
+      },
+      {
+        "prompt": "angry (female)",
+        "options": [
+          "tranquila",
+          "cansada",
+          "enojada"
+        ],
+        "answer": "enojada"
+      },
+      {
+        "prompt": "tired (male)",
+        "options": [
+          "cansado",
+          "nervioso",
+          "orgulloso"
+        ],
+        "answer": "cansado"
+      },
+      {
+        "prompt": "worried (female)",
+        "options": [
+          "sorprendida",
+          "preocupada",
+          "aburrida"
+        ],
+        "answer": "preocupada"
+      },
+      {
+        "prompt": "calm (male)",
+        "options": [
+          "enojado",
+          "confundido",
+          "tranquilo"
+        ],
+        "answer": "tranquilo"
+      },
+      {
+        "prompt": "sick (female)",
+        "options": [
+          "enferma",
+          "feliz",
+          "ocupada"
+        ],
+        "answer": "enferma"
+      },
+      {
+        "prompt": "thirst",
+        "options": [
+          "hambre",
+          "sed",
+          "sueño"
+        ],
+        "answer": "sed"
+      },
+      {
+        "prompt": "fear",
+        "options": [
+          "frío",
+          "calor",
+          "miedo"
+        ],
+        "answer": "miedo"
+      },
+      {
+        "prompt": "busy (male)",
+        "options": [
+          "ocupado",
+          "libre",
+          "emocionado"
+        ],
+        "answer": "ocupado"
       }
     ],
-    "complete": [
+    "translate": [
       {
-        "prompt": "Ella _____ est? preocupada.",
-        "answer": "Ella est? preocupada."
+        "prompt": "sad",
+        "answer": "triste"
       },
       {
-        "prompt": "Estoy _____ feliz hoy.",
-        "answer": "Estoy feliz hoy."
+        "prompt": "nervous (female)",
+        "answer": "nerviosa"
+      },
+      {
+        "prompt": "bored (male)",
+        "answer": "aburrido"
+      },
+      {
+        "prompt": "well",
+        "answer": "bien"
+      },
+      {
+        "prompt": "sick (female)",
+        "answer": "enferma"
+      },
+      {
+        "prompt": "hunger",
+        "answer": "hambre"
+      },
+      {
+        "prompt": "cold",
+        "answer": "frío"
+      },
+      {
+        "prompt": "fear",
+        "answer": "miedo"
       }
     ]
-  },
-  "questions": [
-    "?C?mo te sientes hoy?",
-    "?Qu? te pone feliz?"
-  ]
+  }
 }

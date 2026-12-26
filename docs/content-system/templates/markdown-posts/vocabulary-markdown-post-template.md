@@ -1,79 +1,35 @@
 # Title
 
-Brief intro that names the vocabulary topic and learner situation.
+Brief topic introduction when it provides useful information.
 
 ## Vocabulario
 
-### Category Name – English Label
+### Category – English label
 
-- **Spanish term** – English term
-- **Spanish term** – English term
-- **Spanish term** – English term
-
-### Category Name – English Label
-
-- **Spanish term** – English term
-- **Spanish term** – English term
-- **Spanish term** – English term
-
-### Category Name – English Label
-
-- **Spanish term** – English term
 - **Spanish term** – English term
 - **Spanish term** – English term
 
 ## Frases comunes
 
-- **Spanish sentence.** – English sentence.
-- **Spanish sentence.** – English sentence.
-- **Spanish sentence.** – English sentence.
+- **Spanish expression.** – English translation.
 
-## Frase divertida
-
-**Spanish sentence.** – English sentence.
+Include this section only when the expressions serve the objective and do not require untaught production.
 
 ## Ejercicios
 
+### Selección simple
+
+1. English prompt
+   - a) Spanish option
+   - b) Spanish option
+   - c) Spanish option
+
+   Correct answer.
+
 ### Traducir
 
-1. English prompt.
+1. English term or taught expression
 
    Spanish answer.
 
-2. English prompt.
-
-   Spanish answer.
-
-### Vocabulario por categoría
-
-Instruction for sorting or writing vocabulary by category.
-
-- **Category name:** example words or learner task.
-- **Category name:** example words or learner task.
-- **Category name:** example words or learner task.
-
-## Escenas
-
-### Natural Scene Title
-
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-
-### Natural Scene Title
-
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-
-### Natural Scene Title
-
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-- Speaker: Spanish line.
-
-## Preguntas – Questions
-
-1. Spanish question?
-2. Spanish question?
-3. Spanish question?
+Omit sections that do not serve the objective. Do not append scenes, funny phrases, open questions or a repeated summary by default. Follow `docs/content-system/editorial-review.md`.

@@ -5,6 +5,8 @@ Create structured Spanish grammar lesson content-data and render generated revie
 ## Read
 
 - `docs/content-system/roadmaps/grammar-roadmap.csv`
+- `docs/content-system/route-plan/route-inventory.csv`
+- `docs/content-system/editorial-review.md`
 - `docs/content-system/schemas/grammar-content-data.schema.json`
 - existing examples in `docs/content-system/generated/json/grammar/` when they help with structure or tone
 - `scripts/render_content.py` and `scripts/spanishnova_render/` only to understand current render behavior
@@ -28,7 +30,7 @@ The editable source of a grammar lesson is the content-data JSON. Markdown and H
 ## Content Data
 
 - Follow `docs/content-system/schemas/grammar-content-data.schema.json`.
-- Base grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`.
+- Standard grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`. Use `layout: question-words` for an introductory direct-question lesson: intro, one forms table, selection and translation only.
 - Add lesson-type fields from the `Lesson Types` section below. Do not add `conjugation` just to satisfy an old template.
 - Keep content corrections in JSON and rerender.
 - Use `TBD` only for unknown content that needs human review.
@@ -74,11 +76,10 @@ Examples must stay on one line:
 
 ## Practice Structure
 
-- Use `Afirmativas`, `Negativas`, and `Forma de pregunta` under `Oraciones.`.
+- Use `Afirmativas`, `Negativas`, and `Forma de pregunta` only when they teach the lesson's objective. Do not force indirect questions into a direct-question lesson.
 - Use only `select`, `complete`, and `translate` exercise groups.
-- `select`, `complete`, and `translate` must all exist.
-- Each exercise group must contain exactly 10 items.
-- `answers` must include `select`, `complete`, and `translate`, with exactly 10 answers in each group.
+- Use all three groups and 10 items per group for the standard grammar layout. The `question-words` layout uses only `select` and `translate`; follow the requested count and omit unsupported groups.
+- `answers` must match the rendered exercise groups and counts.
 - Use `Selección simple`, `Completar`, and `Traducción` as exercise subsection headings.
 - Every exercise item must include a `<details><summary>Respuesta</summary>...</details>` answer block.
 - Selection exercises are required for every grammar lesson.
@@ -88,7 +89,11 @@ Examples must stay on one line:
 ## Generation Quality
 
 - Each section must do a distinct job.
-- Intro, overview, and uses must not repeat the same explanation.
+- Intro, overview, and uses must not repeat the same explanation. If a table already teaches the forms and examples, omit duplicate forms lists and repeated summaries.
+- Use tables for gender/number or ending comparisons; do not classify adjective examples by article type unless articles are the objective.
+- Use the student's preceding vocabulary and grammar from the route, not just the CEFR level.
+- Use `Examples` rather than `Examples in context` when examples already show usage.
+- Practice links must be explicitly assigned, never inferred from a shared topic or unit.
 - Use a clear, direct voice that does not sound schoolish.
 - Explain less; show more through examples.
 - Do not recycle the same sentences across sections.
@@ -133,9 +138,9 @@ For `comparison`, use overview, usage, comparison, sentences, exercises, and wra
 
 Required lesson-type field: `comparison` or `structure`. Do not force `conjugation`.
 
-For `particle-set`, use overview, forms, usage, sentences, exercises, and wrap up.
+For standard `particle-set` lessons, use forms, usage and exercises that contribute to the objective. For `layout: question-words`, use a forms table with direct questions and translations, followed by selection and translation.
 
-Required lesson-type field: `forms`. Use `forms_table` when the lesson needs a table. Do not force `conjugation` or `structure`.
+Do not duplicate forms in a list and table. Do not force `conjugation` or `structure`.
 
 ## Language Quality
 

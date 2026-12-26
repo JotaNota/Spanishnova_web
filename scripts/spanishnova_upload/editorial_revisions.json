@@ -18,5 +18,19 @@
     "wp_slug": "pronombres-interrogativos",
     "previous_sha256": "a418a056f63b94a623310a06a5bbd555f5739c81039f0a12098299fd6676cbf1",
     "html": "docs/content-system/generated/html/grammar/pronombres-interrogativos.html"
+  },
+  "feelings": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8810,
+    "wp_slug": "feelings",
+    "previous_sha256": "aa24056084a919224a8e83f266efd73bbb5f345934fea4fd0aee726d6fd33b50",
+    "html": "docs/content-system/generated/html/vocabulary/feelings.html"
+  },
+  "places": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8805,
+    "wp_slug": "places",
+    "previous_sha256": "a71d8f7d9435e7ff8983251b16173bae0485036d6c99797b5260d7030a0d22c1",
+    "html": "docs/content-system/generated/html/vocabulary/places.html"
   }
 }

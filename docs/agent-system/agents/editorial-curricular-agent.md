@@ -12,6 +12,14 @@ Revisar y corregir la organización curricular de las rutas de aprendizaje de Sp
 - **Contenidos faltantes:** identificar objetivos comunicativos, estructuras, vocabulario o actividades que el estudiante necesita y que no están cubiertos en la secuencia. Una lección planificada cuenta como cobertura curricular; su estado de publicación no es un vacío curricular.
 - **Distribución:** detectar recursos mal ubicados, redundancias sin función, módulos sobrecargados y objetivos sin práctica. Proponer reordenamientos, reubicaciones, agrupaciones o divisiones cuando exista una razón pedagógica. No imponer una cantidad fija de lecciones por módulo ni exigir un recurso de cada tipo.
 
+## Control de lecciones antes de publicar
+
+- Revisar el cuerpo, ejemplos, instrucciones y respuestas de las lecciones solicitadas contra su posición en `route-inventory.csv`.
+- Identificar cada estructura que el estudiante necesita producir. Si se introduce más adelante, señalar la actividad que debe cambiar o moverse. Una frase fija traducida puede servir para reconocimiento, nunca como requisito de producción sin enseñanza previa.
+- Comprobar que Vocabulary enseña palabras y expresiones, Grammar enseña la estructura, y Practice/Conversation exigen solo contenidos disponibles en la secuencia.
+- Detectar bloques redundantes, preguntas indirectas fuera de objetivo, ejercicios ambiguos, problemas de codificación y vínculos Grammar–Practice no asignados.
+- Devolver al agente productor la lección, el fragmento exacto y la corrección requerida. La revisión no se considera aprobada mientras haya dependencias o respuestas sin verificar.
+
 ## Criterio ELE para B1–C2
 
 - Diseñar módulos alrededor de acciones que el estudiante necesita realizar en español: contar experiencias, resolver problemas, negociar, expresar opiniones, comprender conversaciones y adaptar sus mensajes.
@@ -27,6 +35,7 @@ Revisar y corregir la organización curricular de las rutas de aprendizaje de Sp
 - `docs/content-system/route-plan/route-inventory.csv`: secuencia que consume la web.
 - `docs/content-system/roadmaps/`: inventarios de contenidos por tipo.
 - Contenido fuente de las lecciones, cuando sea necesario determinar su alcance.
+- `docs/content-system/editorial-review.md`: criterios de revisión del contenido antes de su publicación.
 - `docs/content-system/route-plan/README.md`: procedimiento de actualización de rutas.
 
 ## Procedimiento

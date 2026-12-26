@@ -7,10 +7,6 @@
   "$comment": "lesson_type lives in grammar-roadmap.csv. Per-lesson-type requirements are enforced by scripts/spanishnova_render/validation.py.",
   "required": [
     "intro",
-    "overview",
-    "examples",
-    "uses",
-    "sentences",
     "exercises",
     "answers"
   ],
@@ -23,7 +19,10 @@
     "overview": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["body", "use_note"],
+      "required": [
+        "body",
+        "use_note"
+      ],
       "properties": {
         "body": {
           "type": "string",
@@ -48,11 +47,24 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["pattern", "example", "translation"],
+        "required": [
+          "pattern",
+          "example",
+          "translation"
+        ],
         "properties": {
-          "pattern": { "type": "string", "minLength": 1 },
-          "example": { "type": "string", "minLength": 1 },
-          "translation": { "type": "string", "minLength": 1 }
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "description": "Pattern rows for structure lessons, or comparison lessons that express comparison as patterns."
@@ -62,11 +74,24 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["pattern", "example", "translation"],
+        "required": [
+          "pattern",
+          "example",
+          "translation"
+        ],
         "properties": {
-          "pattern": { "type": "string", "minLength": 1 },
-          "example": { "type": "string", "minLength": 1 },
-          "translation": { "type": "string", "minLength": 1 }
+          "pattern": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "description": "Comparison rows for comparison lessons. Use structure instead when the contrast is best expressed as patterns."
@@ -77,28 +102,46 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["label", "meaning"],
+        "required": [
+          "label",
+          "meaning"
+        ],
         "properties": {
-          "label": { "type": "string", "minLength": 1 },
-          "meaning": { "type": "string", "minLength": 1 }
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "description": "Forms for particle-set lessons and structure lessons that need a forms list."
     },
     "notes": {
       "type": "array",
-      "items": { "type": "string", "minLength": 1 },
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
       "description": "Short notes for form behavior."
     },
     "forms_table": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["headers", "rows"],
+      "required": [
+        "headers",
+        "rows"
+      ],
       "properties": {
         "headers": {
           "type": "array",
           "minItems": 1,
-          "items": { "type": "string", "minLength": 1 }
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         },
         "rows": {
           "type": "array",
@@ -106,7 +149,10 @@
           "items": {
             "type": "array",
             "minItems": 1,
-            "items": { "type": "string", "minLength": 1 }
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         }
       },
@@ -118,12 +164,29 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["subject", "form", "example", "translation"],
+        "required": [
+          "subject",
+          "form",
+          "example",
+          "translation"
+        ],
         "properties": {
-          "subject": { "type": "string", "minLength": 1 },
-          "form": { "type": "string", "minLength": 1 },
-          "example": { "type": "string", "minLength": 1 },
-          "translation": { "type": "string", "minLength": 1 }
+          "subject": {
+            "type": "string",
+            "minLength": 1
+          },
+          "form": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     },
@@ -133,14 +196,26 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["heading", "body", "examples"],
+        "required": [
+          "heading",
+          "body",
+          "examples"
+        ],
         "properties": {
-          "heading": { "type": "string", "minLength": 1 },
-          "body": { "type": "string", "minLength": 1 },
+          "heading": {
+            "type": "string",
+            "minLength": 1
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1
+          },
           "examples": {
             "type": "array",
             "minItems": 1,
-            "items": { "$ref": "#/$defs/example" }
+            "items": {
+              "$ref": "#/$defs/example"
+            }
           }
         }
       }
@@ -148,58 +223,95 @@
     "sentences": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["affirmative", "negative", "questions"],
+      "required": [
+        "affirmative",
+        "negative",
+        "questions"
+      ],
       "properties": {
         "affirmative": {
           "type": "array",
           "minItems": 1,
-          "items": { "$ref": "#/$defs/example" }
+          "items": {
+            "$ref": "#/$defs/example"
+          }
         },
         "negative": {
           "type": "array",
           "minItems": 1,
-          "items": { "$ref": "#/$defs/example" }
+          "items": {
+            "$ref": "#/$defs/example"
+          }
         },
         "questions": {
           "type": "array",
           "minItems": 1,
-          "items": { "$ref": "#/$defs/example" }
+          "items": {
+            "$ref": "#/$defs/example"
+          }
         }
       }
     },
     "exercises": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["select", "complete", "translate"],
+      "required": [
+        "select",
+        "translate"
+      ],
       "properties": {
         "select": {
           "type": "array",
-          "minItems": 10,
-          "maxItems": 10,
-          "items": { "$ref": "#/$defs/multiple_choice_exercise" }
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/multiple_choice_exercise"
+          }
         },
         "complete": {
           "type": "array",
-          "minItems": 10,
-          "maxItems": 10,
-          "items": { "$ref": "#/$defs/free_response_exercise" }
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/free_response_exercise"
+          }
         },
         "translate": {
           "type": "array",
-          "minItems": 10,
-          "maxItems": 10,
-          "items": { "$ref": "#/$defs/free_response_exercise" }
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/free_response_exercise"
+          }
         }
       }
     },
     "answers": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["select", "complete", "translate"],
+      "required": [
+        "select",
+        "translate"
+      ],
       "properties": {
-        "select": { "type": "array", "minItems": 10, "maxItems": 10, "items": { "type": "string" } },
-        "complete": { "type": "array", "minItems": 10, "maxItems": 10, "items": { "type": "string" } },
-        "translate": { "type": "array", "minItems": 10, "maxItems": 10, "items": { "type": "string" } }
+        "select": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "complete": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "translate": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
       },
       "description": "Review answer key for editorial checks. Exercise items also carry their rendered answers."
     },
@@ -208,11 +320,24 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["use", "example", "translation"],
+        "required": [
+          "use",
+          "example",
+          "translation"
+        ],
         "properties": {
-          "use": { "type": "string", "minLength": 1 },
-          "example": { "type": "string", "minLength": 1 },
-          "translation": { "type": "string", "minLength": 1 }
+          "use": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "type": "string",
+            "minLength": 1
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       },
       "description": "Required for tense and verb-usage lessons. Not required for structure, comparison, or particle-set lessons."
@@ -221,42 +346,173 @@
       "type": "array",
       "minItems": 3,
       "maxItems": 3,
-      "items": { "type": "string", "minLength": 1 },
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
       "description": "Optional table headers for generated Wrap Up tables."
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "question-words"
+      ],
+      "description": "Compact direct-question lesson."
     }
   },
   "$defs": {
     "example": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["spanish", "english"],
+      "required": [
+        "spanish",
+        "english"
+      ],
       "properties": {
-        "spanish": { "type": "string", "minLength": 1 },
-        "english": { "type": "string", "minLength": 1 }
+        "spanish": {
+          "type": "string",
+          "minLength": 1
+        },
+        "english": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "multiple_choice_exercise": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["prompt", "options", "answer"],
+      "required": [
+        "prompt",
+        "options",
+        "answer"
+      ],
       "properties": {
-        "prompt": { "type": "string", "minLength": 1 },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
         "options": {
           "type": "array",
           "minItems": 2,
-          "items": { "type": "string", "minLength": 1 }
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
         },
-        "answer": { "type": "string", "minLength": 1 }
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
     "free_response_exercise": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["prompt", "answer"],
+      "required": [
+        "prompt",
+        "answer"
+      ],
       "properties": {
-        "prompt": { "type": "string", "minLength": 1 },
-        "answer": { "type": "string", "minLength": 1 }
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "layout"
+        ],
+        "properties": {
+          "layout": {
+            "const": "question-words"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "forms_table"
+        ],
+        "properties": {
+          "exercises": {
+            "not": {
+              "required": [
+                "complete"
+              ]
+            }
+          },
+          "answers": {
+            "not": {
+              "required": [
+                "complete"
+              ]
+            }
+          }
+        }
+      },
+      "else": {
+        "required": [
+          "intro",
+          "overview",
+          "examples",
+          "uses",
+          "sentences",
+          "exercises",
+          "answers"
+        ],
+        "properties": {
+          "exercises": {
+            "required": [
+              "select",
+              "complete",
+              "translate"
+            ],
+            "properties": {
+              "select": {
+                "minItems": 10,
+                "maxItems": 10
+              },
+              "complete": {
+                "minItems": 10,
+                "maxItems": 10
+              },
+              "translate": {
+                "minItems": 10,
+                "maxItems": 10
+              }
+            }
+          },
+          "answers": {
+            "required": [
+              "select",
+              "complete",
+              "translate"
+            ],
+            "properties": {
+              "select": {
+                "minItems": 10,
+                "maxItems": 10
+              },
+              "complete": {
+                "minItems": 10,
+                "maxItems": 10
+              },
+              "translate": {
+                "minItems": 10,
+                "maxItems": 10
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }

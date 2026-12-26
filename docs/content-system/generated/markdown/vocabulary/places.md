@@ -1,6 +1,6 @@
 # Places
 
-Ask where people are and describe their location.
+Places and location expressions in Spanish.
 
 ## Vocabulario
 
@@ -33,58 +33,46 @@ Ask where people are and describe their location.
 - **en el hospital** – at the hospital
 - **en un hotel** – at a hotel
 
-## Frases comunes
-
-- **¿Dónde estás?** – Where are you?
-- **Estoy en casa.** – I’m at home.
-- **Ana está en la oficina.** – Ana is at the office.
-- **Luis está en el hospital.** – Luis is at the hospital.
-- **Estamos en un hotel.** – We’re at a hotel.
-- **¿Está Marta en el gimnasio?** – Is Marta at the gym?
-- **No, está en el parque.** – No, she is at the park.
-- **Ellos están en el estadio.** – They are at the stadium.
-
 ## Ejercicios
 
 ### Traducir
 
-1. Where are you?
+1. the house / home
 
-   ¿Dónde estás?
+   la casa
 
-2. I’m at home.
+2. the school
 
-   Estoy en casa.
+   la escuela
 
-3. Ana is at the office.
+3. the hospital
 
-   Ana está en la oficina.
+   el hospital
 
-4. Is Marta at the gym?
+4. the supermarket
 
-   ¿Está Marta en el gimnasio?
+   el supermercado
 
-5. No, she is at the park.
+5. the park
 
-   No, está en el parque.
+   el parque
 
-6. We’re at a hotel.
+6. the gym
 
-   Estamos en un hotel.
+   el gimnasio
 
-7. They are at the stadium.
+7. at home
 
-   Ellos están en el estadio.
+   en casa
 
-### Complete these tasks.
+8. at work
 
-- **Trabajo:** Name three places where people work.
-- **Ocio:** Name three places where people spend their free time.
-- **Ubicación:** Imagine three people in different places. Say where each person is.
+   en el trabajo
 
-## Preguntas – Questions
+9. at the office
 
-1. ¿Dónde estás ahora?
-2. ¿Estás en casa o en el trabajo?
-3. ¿Dónde está tu amigo o amiga?
-4. ¿Estás en un hotel?
+   en la oficina
+
+10. at a hotel
+
+   en un hotel

@@ -74,6 +74,12 @@ def exercise_groups(data):
     return [(key, value) for key, value in exercises.items() if isinstance(value, list) and value]
 
 
+def exercise_title(key, data):
+    if data.get("layout") == "word-grid":
+        return {"select": "Choose the correct word", "translate": "Translation"}.get(key, key.replace("_", " ").title())
+    return key.replace("_", " ").title()
+
+
 def render_markdown(row, data):
     lines = [
         f"# {title_for(row, data)}",
@@ -106,7 +112,7 @@ def render_markdown(row, data):
     if groups:
         lines += ["## Exercises", ""]
         for group_name, items in groups:
-            lines += [f"### {group_name.replace('_', ' ').title()}", ""]
+            lines += [f"### {exercise_title(group_name, data)}", ""]
             for index, item in enumerate(items, start=1):
                 if isinstance(item, dict):
                     prompt = str(item.get("prompt") or item.get("english") or item.get("spanish") or "").strip()
@@ -114,7 +120,11 @@ def render_markdown(row, data):
                 else:
                     prompt = str(item).strip()
                     answer = ""
-                lines += [f"{index}. {prompt}", ""]
+                lines.append(f"{index}. {prompt}")
+                if isinstance(item, dict):
+                    for position, option in enumerate(item.get("options", [])):
+                        lines.append(f"   - {chr(97 + position)}) {option}")
+                lines.append("")
                 if answer:
                     lines += [f"   {answer}", ""]
 
@@ -139,7 +149,7 @@ def render_html(row, data):
     for section in section_groups(data):
         parts += [
             f"  <h3>{escape(section_title(section))}</h3>",
-            '  <ul class="sentence-list">',
+            '  <ul class="sn-vocab-grid-list">' if data.get("layout") == "word-grid" else '  <ul class="sentence-list">',
         ]
         parts.extend(pair_html(item) for item in section_items(section))
         parts.append("  </ul>")
@@ -163,9 +173,9 @@ def render_html(row, data):
 
     groups = exercise_groups(data)
     if groups:
-        parts += ["", '<section id="exercises">', "  <h2>Exercises</h2>"]
+        parts += ["", '<section id="exercises" class="sn-vocab-grid-exercises">' if data.get("layout") == "word-grid" else '<section id="exercises">', "  <h2>Exercises</h2>"]
         for group_name, items in groups:
-            parts += [f"  <h3>{escape(group_name.replace('_', ' ').title())}</h3>", '  <ol class="exercise-list">']
+            parts += [f"  <h3>{escape(exercise_title(group_name, data))}</h3>", '  <ol class="exercise-list">']
             for item in items:
                 if isinstance(item, dict):
                     prompt = escape(str(item.get("prompt") or item.get("english") or item.get("spanish") or "").strip())
@@ -174,7 +184,9 @@ def render_html(row, data):
                     prompt = escape(str(item).strip())
                     answer = ""
                 details = f"<details><summary>Respuesta</summary><p>{answer}</p></details>" if answer else ""
-                parts.append(f"    <li><p>{prompt}</p>{details}</li>")
+                options = item.get("options", []) if isinstance(item, dict) else []
+                choices = '<ol type="a">' + "".join(f"<li>{escape(str(option))}</li>" for option in options) + "</ol>" if options else ""
+                parts.append(f"    <li><p>{prompt}</p>{choices}{details}</li>")
             parts.append("  </ol>")
         parts.append("</section>")
 

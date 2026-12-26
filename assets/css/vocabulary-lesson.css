@@ -148,3 +148,28 @@
 @media (max-width: 620px) {
   .sn-vocabulary-page .sn-post-content .sn-vocab-country-list { grid-template-columns: 1fr; }
 }
+
+/* Vocabulary cards and short exercises stay in two columns on wider screens. */
+.sn-vocabulary-page .sn-post-content .sn-vocab-grid-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+  list-style: none;
+  padding: 0;
+}
+.sn-vocabulary-page .sn-vocab-grid-list > li {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #faf7f4;
+  overflow-wrap: anywhere;
+}
+.sn-vocabulary-page .sn-post-content .sn-vocab-grid-exercises .exercise-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+@media (max-width: 620px) {
+  .sn-vocabulary-page .sn-post-content .sn-vocab-grid-list,
+  .sn-vocabulary-page .sn-post-content .sn-vocab-grid-exercises .exercise-list { grid-template-columns: 1fr; }
+}

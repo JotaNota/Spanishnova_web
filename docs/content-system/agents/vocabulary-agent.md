@@ -5,6 +5,8 @@ Create Spanish vocabulary lesson source files and clean HTML fragments.
 ## Read
 
 - `docs/content-system/roadmaps/vocabulary-roadmap.csv`
+- `docs/content-system/route-plan/route-inventory.csv`
+- `docs/content-system/editorial-review.md`
 - `docs/content-system/templates/markdown-posts/vocabulary-markdown-post-template.md`
 - `docs/content-system/templates/html-posts/vocabulary-html-post-template.md`
 - `docs/content-system/roadmaps/content-pilot.md` only when the user explicitly selects an item from the manual queue.
@@ -44,10 +46,9 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - Do not publish to WordPress.
 - Do not include `<!DOCTYPE html>`, `<html>`, `<head>`, or `<body>`.
 - Do not include `sn-breadcrumb`, `sn-meta-row`, or `sn-pill`.
-- Breadcrumbs and pills are rendered by `single-vocabulary.php` from `topic_tax` and `level_tax`.
-- Use one central sheet with `div.sn-lesson-wrap.sn-vocab-lesson`, `div.sn-lesson-layout`, and `article.sn-lesson-hero.sn-vocab-paper`.
-- Do not wrap each section in `sn-panel`.
-- Use `<hr>` between major content blocks.
+- WordPress renders navigation and the page layout. Do not add layout wrappers around the body.
+- Use one divider at most. Group terms with semantic sections and lists.
+- Use `sn-vocab-grid-list` for long lists and `exercise-list` for exercises; the theme handles responsive columns.
 - Visible headings should be in Spanish, with English translation only when it helps learners.
 - Use the HTML fragment template as the structural target.
 
@@ -67,18 +68,11 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 
 ## Content Structure
 
-- Use the Markdown template structure.
-- Create one lesson per file.
-- Group vocabulary by clear categories.
-- Categories can have 4–10 terms depending on the topic.
-- Use Spanish -> English.
-- Use bulleted vocabulary lists with indentation, not vocabulary tables.
-- Add common phrases.
-- Add one fun phrase with the Spanish in bold and English on the same line.
-- Add translation practice.
-- Translation exercises must reuse vocabulary, phrases, and structures already introduced earlier in the same lesson. Do not introduce new vocabulary or new situations in `Traducir`; for example, if a body-parts lesson has not introduced `doctor`, do not use `I need a doctor`.
-- Add dialogues.
-- Use natural scene titles, not `Scene 1`, `Scene 2`, or `Scene 3`.
-- Add questions.
-- Include `Ejercicios`, `Traducir`, and `Vocabulario por categoría`.
-- Avoid dictionary-only pages.
+- Teach vocabulary within the objective and in the order of the active route. Read the prerequisites before drafting.
+- Group terms by meaning; use Spanish and English pairs. Do not repeat the list in a second forms section.
+- Common phrases are optional. Include only useful phrases using taught structures, or clearly translated fixed expressions for recognition. Do not test grammar that appears later in the roadmap.
+- Use simple selection and translation of words or phrases already presented. The question must have one correct answer; rotate its position.
+- Do not add a funny phrase, dialogue, scenes, open questions, or a category activity by default. Move communicative production to Practice and dialogues to Conversation or Reading.
+- Use 10 selection and 8 translation items for introductory word-list lessons unless the brief specifies otherwise.
+- End after the relevant exercises. Do not add a summary that repeats the vocabulary.
+- Check Spanish punctuation, accents, encoding, and answer keys against the final HTML.

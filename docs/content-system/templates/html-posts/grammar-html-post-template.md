@@ -116,3 +116,5 @@ WordPress owns the post title, metadata, navigation trail, and surrounding layou
 ```
 
 Only include `Formas`, `Conjugación`, and `Comparación` when the lesson type and content data need them.
+
+Sections are examples, not mandatory headings. For a direct question-word lesson, use one table with meaning, example and translation, then selection and translation; omit affirmative/negative examples, duplicate uses/forms and completion. Follow `docs/content-system/editorial-review.md`.
