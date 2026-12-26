@@ -15,7 +15,8 @@ def main():
     args = parser.parse_args()
     revision = dict(revisions[args.slug])
     revision["base_slug"] = args.slug
-    revision["content"] = (ROOT / revision.pop("html")).read_text(encoding="utf-8")
+    if "html" in revision:
+        revision["content"] = (ROOT / revision.pop("html")).read_text(encoding="utf-8")
     command, site_root, domain, port = local_runtime()
     payload = {"domain": domain, "port": port, "editorial_revision": revision,
                "backup_dir": str(site_root / "spanishnova-upload-backups")}

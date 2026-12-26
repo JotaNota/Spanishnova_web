@@ -5,5 +5,11 @@
     "wp_slug": "nationalities",
     "previous_sha256": "34205a35e86afa21be36c33e4835ae2568fc08e46eaff340884a6fae7c572da8",
     "html": "docs/content-system/generated/html/vocabulary/countries-and-nationalities.html"
+  },
+  "adjectives-descriptions": {
+    "cpt": "grammar",
+    "wp_post_id": 8625,
+    "wp_slug": "adjectives-descriptions",
+    "transform": "adjectives"
   }
 }

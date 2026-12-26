@@ -167,14 +167,22 @@ if (!empty($input['editorial_revision'])) {
             throw new RuntimeException('Expected published lesson not found.');
         }
         $normalize = static function($body) { return trim(str_replace(["\r\n", "\r"], "\n", $body)); };
-        $updated = $normalize((string) ($revision['content'] ?? ''));
-        if ($updated === '') throw new RuntimeException('Empty revision.');
         $existing = $normalize($post->post_content);
+        $transform = (string) ($revision['transform'] ?? '');
+        if ($transform === 'adjectives' && $type === 'grammar' && $id === 8625 && $slug === 'adjectives-descriptions') {
+            require_once __DIR__ . '/adjectives_revision.php';
+            $updated = $normalize(sn_apply_adjectives_revision($post->post_content));
+        } elseif ($transform === '') {
+            $updated = $normalize((string) ($revision['content'] ?? ''));
+        } else {
+            throw new RuntimeException('Unknown or mismatched editorial transform.');
+        }
+        if ($updated === '') throw new RuntimeException('Empty revision.');
         if ($existing === $updated) {
             sn_result(['base_slug' => $base, 'action' => 'already-correct', 'id' => $id]);
             exit(0);
         }
-        if (!hash_equals((string) ($revision['previous_sha256'] ?? ''), hash('sha256', $existing))) {
+        if ($transform === '' && !hash_equals((string) ($revision['previous_sha256'] ?? ''), hash('sha256', $existing))) {
             throw new RuntimeException('Local publication differs from the previous repository HTML; no change made.');
         }
         sn_backup($post, $input['backup_dir']);
