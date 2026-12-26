@@ -11,7 +11,8 @@ if (!defined('ABSPATH') || post_password_required()) return;
   <?php endif; ?>
   <?php if (comments_open()) : ?>
     <?php comment_form([
-      'title_reply'=>'Ask a question or leave a comment',
+      'title_reply'=>'Leave a comment',
+      'logged_in_as'=>'',
       'label_submit'=>'Post comment',
       'comment_notes_before'=>'<p>Comments are reviewed before publication. Your email address is not displayed.</p>',
       'comment_field'=>'<p class="comment-form-comment"><label for="comment">Comment</label><textarea id="comment" name="comment" rows="5" maxlength="3000" required></textarea></p>',

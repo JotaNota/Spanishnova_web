@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="sn-single-page sn-vocabulary-page">
+<main class="sn-single-page sn-vocabulary-page" data-content-type="vocabulary">
   <?php while (have_posts()) : the_post(); ?>
     <?php
       $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
@@ -12,14 +12,14 @@
       $vocabulary_url = $vocabulary_url ? $vocabulary_url : home_url('/vocabulary/');
 
     ?>
-        <div class="sn-breadcrumb">
-          <a href="<?php echo esc_url($vocabulary_url); ?>">Vocabulary</a>
+        <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+          <a class="sn-breadcrumb-category" href="<?php echo esc_url($vocabulary_url); ?>">Vocabulary</a>
           <?php foreach ($topic_terms as $term) : ?>
             <?php $term_link = add_query_arg(array('type' => 'vocabulary', 'topic' => $term->slug), home_url('/explore/')); ?>
             <span>/</span>
             <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
           <?php endforeach; ?>
-        </div>
+        </nav>
         <div class="sn-meta-row">
 
           <?php foreach ($level_terms as $term) : ?>

@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="sn-single-page sn-readings-page">
+<main class="sn-single-page sn-readings-page" data-content-type="readings">
   <?php while (have_posts()) : the_post(); ?>
     <?php
       $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
@@ -12,14 +12,14 @@
       $readings_url = $readings_url ? $readings_url : home_url('/readings/');
 
     ?>
-        <div class="sn-breadcrumb">
-          <a href="<?php echo esc_url($readings_url); ?>">Readings</a>
+        <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+          <a class="sn-breadcrumb-category" href="<?php echo esc_url($readings_url); ?>">Readings</a>
           <?php foreach ($topic_terms as $term) : ?>
             <?php $term_link = add_query_arg(array('type' => 'readings', 'topic' => $term->slug), home_url('/explore/')); ?>
             <span>/</span>
             <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
           <?php endforeach; ?>
-        </div>
+        </nav>
         <div class="sn-meta-row">
 
           <?php foreach ($level_terms as $term) : ?>

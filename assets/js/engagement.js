@@ -246,14 +246,51 @@
   document.addEventListener('sn:catalog-updated',refreshProgress);window.addEventListener('storage',e=>{if(e.key===KEY&&!account)refreshProgress();});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshStudy();refreshProgress();}});
   const content=document.querySelector('.sn-single-page .sn-post-content');
-  if(content){
-    const headings=[...content.querySelectorAll('h2')].filter(h=>!h.closest('.sn-lesson-cta,.sn-lesson-audio'));
-    if(headings.length>=4){
+  if (content && lesson) {
+    // One set of controls and one contents index. On narrow screens move the
+    // same elements before the article; keep lesson resources after the text.
+    const tools=document.createElement('div');
+    tools.className='sn-lesson-tools';
+    tools.append(lesson);
+    const headings=[...content.querySelectorAll('h2')].filter(h=>h.textContent.trim()&&!h.closest('.sn-lesson-cta,.sn-lesson-audio'));
+    const wide=window.matchMedia('(min-width: 851px)');
+    if(headings.length>=2){
       const nav=document.createElement('nav');nav.className='sn-lesson-toc';nav.setAttribute('aria-label','Lesson contents');
-      const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');summary.textContent='In this lesson';details.append(summary,list);nav.append(details);
-      headings.forEach((h,i)=>{let id=h.id||h.closest('section[id]')?.id;if(!id){id='sn-section-'+(i+1);while(document.getElementById(id))id+='-x';h.id=id;}const li=document.createElement('li'),a=document.createElement('a');a.href='#'+encodeURIComponent(id);a.textContent=h.textContent;li.append(a);list.append(li);});
-      content.prepend(nav);
+      const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+      summary.textContent='In this lesson';details.open=wide.matches;details.append(summary,list);nav.append(details);
+      headings.forEach((h,i)=>{
+        let id=h.id;
+        if(!id||document.getElementById(id)!==h){
+          id='sn-section-'+(i+1);
+          while(document.getElementById(id))id+='-x';
+          h.id=id;
+        }
+        const li=document.createElement('li'),a=document.createElement('a');
+        a.href='#'+encodeURIComponent(id);a.textContent=h.textContent.trim();li.append(a);list.append(li);
+      });
+      tools.append(nav);
     }
+    let layout=content.closest('.sn-lesson-layout');
+    if(!layout){
+      layout=document.createElement('div');layout.className='sn-lesson-layout';
+      content.before(layout);layout.append(content);
+    }
+    let sidebar=layout.querySelector(':scope > .sn-sidebar');
+    if(!sidebar){
+      sidebar=document.createElement('aside');sidebar.className='sn-sidebar sn-lesson-tools-sidebar';
+      sidebar.setAttribute('aria-label','Lesson tools');layout.append(sidebar);
+    }
+    content.closest('.sn-single-page').classList.add('sn-has-lesson-tools');
+    content.closest('.sn-lesson--single-column')?.classList.remove('sn-lesson--single-column');
+    function placeTools(){
+      const focused=tools.contains(document.activeElement)?document.activeElement:null;
+      if(wide.matches){sidebar.prepend(tools);sidebar.hidden=false;}
+      else{content.before(tools);if(sidebar.classList.contains('sn-lesson-tools-sidebar'))sidebar.hidden=true;}
+      if(focused&&document.activeElement!==focused)focused.focus({preventScroll:true});
+    }
+    placeTools();
+    if(wide.addEventListener)wide.addEventListener('change',placeTools);
+    else wide.addListener(placeTools);
   }
   const test = document.querySelector('[data-sn-level-test]');
   if (test) {

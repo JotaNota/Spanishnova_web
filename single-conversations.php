@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="sn-single-page sn-conversations-page">
+<main class="sn-single-page sn-conversations-page" data-content-type="conversations">
   <?php while (have_posts()) : the_post(); ?>
     <?php
       $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
@@ -12,14 +12,14 @@
       $conversations_url = $conversations_url ? $conversations_url : home_url('/conversations/');
 
     ?>
-        <div class="sn-breadcrumb">
-          <a href="<?php echo esc_url($conversations_url); ?>">Conversations</a>
+        <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+          <a class="sn-breadcrumb-category" href="<?php echo esc_url($conversations_url); ?>">Conversations</a>
           <?php foreach ($topic_terms as $term) : ?>
             <?php $term_link = add_query_arg(array('type' => 'conversations', 'topic' => $term->slug), home_url('/explore/')); ?>
             <span>/</span>
             <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
           <?php endforeach; ?>
-        </div>
+        </nav>
         <div class="sn-meta-row">
 
           <?php foreach ($level_terms as $term) : ?>

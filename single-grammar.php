@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="sn-single-page sn-grammar-page">
+<main class="sn-single-page sn-grammar-page" data-content-type="grammar">
   <?php while (have_posts()) : the_post(); ?>
     <?php
       $post_id = get_the_ID();
@@ -133,7 +133,7 @@
 
     <article class="sn-lesson<?php echo $has_sidebar ? '' : ' sn-lesson--single-column'; ?>">
       <nav class="sn-breadcrumb" aria-label="Breadcrumb">
-        <a href="<?php echo esc_url($grammar_url); ?>">Grammar</a>
+        <a class="sn-breadcrumb-category" href="<?php echo esc_url($grammar_url); ?>">Grammar</a>
         <?php foreach ($breadcrumb_terms as $term) : ?>
           <?php $term_link = get_term_link($term); ?>
           <?php if (!is_wp_error($term_link)) : ?>

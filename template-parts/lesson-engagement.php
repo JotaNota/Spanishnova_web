@@ -3,13 +3,15 @@ if (!defined('ABSPATH')) exit;
 $url = get_permalink($post_id);
 if (post_password_required($post_id)) return;
 ?>
-<section class="sn-engagement" aria-label="Lesson actions" data-sn-lesson data-id="<?php echo esc_attr($post_id); ?>" data-title="<?php echo esc_attr(get_the_title($post_id)); ?>" data-url="<?php echo esc_url($url); ?>">
+<section class="sn-engagement sn-study-actions" aria-label="Lesson actions" data-sn-lesson data-id="<?php echo esc_attr($post_id); ?>" data-title="<?php echo esc_attr(get_the_title($post_id)); ?>" data-url="<?php echo esc_url($url); ?>">
   <div class="sn-engagement-actions" data-sn-js hidden>
     <button type="button" data-sn-action="saved" aria-pressed="false">Save</button>
     <button type="button" data-sn-action="completed" aria-pressed="false">Mark complete</button>
     <details class="sn-lesson-more"><summary>More</summary><div><button type="button" data-sn-share>Share</button><button type="button" data-sn-print>Print</button></div></details>
   </div>
   <p class="sn-engagement-status" data-sn-status role="status"></p>
+</section>
+<section class="sn-engagement sn-lesson-feedback" aria-label="Continue learning and feedback">
   <?php sn_render_lesson_navigation($post_id); ?>
   <?php if ($related) : $route=sn_lesson_route($post_id); $suggestions=spanishnova_related_lessons($post_id,3,array_filter([$route['previous'],$route['next']])); ?>
     <?php if ($suggestions) : ?>
@@ -21,9 +23,7 @@ if (post_password_required($post_id)) return;
       </nav>
     <?php endif; ?>
   <?php endif; ?>
-  <?php $archive = get_post_type_archive_link(get_post_type($post_id)); if ($archive) : ?>
-    <a href="<?php echo esc_url($archive); ?>">Browse more lessons →</a>
-  <?php endif; ?>
+  <?php comments_template(); ?>
   <?php $report_status = $_GET['sn_report'] ?? ''; ?>
   <details class="sn-engagement-report" id="sn-report" <?php if (in_array($report_status, ['sent','error'], true)) echo 'open'; ?>>
     <summary>Report an error</summary>
@@ -39,5 +39,4 @@ if (post_password_required($post_id)) return;
       <button type="submit">Send report</button>
     </form>
   </details>
-  <?php comments_template(); ?>
 </section>

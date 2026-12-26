@@ -1,6 +1,6 @@
 <?php get_header(); ?>
 
-<main class="sn-single-page sn-practice-page">
+<main class="sn-single-page sn-practice-page" data-content-type="practice">
   <?php while (have_posts()) : the_post(); ?>
     <?php
       $topic_terms = get_the_terms(get_the_ID(), 'topic_tax');
@@ -12,8 +12,8 @@
       $practice_url = $practice_url ? $practice_url : home_url('/practice/');
     ?>
 
-    <div class="sn-breadcrumb">
-      <a href="<?php echo esc_url($practice_url); ?>">Practice</a>
+    <nav class="sn-breadcrumb" aria-label="Breadcrumb">
+      <a class="sn-breadcrumb-category" href="<?php echo esc_url($practice_url); ?>">Practice</a>
       <?php foreach ($topic_terms as $term) : ?>
         <?php $term_link = get_term_link($term); ?>
         <?php if (!is_wp_error($term_link)) : ?>
@@ -21,7 +21,7 @@
           <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
         <?php endif; ?>
       <?php endforeach; ?>
-    </div>
+    </nav>
 
     <div class="sn-meta-row">
 
