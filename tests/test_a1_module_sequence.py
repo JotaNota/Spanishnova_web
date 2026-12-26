@@ -25,9 +25,14 @@ class A1ModuleSequence(unittest.TestCase):
     def test_modules(self):
         names = dict.fromkeys((r["Módulo"], r["Nombre del módulo"]) for r in lessons() if r["Nivel"].startswith("A1"))
         self.assertEqual(list(names), [
-            ("1", "Identity and descriptions"), ("2", "Places and feelings"), ("3", "Objects and spaces"),
-            ("4", "Family and responsibilities"), ("5", "Likes and needs"), ("6", "Abilities and activities"),
-            ("7", "Plans and places")])
+            ("1", "Identity"), ("2", "Places and objects"), ("3", "Family and duties"),
+            ("4", "Likes and abilities"), ("5", "Plans and places")])
+
+    def test_units(self):
+        with (ROOT / "docs/content-system/route-plan/route-inventory.csv").open(encoding="utf-8-sig", newline="") as handle:
+            units = [r["Unidad"] for r in csv.DictReader(handle) if r["Nivel"].startswith("A1") and r["Tipo"] == "Unidad"]
+        self.assertEqual(units, ["Introductions", "Describing people", "Where and how", "Around me", "My family",
+                                 "My duties", "Likes", "Abilities", "Going places"])
 
     def test_related_grammar_shares_a_module(self):
         module = {r["Slug"]: r["Módulo"] for r in lessons() if r["Nivel"].startswith("A1")}
@@ -36,7 +41,6 @@ class A1ModuleSequence(unittest.TestCase):
                       ["demostrativos-este-ese", "hay", "utiles-escolares-school-supplies"],
                       ["ir-lugar", "ir-presente"]):
             self.assertEqual(len({module[slug] for slug in group}), 1, group)
-        self.assertNotEqual(module["hay"], module["estar-presente"])
 
     def test_progressive_is_taught_in_a2_before_the_contrast(self):
         a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]

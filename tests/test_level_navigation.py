@@ -69,11 +69,11 @@ check(array_column($links,'code') === ['A1','A2','B1','B2','C1','C2'],'CEFR orde
 check($links['starter']['label']==='A1 · Starter','shared label');
 $route=sn_lesson_route(1);
 check($route['level']==='starter' && $route['module']===1 && $route['unit_number']===2,'actual route overrides mismatched taxonomy');
-check($route['module_label']==='Identity and descriptions' && $route['unit']==='Introducing and describing people','actual module and unit names');
+check($route['module_label']==='Identity' && $route['unit']==='Describing people','actual module and unit names');
 check($route['next']===2 && $route['next_level']==='','ordinary next lesson preserved');
 ob_start();spanishnova_render_lesson_header(1,'Grammar','/grammar');$html=ob_get_clean();
-check(strpos($html,'Module 1 · Identity and descriptions')!==false,'header module');
-check(strpos($html,'Unit 2 · Introducing and describing people')!==false,'header unit');
+check(strpos($html,'Module 1 · Identity')!==false,'header module');
+check(strpos($html,'Unit 2 · Describing people')!==false,'header unit');
 check(strpos($html,'/level/starter/#sn-module-1-unit-2')!==false,'unit deep link');
 $route=sn_lesson_route(3);
 check($route['next']===0 && $route['next_level']==='beginner','last published A1 lesson offers A2');

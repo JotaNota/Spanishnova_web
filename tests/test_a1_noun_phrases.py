@@ -16,7 +16,7 @@ class A1NounPhrases(unittest.TestCase):
             rows = list(csv.DictReader(file))
         a1 = [r for r in rows if r["Nivel"] == "A1 · Starter" and r["Tipo"] == "Lección"]
         self.assertEqual([r["Slug"] for r in a1[:7]], [
-            "a1-vocabulary-greetings-and-introductions", *SLUGS, "ser-presente", "professions", "nationalities"
+            "a1-vocabulary-greetings-and-introductions", *SLUGS, "colors", "ser-presente", "professions"
         ])
         self.assertEqual(len({r["pk_route_item"] for r in rows}), len(rows))
         for slug in SLUGS:

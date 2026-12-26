@@ -28,14 +28,14 @@ class LessonPracticeTests(unittest.TestCase):
         self.assertNotIn("pronombres-interrogativos", links)
         self.assertNotIn("tener-presente", links)
 
-    def test_basic_verbs_start_abilities_and_activities(self):
+    def test_basic_verbs_precede_verbs_with_infinitives(self):
         rows = read_rows("route-inventory.csv")
         verbs = [r for r in rows if r["Slug"] == "basic-verbs"]
         self.assertEqual(len(verbs), 1)
-        self.assertEqual(verbs[0]["Módulo"], "6")
-        self.assertEqual(verbs[0]["Nombre del módulo"], "Abilities and activities")
+        self.assertEqual(verbs[0]["Módulo"], "3")
+        self.assertEqual(verbs[0]["Nombre del módulo"], "Family and duties")
         self.assertEqual(verbs[0]["CPT"], "Practice")
-        self.assertLess(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "poder-presente"))
+        self.assertLess(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "tener-que-deber"))
         self.assertGreater(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "ser-presente"))
 
     def test_template_hides_unassigned_practice(self):
