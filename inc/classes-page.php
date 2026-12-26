@@ -35,6 +35,28 @@ add_action('admin_init', function () {
     }
 });
 
+/** Repair a missing Classes page after a migration without replacing existing records. */
+function spanishnova_ensure_classes_page() {
+    if (wp_doing_ajax() || ($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET' ||
+        !current_user_can('publish_pages')) return;
+    // Respect existing drafts, protected pages and unrelated pages at either path.
+    if (get_page_by_path('classes', OBJECT, 'page') ||
+        get_page_by_path('classes-2', OBJECT, 'page')) return;
+    $file = get_template_directory() . '/content/wordpress-pages/classes.html';
+    if (!is_readable($file)) return;
+    $content = file_get_contents($file);
+    if (!is_string($content) || trim($content) === '') return;
+    if (wp_unique_post_slug('classes', 0, 'publish', 'page', 0) !== 'classes') return;
+    wp_insert_post([
+        'post_type' => 'page',
+        'post_status' => 'publish',
+        'post_title' => 'Classes',
+        'post_name' => 'classes',
+        'post_content' => $content,
+    ], true);
+}
+add_action('admin_init', 'spanishnova_ensure_classes_page', 20);
+
 /** Preserve the old public link. Non-Classes pages are left untouched. */
 add_action('template_redirect', function () {
     $clean = spanishnova_classes_record('classes');

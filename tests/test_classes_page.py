@@ -93,6 +93,12 @@ function add_action($hook,$cb,...$rest){$GLOBALS['actions'][$hook][]=$cb;}
 function add_filter($hook,$cb,...$rest){}
 function is_wp_error($v){return false;}
 function get_page_by_path($slug,...$rest){return $GLOBALS['posts'][$slug]??null;}
+function get_template_directory(){return getcwd();}
+function wp_insert_post($data,...$rest){
+    $GLOBALS['inserted'][]=$data;
+    $GLOBALS['posts'][$data['post_name']]=new WP_Post(9,$data['post_name'],$data['post_title'],$data['post_content'],$data['post_status']);
+    return 9;
+}
 function get_permalink($p){return home_url('/'.$p->post_name.'/');}
 function home_url($path){return 'https://example.test'.$path;}
 function current_user_can(...$args){return $GLOBALS['cap'];}
@@ -140,6 +146,24 @@ unset($GLOBALS['posts']['classes']);
 $normalize();
 check(spanishnova_classes_url()==='https://example.test/classes/' && $GLOBALS['posts']['classes']->ID===3,'safe same-ID slug normalization');
 check($GLOBALS['migration']===[3,'_sn_classes_alias_migrated','classes-2'],'redirect provenance');
+$GLOBALS['inserted']=[];
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===0,'existing Classes page is preserved');
+$GLOBALS['posts']=['classes'=>new WP_Post(4,'classes','Other page','different','draft')];
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===0,'draft or unrelated page is preserved');
+$GLOBALS['posts']=['classes-2'=>$alias];
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===0,'existing alias is preserved');
+$GLOBALS['posts']=[];
+$GLOBALS['cap']=false;
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===0,'no creation without permission');
+$GLOBALS['cap']=true;
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===1 && spanishnova_classes_url()==='https://example.test/classes/','missing Classes page is published at the canonical path');
+spanishnova_ensure_classes_page();
+check(count($GLOBALS['inserted'])===1,'creation is idempotent');
 $_GET=['sn_inquiry'=>'classes','sn_plan'=>'quarterly'];
 check(spanishnova_requested_class_inquiry()==='quarterly','quarterly query');
 check(spanishnova_seo_noindex(),'inquiry noindex');
