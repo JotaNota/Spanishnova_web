@@ -11,5 +11,12 @@
     "wp_post_id": 8625,
     "wp_slug": "adjectives-descriptions",
     "transform": "adjectives"
+  },
+  "pronombres-interrogativos": {
+    "cpt": "grammar",
+    "wp_post_id": 7937,
+    "wp_slug": "pronombres-interrogativos",
+    "previous_sha256": "a418a056f63b94a623310a06a5bbd555f5739c81039f0a12098299fd6676cbf1",
+    "html": "docs/content-system/generated/html/grammar/pronombres-interrogativos.html"
   }
 }

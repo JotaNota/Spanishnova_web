@@ -52,7 +52,23 @@ def render_markdown_table(headers, rows):
     return lines
 
 
+def render_question_words_markdown(data):
+    table = data["forms_table"]
+    lines = [data["intro"], "", "## Question words", "",
+             *render_markdown_table(table["headers"], table["rows"]), "", "## Ejercicios", ""]
+    for group in ("select", "translate"):
+        lines += [f"### {ANSWER_GROUP_LABELS[group]}", ""]
+        for index, item in enumerate(data["exercises"][group], start=1):
+            lines.append(f"{index}. {item['prompt']}")
+            for option_index, option in zip(["a", "b", "c", "d"], item.get("options", [])):
+                lines.append(f"   - {option_index}) {option}")
+            lines += ["", f"   {item['answer']}", ""]
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def render_markdown(row, data):
+    if data.get("layout") == "question-words":
+        return render_question_words_markdown(data)
     lesson_type = row.get("lesson_type", "").strip()
     lines = [
         data["intro"],
@@ -209,7 +225,7 @@ def render_notes(items):
 
 def render_exercises(data):
     parts = [
-        '<section id="ejercicios">',
+        '<section id="ejercicios" class="sn-question-word-exercises">' if data.get("layout") == "question-words" else '<section id="ejercicios">',
         "  <h2>Ejercicios</h2>",
     ]
     if data["exercises"].get("select"):
@@ -225,14 +241,15 @@ def render_exercises(data):
             parts.append(f"      </ol>{render_exercise_details(item)}</li>")
         parts += ["    </ol>", "  </div>"]
 
-    parts += [
-        '  <div class="exercise-block">',
-        '    <h3 class="exercise-title">Completar</h3>',
-        '    <ol class="exercise-list">',
-    ]
-    for item in data["exercises"]["complete"]:
-        parts.append(f"      <li><p>{escape(item['prompt'])}</p>{render_exercise_details(item)}</li>")
-    parts += ["    </ol>", "  </div>"]
+    if data["exercises"].get("complete"):
+        parts += [
+            '  <div class="exercise-block">',
+            '    <h3 class="exercise-title">Completar</h3>',
+            '    <ol class="exercise-list">',
+        ]
+        for item in data["exercises"]["complete"]:
+            parts.append(f"      <li><p>{escape(item['prompt'])}</p>{render_exercise_details(item)}</li>")
+        parts += ["    </ol>", "  </div>"]
 
     parts += [
         '  <div class="exercise-block">',
@@ -246,6 +263,13 @@ def render_exercises(data):
 
 
 def render_html(row, data):
+    if data.get("layout") == "question-words":
+        table = data["forms_table"]
+        parts = [f'<p class="intro">{escape(data["intro"])}</p>', "",
+                 '<section id="question-words">', "  <h2>Question words</h2>",
+                 render_table(table["headers"], table["rows"]), "</section>", "",
+                 *render_exercises(data)]
+        return "\n".join(parts).rstrip() + "\n"
     lesson_type = row.get("lesson_type", "").strip()
     parts = [
         f'<p class="intro">{escape(data["intro"])}</p>',

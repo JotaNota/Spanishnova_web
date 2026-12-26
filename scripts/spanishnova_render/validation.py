@@ -94,7 +94,36 @@ def validate_no_broken_spanish_text(value, path):
             raise SystemExit(f"Broken Spanish text encoding in {path}: {label}: {value}")
 
 
+def validate_question_words(data):
+    require_fields(data, ["intro", "forms_table", "exercises", "answers"], "question words")
+    if not isinstance(data["intro"], str) or not data["intro"].strip():
+        raise SystemExit("Question words intro is required")
+    table = require_dict(data, "forms_table", "question words")
+    headers = require_exact_list(table, "headers", 4, "question words table")
+    for row in require_list(table, "rows", "question words table"):
+        if not isinstance(row, list) or len(row) != len(headers):
+            raise SystemExit("Question words table row does not match its headers")
+    exercises = require_dict(data, "exercises", "question words")
+    answers = require_dict(data, "answers", "question words")
+    if set(exercises) != {"select", "translate"} or set(answers) != {"select", "translate"}:
+        raise SystemExit("Question words uses selection and translation only")
+    for group in ("select", "translate"):
+        items = require_list(exercises, group, "question words exercises")
+        for item in items:
+            require_fields(item, ["prompt", "answer"], "question words exercise")
+            if group == "select":
+                require_list(item, "options", "question words exercise")
+        if answers[group] != [item["answer"] for item in items]:
+            raise SystemExit("Question words answers do not match exercises")
+    validate_no_broken_spanish_text(data, "question words")
+
+
 def validate_grammar_data(data, lesson_type=None):
+    if data.get("layout") == "question-words":
+        if lesson_type != "particle-set":
+            raise SystemExit("Question words layout requires particle-set")
+        validate_question_words(data)
+        return
     if lesson_type not in GRAMMAR_REQUIRED_BY_LESSON_TYPE:
         raise SystemExit(f"Unsupported grammar lesson_type: {lesson_type}")
 

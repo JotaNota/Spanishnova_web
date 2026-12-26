@@ -194,3 +194,14 @@
 @media(max-width:550px) {
   .sn-lesson-feedback .sn-lesson-comments { padding: 14px; }
 }
+
+/* Keep short question-word exercises in two columns when the lesson is wide enough. */
+.sn-single-page .sn-post-content .sn-question-word-exercises .exercise-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+}
+@media (max-width: 600px) {
+  .sn-single-page .sn-post-content .sn-question-word-exercises .exercise-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
