@@ -10,7 +10,10 @@
     "cpt": "grammar",
     "wp_post_id": 8625,
     "wp_slug": "adjectives-descriptions",
-    "transform": "adjectives"
+    "transform": "a1-noun-phrases",
+    "expected_title": "🧩 Adjectives: Physical descriptions",
+    "html": "docs/content-system/generated/html/grammar/adjectives-descriptions.html",
+    "new_title": "🧩 Adjectives in Spanish"
   },
   "pronombres-interrogativos": {
     "cpt": "grammar",
@@ -32,5 +35,21 @@
     "wp_slug": "places",
     "previous_sha256": "a71d8f7d9435e7ff8983251b16173bae0485036d6c99797b5260d7030a0d22c1",
     "html": "docs/content-system/generated/html/vocabulary/places.html"
+  },
+  "nouns-definite-articles": {
+    "cpt": "grammar",
+    "wp_post_id": 8621,
+    "wp_slug": "nouns-definite-articles",
+    "transform": "a1-noun-phrases",
+    "expected_title": "🧩 Spanish nouns and definite articles",
+    "html": "docs/content-system/generated/html/grammar/nouns-definite-articles.html"
+  },
+  "nouns-indefinite-articles": {
+    "cpt": "grammar",
+    "wp_post_id": 8623,
+    "wp_slug": "nouns-indefinite-articles",
+    "transform": "a1-noun-phrases",
+    "expected_title": "🧩 Spanish nouns and indefinite articles",
+    "html": "docs/content-system/generated/html/grammar/nouns-indefinite-articles.html"
   }
 }

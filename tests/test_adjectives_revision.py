@@ -12,7 +12,10 @@ class AdjectivesRevisionTests(unittest.TestCase):
     def test_only_the_existing_grammar_post_is_selected(self):
         revisions = json.loads((ROOT / "scripts/spanishnova_upload/editorial_revisions.json").read_text())
         self.assertEqual(revisions["adjectives-descriptions"], {
-            "cpt": "grammar", "wp_post_id": 8625, "wp_slug": "adjectives-descriptions", "transform": "adjectives",
+            "cpt": "grammar", "wp_post_id": 8625, "wp_slug": "adjectives-descriptions", "transform": "a1-noun-phrases",
+            "expected_title": "🧩 Adjectives: Physical descriptions",
+            "new_title": "🧩 Adjectives in Spanish",
+            "html": "docs/content-system/generated/html/grammar/adjectives-descriptions.html",
         })
 
     @unittest.skipUnless(shutil.which("php"), "PHP CLI unavailable")

@@ -1,14 +1,15 @@
 pk_route_item,source_pk,Nivel,Módulo,Nombre del módulo,Unidad,Tipo,Lección,CPT,Slug,Estado
-route-324,,A1 · Starter,1,Identity and descriptions,Vocabulary for describing people,Unidad,,,,Agrupador
+route-324,,A1 · Starter,1,Identity and descriptions,First words and descriptions,Unidad,,,,Agrupador
 route-325,060,A1 · Starter,1,Identity and descriptions,,Lección,Greetings and introductions,Vocabulary,a1-vocabulary-greetings-and-introductions,Existe
+route-002,92,A1 · Starter,1,Identity and descriptions,,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
+route-003,93,A1 · Starter,1,Identity and descriptions,,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe
+route-004,91,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives in Spanish,Grammar,adjectives-descriptions,Existe
+route-332,,A1 · Starter,1,Identity and descriptions,Introducing and describing people,Unidad,,,,Agrupador
+route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe
 route-333,067,A1 · Starter,1,Identity and descriptions,,Lección,Professions,Vocabulary,professions,Existe
 route-605,193,A1 · Starter,1,Identity and descriptions,,Lección,countries and nationalities,Vocabulary,nationalities,Existe
-route-004,91,A1 · Starter,1,Identity and descriptions,,Lección,Adjectives - Physical descriptions,Grammar,adjectives-descriptions,Existe
-route-332,,A1 · Starter,1,Identity and descriptions,Introducing and describing people,Unidad,,,,Agrupador
-route-606,basic-verbs,A1 · Starter,1,Identity and descriptions,,Lección,Basic Spanish verbs,Practice,basic-verbs,Existe
-route-006,2,A1 · Starter,1,Identity and descriptions,,Lección,SER,Grammar,ser-presente,Existe
-route-007,practice-verb-ser,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe
 route-098,80,A1 · Starter,1,Identity and descriptions,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe
+route-007,practice-verb-ser,A1 · Starter,1,Identity and descriptions,,Lección,Describe people,Practice,practice-verb-ser,Existe
 route-335,,A1 · Starter,1,Identity and descriptions,States and feelings,Unidad,,,,Agrupador
 route-336,006,A1 · Starter,1,Identity and descriptions,,Lección,Feelings and states,Vocabulary,feelings,Existe
 route-607,191,A1 · Starter,1,Identity and descriptions,,Lección,Places,Vocabulary,places,Existe
@@ -17,9 +18,8 @@ route-013,ser-estar,A1 · Starter,1,Identity and descriptions,,Lección,Describi
 route-328,,A1 · Starter,2,"Objects, states and locations",Identifying and describing objects,Unidad,,,,Agrupador
 route-353,021,A1 · Starter,2,"Objects, states and locations",,Lección,Classroom objects,Vocabulary,utiles-escolares-school-supplies,Existe
 route-329,066,A1 · Starter,2,"Objects, states and locations",,Lección,Colors,Vocabulary,colors,Existe
-route-002,92,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and definite articles,Grammar,nouns-definite-articles,Existe
-route-003,93,A1 · Starter,2,"Objects, states and locations",,Lección,Nouns and indefinite articles,Grammar,nouns-indefinite-articles,Existe
 route-a1-basic-verbs-unit,,A1 · Starter,3,Everyday communication,Basic verbs,Unidad,,,,Agrupador
+route-606,basic-verbs,A1 · Starter,3,Everyday communication,,Lección,Basic Spanish verbs,Practice,basic-verbs,Existe
 route-021,7,A1 · Starter,3,Everyday communication,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
 route-034,13,A1 · Starter,3,Everyday communication,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe
 route-049,96,A1 · Starter,3,Everyday communication,,Lección,IR + lugar,Grammar,ir-lugar,Existe

@@ -190,16 +190,31 @@ if (!empty($input['editorial_revision'])) {
         $normalize = static function($body) { return trim(str_replace(["\r\n", "\r"], "\n", $body)); };
         $existing = $normalize($post->post_content);
         $transform = (string) ($revision['transform'] ?? '');
+        $new_title = $post->post_title;
         if ($transform === 'adjectives' && $type === 'grammar' && $id === 8625 && $slug === 'adjectives-descriptions') {
             require_once __DIR__ . '/adjectives_revision.php';
             $updated = $normalize(sn_apply_adjectives_revision($post->post_content));
+        } elseif ($transform === 'a1-noun-phrases' && $type === 'grammar'
+            && ([8621 => 'nouns-definite-articles', 8623 => 'nouns-indefinite-articles',
+                 8625 => 'adjectives-descriptions'][$id] ?? '') === $slug) {
+            // Explicitly reviewed replacement of these three published A1 lessons.
+            $expected_title = (string) ($revision['expected_title'] ?? '');
+            $new_title = (string) ($revision['new_title'] ?? $expected_title);
+            if ($expected_title === '' || $new_title === ''
+                || !in_array($post->post_title, [$expected_title, $new_title], true)) {
+                throw new RuntimeException('Local lesson title differs from the approved inventory.');
+            }
+            $updated = $normalize((string) ($revision['content'] ?? ''));
+            if (preg_match('/(?<!-)\b(?:ser|soy|eres|es|somos|sois|son)\b/iu', wp_strip_all_tags($updated))) {
+                throw new RuntimeException('A1 noun-phrase lesson contains a form of SER.');
+            }
         } elseif ($transform === '') {
             $updated = $normalize((string) ($revision['content'] ?? ''));
         } else {
             throw new RuntimeException('Unknown or mismatched editorial transform.');
         }
         if ($updated === '') throw new RuntimeException('Empty revision.');
-        if ($existing === $updated) {
+        if ($existing === $updated && $post->post_title === $new_title) {
             sn_result(['base_slug' => $base, 'action' => 'already-correct', 'id' => $id]);
             exit(0);
         }
@@ -213,11 +228,13 @@ if (!empty($input['editorial_revision'])) {
             || $fresh->post_name !== $slug || $fresh->post_title !== $post->post_title) {
             throw new RuntimeException('Post changed after preflight; left unchanged.');
         }
-        $result = wp_update_post(wp_slash(['ID' => $id, 'post_content' => $updated]), true);
+        $changes = ['ID' => $id, 'post_content' => $updated];
+        if ($new_title !== $post->post_title) $changes['post_title'] = $new_title;
+        $result = wp_update_post(wp_slash($changes), true);
         if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
         $saved = get_post($id);
         if (!$saved || $normalize($saved->post_content) !== $updated || $saved->post_status !== 'publish'
-            || $saved->post_name !== $slug || $saved->post_title !== $post->post_title) {
+            || $saved->post_name !== $slug || $saved->post_title !== $new_title || $saved->post_type !== $type) {
             throw new RuntimeException('Update could not be verified; local backup available.');
         }
         sn_result(['base_slug' => $base, 'action' => 'updated', 'id' => $id]);
