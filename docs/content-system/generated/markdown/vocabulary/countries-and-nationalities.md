@@ -1,6 +1,12 @@
 # Countries and Nationalities in Spanish
 
-Learn the names of countries and nationalities in Spanish. Use ser to ask where someone is from and talk about your own origin.
+Use **ser + de + country**
+
+Soy de Canadá
+
+**ser + nationality**
+
+Soy canadiense
 
 ## Vocabulario
 
@@ -98,31 +104,14 @@ Learn the names of countries and nationalities in Spanish. Use ser to ask where 
 - 🇳🇿 **Nueva Zelanda** – New Zealand
   - **neozelandés / neozelandesa** – New Zealander
 
-## Origen y nacionalidad – Origin and nationality
-
-Use **ser + de + country** for origin (*Soy de Canadá*) and **ser + nationality** for nationality (*Soy canadiense*). Country names begin with a capital letter; nationalities are lowercase. The nationality agrees with the person or group in gender and number. Some forms, such as canadiense, are the same for masculine and feminine.
-
-- **mexicano / mexicana / mexicanos / mexicanas** – Mexican
-- **francés / francesa / franceses / francesas** – French
-- **alemán / alemana / alemanes / alemanas** – German
-- **canadiense / canadienses** – Canadian
-- **estadounidense / estadounidenses** – American
-
 ## Frases comunes
 
 - **¿De dónde eres?** – Where are you from?
 - **¿De qué país eres?** – What country are you from?
 - **¿Cuál es tu nacionalidad?** – What is your nationality?
-- **Soy de Venezuela. Soy venezolano.** – I'm from Venezuela. I'm Venezuelan.
 - **Mi madre es italiana.** – My mother is Italian.
 - **Mi padre es de Portugal.** – My father is from Portugal.
-- **¿De dónde son tus padres?** – Where are your parents from?
-- **Mis amigas son canadienses.** – My friends are Canadian. (female)
-- **Somos de Australia.** – We're from Australia.
-- **¿Tu profesora es alemana?** – Is your teacher German? (female)
-- **Ella es de España, pero su esposo es francés.** – She's from Spain, but her husband is French.
-- **Vivo en Argentina, pero soy de Colombia.** – I live in Argentina, but I'm from Colombia.
-- **¿Eres mexicano o estadounidense?** – Are you Mexican or American? (male)
+- **Soy de Australia.** – I'm from Australia.
 
 ## Frase divertida
 
@@ -132,8 +121,6 @@ Use **ser + de + country** for origin (*Soy de Canadá*) and **ser + nationality
 
 ### Traducir
 
-Translate into Spanish.
-
 1. Where are you from?
 
    ¿De dónde eres?
@@ -142,37 +129,37 @@ Translate into Spanish.
 
    Mi padre es portugués.
 
-3. We're from Chile.
+3. I'm from Chile.
 
-   Somos de Chile.
+   Soy de Chile.
 
-4. Is your teacher Italian? (female)
+4. Italian (female)
 
-   ¿Tu profesora es italiana?
+   italiana
 
-5. My friends are Mexican. (female)
+5. Mexican (female)
 
-   Mis amigas son mexicanas.
+   mexicana
 
 6. What is your nationality?
 
    ¿Cuál es tu nacionalidad?
 
-7. She's from France, but her husband is Spanish.
+7. French (male)
 
-   Ella es de Francia, pero su esposo es español.
+   francés
 
-8. Where are your parents from?
+8. Canada
 
-   ¿De dónde son tus padres?
+   Canadá
 
-9. I live in Canada, but I'm from Venezuela.
+9. I'm Canadian.
 
-   Vivo en Canadá, pero soy de Venezuela.
+   Soy canadiense.
 
-10. Are you Colombian or Peruvian? (male)
+10. Peruvian (female)
 
-   ¿Eres colombiano o peruano?
+   peruana
 
 ### Completar
 
@@ -182,13 +169,13 @@ Complete each sentence with the correct nationality.
 
    francesa
 
-2. Pablo y Andrés son de México. Son ___.
+2. Pablo es de México. Es ___.
 
-   mexicanos
+   mexicano
 
-3. Mis amigas son de Canadá. Son ___.
+3. Emma es de Canadá. Es ___.
 
-   canadienses
+   canadiense
 
 4. Hiroshi es de Japón. Es ___.
 
@@ -198,13 +185,13 @@ Complete each sentence with the correct nationality.
 
    portugués
 
-6. Laura y Sofía son de Alemania. Son ___.
+6. Sofía es de Alemania. Es ___.
 
-   alemanas
+   alemana
 
-7. Somos de Estados Unidos. Somos ___.
+7. Soy de Estados Unidos. Soy ___.
 
-   estadounidenses
+   estadounidense
 
 8. ¿Eres de Brasil, Ana? ¿Eres ___?
 
@@ -216,38 +203,3 @@ Complete each sentence with the correct nationality.
 - **Europa:** Write a nationality that changes from -és to -esa, and one that changes from -o to -a.
 - **Asia, África y Oceanía:** Choose three countries from three different regions and say where a person is from.
 - **Sin cambio de género:** Write two nationalities with the same masculine and feminine form.
-
-## Escenas
-
-### En una clase de español
-
-- Laura: Hola, ¿de dónde eres?
-- David: Soy de Alemania. ¿Y tú?
-- Laura: Soy de Colombia. Vivo en Argentina.
-- David: ¿Tu profesora es argentina?
-- Laura: Sí, es argentina.
-
-### En la recepción de un hotel
-
-- Recepcionista: Buenos días. ¿De qué país es usted?
-- Sophie: Soy de Canadá.
-- Recepcionista: ¿Su esposo también es canadiense?
-- Sophie: No, es estadounidense.
-
-### Hablando de la familia
-
-- Ana: ¿De dónde son tus padres?
-- Pablo: Mi madre es italiana y mi padre es español.
-- Ana: ¿Y tú? ¿Eres italiano o español?
-- Pablo: Soy italiano.
-
-## Preguntas – Questions
-
-1. ¿De dónde eres?
-2. ¿Cuál es tu nacionalidad?
-3. ¿Dónde vives?
-4. ¿De dónde son tus padres?
-5. ¿De qué país es tu profesor o profesora de español?
-6. ¿Tienes amigos de otros países? ¿De dónde son?
-7. ¿Conoces a alguien de Japón, Canadá o México?
-8. Describe a dos personas: ¿Cómo se llaman? ¿De dónde son? ¿Cuál es su nacionalidad?

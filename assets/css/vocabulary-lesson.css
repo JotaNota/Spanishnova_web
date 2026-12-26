@@ -117,3 +117,34 @@
   .sn-vocabulary-page .sn-vocab-row > span { padding: 11px 12px; }
   .sn-vocabulary-page .sn-vocab-row { font-size: 14px; }
 }
+
+/* Long country and nationality lists retain the country/nationality pair. */
+.sn-vocabulary-page .sn-post-content .sn-vocab-country-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 20px;
+  list-style: none;
+  padding: 0;
+}
+.sn-vocabulary-page .sn-vocab-country-list > li {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #faf7f4;
+  overflow-wrap: anywhere;
+}
+.sn-vocabulary-page .sn-vocab-country-list > li > ul {
+  list-style: none;
+  margin: 4px 0 0;
+  padding-left: 0;
+}
+.sn-vocabulary-page .sn-vocab-origin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin-bottom: 16px;
+}
+.sn-vocabulary-page .sn-vocab-origin p { margin: 0; }
+@media (max-width: 620px) {
+  .sn-vocabulary-page .sn-post-content .sn-vocab-country-list { grid-template-columns: 1fr; }
+}

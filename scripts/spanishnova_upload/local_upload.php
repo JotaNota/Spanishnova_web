@@ -152,6 +152,53 @@ if (!empty($input['remove_greetings_questions'])) {
     }
 }
 
+/* Explicit editorial revision of one existing local lesson; protect local edits. */
+if (!empty($input['editorial_revision'])) {
+    $revision = $input['editorial_revision'];
+    $base = (string) ($revision['base_slug'] ?? '');
+    try {
+        $type = (string) ($revision['cpt'] ?? '');
+        $id = (int) ($revision['wp_post_id'] ?? 0);
+        $slug = (string) ($revision['wp_slug'] ?? '');
+        $post = $id ? get_post($id) : null;
+        if (!$post || !in_array($type, ['vocabulary', 'grammar', 'practice', 'conversations', 'readings'], true)
+            || $post->post_type !== $type || $post->post_name !== $slug || $post->post_status !== 'publish'
+            || !current_user_can('edit_post', $post->ID)) {
+            throw new RuntimeException('Expected published lesson not found.');
+        }
+        $normalize = static function($body) { return trim(str_replace(["\r\n", "\r"], "\n", $body)); };
+        $updated = $normalize((string) ($revision['content'] ?? ''));
+        if ($updated === '') throw new RuntimeException('Empty revision.');
+        $existing = $normalize($post->post_content);
+        if ($existing === $updated) {
+            sn_result(['base_slug' => $base, 'action' => 'already-correct', 'id' => $id]);
+            exit(0);
+        }
+        if (!hash_equals((string) ($revision['previous_sha256'] ?? ''), hash('sha256', $existing))) {
+            throw new RuntimeException('Local publication differs from the previous repository HTML; no change made.');
+        }
+        sn_backup($post, $input['backup_dir']);
+        clean_post_cache($id);
+        $fresh = get_post($id);
+        if (!$fresh || $fresh->post_content !== $post->post_content || $fresh->post_status !== 'publish'
+            || $fresh->post_name !== $slug || $fresh->post_title !== $post->post_title) {
+            throw new RuntimeException('Post changed after preflight; left unchanged.');
+        }
+        $result = wp_update_post(wp_slash(['ID' => $id, 'post_content' => $updated]), true);
+        if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
+        $saved = get_post($id);
+        if (!$saved || $normalize($saved->post_content) !== $updated || $saved->post_status !== 'publish'
+            || $saved->post_name !== $slug || $saved->post_title !== $post->post_title) {
+            throw new RuntimeException('Update could not be verified; local backup available.');
+        }
+        sn_result(['base_slug' => $base, 'action' => 'updated', 'id' => $id]);
+        exit(0);
+    } catch (Throwable $error) {
+        sn_result(['base_slug' => $base, 'error' => $error->getMessage()]);
+        exit(1);
+    }
+}
+
 /* Explicit publication of the selected local posts. Never create or replace content. */
 if (!empty($input['publish_selected'])) {
     $errors = [];

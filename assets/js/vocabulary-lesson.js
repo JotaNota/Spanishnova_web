@@ -16,7 +16,7 @@
   }
 
   function readPairs(list) {
-    if (!list || !['UL', 'OL'].includes(list.tagName)) return null;
+    if (!list || !['UL', 'OL'].includes(list.tagName) || list.classList.contains('sn-vocab-country-list')) return null;
     var items = Array.from(list.children);
     if (!items.length || items.some(function (item) { return item.tagName !== 'LI'; })) return null;
 
