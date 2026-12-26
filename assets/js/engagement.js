@@ -265,10 +265,13 @@
     tools.append(lesson);
     const headings=[...content.querySelectorAll('h2')].filter(h=>h.textContent.trim()&&!h.closest('.sn-lesson-cta,.sn-lesson-audio'));
     const wide=window.matchMedia('(min-width: 851px)');
+    let toc=null;
     if(headings.length>=2){
-      const nav=document.createElement('nav');nav.className='sn-lesson-toc';nav.setAttribute('aria-label','Lesson contents');
+      toc=document.createElement('nav');toc.className='sn-lesson-toc';toc.setAttribute('aria-label','Lesson contents');
       const details=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
-      summary.textContent='In this lesson';details.open=wide.matches;details.append(summary,list);nav.append(details);
+      const label=document.createElement('span'),count=document.createElement('small');
+      label.textContent='In this lesson';count.className='sn-lesson-toc-count';count.textContent=headings.length+' sections';
+      summary.append(label,count);details.open=false;details.append(summary,list);toc.append(details);
       headings.forEach((h,i)=>{
         let id=h.id;
         if(!id||document.getElementById(id)!==h){
@@ -279,7 +282,6 @@
         const li=document.createElement('li'),a=document.createElement('a');
         a.href='#'+encodeURIComponent(id);a.textContent=h.textContent.trim();li.append(a);list.append(li);
       });
-      tools.append(nav);
     }
     let layout=content.closest('.sn-lesson-layout');
     if(!layout){
@@ -293,10 +295,18 @@
     }
     content.closest('.sn-single-page').classList.add('sn-has-lesson-tools');
     content.closest('.sn-lesson--single-column')?.classList.remove('sn-lesson--single-column');
+    const video=sidebar.querySelector(':scope > .sn-video-lesson');
     function placeTools(){
-      const focused=tools.contains(document.activeElement)?document.activeElement:null;
-      if(wide.matches){sidebar.prepend(tools);sidebar.hidden=false;}
-      else{content.before(tools);if(sidebar.classList.contains('sn-lesson-tools-sidebar'))sidebar.hidden=true;}
+      const active=document.activeElement;
+      const focused=active&&(tools.contains(active)||toc?.contains(active))?active:null;
+      if(wide.matches){
+        sidebar.prepend(tools);sidebar.hidden=false;
+        if(toc)(video||tools).after(toc);
+      }else{
+        content.before(tools);
+        if(toc)content.before(toc);
+        if(sidebar.classList.contains('sn-lesson-tools-sidebar'))sidebar.hidden=true;
+      }
       if(focused&&document.activeElement!==focused)focused.focus({preventScroll:true});
     }
     placeTools();
