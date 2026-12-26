@@ -43,6 +43,19 @@ add_action('wp_enqueue_scripts', function () {
     if (is_singular(spanishnova_lesson_types()) && get_option('thread_comments')) wp_enqueue_script('comment-reply');
 });
 
+// Keep imported lesson headings concise without overwriting their stored content.
+add_filter('the_content', function ($content) {
+    if (!is_singular(spanishnova_lesson_types()) || !in_the_loop() || !is_main_query()) return $content;
+    return preg_replace_callback('~(<h([2-6])\\b[^>]*>)(.*?)(</h\\2>)~is', function ($match) {
+        // Change heading text only, preserving inline markup and attributes.
+        $parts = preg_split('~(<[^>]+>)~', $match[3], -1, PREG_SPLIT_DELIM_CAPTURE);
+        foreach ($parts as $index => $part) {
+            if ($index % 2 === 0) $parts[$index] = preg_replace('~[ \\t]+in[ \\t]+context\\b~i', '', $part);
+        }
+        return $match[1] . implode('', $parts) . $match[4];
+    }, $content);
+}, 20);
+
 function spanishnova_related_lessons($post_id, $limit = 3, $exclude = []) {
     $types = spanishnova_lesson_types();
     $taxonomies = ['topic_tax','grammar_tax'];

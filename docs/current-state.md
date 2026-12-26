@@ -269,3 +269,9 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## Contact page (2026-12-25)
 
 - Uses one Contact heading and a direct form, with the email address and compact topic information alongside. The floating contact widget is hidden on Contact to avoid duplicate controls. Class-specific prefilled inquiries remain separate. The generic form uses the existing validation, nonce, rate limit and email handler. No mail was sent from development.
+
+## Shared lesson presentation (2026-12-26)
+
+- Study actions and lesson contents use the right sidebar on desktop and appear before the article on smaller screens. Category links use button styling; navigation and feedback use shared cards.
+- Imported exercises use two columns when the reading area permits, with single-column fallback. Duplicate section dividers and redundant “in context” heading text are removed in the frontend without changing stored lesson content.
+- LocalWP visual and functional verification remains pending.

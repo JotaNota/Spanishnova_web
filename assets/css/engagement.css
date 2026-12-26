@@ -134,3 +134,59 @@
   .sn-lesson-tools .sn-engagement-actions button[data-sn-action]{flex:1 1 auto;text-align:center}
 }
 @media print{.sn-lesson-tools,.sn-lesson-feedback{display:none!important}}
+
+/* One divider per content boundary, including imported lessons with explicit rules. */
+.sn-single-page .sn-post-content section + section > h2:first-child,
+.sn-single-page .sn-post-content hr + section > h2:first-child,
+.sn-single-page .sn-post-content hr + h2 {
+  border-top: 0;
+  padding-top: 0;
+}
+.sn-single-page .sn-post-content hr + section {
+  border-top: 0;
+  padding-top: 0;
+}
+.sn-single-page .sn-post-content hr + hr { display: none; }
+
+/* Keep each exercise and its answer together; nested answer choices stay vertical.
+   The minimum card width adapts to the actual space left by the lesson sidebar. */
+.sn-single-page .sn-post-content :is(
+  .exercise-list,
+  #exercises > ol:has(> li > details),
+  #ejercicios > ol:has(> li > details),
+  .exercise-block:has(> .sn-exercise-item),
+  .sn-vocab-practice:has(> details)
+) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(230px, 46%)), 1fr));
+  gap: 12px 28px;
+  align-items: start;
+}
+.sn-single-page .sn-post-content :is(.exercise-list, #exercises > ol, #ejercicios > ol) > li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sn-single-page .sn-post-content :is(.exercise-block, .sn-vocab-practice) > :is(h2,h3,p,ol,ul) {
+  grid-column: 1 / -1;
+}
+.sn-single-page .sn-post-content .sn-vocab-practice > details { min-width: 0; }
+.sn-single-page .sn-post-content .exercise-list > li > details { margin: 8px 0 0; }
+
+/* Keep feedback visually separate without repeating the comment form heading. */
+.sn-lesson-feedback .sn-lesson-comments {
+  padding: 20px;
+  border: 1px solid var(--sn-border);
+  border-radius: var(--sn-radius-card);
+  background: var(--sn-paper,#fff);
+}
+.sn-lesson-feedback .sn-lesson-comments h2 { margin-top: 0; }
+.sn-lesson-feedback .sn-engagement-report {
+  padding: 14px 16px;
+  border: 1px solid var(--sn-border);
+  border-radius: var(--sn-radius-card);
+  background: var(--sn-paper,#fff);
+}
+.sn-lesson-feedback .sn-engagement-report summary { color: var(--sn-ink); }
+@media(max-width:550px) {
+  .sn-lesson-feedback .sn-lesson-comments { padding: 14px; }
+}
