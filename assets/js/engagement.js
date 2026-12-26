@@ -11,7 +11,7 @@
   const KEY = 'spanishnova.study.v1';
   // Account synchronization remains disabled unless explicitly enabled server-side.
   const account=window.snStudyAccount||null;let remote=account?.initial||{lessons:{}};
-  const DIRECTORY_KEY = 'spanishnova.lesson-directory.v1';
+  const DIRECTORY_KEY = 'spanishnova.lesson-directory.v2';
   const DIRECTORY_TTL = 60 * 1000;
   let directory=null,directoryPromise=null,directoryError=false,directoryFetchedAt=0;
   let refreshStudy=()=>{};
@@ -38,6 +38,16 @@
       const url = new URL(value, location.href);
       return url.origin === location.origin && /^https?:$/.test(url.protocol) ? url.href : null;
     } catch (_) { return null; }
+  }
+  // Older local records can contain WordPress-escaped titles. Decode as text only.
+  function storedTitle(value) {
+    if (typeof value !== 'string') return '';
+    const entities = {amp:'&',quot:'"',apos:"'",lt:'<',gt:'>',nbsp:' ',ndash:'–',mdash:'—',rsquo:'’',lsquo:'‘',rdquo:'”',ldquo:'“',hellip:'…'};
+    return value.replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi,(match, key)=>{
+      if(key[0]!=='#')return Object.prototype.hasOwnProperty.call(entities,key)?entities[key]:match;
+      const cp=key[1].toLowerCase()==='x'?parseInt(key.slice(2),16):Number(key.slice(1));
+      return cp>0&&cp<=0x10ffff&&!(cp>=0xd800&&cp<=0xdfff)?String.fromCodePoint(cp):match;
+    });
   }
   // Read a public lesson directory, never upload the browser's study history.
   function resolveLesson(id, item) {
@@ -174,18 +184,19 @@
         const count = study.querySelector('[data-sn-count="' + kind + '"]');
         if (count) count.textContent = '(' + items.length + ')';
         if (!items.length) {
-          const li = document.createElement('li'); li.textContent = 'No lessons yet.'; list.append(li);
+          const li = document.createElement('li'); li.className = 'sn-study-empty'; li.textContent = 'No lessons yet.'; list.append(li);
         }
         items.forEach(([id, item]) => {
           const row = document.createElement('li');
           const current = resolveLesson(id, item);
           const label = document.createElement(current ? 'a' : 'span');
-          label.textContent = current?.title || item.title || 'Lesson';
+          label.textContent = current?.title || storedTitle(item.title) || 'Lesson';
           if (current) label.href = current.url;
           row.append(label);
           if (!current && (directory || account)) {
             const unavailable = document.createElement('span');
-            unavailable.textContent = ' (Unavailable)';
+            unavailable.className = 'sn-study-unavailable';
+            unavailable.textContent = 'Unavailable';
             row.append(unavailable);
           }
           if (kind !== 'recent') {

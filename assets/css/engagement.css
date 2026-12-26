@@ -205,3 +205,25 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* My Study: compact lesson rows and responsive groups, scoped to the dashboard. */
+.sn-tools-panel .sn-study-note{color:var(--sn-muted,#6b635b);font-size:14px;margin:0 0 20px}
+.sn-study-dashboard > [role=status]:empty{display:none}
+.sn-study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sn-tools-panel .sn-study-dashboard .sn-study-card{margin:0;padding:16px 18px;border:1px solid var(--sn-border,#e2d3c1);border-radius:var(--sn-radius-card,12px);min-width:0;background:var(--sn-paper,#fff)}
+.sn-study-card h2{margin:0 0 12px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:18px}
+.sn-study-card [data-sn-count]{color:var(--sn-muted,#6b635b);font-size:13px;font-weight:500}
+.sn-tools-panel .sn-study-card ul{list-style:none;padding:0;margin:0;gap:0}
+.sn-tools-panel .sn-study-card li{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:10px 0;gap:8px;border-top:1px solid var(--sn-border,#e2d3c1)}
+.sn-study-card li > a,.sn-study-card li > span:first-child{min-width:0;font-weight:600;overflow-wrap:anywhere}
+.sn-tools-panel .sn-study-card li > a{text-decoration:none;color:var(--sn-ink,#28231f)}
+.sn-tools-panel .sn-study-card li > a:hover{color:var(--sn-action);text-decoration:underline}
+.sn-tools-panel .sn-study-dashboard .sn-study-card li > button{min-height:36px;font-size:12px;padding:6px 9px;border:1px solid var(--sn-border,#e2d3c1);border-radius:6px;color:var(--sn-muted,#6b635b);text-decoration:none}
+.sn-tools-panel .sn-study-dashboard .sn-study-card li > button:hover{color:var(--sn-action);border-color:var(--sn-action)}
+.sn-study-card li.sn-study-empty{color:var(--sn-muted,#6b635b);font-size:14px;min-height:44px}
+.sn-study-card li .sn-study-unavailable{font-size:12px;color:var(--sn-muted,#6b635b)}
+.sn-study-recent{grid-column:1/-1}
+.sn-study-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px}
+.sn-tools-panel .sn-study-browse{color:var(--sn-action);font-weight:650}
+.sn-tools-panel .sn-study-footer [data-sn-clear-study]{color:var(--sn-muted,#6b635b);background:transparent}
+@media(max-width:650px){.sn-study-grid{grid-template-columns:minmax(0,1fr);gap:12px}.sn-tools-panel .sn-study-dashboard .sn-study-card{padding:14px}.sn-study-footer{align-items:flex-start}}

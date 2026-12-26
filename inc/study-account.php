@@ -4,12 +4,16 @@ if(!defined('ABSPATH'))exit;
 function sn_study_accounts_enabled(){
     return defined('SPANISHNOVA_STUDY_ACCOUNTS') && SPANISHNOVA_STUDY_ACCOUNTS === true;
 }
+/** JSON title payloads are plain text, not HTML entities from the_title filters. */
+function sn_study_plain_title($post){
+    return html_entity_decode(wp_strip_all_tags(get_the_title($post)), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+}
 function sn_account_study($uid){
     $raw=get_user_meta($uid,'_sn_study_v1',true);$items=[];
     foreach(is_array($raw)?$raw:[] as $id=>$record){
         $id=absint($id);$post=get_post($id);
         if(!$post||$post->post_status!=='publish'||$post->post_password||!in_array($post->post_type,spanishnova_lesson_types(),true)||!is_array($record))continue;
-        $items[$id]=['title'=>get_the_title($id),'url'=>get_permalink($id),'saved'=>!empty($record['saved']),'completed'=>!empty($record['completed']),'visited'=>(int)($record['visited']??0)];
+        $items[$id]=['title'=>sn_study_plain_title($id),'url'=>get_permalink($id),'saved'=>!empty($record['saved']),'completed'=>!empty($record['completed']),'visited'=>(int)($record['visited']??0)];
     }
     return ['lessons'=>(object)$items];
 }
@@ -59,12 +63,12 @@ function sn_public_lesson_directory(){
         foreach($posts as $post){
             if($post->post_status!=='publish'||$post->post_password!=='')continue;
             $url=get_permalink($post);
-            if($url)$lessons[$post->ID]=['title'=>get_the_title($post),'url'=>esc_url_raw($url)];
+            if($url)$lessons[$post->ID]=['title'=>sn_study_plain_title($post),'url'=>esc_url_raw($url)];
         }
         return $lessons;
     };
     // Share the public-content generation used by menu/catalog; bound freshness at 15 minutes.
-    $version='v2:'.floor(time()/(15*MINUTE_IN_SECONDS)).':'.get_option('permalink_structure').':'.home_url('/');
+    $version='v3:'.floor(time()/(15*MINUTE_IN_SECONDS)).':'.get_option('permalink_structure').':'.home_url('/');
     $lessons=function_exists('sn_public_index_cached')?sn_public_index_cached('study-directory',$version,$build):$build();
     return rest_ensure_response(['lessons'=>(object)$lessons]);
 }

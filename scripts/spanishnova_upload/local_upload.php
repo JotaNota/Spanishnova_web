@@ -207,6 +207,69 @@ if (!empty($input['editorial_revision'])) {
     }
 }
 
+/* Title-only review of the named existing lessons; do not alter their identity or content. */
+if (!empty($input['study_title_revisions'])) {
+    $normalize_title = static function($title) {
+        $title = html_entity_decode((string)$title, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        return trim(str_replace(["–", "—", "“", "”", "’", "\u{FE0F}"], ["-", "-", '"', '"', "'", ""], $title));
+    };
+    $failed = false;
+    foreach ($input['study_title_revisions'] as $row) {
+        $slug = (string)($row['wp_slug'] ?? '');
+        try {
+            $type = (string)($row['cpt'] ?? '');
+            $id = (int)($row['wp_post_id'] ?? 0);
+            $new_title = trim((string)($row['title'] ?? ''));
+            if (!in_array($type, ['grammar', 'vocabulary', 'practice'], true) || !$slug || !$new_title) {
+                throw new RuntimeException('Invalid title revision.');
+            }
+            if ($id) {
+                $post = get_post($id);
+            } else {
+                // The user supplied the exact practice URL; require a unique slug.
+                $matches = $wpdb->get_col($wpdb->prepare(
+                    "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s AND post_name = %s",
+                    $type, $slug
+                ));
+                $post = count($matches) === 1 ? get_post((int)$matches[0]) : null;
+            }
+            if (!$post || $post->post_type !== $type || $post->post_name !== $slug ||
+                $post->post_status !== 'publish' || !current_user_can('edit_post', $post->ID)) {
+                throw new RuntimeException('Expected published lesson not found.');
+            }
+            $id = (int)$post->ID;
+            if ($post->post_title === $new_title) {
+                sn_result(['base_slug'=>$slug, 'action'=>'already-correct', 'id'=>$id]);
+                continue;
+            }
+            $allowed = array_map($normalize_title, $row['previous_titles'] ?? []);
+            if (!in_array($normalize_title($post->post_title), $allowed, true) &&
+                !in_array($normalize_title(get_the_title($id)), $allowed, true)) {
+                throw new RuntimeException('Current title differs from reviewed title; left unchanged.');
+            }
+            sn_backup($post, $input['backup_dir']);
+            clean_post_cache($id);
+            $fresh = get_post($id);
+            if (!$fresh || $fresh->post_title !== $post->post_title || $fresh->post_content !== $post->post_content ||
+                $fresh->post_name !== $slug || $fresh->post_type !== $type || $fresh->post_status !== 'publish') {
+                throw new RuntimeException('Post changed after preflight; left unchanged.');
+            }
+            $result = wp_update_post(wp_slash(['ID'=>$id, 'post_title'=>$new_title]), true);
+            if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
+            $saved = get_post($id);
+            if (!$saved || $saved->post_title !== $new_title || $saved->post_content !== $post->post_content ||
+                $saved->post_name !== $slug || $saved->post_type !== $type || $saved->post_status !== 'publish') {
+                throw new RuntimeException('Title update could not be verified; local backup available.');
+            }
+            sn_result(['base_slug'=>$slug, 'action'=>'title-updated', 'id'=>$id]);
+        } catch (Throwable $error) {
+            $failed = true;
+            sn_result(['base_slug'=>$slug, 'error'=>$error->getMessage()]);
+        }
+    }
+    exit($failed ? 1 : 0);
+}
+
 /* Explicit publication of the selected local posts. Never create or replace content. */
 if (!empty($input['publish_selected'])) {
     $errors = [];
