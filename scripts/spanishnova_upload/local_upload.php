@@ -113,6 +113,45 @@ function sn_backup($post, $dir) {
     }
 }
 
+/* Scoped correction of the final Questions section in the existing greetings lesson. */
+if (!empty($input['remove_greetings_questions'])) {
+    try {
+        $row = ['cpt' => 'vocabulary', 'wp_slug' => 'a1-vocabulary-greetings-and-introductions',
+                'base_slug' => 'greetings-and-introductions', 'wp_post_id' => '8743',
+                'title' => 'Greetings and introductions'];
+        $post = sn_find_post($row);
+        if (!$post || $post->post_name !== $row['wp_slug'] || $post->post_status !== 'publish'
+            || !current_user_can('edit_post', $post->ID)) {
+            throw new RuntimeException('Expected published greetings lesson not found.');
+        }
+        require_once __DIR__ . '/greetings_questions.php';
+        $updated = sn_remove_greetings_questions($post->post_content);
+        if ($updated === $post->post_content) {
+            sn_result(['base_slug' => $row['base_slug'], 'action' => 'already-correct', 'id' => $post->ID]);
+            exit(0);
+        }
+        sn_backup($post, $input['backup_dir']);
+        clean_post_cache($post->ID);
+        $fresh = get_post($post->ID);
+        if (!$fresh || $fresh->post_content !== $post->post_content
+            || $fresh->post_status !== $post->post_status || $fresh->post_name !== $post->post_name) {
+            throw new RuntimeException('Post changed after preflight; left unchanged.');
+        }
+        $result = wp_update_post(wp_slash(['ID' => $post->ID, 'post_content' => $updated]), true);
+        if (is_wp_error($result)) throw new RuntimeException($result->get_error_message());
+        $saved = get_post($post->ID);
+        if (!$saved || $saved->post_content !== $updated || $saved->post_status !== 'publish'
+            || $saved->post_name !== $post->post_name || $saved->post_title !== $post->post_title) {
+            throw new RuntimeException('Update could not be verified; local backup available.');
+        }
+        sn_result(['base_slug' => $row['base_slug'], 'action' => 'questions-removed', 'id' => $post->ID]);
+        exit(0);
+    } catch (Throwable $e) {
+        sn_result(['base_slug' => 'greetings-and-introductions', 'error' => $e->getMessage()]);
+        exit(1);
+    }
+}
+
 /* Explicit publication of the selected local posts. Never create or replace content. */
 if (!empty($input['publish_selected'])) {
     $errors = [];
