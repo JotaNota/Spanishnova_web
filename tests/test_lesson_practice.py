@@ -28,13 +28,15 @@ class LessonPracticeTests(unittest.TestCase):
         self.assertNotIn("pronombres-interrogativos", links)
         self.assertNotIn("tener-presente", links)
 
-    def test_basic_verbs_precede_question_words(self):
+    def test_basic_verbs_start_everyday_communication(self):
         rows = read_rows("route-inventory.csv")
         verbs = [r for r in rows if r["Slug"] == "basic-verbs"]
         self.assertEqual(len(verbs), 1)
-        self.assertEqual(verbs[0]["Módulo"], "1")
+        self.assertEqual(verbs[0]["Módulo"], "3")
+        self.assertEqual(verbs[0]["Nombre del módulo"], "Everyday communication")
         self.assertEqual(verbs[0]["CPT"], "Practice")
-        self.assertLess(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "pronombres-interrogativos"))
+        self.assertLess(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "tener-presente"))
+        self.assertGreater(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "ser-presente"))
 
     def test_template_hides_unassigned_practice(self):
         src = (ROOT / "single-grammar.php").read_text()
