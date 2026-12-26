@@ -65,6 +65,7 @@ assert.equal(lists.completed.children[0].className,'sn-study-empty');
     def test_reviewed_titles_match_roadmaps_and_are_guarded(self):
         rows = json.loads((ROOT / "scripts/spanishnova_upload/study_title_revisions.json").read_text(encoding="utf-8"))
         self.assertEqual(len(rows), 10)
+        normalized = {r["post_id"]: r for r in json.loads((ROOT / "scripts/spanishnova_upload/title_normalization.json").read_text(encoding="utf-8"))}
         for record in rows:
             if record["wp_post_id"] is None:
                 continue
@@ -73,7 +74,9 @@ assert.equal(lists.completed.children[0].className,'sn-study-empty');
                 matches = [r for r in csv.DictReader(handle) if r.get("wp_post_id") == str(record["wp_post_id"])]
             self.assertEqual(len(matches), 1)
             self.assertEqual(matches[0]["wp_slug"], record["wp_slug"])
-            self.assertEqual(matches[0].get("public_title", matches[0].get("title")), record["title"])
+            newer = normalized.get(record["wp_post_id"])
+            expected = newer["proposed_title"] if newer and newer["slug"] == record["wp_slug"] else record["title"]
+            self.assertEqual(matches[0].get("public_title", matches[0].get("title")), expected)
         php = (ROOT / "scripts/spanishnova_upload/local_upload.php").read_text(encoding="utf-8")
         section = php.split("/* Title-only review", 1)[1].split("/* Explicit publication", 1)[0]
         self.assertIn("sn_backup($post", section)

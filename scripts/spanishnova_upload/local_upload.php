@@ -228,6 +228,90 @@ if (!empty($input['editorial_revision'])) {
     }
 }
 
+/* Apply the reviewed title inventory to published LocalWP posts only. */
+if (isset($input['title_normalization'])) {
+    $rows = $input['title_normalization'];
+    $result = ['total' => count($rows), 'planned' => 0, 'unchanged' => 0,
+               'updated' => 0, 'blocked' => [], 'backup' => null];
+    $plan = [];
+    $seen = [];
+    $types = ['grammar','vocabulary','practice','readings','conversations','resource'];
+    try {
+        foreach ($rows as $row) {
+            $id = (int) ($row['post_id'] ?? 0);
+            $post = $id ? get_post($id) : null;
+            if (!$post || isset($seen[$id]) || !in_array($row['cpt'] ?? '', $types, true)
+                || $post->post_type !== $row['cpt'] || $post->post_name !== ($row['slug'] ?? '')
+                || $post->post_status !== 'publish' || !current_user_can('edit_post', $id)
+                || !is_string($row['current_title'] ?? null) || !is_string($row['proposed_title'] ?? null)
+                || trim($row['proposed_title']) === '') {
+                $result['blocked'][] = ['id' => $id, 'reason' => 'Identity, status, permission or title validation failed.'];
+                continue;
+            }
+            $seen[$id] = true;
+            if ($post->post_title === $row['proposed_title']) {
+                $result['unchanged']++;
+                continue;
+            }
+            if ($post->post_title !== $row['current_title']) {
+                $result['blocked'][] = ['id' => $id, 'reason' => 'Current title differs from exported title.'];
+                continue;
+            }
+            $plan[] = [$post, $row];
+        }
+        $result['planned'] = count($plan);
+        if ($result['blocked'] || empty($input['apply_titles']) || !$plan) {
+            sn_result($result);
+            exit($result['blocked'] ? 1 : 0);
+        }
+
+        // Create a usable reverse manifest before any write.
+        $reverse = [];
+        foreach ($plan as [$post, $row]) {
+            $reverse[] = ['post_id' => (int) $post->ID, 'cpt' => $post->post_type,
+                          'slug' => $post->post_name, 'current_title' => $row['proposed_title'],
+                          'proposed_title' => $post->post_title];
+        }
+        $dir = $input['backup_dir'];
+        if (!is_dir($dir) && !mkdir($dir, 0700, true)) {
+            throw new RuntimeException('Cannot create title backup directory.');
+        }
+        $path = $dir . '/title-normalization-' . gmdate('Ymd-His') . '-' . bin2hex(random_bytes(4)) . '.json';
+        $data = json_encode($reverse, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR);
+        if (file_put_contents($path, $data, LOCK_EX) !== strlen($data)) {
+            throw new RuntimeException('Cannot save title backup.');
+        }
+        $result['backup'] = $path;
+        foreach ($plan as [$post, $row]) {
+            $id = (int) $post->ID;
+            clean_post_cache($id);
+            $fresh = get_post($id);
+            if (!$fresh || $fresh->post_title !== $post->post_title || $fresh->post_content !== $post->post_content
+                || $fresh->post_name !== $post->post_name || $fresh->post_status !== 'publish'
+                || $fresh->post_type !== $post->post_type) {
+                throw new RuntimeException("Post $id changed after preflight; stopped.");
+            }
+            $saved_id = wp_update_post(wp_slash(['ID' => $id, 'post_title' => $row['proposed_title']]), true);
+            if (is_wp_error($saved_id) || (int) $saved_id !== $id) {
+                throw new RuntimeException("WordPress update failed for post $id; stopped.");
+            }
+            $saved = get_post($id);
+            if (!$saved || $saved->post_title !== $row['proposed_title'] || $saved->post_content !== $post->post_content
+                || $saved->post_name !== $post->post_name || $saved->post_status !== 'publish'
+                || $saved->post_type !== $post->post_type) {
+                throw new RuntimeException("Post $id could not be verified; stopped.");
+            }
+            $result['updated']++;
+        }
+        sn_result($result);
+        exit(0);
+    } catch (Throwable $error) {
+        $result['error'] = $error->getMessage();
+        sn_result($result);
+        exit(1);
+    }
+}
+
 /* Title-only review of the named existing lessons; do not alter their identity or content. */
 if (!empty($input['study_title_revisions'])) {
     $normalize_title = static function($title) {
