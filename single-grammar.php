@@ -5,10 +5,8 @@
     <?php
       $post_id = get_the_ID();
       $grammar_terms = get_the_terms($post_id, 'grammar_tax');
-      $level_terms = get_the_terms($post_id, 'level_tax');
 
       $grammar_terms = (!is_wp_error($grammar_terms) && $grammar_terms) ? $grammar_terms : array();
-      $level_terms = (!is_wp_error($level_terms) && $level_terms) ? $level_terms : array();
 
       $grammar_url = get_post_type_archive_link('grammar');
       $grammar_url = $grammar_url ? $grammar_url : home_url('/grammar/');
@@ -78,29 +76,7 @@
     ?>
 
     <article class="sn-lesson<?php echo $has_sidebar ? '' : ' sn-lesson--single-column'; ?>">
-      <nav class="sn-breadcrumb" aria-label="Lesson navigation">
-        <a class="sn-breadcrumb-category" href="<?php echo esc_url($grammar_url); ?>">Grammar</a>
-        <?php foreach ($breadcrumb_terms as $term) : ?>
-          <?php $term_link = get_term_link($term); ?>
-          <?php if (!is_wp_error($term_link)) : ?>
-            <span aria-hidden="true">/</span>
-            <a href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
-          <?php endif; ?>
-        <?php endforeach; ?>
-
-        <?php foreach ($level_terms as $term) : ?>
-          <?php $term_link = get_term_link($term); ?>
-          <?php if (!is_wp_error($term_link)) : ?>
-            <a class="sn-breadcrumb-level" href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
-          <?php endif; ?>
-        <?php endforeach; ?>
-        <?php if ($duration) : ?><span class="sn-breadcrumb-duration"><?php echo esc_html($duration); ?></span><?php endif; ?>
-      </nav>
-
-      <header class="sn-lesson-header">
-        <h1 class="sn-post-title"><?php the_title(); ?></h1>
-      </header>
-      <hr class="sn-lesson-divider" />
+      <?php spanishnova_render_lesson_header($post_id, 'Grammar', $grammar_url, $breadcrumb_terms, $duration); ?>
 
       <div class="sn-lesson-layout">
         <div class="sn-content sn-post-content">

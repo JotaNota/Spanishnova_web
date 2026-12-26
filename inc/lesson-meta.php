@@ -68,3 +68,47 @@ function spanishnova_save_lesson_details($post_id, $post, $update) {
     }
 }
 add_action('save_post', 'spanishnova_save_lesson_details', 10, 3);
+
+/** Navigation and lesson metadata are distinct: the level is not a breadcrumb. */
+function spanishnova_render_lesson_header($post_id, $category_label, $category_url, $breadcrumb_terms = [], $duration = '') {
+    $levels = get_the_terms($post_id, 'level_tax');
+    $levels = (!is_wp_error($levels) && $levels) ? $levels : [];
+    $codes = ['starter'=>'A1', 'beginner'=>'A2', 'intermediate'=>'B1',
+              'upper-intermediate'=>'B2', 'advanced'=>'C1', 'proficiency'=>'C2'];
+    $level_links = [];
+    foreach ($levels as $term) {
+        $link = get_term_link($term);
+        if (is_wp_error($link)) continue;
+        $level_links[] = ['url'=>$link, 'name'=>$term->name, 'code'=>$codes[$term->slug] ?? ''];
+    }
+    usort($level_links, static function($a, $b) {
+        return strcmp($a['code'] ?: 'Z', $b['code'] ?: 'Z');
+    });
+    ?>
+    <header class="sn-lesson-header">
+      <nav class="sn-breadcrumb" aria-label="Lesson category">
+        <ol class="sn-breadcrumb-list">
+          <li><a class="sn-breadcrumb-category" href="<?php echo esc_url($category_url); ?>"><?php echo esc_html($category_label); ?></a></li>
+          <?php foreach ($breadcrumb_terms as $term) : ?>
+            <?php $term_url = get_term_link($term); ?>
+            <?php if (!is_wp_error($term_url)) : ?>
+              <li><span class="sn-breadcrumb-separator" aria-hidden="true">›</span><a href="<?php echo esc_url($term_url); ?>"><?php echo esc_html($term->name); ?></a></li>
+            <?php endif; ?>
+          <?php endforeach; ?>
+        </ol>
+      </nav>
+      <h1 class="sn-post-title"><?php echo esc_html(get_the_title($post_id)); ?></h1>
+      <?php if ($level_links || $duration) : ?>
+        <div class="sn-lesson-meta">
+          <?php foreach ($level_links as $level) : ?>
+            <a class="sn-lesson-level" href="<?php echo esc_url($level['url']); ?>">
+              <?php if ($level['code']) : ?><strong><?php echo esc_html($level['code']); ?></strong><?php endif; ?>
+              <span><?php echo esc_html($level['name']); ?></span>
+            </a>
+          <?php endforeach; ?>
+          <?php if ($duration) : ?><span class="sn-lesson-duration"><?php echo esc_html($duration); ?></span><?php endif; ?>
+        </div>
+      <?php endif; ?>
+    </header>
+    <?php
+}

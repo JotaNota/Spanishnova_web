@@ -3,23 +3,11 @@
 <main class="sn-single-page sn-vocabulary-page" data-content-type="vocabulary">
   <?php while (have_posts()) : the_post(); ?>
     <?php
-      $level_terms = get_the_terms(get_the_ID(), 'level_tax');
-
-      $level_terms = (!is_wp_error($level_terms) && $level_terms) ? $level_terms : array();
       $vocabulary_url = get_post_type_archive_link('vocabulary');
       $vocabulary_url = $vocabulary_url ? $vocabulary_url : home_url('/vocabulary/');
 
     ?>
-        <nav class="sn-breadcrumb" aria-label="Lesson navigation">
-          <a class="sn-breadcrumb-category" href="<?php echo esc_url($vocabulary_url); ?>">Vocabulary</a>
-          <?php foreach ($level_terms as $term) : ?>
-            <?php $term_link = get_term_link($term); ?>
-            <?php if (!is_wp_error($term_link)) : ?>
-              <a class="sn-breadcrumb-level" href="<?php echo esc_url($term_link); ?>"><?php echo esc_html($term->name); ?></a>
-            <?php endif; ?>
-          <?php endforeach; ?>
-        </nav>
-        <h1 class="sn-post-title"><?php the_title(); ?></h1>
+        <?php spanishnova_render_lesson_header(get_the_ID(), 'Vocabulary', $vocabulary_url); ?>
         <div class="sn-post-content">
 <?php sn_render_lesson_audio(get_the_ID()); ?>
           <?php the_content(); ?>
