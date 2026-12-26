@@ -12,6 +12,7 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.hrefs = []
+        self.booking_links = []
         self.ids = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -19,6 +20,8 @@ class Links(HTMLParser):
             self.ids.append(attrs["id"])
         if tag == "a" and "href" in attrs:
             self.hrefs.append(attrs["href"])
+            if "data-book-plan" in attrs:
+                self.booking_links.append((attrs["data-book-plan"], attrs["href"]))
 
 class ClassesPageTests(unittest.TestCase):
     def test_content_and_inquiry_links(self):
@@ -26,13 +29,19 @@ class ClassesPageTests(unittest.TestCase):
         parser = Links()
         parser.feed(html)
         self.assertEqual(len(parser.ids), len(set(parser.ids)))
-        links = [parse_qs(urlparse(url).query) for url in parser.hrefs]
-        self.assertEqual(links, [
-            {"sn_inquiry": ["classes"], "sn_plan": ["monthly"]},
-            {"sn_inquiry": ["classes"], "sn_plan": ["quarterly"]},
-            {"sn_inquiry": ["promotion"]},
-            {"sn_inquiry": ["general"]},
+        self.assertEqual(parser.booking_links, [
+            ("single", "#sn-booking"),
+            ("monthly-2", "#sn-booking"),
+            ("monthly-4", "#sn-booking"),
+            ("quarterly-2", "#sn-booking"),
+            ("quarterly-4", "#sn-booking"),
+            ("promotion", "#sn-booking"),
         ])
+        other_links = [url for url in parser.hrefs if url != "#sn-booking"]
+        self.assertEqual(len(other_links), 1)
+        self.assertEqual(urlparse(other_links[0]).path, "/contact/")
+        self.assertEqual(parse_qs(urlparse(other_links[0]).query), {"sn_inquiry": ["general"]})
+        self.assertEqual(parser.hrefs.count("#sn-booking"), 6)
         for string in ["$15", "$100", "$180", "$280", "$500", "USD 30", "50 minutes", "Monthly plans", "Quarterly plans"]:
             self.assertIn(string, html)
         for unwanted in ["PARTICULAR", "PRECIO", "por clase", "How to get started", "What can you practice?", "Your Spanish level"]:
@@ -50,8 +59,24 @@ class ClassesPageTests(unittest.TestCase):
         self.assertIn("admin_post_nopriv_spanishnova_class_inquiry", functions)
         self.assertIn("spanishnova_contact_result($preset)", functions)
         self.assertIn("wp_nonce_field('spanishnova_contact'", helper)
-        self.assertNotIn('name="name"', helper)
-        self.assertIn('type="email" name="email"', helper)
+        inquiry = helper.split("function spanishnova_render_class_inquiry(", 1)[1].split("function spanishnova_render_classes_content(", 1)[0]
+        booking = helper.split("function spanishnova_render_booking_form(", 1)[1].split("function spanishnova_handle_booking(", 1)[0]
+        self.assertNotIn('name="name"', inquiry)
+        self.assertIn('type="email" name="email"', inquiry)
+        self.assertIn("spanishnova_render_booking_form();", helper)
+        self.assertIn('id="sn-booking"', booking)
+        self.assertIn('name="action" value="spanishnova_booking"', booking)
+        self.assertIn("wp_nonce_field('spanishnova_contact','nonce',false)", booking)
+        self.assertIn('name="name"', booking)
+        self.assertIn('type="email" name="email"', booking)
+        for field in ("plan", "day", "hour", "zone", "level"):
+            self.assertIn(f'name="{field}"', booking)
+        self.assertIn("admin_post_spanishnova_booking", helper)
+        self.assertIn("admin_post_nopriv_spanishnova_booking", helper)
+        self.assertIn("spanishnova_contact_result()", helper)
+        script = (ROOT / "assets/js/info-pages.js").read_text(encoding="utf-8")
+        self.assertIn("[data-book-plan]", script)
+        self.assertIn("sn-book-plan", script)
 
     @unittest.skipUnless(shutil.which("php"), "PHP CLI unavailable")
     def test_inquiry_and_slug_runtime(self):
@@ -122,6 +147,11 @@ $_GET=['sn_inquiry'=>'promotion'];check(spanishnova_requested_class_inquiry()===
 $_GET=['sn_inquiry'=>'general'];check(spanishnova_requested_class_inquiry()==='general','general query');
 $_GET=['sn_inquiry'=>'classes','sn_plan'=>'other'];check(spanishnova_requested_class_inquiry()==='','reject invalid plan');
 check(spanishnova_class_inquiry('other')===null,'reject unknown inquiry');
+check(array_keys(spanishnova_booking_plans())===['single','monthly-2','monthly-4','quarterly-2','quarterly-4','promotion'],'booking plan keys match every CTA');
+$standard=spanishnova_booking_options(false); $promo=spanishnova_booking_options(true);
+check($standard[0]===['Monday','Tuesday','Wednesday','Thursday'],'standard booking days');
+check($promo[0]===['Friday','Saturday'],'promotion booking days');
+check(!in_array('08:00',$standard[1],true) && !in_array('10:00',$standard[1],true) && !in_array('13:00',$standard[1],true),'standard reserved times excluded');
 $source=file_get_contents('functions.php');
 $start=strpos($source,'function spanishnova_contact_result(');
 $end=strpos($source,'function spanishnova_handle_contact(', $start);

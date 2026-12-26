@@ -1,10 +1,11 @@
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
-from spanishnova_render.vocabulary import render_html, render_markdown, validate_vocabulary_data
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from spanishnova_render.vocabulary import render_html, render_markdown, validate_vocabulary_data
 GEN = ROOT / "docs/content-system/generated"
 
 class EditorialRevisions(unittest.TestCase):
