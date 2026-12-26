@@ -71,19 +71,28 @@ add_action('save_post', 'spanishnova_save_lesson_details', 10, 3);
 
 /** Navigation and lesson metadata are distinct: the level is not a breadcrumb. */
 function spanishnova_render_lesson_header($post_id, $category_label, $category_url, $breadcrumb_terms = [], $duration = '') {
-    $levels = get_the_terms($post_id, 'level_tax');
-    $levels = (!is_wp_error($levels) && $levels) ? $levels : [];
-    $codes = ['starter'=>'A1', 'beginner'=>'A2', 'intermediate'=>'B1',
-              'upper-intermediate'=>'B2', 'advanced'=>'C1', 'proficiency'=>'C2'];
+    $route = sn_lesson_route($post_id);
+    $definitions = spanishnova_learning_levels();
+    $routes = spanishnova_learning_level_links();
     $level_links = [];
-    foreach ($levels as $term) {
-        $link = get_term_link($term);
-        if (is_wp_error($link)) continue;
-        $level_links[] = ['url'=>$link, 'name'=>$term->name, 'code'=>$codes[$term->slug] ?? ''];
+    $route_url = '';
+    if (!empty($route['level']) && isset($definitions[$route['level']])) {
+        $level = $definitions[$route['level']];
+        $route_url = $routes[$route['level']]['url'] ?? '';
+        $level_links[] = $level + ['url'=>$route_url];
+    } else {
+        // Published lessons outside a route retain the level taxonomy; never invent a module or unit.
+        $levels = get_the_terms($post_id, 'level_tax');
+        $levels = (!is_wp_error($levels) && $levels) ? $levels : [];
+        foreach ($levels as $term) {
+            $link = get_term_link($term);
+            if (is_wp_error($link)) continue;
+            $level_links[] = ($definitions[$term->slug] ?? ['code'=>'', 'name'=>$term->name]) + ['url'=>$link];
+        }
+        usort($level_links, static function($a, $b) {
+            return strcmp($a['code'] ?: 'Z', $b['code'] ?: 'Z');
+        });
     }
-    usort($level_links, static function($a, $b) {
-        return strcmp($a['code'] ?: 'Z', $b['code'] ?: 'Z');
-    });
     ?>
     <header class="sn-lesson-header">
       <nav class="sn-breadcrumb" aria-label="Lesson category">
@@ -101,12 +110,25 @@ function spanishnova_render_lesson_header($post_id, $category_label, $category_u
       <?php if ($level_links || $duration) : ?>
         <div class="sn-lesson-meta">
           <?php foreach ($level_links as $level) : ?>
-            <a class="sn-lesson-level" href="<?php echo esc_url($level['url']); ?>">
-              <?php if ($level['code']) : ?><strong><?php echo esc_html($level['code']); ?></strong><?php endif; ?>
+            <?php if ($level['url']) : ?><a class="sn-lesson-level" href="<?php echo esc_url($level['url']); ?>"><?php else : ?><span class="sn-lesson-level"><?php endif; ?>
+              <?php if ($level['code']) : ?><strong><?php echo esc_html($level['code']); ?></strong><span aria-hidden="true">·</span><?php endif; ?>
               <span><?php echo esc_html($level['name']); ?></span>
-            </a>
+            <?php if ($level['url']) : ?></a><?php else : ?></span><?php endif; ?>
           <?php endforeach; ?>
           <?php if ($duration) : ?><span class="sn-lesson-duration"><?php echo esc_html($duration); ?></span><?php endif; ?>
+        </div>
+      <?php endif; ?>
+      <?php if (!empty($route['module']) && !empty($route['unit_number'])) : ?>
+        <div class="sn-lesson-route-context" aria-label="Lesson in learning route">
+          <?php $module_label = 'Module ' . $route['module'] . ' · ' . $route['module_label']; ?>
+          <?php $unit_label = 'Unit ' . $route['unit_number'] . ' · ' . $route['unit']; ?>
+          <?php if ($route_url) : ?>
+            <a href="<?php echo esc_url($route_url . '#sn-module-' . $route['module']); ?>"><?php echo esc_html($module_label); ?></a>
+            <a href="<?php echo esc_url($route_url . '#sn-module-' . $route['module'] . '-unit-' . $route['unit_number']); ?>"><?php echo esc_html($unit_label); ?></a>
+          <?php else : ?>
+            <span><?php echo esc_html($module_label); ?></span>
+            <span><?php echo esc_html($unit_label); ?></span>
+          <?php endif; ?>
         </div>
       <?php endif; ?>
     </header>

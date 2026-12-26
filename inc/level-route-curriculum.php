@@ -1,6 +1,41 @@
 <?php
 // Route hierarchy is maintained in route-inventory.csv; linked Vocabulary slugs live in its roadmap.
 if (!defined('ABSPATH')) { exit; }
+/** Stable public level labels and valid WordPress route links. */
+function spanishnova_learning_levels() {
+  return [
+    'starter' => ['code'=>'A1', 'name'=>'Starter'],
+    'beginner' => ['code'=>'A2', 'name'=>'Beginner'],
+    'intermediate' => ['code'=>'B1', 'name'=>'Intermediate'],
+    'upper-intermediate' => ['code'=>'B2', 'name'=>'Upper-intermediate'],
+    'advanced' => ['code'=>'C1', 'name'=>'Advanced'],
+    'proficiency' => ['code'=>'C2', 'name'=>'Proficiency'],
+  ];
+}
+function spanishnova_level_label($slug) {
+  $level = spanishnova_learning_levels()[$slug] ?? null;
+  return $level ? $level['code'] . ' · ' . $level['name'] : '';
+}
+function spanishnova_learning_level_links() {
+  static $cache = [];
+  $site = get_current_blog_id();
+  if (isset($cache[$site])) return $cache[$site];
+  $links = [];
+  foreach (spanishnova_learning_levels() as $slug => $level) {
+    $term = get_term_by('slug', $slug, 'level_tax');
+    if (!$term || is_wp_error($term)) continue;
+    $url = get_term_link($term);
+    if (!$url || is_wp_error($url)) continue;
+    $links[$slug] = $level + ['slug'=>$slug, 'label'=>spanishnova_level_label($slug), 'url'=>$url];
+  }
+  return $cache[$site] = $links;
+}
+function spanishnova_next_level_slug($slug) {
+  $order = array_keys(spanishnova_learning_levels());
+  $i = array_search($slug, $order, true);
+  return $i === false ? '' : ($order[$i + 1] ?? '');
+}
+
 function spanishnova_vocabulary_route_slugs() {
   $file = get_template_directory() . '/docs/content-system/roadmaps/vocabulary-roadmap.csv';
   $slugs = [];
@@ -27,7 +62,7 @@ function spanishnova_vocabulary_route_slugs() {
 
 function spanishnova_level_curriculum() {
   $file = get_template_directory() . '/docs/content-system/route-plan/route-inventory.csv';
-  $routes = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => [], 'advanced' => [], 'proficiency' => []];
+  $routes = array_fill_keys(array_keys(spanishnova_learning_levels()), []);
   if (!is_readable($file)) return $routes;
   $handle = fopen($file, 'r');
   if (!$handle) return $routes;
@@ -39,10 +74,11 @@ function spanishnova_level_curriculum() {
     if (!isset($cols[$key])) { fclose($handle); return $routes; }
   }
   $vocabulary_slugs = spanishnova_vocabulary_route_slugs();
-  $current_unit = ['starter' => [], 'beginner' => [], 'intermediate' => [], 'upper-intermediate' => [], 'advanced' => [], 'proficiency' => []];
+  $current_unit = $routes;
+  $level_map = [];
+  foreach (spanishnova_learning_levels() as $slug => $definition) $level_map[$definition['code']] = $slug;
   while (($row = fgetcsv($handle)) !== false) {
     $v = static function($k) use($row,$cols) { return trim((string)($row[$cols[$k]] ?? '')); };
-    $level_map = ['A1' => 'starter', 'A2' => 'beginner', 'B1' => 'intermediate', 'B2' => 'upper-intermediate', 'C1' => 'advanced', 'C2' => 'proficiency'];
     $level = $level_map[substr($v('Nivel'), 0, 2)] ?? '';
     $num = (int)$v('Módulo');
     $module = $v('Nombre del módulo');

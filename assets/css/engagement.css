@@ -141,6 +141,11 @@
 .sn-lesson-level strong{font-size:12px;color:var(--sn-category-accent,var(--sn-action));font-weight:750}
 .sn-single-page .sn-lesson-level:hover{border-color:var(--sn-category-accent,var(--sn-action))}
 .sn-lesson-duration{color:var(--sn-muted,#6b635b)}
+.sn-lesson-route-context{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13px;line-height:1.5;color:var(--sn-muted,#6b635b)}
+.sn-lesson-route-context a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.sn-lesson-route-context a:hover,.sn-lesson-route-context a:focus-visible{color:var(--sn-category-accent,var(--sn-action));text-decoration:underline;text-underline-offset:3px}
+.sn-lesson-route-context > * + *{border-left:1px solid var(--sn-border,#e2d3c1);padding-left:16px}
+@media(max-width:650px){.sn-lesson-route-context{flex-direction:column;gap:4px}.sn-lesson-route-context > * + *{border:0;padding-left:0}}
 .sn-single-page .sn-lesson-header a:focus-visible{outline:2px solid var(--sn-action);outline-offset:3px}
 .sn-single-page.sn-grammar-page .sn-lesson-layout{margin-top:0}
 @media(max-width:600px){.sn-single-page .sn-lesson-header{padding-bottom:16px;margin-bottom:20px}.sn-single-page .sn-lesson-header .sn-breadcrumb{font-size:12px;margin-bottom:10px}.sn-lesson-meta{margin-top:12px}}

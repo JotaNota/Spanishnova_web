@@ -20,8 +20,11 @@ class LessonHeaderTests(unittest.TestCase):
         self.assertNotIn('class="sn-lesson-level"', path)
         self.assertIn('get_the_title($post_id)', meta)
         self.assertIn('class="sn-lesson-level"', meta)
-        self.assertIn("'starter'=>'A1'", helper)
-        self.assertIn("'proficiency'=>'C2'", helper)
+        levels = (ROOT / "inc/level-route-curriculum.php").read_text(encoding="utf-8")
+        self.assertIn("'starter' => ['code'=>'A1'", levels)
+        self.assertIn("'proficiency' => ['code'=>'C2'", levels)
+        self.assertIn("sn_lesson_route($post_id)", helper)
+        self.assertIn('class="sn-lesson-route-context"', meta)
         self.assertIn("if ($level_links || $duration)", meta)
 
     def test_header_has_one_divider_and_wraps_metadata(self):

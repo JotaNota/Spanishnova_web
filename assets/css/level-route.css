@@ -756,3 +756,6 @@
 @media(max-width:650px){.starter-level-page .starter-module-heading{padding:14px;gap:6px}.starter-level-page .sn-unit-summary{padding:10px 12px}.starter-level-page .sn-unit-lesson{padding:10px 12px;gap:8px}.starter-level-page .sn-lesson-status{font-size:11px}}
 
 .starter-level-page .sn-unit-lesson.is-pending[data-lesson-type] .sn-lesson-info small{color:var(--muted);font-weight:500}
+
+/* Keep direct links from the lesson header visible at their destination. */
+.starter-level-page .starter-module[id],.starter-level-page .sn-unit[id]{scroll-margin-top:24px}

@@ -108,6 +108,18 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     <button class="sn-nav-toggle" type="button" aria-expanded="false" aria-controls="sn-primary-navigation" hidden>Menu</button>
     <nav class="center-nav" id="sn-primary-navigation" aria-label="Primary navigation">
       <ul class="sn-main-menu">
+        <?php $sn_level_menu = spanishnova_learning_level_links(); ?>
+        <?php if ($sn_level_menu) : ?>
+          <li class="menu-item has-submenu">
+            <a href="<?php echo $sn_home_link('/#sn-level-heading'); ?>">Levels</a>
+            <button type="button" class="sn-submenu-toggle" aria-expanded="false" aria-controls="sn-menu-levels" aria-label="Learning levels" hidden><span aria-hidden="true">⌄</span></button>
+            <ul class="submenu" id="sn-menu-levels">
+              <?php foreach ($sn_level_menu as $sn_level) : ?>
+                <li><a href="<?php echo esc_url($sn_level['url']); ?>"><?php echo esc_html($sn_level['label']); ?></a></li>
+              <?php endforeach; ?>
+            </ul>
+          </li>
+        <?php endif; ?>
         <?php foreach ([
           'grammar' => ['Grammar', 'grammar_tax', true],
           'vocabulary' => ['Vocabulary', 'topic_tax', false],

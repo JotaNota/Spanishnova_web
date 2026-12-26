@@ -62,14 +62,7 @@ if (!$sn_featured_posts) {
   wp_reset_postdata();
 }
 
-$sn_levels = [
-  ['A1','Starter','starter'],
-  ['A2','Beginner','beginner'],
-  ['B1','Intermediate','intermediate'],
-  ['B2','Upper-intermediate','upper-intermediate'],
-  ['C1','Advanced','advanced'],
-  ['C2','Proficiency','proficiency'],
-];
+$sn_levels = spanishnova_learning_levels();
 $sn_skills = [
   ['Grammar','Structure','Verbs, tenses and sentence structures','Preterite, subjunctive, ser vs estar','grammar'],
   ['Vocabulary','Words','Words for everyday situations','Travel, food, the weather','vocabulary'],
@@ -139,9 +132,10 @@ $sn_skills = [
       <a class="sn-home-feature-link" href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Take the placement test →</a>
     </div>
     <div class="sn-home-levels">
-      <?php foreach ($sn_levels as $sn_level) : ?>
+      <?php foreach ($sn_levels as $sn_slug => $sn_level) : ?>
         <?php
-          [$sn_code,$sn_name,$sn_slug] = $sn_level;
+          $sn_code = $sn_level['code'];
+          $sn_name = $sn_level['name'];
           $sn_term = get_term_by('slug', $sn_slug, 'level_tax');
           $sn_url = $sn_term && !is_wp_error($sn_term) ? get_term_link($sn_term) : null;
           $sn_level_available = false;

@@ -4,40 +4,14 @@
 $current_term = get_queried_object();
 $is_level_term = $current_term instanceof WP_Term && $current_term->taxonomy === 'level_tax';
 
-$level_slugs = [
-  'starter' => 'Starter',
-  'beginner' => 'Beginner',
-  'intermediate' => 'Intermediate',
-  'upper-intermediate' => 'Upper-Intermediate',
-  'advanced' => 'Advanced',
-  'proficiency' => 'Proficiency',
-];
-$level_links = [];
+$level_slugs = spanishnova_learning_levels();
+$level_links = spanishnova_learning_level_links();
 $level_modules = [];
 $level_lesson_total = 0;
 $level_lesson_published = 0;
 
-foreach ($level_slugs as $level_slug => $level_label) {
-  $level_term = get_term_by('slug', $level_slug, 'level_tax');
-
-  if (!$level_term || is_wp_error($level_term)) {
-    continue;
-  }
-
-  $level_url = get_term_link($level_term);
-
-  if (is_wp_error($level_url)) {
-    continue;
-  }
-
-  $level_links[] = [
-    'label' => $level_label,
-    'slug' => $level_slug,
-    'url' => $level_url,
-  ];
-}
-
 $level_slug = $is_level_term ? $current_term->slug : '';
+$level_label = spanishnova_level_label($level_slug) ?: ($is_level_term ? $current_term->name : 'Learning levels');
 
 $level_order = array_keys($level_slugs);
 $level_position = array_search($level_slug, $level_order, true);
@@ -248,7 +222,7 @@ unset($level_module);
 <main class="level-route-page starter-level-page">
   <section class="panel starter-level-hero">
     <p class="level-route-eyebrow">Learning level</p>
-    <h1><?php single_term_title(); ?></h1>
+    <h1><?php echo esc_html($level_label); ?></h1>
     <?php if (term_description()) : ?>
       <div class="level-route-description">
         <?php echo wp_kses_post(term_description()); ?>
@@ -276,7 +250,7 @@ unset($level_module);
   <section class="starter-modules" aria-labelledby="level-modules-title">
     <div class="starter-section-heading">
       <div>
-        <p class="level-route-eyebrow"><?php single_term_title(); ?> curriculum</p>
+        <p class="level-route-eyebrow"><?php echo esc_html($level_label); ?> curriculum</p>
         <h2 id="level-modules-title">Modules and lessons</h2>
       </div>
       <?php if ($level_lesson_total > 0) : ?>
@@ -287,10 +261,10 @@ unset($level_module);
     <?php if (!empty($level_modules)) : ?>
       <div class="starter-module-list">
         <?php foreach ($level_modules as $level_module) : ?>
-          <section class="starter-module">
+          <section class="starter-module"<?php if (!empty($level_module['number'])) : ?> id="sn-module-<?php echo esc_attr($level_module['number']); ?>"<?php endif; ?>>
             <header class="starter-module-heading">
               <div class="sn-module-heading-copy">
-                <p class="starter-module-kicker">Module <?php echo esc_html($level_module['number'] ?? ''); ?> · <?php single_term_title(); ?></p>
+                <p class="starter-module-kicker">Module <?php echo esc_html($level_module['number'] ?? ''); ?> · <?php echo esc_html($level_label); ?></p>
                 <h3><?php echo esc_html($level_module['label']); ?></h3>
                 <?php if (isset($level_module['units'])) : ?>
                   <p class="sn-module-meta"><?php echo esc_html(count($level_module['units'])); ?> units · <?php echo esc_html($level_module['total']); ?> lessons</p>
@@ -304,7 +278,7 @@ unset($level_module);
             <?php if (isset($level_module['units'])) : ?>
               <div class="sn-unit-list">
                 <?php foreach ($level_module['units'] as $unit) : ?>
-                  <details class="sn-unit" open>
+                  <details class="sn-unit" id="sn-module-<?php echo esc_attr($level_module['number']); ?>-unit-<?php echo esc_attr($unit['number']); ?>" open>
                     <summary class="sn-unit-summary">
                       <span class="sn-unit-number"><?php echo esc_html(str_pad((string)$unit['number'], 2, '0', STR_PAD_LEFT)); ?></span>
                       <span class="sn-unit-info"><strong><?php echo esc_html($unit['title']); ?></strong><span><?php echo esc_html($unit['total']); ?> lessons</span></span>

@@ -103,14 +103,15 @@ function sn_curriculum_index() {
     }
     foreach(spanishnova_level_curriculum() as $level=>$modules) {
         $index[$level]=[];
-        foreach($modules as $module) foreach($module['units'] as $unit) foreach($unit['lessons'] as $entry) {
+        foreach($modules as $module) foreach($module['units'] as $unit_index=>$unit) foreach($unit['lessons'] as $entry) {
             $type=$types[strtolower(trim($entry['type']))]??'';$slug=trim($entry['slug']??'');$id=0;
             if($type&&$slug!=='') $id=$slugs[$type.':'.$slug]??0;
             elseif($type&&empty($entry['linked_vocabulary'])) {
                 $key=$type.':'.sanitize_title($entry['title']);
                 $id=$slugs[$key]??(count($titles[$key]??[])===1?$titles[$key][0]:0);
             }
-            if($id)$index[$level][]=['id'=>$id,'module'=>$module['number'],'unit'=>$unit['title']];
+            if($id)$index[$level][]=['id'=>$id,'module'=>$module['number'],'module_label'=>$module['label'],
+                'unit'=>$unit['title'],'unit_number'=>$unit_index+1];
         }
     }
     return $index;
@@ -122,12 +123,15 @@ function sn_lesson_route($id) {
     $key = get_current_blog_id() . ':' . get_option('sn_public_index_generation', '0') . ':' . $id;
     if (isset($memo[$key])) return $memo[$key];$levels=wp_get_object_terms($id,'level_tax',['fields'=>'slugs']);if(is_wp_error($levels))$levels=[];
     $routes=sn_curriculum_index();
-    foreach(array_intersect_key($routes,array_flip($levels))+$routes as $rows) foreach($rows as $i=>$row) if($row['id']===$id) {
+    foreach(array_intersect_key($routes,array_flip($levels))+$routes as $level=>$rows) foreach($rows as $i=>$row) if($row['id']===$id) {
         $prev=0;$next=0;$related=[];
         for($j=$i-1;$j>=0;$j--)if($rows[$j]['id']!==$id){$prev=$rows[$j]['id'];break;}
         for($j=$i+1;$j<count($rows);$j++)if($rows[$j]['id']!==$id){$next=$rows[$j]['id'];break;}
         foreach($rows as $peer)if($peer['module']===$row['module']&&$peer['unit']===$row['unit']&&$peer['id']!==$id)$related[]=$peer['id'];
-        return $memo[$key] = ['previous'=>$prev,'next'=>$next,'related'=>array_values(array_unique($related))];
+        return $memo[$key] = ['previous'=>$prev,'next'=>$next,'related'=>array_values(array_unique($related)),
+            'level'=>$level,'module'=>$row['module'],'module_label'=>$row['module_label'],
+            'unit'=>$row['unit'],'unit_number'=>$row['unit_number'],
+            'next_level'=>$next ? '' : spanishnova_next_level_slug($level)];
     }
     $args=['post_type'=>get_post_type($id),'post_status'=>'publish','has_password'=>false,'numberposts'=>-1,'fields'=>'ids','orderby'=>'title','order'=>'ASC'];
     if($levels)$args['tax_query']=[['taxonomy'=>'level_tax','field'=>'slug','terms'=>$levels]];
@@ -169,10 +173,12 @@ function sn_assigned_lesson_practice($grammar_id) {
 
 function sn_render_lesson_navigation($id) {
     $route=sn_lesson_route($id);
-    if(!$route['previous']&&!$route['next'])return;
+    $next_level = !empty($route['next_level']) ? (spanishnova_learning_level_links()[$route['next_level']] ?? null) : null;
+    if(!$route['previous']&&!$route['next']&&!$next_level)return;
     echo '<nav class="sn-lesson-navigation" aria-label="Continue learning">';
     if($route['previous'])echo '<a rel="prev" href="'.esc_url(get_permalink($route['previous'])).'"><small>← Previous lesson</small><strong>'.esc_html(get_the_title($route['previous'])).'</strong></a>';
     if($route['next'])echo '<a rel="next" href="'.esc_url(get_permalink($route['next'])).'"><small>Next lesson →</small><strong>'.esc_html(get_the_title($route['next'])).'</strong></a>';
+    elseif($next_level)echo '<a rel="next" class="sn-next-level-link" href="'.esc_url($next_level['url']).'"><small>Next level →</small><strong>'.esc_html($next_level['label']).'</strong></a>';
     echo '</nav>';
 }
 function sn_lesson_audio_url($id){return esc_url_raw(get_post_meta($id,'_spanishnova_audio_url',true)?:get_post_meta($id,'_sn_lesson_audio_url',true),['http','https']);}
