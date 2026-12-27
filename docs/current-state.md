@@ -303,3 +303,8 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - B1 now has seven modules and fourteen units: Past habits; Stories; Object pronouns; Experiences and changes; The future; Advice; Opinions. All lessons are kept; slugs, lesson identifiers and lesson text are unchanged.
 - `imperfecto-irregular-verbos-accion` teaches ser, ir and ver, so it follows `imperfecto-ser-ir-ver` in Irregular verbs. Its title says "irregular action verbs"; the title is unchanged and pending review.
 - The future is taught before the conditional.
+
+## B2 module sequence (2026-12-27)
+
+- B2 now has seven modules and twelve units: Describing people; Hopes and requests; Reactions and opinions; Searches and plans; Instructions and complaints; Different outcomes; Reporting. All lessons are kept as published; titles, slugs, lesson identifiers and lesson text are unchanged.
+- The imperfect subjunctive and hypothetical situations now come before reported speech.
