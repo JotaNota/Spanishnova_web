@@ -103,6 +103,8 @@ Content draft agents exist under `docs/content-system/agents/`.
 
 ### Content system
 
+- Readings are an independent collection of engaging Spanish texts about culture, history, science and everyday life. Eight exercise-style entries were removed from the level curriculum; the four generated posts were removed from the active reading inventory and batch import selections. Source files remain available for recovery; WordPress deletion is handled by the site owner.
+
 Lightweight Markdown content templates exist for:
 
 - Grammar

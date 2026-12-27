@@ -29,7 +29,7 @@ SELECTED = {
                       "b1-podcast-experiences-abroad", "b1-conversation-have-you-ever",
                       "what-would-you-do", "b1-conversation-talk-about-your-future-plans",
                       "b1-podcast-two-sides-of-a-discussion", "defend-an-opinion"],
-    "readings": ["unexpected-experience-reading"],
+    "readings": [],
 }
 ROADMAP_NAMES = {"vocabulary": "vocabulary", "grammar": "grammar", "practice": "practice",
                  "conversations": "conversation", "readings": "reading"}
