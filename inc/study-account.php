@@ -42,7 +42,7 @@ function sn_account_study($uid){
     foreach(is_array($raw)?$raw:[] as $id=>$record){
         $id=absint($id);$post=get_post($id);
         if(!$post||$post->post_status!=='publish'||$post->post_password||!in_array($post->post_type,spanishnova_lesson_types(),true)||!is_array($record))continue;
-        $items[$id]=['title'=>sn_study_plain_title($id),'url'=>get_permalink($id),'saved'=>!empty($record['saved']),'completed'=>!empty($record['completed']),'visited'=>(int)($record['visited']??0)];
+        $items[$id]=['title'=>sn_study_plain_title($id),'type'=>$post->post_type,'url'=>get_permalink($id),'saved'=>!empty($record['saved']),'completed'=>!empty($record['completed']),'visited'=>(int)($record['visited']??0)];
     }
     return ['lessons'=>(object)$items];
 }
@@ -115,12 +115,12 @@ function sn_public_lesson_directory(){
         foreach($posts as $post){
             if($post->post_status!=='publish'||$post->post_password!=='')continue;
             $url=get_permalink($post);
-            if($url)$lessons[$post->ID]=['title'=>sn_study_plain_title($post),'url'=>esc_url_raw($url)];
+            if($url)$lessons[$post->ID]=['title'=>sn_study_plain_title($post),'type'=>$post->post_type,'url'=>esc_url_raw($url)];
         }
         return $lessons;
     };
     // Share the public-content generation used by menu/catalog; bound freshness at 15 minutes.
-    $version='v3:'.floor(time()/(15*MINUTE_IN_SECONDS)).':'.get_option('permalink_structure').':'.home_url('/');
+    $version='v4:'.floor(time()/(15*MINUTE_IN_SECONDS)).':'.get_option('permalink_structure').':'.home_url('/');
     $lessons=function_exists('sn_public_index_cached')?sn_public_index_cached('study-directory',$version,$build):$build();
     return rest_ensure_response(['lessons'=>(object)$lessons]);
 }

@@ -69,8 +69,8 @@ get_header();
           <button type="button" role="tab" id="sn-tab-completed" aria-controls="sn-panel-completed" aria-selected="false">Completed <span data-sn-count="completed"></span></button>
         </div>
         <?php if ($study_levels) : ?><div class="sn-study-panel" role="tabpanel" id="sn-panel-levels" aria-labelledby="sn-tab-levels"><?php sn_render_study_levels($study_levels); ?></div><?php endif; ?>
-        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-saved" aria-labelledby="sn-tab-saved"<?php if ($study_levels) echo ' hidden'; ?>><ul data-sn-list="saved"></ul></div>
-        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-completed" aria-labelledby="sn-tab-completed" hidden><ul data-sn-list="completed"></ul></div>
+        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-saved" aria-labelledby="sn-tab-saved"<?php if ($study_levels) echo ' hidden'; ?>><?php sn_render_study_list_tools('saved'); ?><div data-sn-list="saved"></div></div>
+        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-completed" aria-labelledby="sn-tab-completed" hidden><?php sn_render_study_list_tools('completed'); ?><div data-sn-list="completed"></div></div>
         <div class="sn-study-footer">
           <?php if ($signed_in) : ?>
             <span><?php echo esc_html(wp_get_current_user()->display_name); ?></span>

@@ -31,7 +31,7 @@ const history={lessons:{
  '1':{title:'old title',url:'/old',saved:true,visited:30},
  '2':{title:'Old &#8211; title &amp; notes',url:'/missing',completed:true,visited:20},
 }};
-const directory={lessons:{'1':{title:'New – title',url:'https://example.test/current'}},fetchedAt:Date.now()};
+const directory={lessons:{'1':{title:'New – title',url:'https://example.test/current',type:'grammar'}},fetchedAt:Date.now()};
 const document={querySelector:s=>s==='[data-sn-study]'?study:null,
   querySelectorAll:()=>[],createElement:element,addEventListener(){}};
 vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
@@ -40,11 +40,15 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
   localStorage:{getItem:()=>JSON.stringify(history),setItem(){throw Error('History modified');}},
   sessionStorage:{getItem:()=>JSON.stringify(directory)}
 });
-assert.equal(lists.saved.children[0].children[0].textContent,'New – title');
-assert.equal(lists.saved.children[0].children[0].href,'https://example.test/current');
-assert.equal(lists.completed.children[0].children[0].textContent,'Old – title & notes');
-assert.equal(lists.completed.children[0].children[0].tag,'span');
-assert.equal(lists.completed.children[0].children[1].textContent,'Unavailable');
+// list > group > [summary, ul] > li
+const row=list=>list.children[0].children[1].children[0];
+assert.equal(row(lists.saved).children[0].textContent,'New – title');
+assert.equal(row(lists.saved).children[0].href,'https://example.test/current');
+assert.equal(lists.saved.children[0].children[0].children[0].textContent,'Grammar');
+assert.equal(row(lists.completed).children[0].textContent,'Old – title & notes');
+assert.equal(row(lists.completed).children[0].tag,'span');
+assert.equal(row(lists.completed).children[1].textContent,'Unavailable');
+assert.equal(lists.completed.children[0].children[0].children[0].textContent,'Other');
 assert.equal(counts.saved.textContent,'(1)');
 assert.equal(counts.completed.textContent,'(1)');
 """
@@ -116,7 +120,7 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("html_entity_decode(wp_strip_all_tags(get_the_title($post))", php)
         self.assertIn("'title'=>sn_study_plain_title($post)", php)
         self.assertIn("'title'=>sn_study_plain_title($id)", php)
-        self.assertIn("$version='v3:", php)
+        self.assertIn("$version='v4:", php)
         markup = (ROOT / "page-study-tools.php").read_text(encoding="utf-8")
         css = (ROOT / "assets/css/engagement.css").read_text(encoding="utf-8")
         self.assertEqual(markup.count('role="tabpanel"'), 3)

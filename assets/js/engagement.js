@@ -11,7 +11,7 @@
   const KEY = 'spanishnova.study.v1';
   // Account synchronization remains disabled unless explicitly enabled server-side.
   const account=window.snStudyAccount||null;let remote=account?.initial||{lessons:{}};
-  const DIRECTORY_KEY = 'spanishnova.lesson-directory.v2';
+  const DIRECTORY_KEY = 'spanishnova.lesson-directory.v3';
   const DIRECTORY_TTL = 60 * 1000;
   let directory=null,directoryPromise=null,directoryError=false,directoryFetchedAt=0;
   let refreshStudy=()=>{};
@@ -55,7 +55,7 @@
     if (!item) return null;
     const current = account ? item : directory?.[id];
     const url = current && safeUrl(current.url);
-    return url ? { title: current.title || 'Lesson', url } : null;
+    return url ? { title: current.title || 'Lesson', url, type: current.type } : null;
   }
   function ensureDirectory() {
     if (account || directoryPromise || directoryError) return;
@@ -185,41 +185,107 @@
       for (const kind of ['saved','completed']) {
         const list = study.querySelector('[data-sn-list="' + kind + '"]');
         const items = data.filter(([,v])=>v[kind]);
-        list.replaceChildren();
         const count = study.querySelector('[data-sn-count="' + kind + '"]');
         if (count) count.textContent = '(' + items.length + ')';
-        if (!items.length) {
-          const li = document.createElement('li'); li.className = 'sn-study-empty'; li.textContent = 'No lessons yet.'; list.append(li);
-        }
-        items.forEach(([id, item]) => {
-          const row = document.createElement('li');
-          const current = resolveLesson(id, item);
-          const label = document.createElement(current ? 'a' : 'span');
-          label.textContent = current?.title || storedTitle(item.title) || 'Lesson';
-          if (current) label.href = current.url;
-          row.append(label);
-          if (!current && (directory || account)) {
-            const unavailable = document.createElement('span');
-            unavailable.className = 'sn-study-unavailable';
-            unavailable.textContent = 'Unavailable';
-            row.append(unavailable);
-          }
-          if (kind !== 'recent') {
-            const remove = document.createElement('button');
-            remove.type = 'button'; remove.textContent = 'Remove';
-            remove.setAttribute('aria-label', 'Remove ' + label.textContent + ' from ' + kind);
-            remove.addEventListener('click',async()=>{
-              if(account){remove.disabled=true;if(!await accountUpdate(kind,id,false)){remove.disabled=false;status.textContent='Unable to save changes.';return;}renderStudy();return;}
-              const store = load();
-              if (store.lessons[id]) store.lessons[id][kind] = false;
-              if (!persist(prune(store))) { status.textContent = 'Unable to save changes.'; return; }
-              renderStudy();
-            });
-            row.append(remove);
-          }
-          list.append(row);
-        });
+        renderList(kind, list, items);
       }
+    }
+    // Course lessons are grouped by level and extra material by type; the newest visit comes first.
+    const LIST_LIMIT = 5;
+    const TYPES = {grammar:'Grammar',vocabulary:'Vocabulary',readings:'Readings',conversations:'Conversations',practice:'Practice',resource:'Resources'};
+    const plain = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const courseLevels = [...document.querySelectorAll('.sn-study-level')].map(level => ({
+      label: level.querySelector('summary strong').textContent,
+      ids: new Set(level.querySelector('[data-sn-progress-ids]').dataset.snProgressIds.split(','))
+    }));
+    const views = {};
+    for (const kind of ['saved','completed']) {
+      const tools = study.querySelector('[data-sn-list-tools="' + kind + '"]');
+      const view = views[kind] = {tools, filter: 'all', query: '', open: new Map(), all: new Set()};
+      if (!tools) continue;
+      for (const button of tools.querySelectorAll('[data-sn-filter]')) button.addEventListener('click', () => { view.filter = button.dataset.snFilter; renderStudy(); });
+      tools.querySelector('[data-sn-list-search]').addEventListener('input', event => { view.query = plain(event.target.value.trim()); renderStudy(); });
+    }
+    function renderList(kind, list, items) {
+      const view = views[kind];
+      const rows = items.map(([id, item]) => {
+        const current = resolveLesson(id, item);
+        const level = courseLevels.findIndex(entry => entry.ids.has(id));
+        return {id, current, title: current?.title || storedTitle(item.title) || 'Lesson', course: level !== -1,
+          group: level !== -1 ? courseLevels[level].label : TYPES[current?.type] || 'Other',
+          order: level !== -1 ? level : 100 + (Object.keys(TYPES).indexOf(current?.type) + 1 || 50)};
+      });
+      if (view.tools) {
+        view.tools.hidden = !rows.length;
+        const totals = {all: rows.length, course: rows.filter(row => row.course).length};
+        totals.extra = totals.all - totals.course;
+        for (const button of view.tools.querySelectorAll('[data-sn-filter]')) {
+          button.setAttribute('aria-pressed', String(button.dataset.snFilter === view.filter));
+          button.querySelector('span').textContent = totals[button.dataset.snFilter];
+        }
+      }
+      const shown = rows.filter(row => (view.filter === 'all' || row.course === (view.filter === 'course')) && (!view.query || plain(row.title).includes(view.query)));
+      list.replaceChildren();
+      if (!shown.length) {
+        const empty = document.createElement('p'); empty.className = 'sn-study-empty';
+        empty.textContent = rows.length ? 'No lessons match.' : 'No lessons yet.'; list.append(empty);
+        return;
+      }
+      const groups = new Map();
+      for (const row of shown) { if (!groups.has(row.group)) groups.set(row.group, []); groups.get(row.group).push(row); }
+      // The group with the newest lesson starts open; the learner's own choice wins afterwards.
+      const newest = shown[0].group;
+      [...groups].sort((a, b) => a[1][0].order - b[1][0].order).forEach(([label, entries]) => {
+        const group = document.createElement('details'), summary = document.createElement('summary');
+        const name = document.createElement('strong'), total = document.createElement('span'), ul = document.createElement('ul');
+        group.className = 'sn-list-group';
+        name.textContent = label; total.textContent = entries.length;
+        summary.append(name, total);
+        group.open = view.query ? true : view.open.has(label) ? view.open.get(label) : label === newest;
+        summary.addEventListener('click', () => { if (!view.query) view.open.set(label, !group.open); });
+        const nodes = entries.map(row => renderRow(kind, row));
+        ul.append(...nodes);
+        group.append(summary, ul);
+        if (nodes.length > LIST_LIMIT && !view.query && !view.all.has(label)) {
+          const hidden = nodes.slice(LIST_LIMIT);
+          hidden.forEach(node => { node.hidden = true; });
+          const more = document.createElement('button');
+          more.type = 'button'; more.className = 'sn-list-more'; more.textContent = 'Show all ' + nodes.length;
+          more.addEventListener('click', () => {
+            view.all.add(label);
+            hidden.forEach(node => { node.hidden = false; });
+            more.remove();
+            hidden[0].querySelector('a,button')?.focus();
+          });
+          group.append(more);
+        }
+        list.append(group);
+      });
+    }
+    function renderRow(kind, {id, current, title}) {
+      const row = document.createElement('li');
+      const label = document.createElement(current ? 'a' : 'span');
+      label.textContent = title;
+      if (current) label.href = current.url;
+      row.append(label);
+      if (!current && (directory || account)) {
+        const unavailable = document.createElement('span');
+        unavailable.className = 'sn-study-unavailable';
+        unavailable.textContent = 'Unavailable';
+        row.append(unavailable);
+      }
+      const remove = document.createElement('button');
+      remove.type = 'button'; remove.textContent = 'Remove';
+      remove.setAttribute('aria-label', 'Remove ' + title + ' from ' + kind);
+      remove.addEventListener('click',async()=>{
+        if(account){remove.disabled=true;if(!await accountUpdate(kind,id,false)){remove.disabled=false;status.textContent='Unable to save changes.';return;}renderStudy();return;}
+        const store = load();
+        if (store.lessons[id]) store.lessons[id][kind] = false;
+        if (!persist(prune(store))) { status.textContent = 'Unable to save changes.'; return; }
+        renderStudy(); refreshProgress();
+      });
+      row.append(remove);
+      return row;
     }
     refreshStudy = renderStudy;
     renderStudy();

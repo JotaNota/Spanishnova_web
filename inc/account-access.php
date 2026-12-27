@@ -173,3 +173,12 @@ function sn_render_study_levels($levels) {
         echo '</ul></details>';
     }
 }
+
+/** Filter and search for Saved and Completed; shown by the script when there are lessons. */
+function sn_render_study_list_tools($kind) {
+    echo '<div class="sn-list-tools" data-sn-list-tools="' . esc_attr($kind) . '" hidden><div role="group" aria-label="Filter lessons">';
+    foreach (['all' => 'All', 'course' => 'Course', 'extra' => 'Extra'] as $value => $label) {
+        echo '<button type="button" data-sn-filter="' . esc_attr($value) . '" aria-pressed="' . ($value === 'all' ? 'true' : 'false') . '">' . esc_html($label) . ' <span></span></button>';
+    }
+    echo '</div><input type="search" data-sn-list-search placeholder="Search lessons..." aria-label="' . esc_attr('Search ' . $kind . ' lessons') . '"></div>';
+}
