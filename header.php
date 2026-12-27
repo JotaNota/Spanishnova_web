@@ -154,6 +154,12 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     </div>
 
     <div class="top-actions">
+      <?php if (sn_study_accounts_enabled() && !is_user_logged_in()) : ?>
+        <a href="<?php echo esc_url(wp_login_url(spanishnova_tool('my-study'))); ?>">Sign in</a>
+        <?php if (sn_study_registration_open()) : ?>
+          <a class="sn-register-action" href="<?php echo esc_url(wp_registration_url()); ?>">Register</a>
+        <?php endif; ?>
+      <?php endif; ?>
       <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
       <a class="sn-primary-action" href="<?php echo esc_url(spanishnova_classes_url()); ?>">Classes</a>
       <a href="<?php echo $sn_home_link('/donations/'); ?>">Donate</a>

@@ -178,6 +178,13 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("sn_study_registration_open() && shortcode_exists('nextend_social_login')", markup)
         self.assertIn('nextend_social_login provider="google"', markup)
         self.assertIn("Your guest progress stays in this browser", markup)
+        header = (ROOT / "header.php").read_text(encoding="utf-8")
+        self.assertIn("sn_study_accounts_enabled() && !is_user_logged_in()", header)
+        self.assertIn("if (sn_study_registration_open())", header)
+        self.assertIn("wp_login_url(spanishnova_tool('my-study'))", header)
+        self.assertIn("wp_registration_url()", header)
+        self.assertIn(">Sign in</a>", header)
+        self.assertIn(">Register</a>", header)
 
     def test_reviewed_titles_match_roadmaps_and_are_guarded(self):
         rows = json.loads((ROOT / "scripts/spanishnova_upload/study_title_revisions.json").read_text(encoding="utf-8"))
