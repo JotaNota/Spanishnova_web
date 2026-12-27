@@ -165,6 +165,8 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
           <summary aria-label="<?php echo esc_attr('Account: ' . $sn_user_name); ?>"><?php echo esc_html(mb_strtoupper(mb_substr($sn_user_name, 0, 1))); ?></summary>
           <div>
             <span><?php echo esc_html($sn_user_name); ?></span>
+            <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
+            <a href="<?php echo esc_url(spanishnova_tool('profile')); ?>">Profile</a>
             <a href="<?php echo esc_url(wp_logout_url(spanishnova_tool('my-study'))); ?>">Sign out</a>
           </div>
         </details>

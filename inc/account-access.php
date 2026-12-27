@@ -41,7 +41,8 @@ function sn_account_handle_signin() {
     if ($failures >= 10) sn_account_redirect('too-many');
     $user = wp_signon([
         'user_login' => trim(spanishnova_form_value('email')),
-        'user_password' => spanishnova_form_value('password'),
+        // WordPress stores and checks passwords as submitted, still slashed.
+        'user_password' => is_string($_POST['password'] ?? null) ? $_POST['password'] : '',
         'remember' => spanishnova_form_value('remember') === '1',
     ]);
     if (is_wp_error($user)) {
@@ -87,7 +88,7 @@ function sn_account_handle_register() {
         wp_delete_user($id);
         sn_account_redirect('mail-error', 'create');
     }
-    wp_update_user(['ID' => $id, 'nickname' => $name]);
+    wp_update_user(['ID' => $id, 'nickname' => wp_slash($name)]);
     sn_account_redirect('check-email');
 }
 add_action('admin_post_nopriv_sn_account_register', 'sn_account_handle_register');

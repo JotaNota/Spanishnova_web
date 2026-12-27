@@ -326,3 +326,5 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Saved and Completed separate course lessons (grouped by level) from extra material (grouped by content type), with a filter, a search and five lessons per group before Show all. The most recently opened lesson comes first.
 - The sign-in page offers Sign in and Create account together. Email registration works when study accounts are on, always as Subscriber, and no longer depends on the WordPress Membership setting.
 - My study opens with all levels and groups folded. Change password and Clear history are no longer shown there.
+- The account menu links to My study and Profile. Profile (`/?sn_tool=profile`, `inc/account-profile.php`) changes the public name and password; the email is read-only.
+- Account emails (new account, password reset, password changed) use SpanishNova wording and sender (`inc/account-emails.php`). They do not depend on the hosting; production still needs an SMTP service.

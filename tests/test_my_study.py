@@ -182,6 +182,10 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("wp_signon(", access)
         self.assertIn("add_filter('pre_option_default_role', $role)", access)
         self.assertIn("return 'subscriber';", access)
+        profile = (ROOT / "inc/account-profile.php").read_text(encoding="utf-8")
+        self.assertIn("'sn_profile_nonce'), 'sn_profile')", profile)
+        self.assertIn("wp_check_password($current, $user->user_pass", profile)
+        self.assertNotIn("$_POST['ID']", profile)
         self.assertIn("register_new_user(", access)
         self.assertIn("if (!sn_study_registration_open()", access)
         for action in ("signin", "register"):

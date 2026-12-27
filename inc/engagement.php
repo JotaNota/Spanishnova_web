@@ -10,7 +10,7 @@ function spanishnova_tool($tool, $args = []) {
 function spanishnova_active_tool() {
     $raw = $_GET['sn_tool'] ?? '';
     $tool = is_string($raw) ? sanitize_key(wp_unslash($raw)) : '';
-    if (!in_array($tool, ['level-test', 'my-study', 'account', 'newsletter'], true)) return '';
+    if (!in_array($tool, ['level-test', 'my-study', 'account', 'profile', 'newsletter'], true)) return '';
 
     // The public tools live at the site's home URL only. Never mask another route or a 404.
     $request = isset($_SERVER['REQUEST_URI']) && is_string($_SERVER['REQUEST_URI'])
@@ -31,7 +31,7 @@ add_filter('template_include', function ($template) {
     return get_template_directory() . '/page-study-tools.php';
 });
 add_filter('pre_get_document_title', function ($title) {
-    $titles = ['level-test'=>'Free Spanish level test', 'my-study'=>'My study', 'account'=>'Your account', 'newsletter'=>'SpanishNova newsletter'];
+    $titles = ['level-test'=>'Free Spanish level test', 'my-study'=>'My study', 'account'=>'Your account', 'profile'=>'Profile', 'newsletter'=>'SpanishNova newsletter'];
     $tool = spanishnova_active_tool();
     return $tool ? $titles[$tool] . ' | ' . get_bloginfo('name') : $title;
 });

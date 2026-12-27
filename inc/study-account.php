@@ -22,7 +22,7 @@ add_action('admin_init',function(){
 });
 /** Account payloads must not be cached or shared between signed-in users. */
 add_action('template_redirect',function(){
-    if(sn_study_accounts_enabled() && (is_user_logged_in() || in_array(spanishnova_active_tool(),['my-study','account'],true))){
+    if(sn_study_accounts_enabled() && (is_user_logged_in() || in_array(spanishnova_active_tool(),['my-study','account','profile'],true))){
         if(!defined('DONOTCACHEPAGE'))define('DONOTCACHEPAGE',true);
         nocache_headers();
     }

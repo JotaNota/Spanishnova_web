@@ -335,3 +335,5 @@
 .sn-tools-panel [data-sn-study] .sn-list-more:not([data-sn-clear-study]):not([data-sn-clear-history]){margin:0 0 12px 18px;color:var(--sn-action,#b94f21);font-size:14px}
 .sn-study-card .sn-study-empty{color:var(--sn-muted,#6b635b);font-size:14px}
 @media(max-width:600px){.sn-tools-panel .sn-list-tools input[type=search]{flex:1 1 100%}}
+.sn-account h2{margin:32px 0 14px;padding-top:24px;border-top:1px solid var(--sn-border,#e2d3c1)}
+.sn-account-form input[readonly]{background:#f6f1ea;color:var(--sn-muted,#6b635b)}

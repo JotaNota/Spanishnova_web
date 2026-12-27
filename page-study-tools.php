@@ -44,6 +44,8 @@ get_header();
       </form>
     <?php elseif ($tool === 'account') : ?>
       <?php sn_render_account_page(); ?>
+    <?php elseif ($tool === 'profile') : ?>
+      <?php sn_render_profile_page(); ?>
     <?php elseif ($tool === 'my-study') : ?>
       <h1>My study</h1>
       <?php $signed_in = sn_study_accounts_enabled() && is_user_logged_in(); ?>
