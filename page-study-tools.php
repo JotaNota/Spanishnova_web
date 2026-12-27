@@ -55,10 +55,7 @@ get_header();
         </div>
         <div class="sn-study-footer">
           <a class="sn-study-browse" href="<?php echo esc_url(home_url('/')); ?>">Browse SpanishNova →</a>
-          <div class="sn-study-footer-actions">
-            <button type="button" data-sn-clear-history hidden>Clear history</button>
-            <button type="button" data-sn-clear-study hidden>Clear all study data</button>
-          </div>
+          <button type="button" data-sn-clear-history hidden>Clear history</button>
         </div>
       </div>
       <noscript><p>Enable JavaScript to view your study data.</p></noscript>

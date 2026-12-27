@@ -62,11 +62,10 @@ function element(){
 }
 const lists={saved:element(),completed:element()};
 const counts={saved:element(),completed:element()};
-const clear=element(),clearHistory=element(),status=element(),resume=element(),resumeLink=element();
+const clearHistory=element(),status=element(),resume=element(),resumeLink=element();
 resume.querySelector=()=>resumeLink;
 const study={querySelector(s){
   if(s==='[data-sn-study-status]')return status;
-  if(s==='[data-sn-clear-study]')return clear;
   if(s==='[data-sn-clear-history]')return clearHistory;
   const match=s.match(/data-sn-(list|count)="([^"]+)"/);
   return match?(match[1]==='list'?lists:counts)[match[2]]:null;
@@ -108,10 +107,6 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
   assert.equal(clearHistory.disabled,true);
   assert.equal(counts.saved.textContent,'(2)');
   assert.equal(counts.completed.textContent,'(2)');
-  await clear.handlers.click();
-  assert.equal(state,null);
-  assert.equal(counts.saved.textContent,'(0)');
-  assert.equal(counts.completed.textContent,'(0)');
 })().catch(e=>{console.error(e);process.exitCode=1;});
 """
         subprocess.run(["node", "-e", script], cwd=ROOT, check=True, capture_output=True, text=True)
@@ -127,7 +122,8 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertEqual(markup.count('class="sn-study-card'), 2)
         self.assertNotIn('data-sn-list="recent"', markup)
         self.assertIn('data-sn-resume-link', markup)
-        self.assertIn('data-sn-clear-history', markup)
+        self.assertEqual(markup.count('data-sn-clear-history'), 1)
+        self.assertNotIn('data-sn-clear-study', markup)
         self.assertIn("grid-template-columns:repeat(2,minmax(0,1fr))", css)
         self.assertIn(".sn-study-grid{grid-template-columns:minmax(0,1fr)", css)
 

@@ -258,7 +258,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 ## Pre-release functional QA, SEO and performance corrections (2026-12-25)
 
-- My study shows saved and completed lessons, with a single Continue learning link to the most recent available unfinished lesson instead of a visit history list. Clear history removes visits without deleting saved/completed lessons; Clear all study data resets all three.
+- My study shows saved and completed lessons, with a single Continue learning link to the most recent available unfinished lesson instead of a visit history list. Clear history is the single reset button and removes visits without deleting saved/completed lessons; individual lessons can be removed from their lists.
 - Study is local to the browser by default. Account synchronization code is retained behind an explicit disabled-by-default feature flag; the public study page no longer promotes registration/sign-in for launch. Existing user metadata is not deleted. WordPress's own registration setting remains a deployment check.
 - Saved/recent lesson links are resolved against a public directory of published, unprotected lessons; browser study history is not sent to that directory. Unavailable records and failures retain a recovery path. Exercise comparisons normalize Unicode NFC without removing accents, and contact has a non-JavaScript fallback.
 - Catalog returns a fragment for live filtering and cancels stale requests, preserves the public GET URLs, loads full post bodies for the visible page only, and distinguishes out-of-range pages from empty searches. Header and curriculum rely on compact, versioned public indexes; level roadmaps remain expanded and all curricular CSVs are unchanged.

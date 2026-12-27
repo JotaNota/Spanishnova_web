@@ -172,7 +172,7 @@
     const clear = study.querySelector('[data-sn-clear-study]');
     const clearHistory = study.querySelector('[data-sn-clear-history]');
     const linkStatus = study.querySelector('[data-sn-study-link-status]');
-    clear.hidden = false;
+    if (clear) clear.hidden = false;
     if (clearHistory) clearHistory.hidden = false;
     let clearingHistory = false;
     function renderStudy() {
@@ -242,7 +242,7 @@
       refreshProgress();
       status.textContent = ok ? 'History cleared. Saved and completed lessons kept.' : 'Unable to clear history.';
     });
-    clear.addEventListener('click',async()=>{
+    if (clear) clear.addEventListener('click',async()=>{
       if(!window.confirm(account?'Clear study data from your account?':'Clear your saved, completed and recent lessons in this browser?'))return;
       if(account){clear.disabled=true;const ok=await accountUpdate('clear');clear.disabled=false;status.textContent=ok?'Study data cleared.':'Unable to clear study data.';if(ok)renderStudy();return;}
       try { localStorage.removeItem(KEY); renderStudy(); refreshProgress(); status.textContent = 'Study data cleared.'; }

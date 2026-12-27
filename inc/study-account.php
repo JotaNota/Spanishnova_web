@@ -46,7 +46,7 @@ add_action('wp_ajax_sn_study_update',function(){
 });
 add_action('admin_init',function(){
     if(function_exists('wp_add_privacy_policy_content')){
-        $message='Study activity is stored in your browser. My study can clear recent visits separately or clear all saved lessons, completion and recent visits. A public lesson directory checks which lessons are still available; it does not receive your study history.';
+        $message='Study activity is stored in your browser. My study can clear recent visits without deleting saved and completed lessons. Saved and completed lessons can be removed from their lists. A public lesson directory checks which lessons are still available; it does not receive your study history.';
         if(sn_study_accounts_enabled())$message.=' Signed-in study activity is stored in account metadata.';
         wp_add_privacy_policy_content('SpanishNova Study',$message);
     }
