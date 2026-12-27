@@ -292,3 +292,14 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - A1 now has five modules and nine units: Identity; Places and objects; Family and duties; Likes and abilities; Plans and places. Slugs, lesson identifiers and lesson text are unchanged.
 - Everyday activities, Present progressive and its practice moved to A2 module 1, before Present vs. progressive. Their `level_tax` in WordPress is updated with `scripts/sync_lesson_levels.py`; the script has been tested with WordPress stubs only.
 - The demonstratives and possessives practice requires both structures, so it follows Possessive adjectives in module 3 and is assigned to that lesson.
+
+## A2 module sequence (2026-12-26)
+
+- A2 now has six modules and thirteen units: Daily actions; Routines; Likes and health; Plans and problems; The past; Shopping. All lessons are kept; slugs, lesson identifiers and lesson text are unchanged.
+- The past is taught in separate units: past progressive, regular preterite, reflexive verbs in the preterite, and irregular preterite in three lessons.
+
+## B1 module sequence (2026-12-27)
+
+- B1 now has seven modules and fourteen units: Past habits; Stories; Object pronouns; Experiences and changes; The future; Advice; Opinions. All lessons are kept; slugs, lesson identifiers and lesson text are unchanged.
+- `imperfecto-irregular-verbos-accion` teaches ser, ir and ver, so it follows `imperfecto-ser-ir-ver` in Irregular verbs. Its title says "irregular action verbs"; the title is unchanged and pending review.
+- The future is taught before the conditional.
