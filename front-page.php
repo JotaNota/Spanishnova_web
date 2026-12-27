@@ -62,6 +62,22 @@ if (!$sn_featured_posts) {
   wp_reset_postdata();
 }
 
+// Banner copy only: the lesson keeps its own title everywhere else.
+$sn_feature_title = static function ($id) {
+  $title = sn_study_plain_title($id);
+  $short = preg_replace('~^[^\p{L}\p{N}¿¡"“«(]+~u', '', $title);
+  $short = preg_replace('~\s*[–—|-]\s*Spanish (?:practice|grammar|vocabulary|reading|conversation|lesson)s?\s*$~iu', '', (string) $short);
+  return trim((string) $short) ?: $title;
+};
+$sn_feature_texts = [
+  'grammar' => 'Learn how it works with clear examples.',
+  'vocabulary' => 'Learn useful words for everyday situations.',
+  'readings' => 'Read a text in Spanish and build your vocabulary.',
+  'conversations' => 'Follow a conversation in everyday Spanish.',
+  'practice' => 'Put your Spanish into practice with short exercises.',
+  'resource' => 'Use this material in class or on your own.',
+];
+
 $sn_levels = spanishnova_learning_levels();
 $sn_skills = [
   ['Grammar','Structure','Verbs, tenses and sentence structures','Preterite, subjunctive, ser vs estar','grammar'],
@@ -79,11 +95,9 @@ $sn_skills = [
       <?php foreach ($sn_featured_posts as $index => $sn_post) : ?>
         <?php
           $sn_id = $sn_post->ID;
-          $sn_text = trim((string) get_the_excerpt($sn_id));
-          if (!$sn_text) {
-            $sn_text = 'Explore this SpanishNova lesson and practice your Spanish.';
-          }
-          $sn_text = wp_trim_words(wp_strip_all_tags($sn_text), 19, '…');
+          // Only an excerpt written by the editor; automatic ones repeat the title and cut lists.
+          $sn_text = has_excerpt($sn_id) ? wp_trim_words(wp_strip_all_tags(get_the_excerpt($sn_id)), 16, '…') : '';
+          $sn_text = $sn_text ?: ($sn_feature_texts[$sn_post->post_type] ?? 'Explore this lesson and practice your Spanish.');
           $sn_image = get_the_post_thumbnail($sn_id, 'large', [
             'loading' => $index === 0 ? 'eager' : 'lazy',
             'alt' => '',
@@ -92,7 +106,7 @@ $sn_skills = [
         <article class="sn-home-feature-slide" data-sn-slide <?php echo $index ? 'hidden' : ''; ?>>
           <div class="sn-home-feature-copy">
             <p class="sn-home-kicker"><?php echo $sn_has_special ? 'Featured special' : 'Featured lesson'; ?></p>
-            <h2><?php echo esc_html(get_the_title($sn_id)); ?></h2>
+            <h2><?php echo esc_html($sn_feature_title($sn_id)); ?></h2>
             <p class="sn-home-feature-desc"><?php echo esc_html($sn_text); ?></p>
             <a class="sn-home-feature-link" href="<?php echo esc_url(get_permalink($sn_id)); ?>">Explore <?php echo $sn_has_special ? 'special' : 'lesson'; ?> <span aria-hidden="true">→</span></a>
           </div>

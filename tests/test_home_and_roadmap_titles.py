@@ -16,12 +16,12 @@ class HomeAndRoadmapTests(unittest.TestCase):
         catalog = (ROOT / "template-parts/catalog.php").read_text(encoding="utf-8")
         self.assertIn("get_the_title($lesson)", catalog)
 
-    def test_carousel_copy_is_centered_without_fixed_height(self):
+    def test_carousel_copy_is_left_aligned_without_fixed_height(self):
         css = (ROOT / "assets/css/home.css").read_text(encoding="utf-8")
         self.assertRegex(css, r"\.sn-home > h1\{[^}]*margin:0 0 24px")
         stable = css.split("/* Keep a stable carousel size, without forcing a fixed-height copy panel. */", 1)[1]
         self.assertRegex(stable, r"\.sn-home \.sn-home-feature-slide,\.sn-home \.sn-home-feature-slide\[hidden\]\{[^}]*height:auto")
-        self.assertRegex(stable, r"\.sn-home \.sn-home-feature-copy\{[^}]*justify-content:center;align-items:center;text-align:center")
+        self.assertRegex(stable, r"\.sn-home \.sn-home-feature-copy\{[^}]*justify-content:center;align-items:flex-start;text-align:left")
         self.assertRegex(stable, r"\.sn-home \.sn-home-feature-copy \.sn-home-feature-link\{[^}]*margin-top:0")
         self.assertNotIn("--feature-height:340px", css)
         self.assertIn("grid-template-rows:var(--feature-media-height) 1fr", stable)
