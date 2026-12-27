@@ -328,3 +328,4 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - My study opens with all levels and groups folded. Change password and Clear history are no longer shown there.
 - The account menu links to My study and Profile. Profile (`/?sn_tool=profile`, `inc/account-profile.php`) changes the public name and password; the email is read-only.
 - Account emails (new account, password reset, password changed) use SpanishNova wording and sender (`inc/account-emails.php`). They do not depend on the hosting; production still needs an SMTP service.
+- Account emails are HTML with the site logo and palette, a visible fallback link and a plain-text version.

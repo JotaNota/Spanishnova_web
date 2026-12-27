@@ -186,6 +186,11 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("'sn_profile_nonce'), 'sn_profile')", profile)
         self.assertIn("wp_check_password($current, $user->user_pass", profile)
         self.assertNotIn("$_POST['ID']", profile)
+        emails = (ROOT / "inc/account-emails.php").read_text(encoding="utf-8")
+        for hook in ("wp_new_user_notification_email", "retrieve_password_notification_email", "password_change_email"):
+            self.assertIn("add_filter('%s'" % hook, emails)
+        self.assertIn("Content-Type: text/html", emails)
+        self.assertIn("$mailer->AltBody", emails)
         self.assertIn("register_new_user(", access)
         self.assertIn("if (!sn_study_registration_open()", access)
         for action in ("signin", "register"):
