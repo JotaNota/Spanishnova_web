@@ -127,6 +127,58 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("grid-template-columns:repeat(2,minmax(0,1fr))", css)
         self.assertIn(".sn-study-grid{grid-template-columns:minmax(0,1fr)", css)
 
+    def test_account_progress_uses_server_state_without_touching_guest_data(self):
+        script = r"""
+const vm=require('vm'),fs=require('fs'),assert=require('node:assert/strict');
+function element(){return {children:[],handlers:{},textContent:'',hidden:true,
+  append(...nodes){this.children.push(...nodes)},replaceChildren(){this.children=[]},
+  setAttribute(){},addEventListener(n,f){this.handlers[n]=f}}}
+const lists={saved:element(),completed:element()}, counts={saved:element(),completed:element()};
+const status=element(),clear=element();
+const study={querySelector(s){
+  if(s==='[data-sn-study-status]')return status;
+  if(s==='[data-sn-clear-history]')return clear;
+  const m=s.match(/data-sn-(list|count)="([^"]+)"/);
+  return m?(m[1]==='list'?lists:counts)[m[2]]:null;
+}};
+const state={lessons:{'7':{title:'Saved elsewhere',url:'/seven',saved:true,completed:true,visited:44}}};
+const document={querySelector:s=>s==='[data-sn-study]'?study:null,querySelectorAll:()=>[],
+  createElement:element,addEventListener(){}};
+let calls=0;
+vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
+  document,window:{snStudyAccount:{initial:state,nonce:'test',endpoint:'/wp-admin/admin-ajax.php'},addEventListener(){},confirm:()=>true},
+  Date,URL,URLSearchParams,location:{href:'https://example.test/',origin:'https://example.test'},
+  localStorage:{getItem(){throw Error('Guest store read')},setItem(){throw Error('Guest store write')}},
+  fetch:async(url,opts)=>{calls++;assert.equal(opts.body.get('kind'),'clear_history');assert.equal(opts.body.get('nonce'),'test');
+    assert.equal(opts.credentials,'same-origin');return {ok:true,json:async()=>({success:true,data:{lessons:{'7':{...state.lessons['7'],visited:0}}}})}} 
+});
+(async()=>{
+  assert.equal(counts.saved.textContent,'(1)');
+  assert.equal(counts.completed.textContent,'(1)');
+  await clear.handlers.click();
+  assert.equal(calls,1);
+  assert.equal(counts.saved.textContent,'(1)');
+  assert.equal(counts.completed.textContent,'(1)');
+})().catch(e=>{console.error(e);process.exitCode=1});
+"""
+        subprocess.run(["node", "-e", script], cwd=ROOT, check=True, capture_output=True, text=True)
+
+    def test_study_accounts_use_wordpress_and_optional_google_provider(self):
+        php = (ROOT / "inc/study-account.php").read_text(encoding="utf-8")
+        markup = (ROOT / "page-study-tools.php").read_text(encoding="utf-8")
+        self.assertIn("get_option('spanishnova_study_accounts_enabled', false)", php)
+        self.assertIn("get_option('default_role') === 'subscriber'", php)
+        self.assertIn("get_option('users_can_register')", php)
+        self.assertIn("check_ajax_referer('sn_study_update','nonce',false)", php)
+        self.assertIn("$uid=get_current_user_id()", php)
+        self.assertIn("nocache_headers()", php)
+        self.assertIn("wp_login_url($study_url)", markup)
+        self.assertIn("wp_registration_url()", markup)
+        self.assertIn("wp_logout_url($study_url)", markup)
+        self.assertIn("sn_study_registration_open() && shortcode_exists('nextend_social_login')", markup)
+        self.assertIn('nextend_social_login provider="google"', markup)
+        self.assertIn("Your guest progress stays in this browser", markup)
+
     def test_reviewed_titles_match_roadmaps_and_are_guarded(self):
         rows = json.loads((ROOT / "scripts/spanishnova_upload/study_title_revisions.json").read_text(encoding="utf-8"))
         self.assertEqual(len(rows), 10)

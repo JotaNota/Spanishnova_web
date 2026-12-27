@@ -44,7 +44,26 @@ get_header();
       </form>
     <?php elseif ($tool === 'my-study') : ?>
       <h1>My study</h1>
-      <p class="sn-study-note">Your study data is stored in this browser.</p>
+      <?php $study_url = spanishnova_tool('my-study'); ?>
+      <?php if (sn_study_accounts_enabled() && is_user_logged_in()) : ?>
+        <div class="sn-study-auth">
+          <p class="sn-study-note">Your study progress is saved to your account.</p>
+          <a href="<?php echo esc_url(wp_logout_url($study_url)); ?>">Sign out</a>
+        </div>
+      <?php elseif (sn_study_accounts_enabled()) : ?>
+        <p class="sn-study-note">Your guest progress stays in this browser. Sign in to save progress to your account across devices.</p>
+        <div class="sn-study-auth">
+          <?php if (sn_study_registration_open() && shortcode_exists('nextend_social_login')) : ?>
+            <?php echo do_shortcode('[nextend_social_login provider="google" redirect="'.esc_url($study_url).'" customlabel="Continue with {{providerName}}"]'); ?>
+          <?php endif; ?>
+          <a class="sn-study-auth-button" href="<?php echo esc_url(wp_login_url($study_url)); ?>">Sign in with email</a>
+          <?php if (sn_study_registration_open()) : ?>
+            <a class="sn-study-auth-button" href="<?php echo esc_url(wp_registration_url()); ?>">Create account with email</a>
+          <?php endif; ?>
+        </div>
+      <?php else : ?>
+        <p class="sn-study-note">Your study data is stored in this browser.</p>
+      <?php endif; ?>
       <div data-sn-study class="sn-study-dashboard">
         <p data-sn-study-status role="status"></p>
         <p data-sn-study-link-status role="status"></p>

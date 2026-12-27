@@ -132,7 +132,7 @@
         const ok=await update(false,button.dataset.snAction);
         for(const b of lesson.querySelectorAll('[data-sn-action]'))b.disabled=false;
         if(!ok) {
-          status.textContent = 'Unable to save changes in this browser.'; return;
+          status.textContent = account ? 'Unable to save changes to your account.' : 'Unable to save changes in this browser.'; return;
         }
         render();refreshProgress();status.textContent=account?'Study account updated.':'Study data updated in this browser.';
       });

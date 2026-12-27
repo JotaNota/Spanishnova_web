@@ -2,8 +2,37 @@
 if(!defined('ABSPATH'))exit;
 /** Account synchronization is dormant by default; existing metadata is not removed. */
 function sn_study_accounts_enabled(){
-    return defined('SPANISHNOVA_STUDY_ACCOUNTS') && SPANISHNOVA_STUDY_ACCOUNTS === true;
+    if (defined('SPANISHNOVA_STUDY_ACCOUNTS')) return SPANISHNOVA_STUDY_ACCOUNTS === true;
+    return (bool) get_option('spanishnova_study_accounts_enabled', false);
 }
+/** Manual registration and social registration must use the least privileged role. */
+function sn_study_registration_open(){
+    return sn_study_accounts_enabled() && (bool) get_option('users_can_register') && get_option('default_role') === 'subscriber';
+}
+add_action('admin_init',function(){
+    register_setting('general','spanishnova_study_accounts_enabled',[
+        'type'=>'boolean','default'=>false,'sanitize_callback'=>'rest_sanitize_boolean'
+    ]);
+    add_settings_field('spanishnova_study_accounts_enabled','SpanishNova study accounts',function(){
+        echo '<input type="hidden" name="spanishnova_study_accounts_enabled" value="0">';
+        echo '<label><input type="checkbox" name="spanishnova_study_accounts_enabled" value="1" '.checked((bool)get_option('spanishnova_study_accounts_enabled'),true,false).'> Enable account progress synchronization</label>';
+        echo '<p class="description">For new accounts, enable Membership and set the default user role to Subscriber. Configure Nextend Social Login for Google registration.</p>';
+        if(defined('SPANISHNOVA_STUDY_ACCOUNTS'))echo '<p class="description">The wp-config.php constant overrides this setting.</p>';
+    },'general');
+});
+/** Account payloads must not be cached or shared between signed-in users. */
+add_action('template_redirect',function(){
+    if(sn_study_accounts_enabled() && (is_user_logged_in() || spanishnova_active_tool()==='my-study')){
+        if(!defined('DONOTCACHEPAGE'))define('DONOTCACHEPAGE',true);
+        nocache_headers();
+    }
+},0);
+add_filter('login_redirect',function($redirect,$requested,$user){
+    if(sn_study_accounts_enabled() && !$requested && $user instanceof WP_User && in_array('subscriber',(array)$user->roles,true) && !user_can($user,'edit_posts')){
+        return spanishnova_tool('my-study');
+    }
+    return $redirect;
+},10,3);
 /** JSON title payloads are plain text, not HTML entities from the_title filters. */
 function sn_study_plain_title($post){
     return html_entity_decode(wp_strip_all_tags(get_the_title($post)), ENT_QUOTES | ENT_HTML5, 'UTF-8');
