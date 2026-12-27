@@ -8,10 +8,10 @@
 
     ?>
         <?php spanishnova_render_lesson_header(get_the_ID(), 'Readings', $readings_url); ?>
-        <div class="sn-post-content">
+        <article class="sn-post-content sn-reading-article">
 <?php sn_render_lesson_audio(get_the_ID()); ?>
           <?php the_content(); ?>
-        </div>
+        </article>
     <?php spanishnova_render_lesson_engagement(); ?>
   <?php endwhile; ?>
 </main>

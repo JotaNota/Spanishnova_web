@@ -14,6 +14,13 @@ function spanishnova_enqueue_assets() {
         wp_enqueue_style('spanishnova-singles', get_template_directory_uri() . '/assets/css/singles.css', ['spanishnova-main'], filemtime(get_template_directory() . '/assets/css/singles.css'));
     }
 
+    if (is_singular('readings')) {
+        $reading_css = '/assets/css/reading-article.css';
+        $reading_js = '/assets/js/reading-article.js';
+        wp_enqueue_style('spanishnova-reading-article', get_template_directory_uri() . $reading_css, ['spanishnova-singles'], filemtime(get_template_directory() . $reading_css));
+        wp_enqueue_script('spanishnova-reading-article', get_template_directory_uri() . $reading_js, [], filemtime(get_template_directory() . $reading_js), true);
+    }
+
     if (is_singular('grammar')) {
         wp_enqueue_style('spanishnova-grammar-lesson', get_template_directory_uri() . '/assets/css/grammar-lesson.css', ['spanishnova-singles'], filemtime(get_template_directory() . '/assets/css/grammar-lesson.css'));
         wp_enqueue_script('spanishnova-grammar-lesson', get_template_directory_uri() . '/assets/js/grammar-lesson.js', [], filemtime(get_template_directory() . '/assets/js/grammar-lesson.js'), true);

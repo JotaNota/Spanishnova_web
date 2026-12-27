@@ -1,0 +1,124 @@
+/* Long-form editorial layout. Isolated from grammar, vocabulary and practice. */
+.sn-single-page.sn-readings-page,
+.sn-single-page.sn-readings-page.sn-has-lesson-tools {max-width: 1080px;}
+.sn-readings-page .sn-lesson-header .sn-post-title {
+  font-size: clamp(34px, 4.5vw, 52px);
+  line-height: 1.12;
+  max-width: 850px;
+}
+.sn-readings-page .sn-lesson-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(210px, 248px);
+  gap: clamp(28px, 4vw, 44px);
+  margin-top: 0;
+}
+.sn-readings-page .sn-reading-article {
+  width: 100%;
+  min-width: 0;
+  max-width: 720px;
+  color: var(--sn-ink);
+  font: 19px/1.78 var(--sn-font-heading);
+  overflow-wrap: anywhere;
+}
+.sn-readings-page .sn-reading-article p {
+  margin: 0 0 1em;
+  max-width: 68ch;
+}
+.sn-readings-page .sn-reading-article .sn-intro {
+  font: 500 17px/1.65 var(--sn-font-ui);
+  color: var(--sn-muted);
+  margin: 0 0 28px;
+}
+.sn-readings-page .sn-reading-article h2,
+.sn-readings-page .sn-reading-article h3 {
+  font-family: var(--sn-font-heading);
+  line-height: 1.25;
+  border: 0;
+  padding: 0;
+  color: var(--sn-ink);
+  scroll-margin-top: 100px;
+}
+.sn-readings-page .sn-reading-article h2 {
+  font-size: clamp(24px, 2.7vw, 30px);
+  margin: 1.45em 0 .55em;
+}
+.sn-readings-page .sn-reading-article h3 {
+  font-size: clamp(21px, 2.3vw, 24px);
+  margin: 1.3em 0 .5em;
+}
+.sn-readings-page .sn-reading-article section {
+  margin: 0 0 28px;
+  border: 0;
+  padding-top: 0;
+}
+.sn-readings-page .sn-reading-article section > :is(h2,h3):first-child {margin-top: 0;}
+.sn-readings-page .sn-reading-article hr:has(+ :is(h2,h3,section)) {display: none;}
+.sn-readings-page .sn-reading-article ul,
+.sn-readings-page .sn-reading-article ol {padding-left: 1.4em; margin-bottom: 1.2em;}
+.sn-readings-page .sn-reading-article li {margin-bottom: .35em;}
+.sn-readings-page .sn-reading-article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.sn-readings-page .sn-reading-article figcaption {
+  font: 13px/1.55 var(--sn-font-ui);
+  color: var(--sn-muted);
+  margin-top: 8px;
+}
+/* Vocabulary and key ideas: native sections and flat legacy headings/lists. */
+.sn-readings-page .sn-reading-article :is(section#vocabulario,section#ideas-clave) {
+  background: var(--sn-paper);
+  border: 1px solid var(--sn-border);
+  border-radius: var(--sn-radius-card);
+  padding: 20px 24px;
+  margin: 24px 0 32px;
+}
+.sn-readings-page .sn-reading-article :is(section#vocabulario,section#ideas-clave) > :is(h2,h3),
+.sn-readings-page .sn-reading-article .sn-reading-note-heading {
+  color: var(--sn-category-reading);
+  font-size: 21px;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+.sn-readings-page .sn-reading-article .sn-reading-note-heading {
+  margin: 28px 0 0;
+  padding: 18px 22px 8px;
+  background: var(--sn-paper);
+  border: 1px solid var(--sn-border);
+  border-bottom: 0;
+  border-radius: var(--sn-radius-card) var(--sn-radius-card) 0 0;
+}
+.sn-readings-page .sn-reading-article .sn-reading-note-list {
+  background: var(--sn-paper);
+  border: 1px solid var(--sn-border);
+  border-top: 0;
+  border-radius: 0 0 var(--sn-radius-card) var(--sn-radius-card);
+  margin: 0 0 30px;
+  padding: 4px 24px 18px 42px;
+}
+.sn-readings-page .sn-reading-article :is(section#vocabulario,section#ideas-clave) > :is(ul,ol),
+.sn-readings-page .sn-reading-article .sn-reading-note-list {
+  font: 15px/1.65 var(--sn-font-ui);
+}
+.sn-readings-page .sn-reading-article :is(section#vocabulario,section#ideas-clave) > :is(ul,ol) {
+  margin-bottom: 0;
+  padding-left: 20px;
+}
+.sn-readings-page .sn-reading-article :is(section#vocabulario > ul,.sn-reading-glossary-list) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 30px;
+}
+.sn-readings-page .sn-reading-article details {
+  font: 16px/1.6 var(--sn-font-ui);
+}
+.sn-readings-page .sn-reading-article summary {color: var(--sn-category-reading);}
+@media (max-width: 850px) {
+  .sn-readings-page .sn-lesson-layout {grid-template-columns: minmax(0, 1fr);gap: 20px;}
+}
+@media (max-width: 560px) {
+  .sn-readings-page .sn-reading-article {font-size: 17px;line-height: 1.72;}
+  .sn-readings-page .sn-reading-article :is(section#vocabulario > ul,.sn-reading-glossary-list) {grid-template-columns: minmax(0, 1fr);}
+  .sn-readings-page .sn-reading-article :is(section#vocabulario,section#ideas-clave) {padding: 16px 18px;}
+}

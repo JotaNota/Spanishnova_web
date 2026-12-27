@@ -19,6 +19,7 @@ $reading_image = get_the_post_thumbnail($reading_id, 'medium_large', [
 ]);
 ?>
 <a class="sn-reading-card<?php echo $reading_image ? ' has-thumbnail' : ''; ?>" href="<?php echo esc_url(get_permalink($lesson)); ?>" data-sn-lesson-id="<?php echo esc_attr($reading_id); ?>">
+  <?php if ($reading_image) : ?><div class="sn-reading-card-media"><?php echo $reading_image; ?></div><?php endif; ?>
   <div class="sn-reading-card-body">
     <div class="sn-reading-card-meta">
       <?php if ($reading_topic_label) : ?><span class="sn-reading-card-topic"><?php echo esc_html($reading_topic_label); ?></span><?php endif; ?>
@@ -29,5 +30,4 @@ $reading_image = get_the_post_thumbnail($reading_id, 'medium_large', [
     <?php if ($reading_excerpt !== '') : ?><p class="sn-reading-card-excerpt"><?php echo esc_html($reading_excerpt); ?></p><?php endif; ?>
     <span class="sn-reading-card-link">Read article <span aria-hidden="true">→</span></span>
   </div>
-  <?php if ($reading_image) : ?><div class="sn-reading-card-media"><?php echo $reading_image; ?></div><?php endif; ?>
 </a>

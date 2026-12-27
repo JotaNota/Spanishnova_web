@@ -103,7 +103,7 @@ Content draft agents exist under `docs/content-system/agents/`.
 
 ### Content system
 
-- The Readings archive uses an editorial card grid with published cover images when available, topics, CEFR levels and excerpts. Search, filters and pagination use the shared catalog; no placeholder images or post changes.
+- The Readings archive uses an editorial card grid with uncropped horizontal cover images above the text, topics, CEFR levels and excerpts. Individual readings use editorial typography and vocabulary/key-ideas panels for structured and legacy article layouts. Search, filters and pagination use the shared catalog; no placeholder images or post changes.
 - Readings are an independent collection of engaging Spanish texts about culture, history, science and everyday life. Eight exercise-style entries were removed from the level curriculum; the four generated posts were removed from the active reading inventory and batch import selections. Source files remain available for recovery; WordPress deletion is handled by the site owner.
 
 Lightweight Markdown content templates exist for:
