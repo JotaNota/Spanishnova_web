@@ -836,3 +836,117 @@
 .sn-catalog-filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px}.sn-catalog-filters .grammar-filter-field{flex:1 1 160px;min-width:0}.sn-catalog-filters .grammar-filter-field:first-child{flex:2 1 240px}.sn-catalog-controls{display:flex;align-items:center;gap:10px}.sn-catalog-controls a{display:inline-flex;align-items:center}.sn-catalog-count{color:var(--sn-muted);font-size:14px}
 .explore-result--resource{--sn-category-accent:var(--sn-category-resource);border-left-color:var(--sn-category-resource)}.explore-result--grammar{--sn-category-accent:var(--sn-category-grammar);border-left-color:var(--sn-category-grammar)}
 @media(max-width:600px){.sn-catalog-filters .grammar-filter-field{flex-basis:42%}.sn-catalog-filters .grammar-filter-field:first-child{flex-basis:100%}}
+
+/* Readings: editorial library, scoped to its dedicated archive. */
+.sn-reading-library > .grammar-explore-panel {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.sn-reading-library .grammar-explore-panel h1 {
+  font-size: clamp(34px, 4.5vw, 48px);
+  margin: 0 0 22px;
+}
+.sn-reading-library .sn-catalog-filters {
+  padding: 16px 18px;
+  border: 1px solid var(--sn-border);
+  border-radius: var(--sn-radius-card);
+  background: var(--sn-paper);
+  margin-bottom: 23px;
+}
+.sn-reading-library .sn-catalog-count {margin: 0 0 14px;}
+.sn-reading-library .sn-reading-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.sn-reading-library .sn-reading-card {
+  display: grid;
+  background: #fff;
+  color: var(--sn-ink);
+  border: 1px solid var(--sn-border);
+  border-radius: var(--sn-radius-card);
+  overflow: hidden;
+  min-width: 0;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.sn-reading-library .sn-reading-card:only-child {
+  grid-column: 1 / -1;
+  max-width: 720px;
+  width: 100%;
+}
+.sn-reading-library .sn-reading-card.has-thumbnail {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 35%);
+}
+.sn-reading-library .sn-reading-card-body {
+  min-width: 0;
+  padding: 21px 23px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.sn-reading-library .sn-reading-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--sn-muted);
+}
+.sn-reading-library .sn-reading-card-meta > :not([hidden]) {margin-bottom: 10px;}
+.sn-reading-library .sn-reading-card-topic {
+  color: var(--sn-category-reading);
+  font-weight: 700;
+}
+.sn-reading-library .sn-reading-card-level {
+  border: 1px solid var(--sn-border);
+  border-radius: 20px;
+  padding: 2px 8px;
+}
+.sn-reading-library .sn-reading-card-completion {color: #486d5d; font-weight: 650;}
+.sn-reading-library .sn-reading-card-title {
+  margin: 0 0 9px;
+  font: 700 clamp(21px, 2vw, 25px)/1.2 var(--sn-font-heading);
+  overflow-wrap: anywhere;
+}
+.sn-reading-library .sn-reading-card-excerpt {
+  color: var(--sn-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+  overflow-wrap: anywhere;
+}
+.sn-reading-library .sn-reading-card-link {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--sn-category-reading);
+  font-size: 13px;
+  font-weight: 750;
+}
+.sn-reading-library .sn-reading-card-media {position: relative; min-height: 150px; background: var(--sn-paper);}
+.sn-reading-library .sn-reading-card-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sn-reading-library .sn-reading-card:hover,
+.sn-reading-library .sn-reading-card:focus-visible {
+  border-color: var(--sn-category-reading);
+  box-shadow: var(--sn-shadow);
+}
+.sn-reading-library .sn-reading-card:focus-visible {outline: 2px solid var(--sn-category-reading); outline-offset: 3px;}
+.sn-reading-library .sn-reading-card:hover .sn-reading-card-link {text-decoration: underline;}
+@media (max-width: 860px) {
+  .sn-reading-library .sn-reading-grid {grid-template-columns: minmax(0, 1fr);}
+}
+@media (max-width: 520px) {
+  .sn-reading-library .sn-catalog-filters {padding: 12px;}
+  .sn-reading-library .sn-reading-card.has-thumbnail {grid-template-columns: minmax(0, 1fr);}
+  .sn-reading-library .sn-reading-card-media {grid-row: 1; aspect-ratio: 16 / 9;}
+  .sn-reading-library .sn-reading-card-body {padding: 18px;}
+}

@@ -3,6 +3,7 @@ if(!defined('ABSPATH'))exit;
 $labels=['grammar'=>'Grammar','vocabulary'=>'Vocabulary','readings'=>'Readings','conversations'=>'Conversations','practice'=>'Practice','resource'=>'Resources'];
 $fixed=isset($sn_catalog_type)&&isset($labels[$sn_catalog_type])?$sn_catalog_type:'';
 $global_search=!empty($sn_catalog_search);
+$reading_archive=$fixed==='readings';
 $read=static function($key){return isset($_GET[$key])&&is_string($_GET[$key])?sanitize_text_field(wp_unslash($_GET[$key])):'';};
 $type=$fixed?:sanitize_key($read('sn_type')?:$read('type'));if(!isset($labels[$type]))$type='';
 $types=$type?[$type]:array_keys($labels);
@@ -136,22 +137,24 @@ if($fragment){
     get_header();
 }
 ?>
-<main class="explore-page" data-sn-catalog><section class="panel grammar-explore-panel">
+<main class="explore-page<?php echo $reading_archive ? ' sn-reading-library' : ''; ?>" data-sn-catalog><section class="panel grammar-explore-panel">
 <h1 data-sn-catalog-heading><?php echo esc_html($heading); ?></h1>
 <form class="grammar-catalog-filters sn-catalog-filters" data-sn-catalog-form method="get" action="<?php echo esc_url($base); ?>">
-<div class="grammar-filter-field"><label for="sn-catalog-q">Search lessons</label><input type="search" id="sn-catalog-q" name="<?php echo esc_attr($search_key); ?>" value="<?php echo esc_attr($keyword); ?>"></div>
+<div class="grammar-filter-field"><label for="sn-catalog-q"><?php echo $reading_archive ? 'Search readings' : 'Search lessons'; ?></label><input type="search" id="sn-catalog-q" name="<?php echo esc_attr($search_key); ?>" value="<?php echo esc_attr($keyword); ?>"></div>
 <?php if(!$fixed): ?><div class="grammar-filter-field"><label for="sn-catalog-type">Category</label><select id="sn-catalog-type" name="sn_type"><option value="">All categories</option><?php foreach($labels as $slug=>$label): ?><option value="<?php echo esc_attr($slug); ?>" <?php selected($type,$slug); ?>><?php echo esc_html($label); ?></option><?php endforeach; ?></select></div><?php endif; ?>
 <div class="grammar-filter-field"><label for="sn-catalog-topic">Topic</label><select id="sn-catalog-topic" name="<?php echo esc_attr($topic_key); ?>"><option value="">All topics</option><?php foreach($topics as $term): ?><option value="<?php echo esc_attr($term->slug); ?>" <?php selected($topic,$term->slug); ?>><?php echo esc_html($term->name); ?></option><?php endforeach; ?></select></div>
-<div class="grammar-filter-field"><label for="sn-catalog-level">Level</label><select id="sn-catalog-level" name="sn_level"><option value="">All levels</option><?php foreach($levels as $term): ?><option value="<?php echo esc_attr($term->slug); ?>" <?php selected($level,$term->slug); ?>><?php echo esc_html($term->name); ?></option><?php endforeach; ?></select></div>
+<div class="grammar-filter-field"><label for="sn-catalog-level">Level</label><select id="sn-catalog-level" name="sn_level"><option value="">All levels</option><?php foreach($levels as $term): ?><option value="<?php echo esc_attr($term->slug); ?>" <?php selected($level,$term->slug); ?>><?php echo esc_html($reading_archive ? (spanishnova_level_label($term->slug) ?: $term->name) : $term->name); ?></option><?php endforeach; ?></select></div>
 <div class="sn-catalog-controls"><a class="grammar-reset-button" href="<?php echo esc_url($global_search?home_url('/explore/'):$base); ?>">Reset</a><button class="grammar-fallback-submit" type="submit">Apply filters</button></div></form>
 <div data-sn-catalog-results aria-live="polite" aria-busy="false">
-<p class="sn-catalog-count"><?php echo esc_html(sprintf('%d %s',$total,$total===1?'lesson':'lessons')); ?></p>
-<div class="explore-results"><?php foreach($posts as $lesson): $terms=get_the_terms($lesson->ID,'level_tax');$level_label=$terms&&!is_wp_error($terms)?implode(', ',wp_list_pluck($terms,'name')):''; ?>
+<p class="sn-catalog-count"><?php echo esc_html(sprintf('%d %s',$total,$reading_archive ? ($total===1?'reading':'readings') : ($total===1?'lesson':'lessons'))); ?></p>
+<div class="<?php echo $reading_archive ? 'sn-reading-grid' : 'explore-results'; ?>"><?php foreach($posts as $lesson):
+    if($reading_archive){include get_template_directory().'/template-parts/reading-card.php';continue;}
+    $terms=get_the_terms($lesson->ID,'level_tax');$level_label=$terms&&!is_wp_error($terms)?implode(', ',wp_list_pluck($terms,'name')):''; ?>
 <a class="explore-result explore-result--<?php echo esc_attr($lesson->post_type); ?>" href="<?php echo esc_url(get_permalink($lesson)); ?>" data-sn-lesson-id="<?php echo esc_attr($lesson->ID); ?>">
 <div class="explore-result-meta"><span class="explore-result-type"><?php echo esc_html($labels[$lesson->post_type]); ?></span><?php if($level_label): ?><span class="explore-result-level"><?php echo esc_html($level_label); ?></span><?php endif; ?><span data-sn-completion hidden></span></div>
 <h2 class="explore-result-title"><?php echo esc_html(get_the_title($lesson)); ?></h2><p class="explore-result-description"><?php echo esc_html(wp_trim_words(spanishnova_get_card_excerpt($lesson->ID),22)); ?></p><span class="explore-result-arrow" aria-hidden="true">→</span></a>
 <?php endforeach; ?></div>
-<?php if(!$total): ?><p class="empty-state">No matching lessons. Try a different word or remove a filter. <a href="<?php echo esc_url($global_search?home_url('/explore/'):$base); ?>">Clear filters and browse lessons.</a></p><?php endif; ?>
+<?php if(!$total): ?><p class="empty-state"><?php echo $reading_archive ? 'No matching readings.' : 'No matching lessons.'; ?> Try a different word or remove a filter. <a href="<?php echo esc_url($global_search?home_url('/explore/'):$base); ?>"><?php echo $reading_archive ? 'Clear filters and browse readings.' : 'Clear filters and browse lessons.'; ?></a></p><?php endif; ?>
 <?php if($pages>1): ?><nav class="grammar-catalog-pagination" aria-label="Lesson pages"><?php if($page>1): ?><a rel="prev" class="grammar-page-control" href="<?php echo esc_url(add_query_arg(array_merge($params,['sn_page'=>$page-1]),$base)); ?>">← Previous</a><?php endif; ?><span class="grammar-page-count"><?php echo esc_html($page.' / '.$pages); ?></span><?php if($page<$pages): ?><a rel="next" class="grammar-page-control" href="<?php echo esc_url(add_query_arg(array_merge($params,['sn_page'=>$page+1]),$base)); ?>">Next →</a><?php endif; ?></nav><?php endif; ?>
 </div></section></main><?php if(!$fragment)get_footer(); ?>
 
