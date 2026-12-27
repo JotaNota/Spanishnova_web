@@ -20,13 +20,17 @@ class ReadingArchiveTests(unittest.TestCase):
         self.assertIn("get_the_post_thumbnail($reading_id, 'medium_large'", card)
         self.assertIn("<?php if ($reading_image) : ?>", card)
         self.assertLess(card.index('class="sn-reading-card-media"'), card.index('class="sn-reading-card-body"'))
-        self.assertIn("aspect-ratio: 16 / 9", css)
+        self.assertIn("height: clamp(120px, 13vw, 156px)", css)
         self.assertIn("object-fit: contain", css)
         self.assertIn("spanishnova_level_label($reading_level->slug)", card)
         self.assertIn("data-sn-lesson-id", card)
         self.assertIn("data-sn-completion hidden", card)
         self.assertIn(".sn-reading-library .sn-reading-grid", css)
-        self.assertIn("grid-template-columns: repeat(2, minmax(0, 1fr))", css)
+        archive_css = css.split("/* Readings: editorial library", 1)[1]
+        self.assertIn("grid-template-columns: repeat(3, minmax(0, 1fr))", archive_css)
+        self.assertIn("align-items: stretch", archive_css)
+        self.assertIn("grid-template-rows: auto minmax(0, 1fr)", archive_css)
+        self.assertIn("grid-template-columns: repeat(2, minmax(0, 1fr))", archive_css)
 
     @unittest.skipUnless(shutil.which("php"), "PHP CLI required")
     def test_card_renders_with_and_without_cover(self):
