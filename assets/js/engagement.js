@@ -170,16 +170,20 @@
   if (study) {
     const status = study.querySelector('[data-sn-study-status]');
     const clear = study.querySelector('[data-sn-clear-study]');
+    const clearHistory = study.querySelector('[data-sn-clear-history]');
     const linkStatus = study.querySelector('[data-sn-study-link-status]');
     clear.hidden = false;
+    if (clearHistory) clearHistory.hidden = false;
+    let clearingHistory = false;
     function renderStudy() {
       const data = Object.entries(load().lessons).filter(([id, item]) => /^\d+$/.test(id) && item && typeof item === 'object')
         .sort((a,b) => (b[1].visited || 0) - (a[1].visited || 0));
+      if (clearHistory) clearHistory.disabled = clearingHistory || !data.some(([,item]) => item.visited);
       if (data.length) ensureDirectory();
       if (linkStatus) linkStatus.textContent = account || !data.length || directory ? '' : directoryError ? 'Unable to check lesson links. Your study history remains in this browser.' : 'Checking lesson links…';
-      for (const kind of ['saved','completed','recent']) {
+      for (const kind of ['saved','completed']) {
         const list = study.querySelector('[data-sn-list="' + kind + '"]');
-        const items = (kind === 'recent' ? data.filter(([,v])=>v.visited).slice(0, 30) : data.filter(([,v])=>v[kind]));
+        const items = data.filter(([,v])=>v[kind]);
         list.replaceChildren();
         const count = study.querySelector('[data-sn-count="' + kind + '"]');
         if (count) count.textContent = '(' + items.length + ')';
@@ -218,10 +222,30 @@
     }
     refreshStudy = renderStudy;
     renderStudy();
+    if (clearHistory) clearHistory.addEventListener('click', async () => {
+      if (!window.confirm('Clear your recent visits? Saved and completed lessons will stay.')) return;
+      clearingHistory = true;
+      clearHistory.disabled = true;
+      let ok;
+      if (account) {
+        ok = await accountUpdate('clear_history');
+      } else {
+        const data = load();
+        for (const [id, item] of Object.entries(data.lessons)) {
+          if (!item || (!item.saved && !item.completed)) delete data.lessons[id];
+          else delete item.visited;
+        }
+        ok = persist(data);
+      }
+      clearingHistory = false;
+      renderStudy();
+      refreshProgress();
+      status.textContent = ok ? 'History cleared. Saved and completed lessons kept.' : 'Unable to clear history.';
+    });
     clear.addEventListener('click',async()=>{
       if(!window.confirm(account?'Clear study data from your account?':'Clear your saved, completed and recent lessons in this browser?'))return;
       if(account){clear.disabled=true;const ok=await accountUpdate('clear');clear.disabled=false;status.textContent=ok?'Study data cleared.':'Unable to clear study data.';if(ok)renderStudy();return;}
-      try { localStorage.removeItem(KEY); renderStudy(); status.textContent = 'Study data cleared.'; }
+      try { localStorage.removeItem(KEY); renderStudy(); refreshProgress(); status.textContent = 'Study data cleared.'; }
       catch (_) { status.textContent = 'Unable to clear study data.'; }
     });
     window.addEventListener('storage', e => { if (e.key === KEY) renderStudy(); });

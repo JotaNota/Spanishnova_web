@@ -17,7 +17,7 @@ function element(tag='div'){
     append(...nodes){this.children.push(...nodes);},
     replaceChildren(){this.children=[];},setAttribute(){},addEventListener(){}};
 }
-const lists={saved:element('ul'),completed:element('ul'),recent:element('ul')};
+const lists={saved:element('ul'),completed:element('ul')};
 const counts={saved:element(),completed:element()};
 const status=element(),linkStatus=element(),clear=element('button');
 const study={querySelector(s){
@@ -29,7 +29,7 @@ const study={querySelector(s){
 }};
 const history={lessons:{
  '1':{title:'old title',url:'/old',saved:true,visited:30},
- '2':{title:'Old &#8211; title &amp; notes',url:'/missing',visited:20},
+ '2':{title:'Old &#8211; title &amp; notes',url:'/missing',completed:true,visited:20},
 }};
 const directory={lessons:{'1':{title:'New – title',url:'https://example.test/current'}},fetchedAt:Date.now()};
 const document={querySelector:s=>s==='[data-sn-study]'?study:null,
@@ -42,11 +42,77 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
 });
 assert.equal(lists.saved.children[0].children[0].textContent,'New – title');
 assert.equal(lists.saved.children[0].children[0].href,'https://example.test/current');
-assert.equal(lists.recent.children[1].children[0].textContent,'Old – title & notes');
-assert.equal(lists.recent.children[1].children[0].tag,'span');
-assert.equal(lists.recent.children[1].children[1].textContent,'Unavailable');
+assert.equal(lists.completed.children[0].children[0].textContent,'Old – title & notes');
+assert.equal(lists.completed.children[0].children[0].tag,'span');
+assert.equal(lists.completed.children[0].children[1].textContent,'Unavailable');
 assert.equal(counts.saved.textContent,'(1)');
-assert.equal(lists.completed.children[0].className,'sn-study-empty');
+assert.equal(counts.completed.textContent,'(1)');
+"""
+        subprocess.run(["node", "-e", script], cwd=ROOT, check=True, capture_output=True, text=True)
+
+
+    def test_clear_history_preserves_progress(self):
+        script = r"""
+const vm=require('vm'),fs=require('fs'),assert=require('node:assert/strict');
+function element(){
+  return {children:[],handlers:{},textContent:'',hidden:true,
+    append(...nodes){this.children.push(...nodes);},
+    replaceChildren(){this.children=[];},
+    setAttribute(){},addEventListener(name,callback){this.handlers[name]=callback;}};
+}
+const lists={saved:element(),completed:element()};
+const counts={saved:element(),completed:element()};
+const clear=element(),clearHistory=element(),status=element(),resume=element(),resumeLink=element();
+resume.querySelector=()=>resumeLink;
+const study={querySelector(s){
+  if(s==='[data-sn-study-status]')return status;
+  if(s==='[data-sn-clear-study]')return clear;
+  if(s==='[data-sn-clear-history]')return clearHistory;
+  const match=s.match(/data-sn-(list|count)="([^"]+)"/);
+  return match?(match[1]==='list'?lists:counts)[match[2]]:null;
+}};
+const original={lessons:{
+ '1':{title:'Saved',url:'/one',saved:true,visited:30},
+ '2':{title:'Completed',url:'/two',completed:true,visited:20},
+ '3':{title:'Visit only',url:'/three',visited:40},
+ '4':{title:'Both',url:'/four',saved:true,completed:true,visited:10}
+}};
+const directory={lessons:Object.fromEntries(Object.entries(original.lessons).map(([id,r])=>[id,{title:r.title,url:r.url}])),fetchedAt:Date.now()};
+let state=JSON.stringify(original),confirm=false,fail=false;
+const document={querySelector:s=>s==='[data-sn-study]'?study:s==='[data-sn-resume]'?resume:null,
+  querySelectorAll:()=>[],createElement:element,addEventListener(){}};
+vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
+  document,window:{addEventListener(){},confirm:()=>confirm},Date,URL,
+  location:{href:'https://example.test/',origin:'https://example.test'},
+  localStorage:{getItem:()=>state,setItem(k,v){if(fail)throw Error('blocked');state=v;},removeItem(){state=null;}},
+  sessionStorage:{getItem:()=>JSON.stringify(directory)}
+});
+(async()=>{
+  assert.equal(resume.hidden,false);
+  assert.equal(resumeLink.textContent,'Visit only →');
+  assert.equal(clearHistory.disabled,false);
+  await clearHistory.handlers.click();
+  assert.equal(state,JSON.stringify(original));
+  confirm=true;fail=true;
+  await clearHistory.handlers.click();
+  assert.equal(state,JSON.stringify(original));
+  assert.equal(clearHistory.disabled,false);
+  assert.match(status.textContent,/Unable/);
+  fail=false;
+  await clearHistory.handlers.click();
+  const result=JSON.parse(state).lessons;
+  assert.deepEqual(result,{'1':{title:'Saved',url:'/one',saved:true},
+    '2':{title:'Completed',url:'/two',completed:true},
+    '4':{title:'Both',url:'/four',saved:true,completed:true}});
+  assert.equal(resume.hidden,true);
+  assert.equal(clearHistory.disabled,true);
+  assert.equal(counts.saved.textContent,'(2)');
+  assert.equal(counts.completed.textContent,'(2)');
+  await clear.handlers.click();
+  assert.equal(state,null);
+  assert.equal(counts.saved.textContent,'(0)');
+  assert.equal(counts.completed.textContent,'(0)');
+})().catch(e=>{console.error(e);process.exitCode=1;});
 """
         subprocess.run(["node", "-e", script], cwd=ROOT, check=True, capture_output=True, text=True)
 
@@ -58,7 +124,10 @@ assert.equal(lists.completed.children[0].className,'sn-study-empty');
         self.assertIn("$version='v3:", php)
         markup = (ROOT / "page-study-tools.php").read_text(encoding="utf-8")
         css = (ROOT / "assets/css/engagement.css").read_text(encoding="utf-8")
-        self.assertEqual(markup.count('class="sn-study-card'), 3)
+        self.assertEqual(markup.count('class="sn-study-card'), 2)
+        self.assertNotIn('data-sn-list="recent"', markup)
+        self.assertIn('data-sn-resume-link', markup)
+        self.assertIn('data-sn-clear-history', markup)
         self.assertIn("grid-template-columns:repeat(2,minmax(0,1fr))", css)
         self.assertIn(".sn-study-grid{grid-template-columns:minmax(0,1fr)", css)
 

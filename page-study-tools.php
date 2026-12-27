@@ -48,14 +48,17 @@ get_header();
       <div data-sn-study class="sn-study-dashboard">
         <p data-sn-study-status role="status"></p>
         <p data-sn-study-link-status role="status"></p>
+        <div class="sn-study-resume" data-sn-resume hidden><h2>Continue learning</h2><a data-sn-resume-link></a></div>
         <div class="sn-study-grid">
           <section class="sn-study-card" aria-labelledby="sn-study-saved"><h2 id="sn-study-saved">Saved lessons <span data-sn-count="saved"></span></h2><ul data-sn-list="saved"></ul></section>
           <section class="sn-study-card" aria-labelledby="sn-study-completed"><h2 id="sn-study-completed">Completed lessons <span data-sn-count="completed"></span></h2><ul data-sn-list="completed"></ul></section>
-          <section class="sn-study-card sn-study-recent" aria-labelledby="sn-study-recent"><h2 id="sn-study-recent">Recently visited</h2><ul data-sn-list="recent"></ul></section>
         </div>
         <div class="sn-study-footer">
           <a class="sn-study-browse" href="<?php echo esc_url(home_url('/')); ?>">Browse SpanishNova →</a>
-          <button type="button" data-sn-clear-study hidden>Clear my study data</button>
+          <div class="sn-study-footer-actions">
+            <button type="button" data-sn-clear-history hidden>Clear history</button>
+            <button type="button" data-sn-clear-study hidden>Clear all study data</button>
+          </div>
         </div>
       </div>
       <noscript><p>Enable JavaScript to view your study data.</p></noscript>

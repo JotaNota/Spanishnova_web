@@ -25,6 +25,12 @@ add_action('wp_ajax_sn_study_update',function(){
     if(!is_user_logged_in()||!check_ajax_referer('sn_study_update','nonce',false))wp_send_json_error(['message'=>'Sign in again.'],403);
     $uid=get_current_user_id();$kind=sanitize_key(spanishnova_form_value('kind'));$raw=get_user_meta($uid,'_sn_study_v1',true);$state=is_array($raw)?$raw:[];
     if($kind==='clear')$state=[];
+    elseif($kind==='clear_history'){
+        foreach($state as $id=>$record){
+            if(!is_array($record)||(empty($record['saved'])&&empty($record['completed'])))unset($state[$id]);
+            else unset($state[$id]['visited']);
+        }
+    }
     else{
         $id=absint(spanishnova_form_value('id'));$post=get_post($id);
         if(!$post||$post->post_status!=='publish'||$post->post_password||!in_array($post->post_type,spanishnova_lesson_types(),true)||!in_array($kind,['visit','saved','completed'],true))wp_send_json_error(['message'=>'Lesson unavailable.'],400);
@@ -40,7 +46,7 @@ add_action('wp_ajax_sn_study_update',function(){
 });
 add_action('admin_init',function(){
     if(function_exists('wp_add_privacy_policy_content')){
-        $message='Study activity is stored in your browser. My study can clear your saved lessons, completion and recent visits. A public lesson directory checks which lessons are still available; it does not receive your study history.';
+        $message='Study activity is stored in your browser. My study can clear recent visits separately or clear all saved lessons, completion and recent visits. A public lesson directory checks which lessons are still available; it does not receive your study history.';
         if(sn_study_accounts_enabled())$message.=' Signed-in study activity is stored in account metadata.';
         wp_add_privacy_policy_content('SpanishNova Study',$message);
     }
