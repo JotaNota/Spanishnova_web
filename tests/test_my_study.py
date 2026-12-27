@@ -126,7 +126,8 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertEqual(markup.count('role="tabpanel"'), 3)
         self.assertNotIn('data-sn-list="recent"', markup)
         self.assertIn('data-sn-resume-link', markup)
-        self.assertEqual(markup.count('data-sn-clear-history'), 1)
+        self.assertNotIn('data-sn-clear-history', markup)
+        self.assertNotIn('wp_lostpassword_url', markup)
         self.assertNotIn('data-sn-clear-study', markup)
         self.assertIn(".sn-study-tabs{", css)
 
@@ -170,8 +171,6 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         php = (ROOT / "inc/study-account.php").read_text(encoding="utf-8")
         markup = (ROOT / "page-study-tools.php").read_text(encoding="utf-8")
         self.assertIn("get_option('spanishnova_study_accounts_enabled', false)", php)
-        self.assertIn("get_option('default_role') === 'subscriber'", php)
-        self.assertIn("get_option('users_can_register')", php)
         self.assertIn("check_ajax_referer('sn_study_update','nonce',false)", php)
         self.assertIn("$uid=get_current_user_id()", php)
         self.assertIn("nocache_headers()", php)
@@ -181,6 +180,8 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertIn("shortcode_exists('nextend_social_login')", access)
         self.assertIn('nextend_social_login provider="google"', access)
         self.assertIn("wp_signon(", access)
+        self.assertIn("add_filter('pre_option_default_role', $role)", access)
+        self.assertIn("return 'subscriber';", access)
         self.assertIn("register_new_user(", access)
         self.assertIn("if (!sn_study_registration_open()", access)
         for action in ("signin", "register"):

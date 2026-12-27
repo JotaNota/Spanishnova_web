@@ -233,15 +233,14 @@
       }
       const groups = new Map();
       for (const row of shown) { if (!groups.has(row.group)) groups.set(row.group, []); groups.get(row.group).push(row); }
-      // The group with the newest lesson starts open; the learner's own choice wins afterwards.
-      const newest = shown[0].group;
+      // Groups start folded; only the learner opens them, or a search.
       [...groups].sort((a, b) => a[1][0].order - b[1][0].order).forEach(([label, entries]) => {
         const group = document.createElement('details'), summary = document.createElement('summary');
         const name = document.createElement('strong'), total = document.createElement('span'), ul = document.createElement('ul');
         group.className = 'sn-list-group';
         name.textContent = label; total.textContent = entries.length;
         summary.append(name, total);
-        group.open = view.query ? true : view.open.has(label) ? view.open.get(label) : label === newest;
+        group.open = Boolean(view.query) || Boolean(view.open.get(label));
         summary.addEventListener('click', () => { if (!view.query) view.open.set(label, !group.open); });
         const nodes = entries.map(row => renderRow(kind, row));
         ul.append(...nodes);
@@ -360,20 +359,12 @@
       });
     }
   }
-  let levelOpened=false;
   function refreshProgress(){
     const records=load().lessons;
     for(const block of document.querySelectorAll('[data-sn-progress-ids]')){
       const ids=block.dataset.snProgressIds.split(','),count=ids.filter(id=>records[id]?.completed).length;
       block.querySelector('[data-sn-progress-count]').textContent=count+' of '+ids.length;
       const bar=block.querySelector('[role=progressbar]');bar.setAttribute('aria-valuenow',String(count));bar.firstElementChild.style.width=(100*count/ids.length)+'%';
-    }
-    const levels=[...document.querySelectorAll('.sn-study-level')];
-    if(levels.length&&!levelOpened){
-      // Start with the level of the most recent lesson, or the first one.
-      const recent=Object.entries(records).filter(([,v])=>v&&v.visited).sort((a,b)=>b[1].visited-a[1].visited);
-      const found=recent.map(([id])=>levels.find(l=>l.querySelector('[data-sn-progress-ids]').dataset.snProgressIds.split(',').includes(id))).find(Boolean);
-      (found||levels[0]).open=true;levelOpened=true;
     }
     for(const row of document.querySelectorAll('[data-sn-lesson-id]')){
       const state=records[row.dataset.snLessonId]||{},label=row.querySelector('[data-sn-completion]');

@@ -5,9 +5,9 @@ function sn_study_accounts_enabled(){
     if (defined('SPANISHNOVA_STUDY_ACCOUNTS')) return SPANISHNOVA_STUDY_ACCOUNTS === true;
     return (bool) get_option('spanishnova_study_accounts_enabled', false);
 }
-/** Manual registration and social registration must use the least privileged role. */
+/** The account page accepts new learners whenever study accounts are on, always as Subscriber (see account-access.php). */
 function sn_study_registration_open(){
-    return sn_study_accounts_enabled() && (bool) get_option('users_can_register') && get_option('default_role') === 'subscriber';
+    return sn_study_accounts_enabled();
 }
 add_action('admin_init',function(){
     register_setting('general','spanishnova_study_accounts_enabled',[
@@ -15,8 +15,8 @@ add_action('admin_init',function(){
     ]);
     add_settings_field('spanishnova_study_accounts_enabled','SpanishNova study accounts',function(){
         echo '<input type="hidden" name="spanishnova_study_accounts_enabled" value="0">';
-        echo '<label><input type="checkbox" name="spanishnova_study_accounts_enabled" value="1" '.checked((bool)get_option('spanishnova_study_accounts_enabled'),true,false).'> Enable account progress synchronization</label>';
-        echo '<p class="description">For new accounts, enable Membership and set the default user role to Subscriber. Configure Nextend Social Login for Google registration.</p>';
+        echo '<label><input type="checkbox" name="spanishnova_study_accounts_enabled" value="1" '.checked((bool)get_option('spanishnova_study_accounts_enabled'),true,false).'> Let learners create an account and save their progress</label>';
+        echo '<p class="description">New learners register by email on the SpanishNova sign-in page, always as Subscriber. Google registration through Nextend Social Login also needs Membership enabled, with Subscriber as the default role.</p>';
         if(defined('SPANISHNOVA_STUDY_ACCOUNTS'))echo '<p class="description">The wp-config.php constant overrides this setting.</p>';
     },'general');
 });
@@ -92,7 +92,7 @@ add_action('wp_ajax_sn_study_update',function(){
 });
 add_action('admin_init',function(){
     if(function_exists('wp_add_privacy_policy_content')){
-        $message='Study activity is stored in your browser. My study can clear recent visits without deleting saved and completed lessons. Saved and completed lessons can be removed from their lists. A public lesson directory checks which lessons are still available; it does not receive your study history.';
+        $message='Study activity is stored in your browser. Saved and completed lessons can be removed from their lists. A public lesson directory checks which lessons are still available; it does not receive your study history.';
         if(sn_study_accounts_enabled())$message.=' Signed-in study activity is stored in account metadata.';
         wp_add_privacy_policy_content('SpanishNova Study',$message);
     }

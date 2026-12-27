@@ -324,3 +324,5 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Header actions: Donate (heart), My study, Classes, then Sign in, or the learner's initial with Sign out. Registration is reached from Sign in. Contact moved to the footer links.
 - Each published lesson ends with a donation invitation after the previous/next links.
 - Saved and Completed separate course lessons (grouped by level) from extra material (grouped by content type), with a filter, a search and five lessons per group before Show all. The most recently opened lesson comes first.
+- The sign-in page offers Sign in and Create account together. Email registration works when study accounts are on, always as Subscriber, and no longer depends on the WordPress Membership setting.
+- My study opens with all levels and groups folded. Change password and Clear history are no longer shown there.

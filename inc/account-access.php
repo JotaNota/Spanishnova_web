@@ -11,7 +11,7 @@ function sn_account_ip_key() {
 function sn_account_messages() {
     return [
         'check-email' => 'Check your email. If the address is new, we sent a link to choose your password. If you already have an account, sign in or reset your password.',
-        'signin-error' => 'The email or password is not correct.',
+        'signin-error' => 'The email or password is not correct. If you are new, create an account first.',
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
         'wait' => 'Please wait a minute before trying again.',
         'invalid' => 'Please enter your name and a valid email address.',
@@ -70,12 +70,16 @@ function sn_account_handle_register() {
     $watch = static function () use (&$mail_failed) { $mail_failed = true; };
     // Set the public name before anything can show the generated username.
     $public_name = static function ($data) use ($name) { $data['display_name'] = $name; return $data; };
+    // Learners are always Subscribers, whatever the site's default role is.
+    $role = static function () { return 'subscriber'; };
+    add_filter('pre_option_default_role', $role);
     add_action('wp_mail_failed', $watch);
     add_filter('wp_pre_insert_user_data', $public_name);
-    // Core creates the user with the default role and emails the link to choose a password.
+    // Core creates the user and emails the link to choose a password.
     $id = register_new_user('learner-' . strtolower(wp_generate_password(12, false)), $email);
     remove_filter('wp_pre_insert_user_data', $public_name);
     remove_action('wp_mail_failed', $watch);
+    remove_filter('pre_option_default_role', $role);
     if (is_wp_error($id)) sn_account_redirect('error', 'create');
     if ($mail_failed) {
         // Without the email nobody can use this new account, and it would block a second try.
@@ -111,6 +115,12 @@ function sn_render_account_page() {
     ?>
     <div class="sn-account">
       <h1><?php echo $create ? 'Create your account' : 'Sign in'; ?></h1>
+      <?php if ($open) : ?>
+        <nav class="sn-account-tabs" aria-label="Account options">
+          <a href="<?php echo esc_url(sn_account_url()); ?>"<?php if (!$create) echo ' aria-current="page"'; ?>>Sign in</a>
+          <a href="<?php echo esc_url(sn_account_url(['view' => 'create'])); ?>"<?php if ($create) echo ' aria-current="page"'; ?>>I'm new: create account</a>
+        </nav>
+      <?php endif; ?>
       <p class="sn-study-note">Save your lessons and progress, and continue on any device.</p>
       <?php if ($message) : ?><p class="sn-account-message<?php echo $status === 'check-email' ? '' : ' is-error'; ?>" role="status"><?php echo esc_html($message); ?></p><?php endif; ?>
       <?php sn_render_google_button(); ?>
@@ -134,11 +144,6 @@ function sn_render_account_page() {
           <p><a href="<?php echo esc_url(wp_lostpassword_url()); ?>">Forgot your password?</a></p>
         <?php endif; ?>
       </form>
-      <?php if ($create) : ?>
-        <p class="sn-account-switch">Already have an account? <a href="<?php echo esc_url(sn_account_url()); ?>">Sign in</a></p>
-      <?php elseif ($open) : ?>
-        <p class="sn-account-switch">New to SpanishNova? <a href="<?php echo esc_url(sn_account_url(['view' => 'create'])); ?>">Create an account</a></p>
-      <?php endif; ?>
     </div>
     <?php
 }

@@ -54,8 +54,8 @@ get_header();
         </div>
       <?php elseif (sn_study_accounts_enabled()) : ?>
         <div class="sn-study-auth">
-          <p class="sn-study-note">Sign in to keep your progress on any device.</p>
-          <a class="sn-study-auth-button" href="<?php echo esc_url(sn_account_url()); ?>">Sign in</a>
+          <p class="sn-study-note">Sign in or create an account to keep your progress on any device.</p>
+          <a class="sn-study-auth-button" href="<?php echo esc_url(sn_account_url()); ?>">Sign in or register</a>
         </div>
       <?php endif; ?>
       <div data-sn-study class="sn-study-dashboard">
@@ -74,10 +74,8 @@ get_header();
         <div class="sn-study-footer">
           <?php if ($signed_in) : ?>
             <span><?php echo esc_html(wp_get_current_user()->display_name); ?></span>
-            <a href="<?php echo esc_url(wp_lostpassword_url()); ?>">Change password</a>
             <a href="<?php echo esc_url(wp_logout_url(spanishnova_tool('my-study'))); ?>">Sign out</a>
           <?php endif; ?>
-          <button type="button" data-sn-clear-history hidden>Clear history</button>
         </div>
       </div>
       <noscript><p>Enable JavaScript to view your study data.</p></noscript>
