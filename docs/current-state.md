@@ -308,3 +308,9 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 - B2 now has seven modules and twelve units: Describing people; Hopes and requests; Reactions and opinions; Searches and plans; Instructions and complaints; Different outcomes; Reporting. All lessons are kept as published; titles, slugs, lesson identifiers and lesson text are unchanged.
 - The imperfect subjunctive and hypothetical situations now come before reported speech.
+
+## C1 module sequence (2026-12-27)
+
+- C1 now has seven modules and eleven units: Reacting to past events; Regrets and missed opportunities; Conversations and interviews; News and official notices; Accidents and changes; Agreements; Opinions and writing. Lesson order, titles, slugs, identifiers and lesson text are unchanged.
+- `c1-vocabulary-labor-unions-and-collective-bargaining` is out of the route for now, because the grammar in its unit does not use it. The published lesson, its source and its vocabulary roadmap row are kept.
+- Vocabulary in a unit must be used by that unit's grammar. Pending review: Migration and citizenship, and Emergency medicine and first aid, are not used by the grammar in their units.
