@@ -42,38 +42,41 @@ get_header();
         </section>
         <script type="application/json" data-sn-level-urls><?php echo wp_json_encode(spanishnova_level_test_urls(), JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT); ?></script>
       </form>
+    <?php elseif ($tool === 'account') : ?>
+      <?php sn_render_account_page(); ?>
     <?php elseif ($tool === 'my-study') : ?>
       <h1>My study</h1>
-      <?php $study_url = spanishnova_tool('my-study'); ?>
-      <?php if (sn_study_accounts_enabled() && is_user_logged_in()) : ?>
-        <div class="sn-study-auth">
-          <p class="sn-study-note">Your study progress is saved to your account.</p>
-          <a href="<?php echo esc_url(wp_logout_url($study_url)); ?>">Sign out</a>
+      <?php $signed_in = sn_study_accounts_enabled() && is_user_logged_in(); ?>
+      <?php if ($signed_in) : ?>
+        <div class="sn-study-import" data-sn-import hidden>
+          <p data-sn-import-text></p>
+          <button type="button" data-sn-import-button>Add to my account</button>
         </div>
       <?php elseif (sn_study_accounts_enabled()) : ?>
-        <p class="sn-study-note">Your guest progress stays in this browser. Sign in to save progress to your account across devices.</p>
         <div class="sn-study-auth">
-          <?php if (sn_study_registration_open() && shortcode_exists('nextend_social_login')) : ?>
-            <?php echo do_shortcode('[nextend_social_login provider="google" redirect="'.esc_url($study_url).'" customlabel="Continue with {{providerName}}"]'); ?>
-          <?php endif; ?>
-          <a class="sn-study-auth-button" href="<?php echo esc_url(wp_login_url($study_url)); ?>">Sign in with email</a>
-          <?php if (sn_study_registration_open()) : ?>
-            <a class="sn-study-auth-button" href="<?php echo esc_url(wp_registration_url()); ?>">Create account with email</a>
-          <?php endif; ?>
+          <p class="sn-study-note">Sign in to keep your progress on any device.</p>
+          <a class="sn-study-auth-button" href="<?php echo esc_url(sn_account_url()); ?>">Sign in</a>
         </div>
-      <?php else : ?>
-        <p class="sn-study-note">Your study data is stored in this browser.</p>
       <?php endif; ?>
       <div data-sn-study class="sn-study-dashboard">
         <p data-sn-study-status role="status"></p>
         <p data-sn-study-link-status role="status"></p>
-        <div class="sn-study-resume" data-sn-resume hidden><h2>Continue learning</h2><a data-sn-resume-link></a></div>
-        <div class="sn-study-grid">
-          <section class="sn-study-card" aria-labelledby="sn-study-saved"><h2 id="sn-study-saved">Saved lessons <span data-sn-count="saved"></span></h2><ul data-sn-list="saved"></ul></section>
-          <section class="sn-study-card" aria-labelledby="sn-study-completed"><h2 id="sn-study-completed">Completed lessons <span data-sn-count="completed"></span></h2><ul data-sn-list="completed"></ul></section>
+        <div class="sn-study-resume" data-sn-resume hidden><h2>Continue learning</h2><a data-sn-resume-link></a><small class="sn-resume-place" data-sn-resume-place></small></div>
+        <?php $study_levels = sn_study_levels(); ?>
+        <div class="sn-study-tabs" role="tablist" aria-label="My study">
+          <?php if ($study_levels) : ?><button type="button" role="tab" id="sn-tab-levels" aria-controls="sn-panel-levels" aria-selected="true">Levels</button><?php endif; ?>
+          <button type="button" role="tab" id="sn-tab-saved" aria-controls="sn-panel-saved" aria-selected="<?php echo $study_levels ? 'false' : 'true'; ?>">Saved <span data-sn-count="saved"></span></button>
+          <button type="button" role="tab" id="sn-tab-completed" aria-controls="sn-panel-completed" aria-selected="false">Completed <span data-sn-count="completed"></span></button>
         </div>
+        <?php if ($study_levels) : ?><div class="sn-study-panel" role="tabpanel" id="sn-panel-levels" aria-labelledby="sn-tab-levels"><?php sn_render_study_levels($study_levels); ?></div><?php endif; ?>
+        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-saved" aria-labelledby="sn-tab-saved"<?php if ($study_levels) echo ' hidden'; ?>><ul data-sn-list="saved"></ul></div>
+        <div class="sn-study-panel sn-study-card" role="tabpanel" id="sn-panel-completed" aria-labelledby="sn-tab-completed" hidden><ul data-sn-list="completed"></ul></div>
         <div class="sn-study-footer">
-          <a class="sn-study-browse" href="<?php echo esc_url(home_url('/')); ?>">Browse SpanishNova →</a>
+          <?php if ($signed_in) : ?>
+            <span><?php echo esc_html(wp_get_current_user()->display_name); ?></span>
+            <a href="<?php echo esc_url(wp_lostpassword_url()); ?>">Change password</a>
+            <a href="<?php echo esc_url(wp_logout_url(spanishnova_tool('my-study'))); ?>">Sign out</a>
+          <?php endif; ?>
           <button type="button" data-sn-clear-history hidden>Clear history</button>
         </div>
       </div>

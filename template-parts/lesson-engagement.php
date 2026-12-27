@@ -13,6 +13,10 @@ if (post_password_required($post_id)) return;
 </section>
 <section class="sn-engagement sn-lesson-feedback" aria-label="Continue learning and feedback">
   <?php sn_render_lesson_navigation($post_id); ?>
+  <aside class="sn-lesson-donate" aria-label="Support SpanishNova">
+    <p><strong>Did this lesson help you?</strong> SpanishNova is free. Your support keeps it that way.</p>
+    <a href="<?php echo esc_url(home_url('/donations/')); ?>"><span aria-hidden="true">♥</span> Donate</a>
+  </aside>
   <?php if ($related) : $route=sn_lesson_route($post_id); $suggestions=spanishnova_related_lessons($post_id,3,array_filter([$route['previous'],$route['next']])); ?>
     <?php if ($suggestions) : ?>
       <nav class="sn-engagement-related" aria-label="Related lessons">

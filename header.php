@@ -154,16 +154,21 @@ $sn_render_taxonomy_menu = function ($post_type, $taxonomy, $nested = false) use
     </div>
 
     <div class="top-actions">
-      <?php if (sn_study_accounts_enabled() && !is_user_logged_in()) : ?>
-        <a href="<?php echo esc_url(wp_login_url(spanishnova_tool('my-study'))); ?>">Sign in</a>
-        <?php if (sn_study_registration_open()) : ?>
-          <a class="sn-register-action" href="<?php echo esc_url(wp_registration_url()); ?>">Register</a>
-        <?php endif; ?>
-      <?php endif; ?>
+      <a class="sn-donate-action" href="<?php echo $sn_home_link('/donations/'); ?>"><span aria-hidden="true">♥</span> Donate</a>
       <a href="<?php echo esc_url(spanishnova_tool('my-study')); ?>">My study</a>
       <a class="sn-primary-action" href="<?php echo esc_url(spanishnova_classes_url()); ?>">Classes</a>
-      <a href="<?php echo $sn_home_link('/donations/'); ?>">Donate</a>
-      <a href="<?php echo $sn_home_link('/contact/'); ?>">Contact</a>
+      <?php if (sn_study_accounts_enabled() && !is_user_logged_in()) : ?>
+        <a href="<?php echo esc_url(sn_account_url()); ?>">Sign in</a>
+      <?php elseif (sn_study_accounts_enabled()) : ?>
+        <?php $sn_user_name = wp_get_current_user()->display_name; ?>
+        <details class="sn-user-menu" data-sn-user-menu>
+          <summary aria-label="<?php echo esc_attr('Account: ' . $sn_user_name); ?>"><?php echo esc_html(mb_strtoupper(mb_substr($sn_user_name, 0, 1))); ?></summary>
+          <div>
+            <span><?php echo esc_html($sn_user_name); ?></span>
+            <a href="<?php echo esc_url(wp_logout_url(spanishnova_tool('my-study'))); ?>">Sign out</a>
+          </div>
+        </details>
+      <?php endif; ?>
     </div>
   </div>
 </header>

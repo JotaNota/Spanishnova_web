@@ -314,3 +314,12 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - C1 now has seven modules and eleven units: Reacting to past events; Regrets and missed opportunities; Conversations and interviews; News and official notices; Accidents and changes; Agreements; Opinions and writing. Lesson order, titles, slugs, identifiers and lesson text are unchanged.
 - `c1-vocabulary-labor-unions-and-collective-bargaining` is out of the route for now, because the grammar in its unit does not use it. The published lesson, its source and its vocabulary roadmap row are kept.
 - Vocabulary in a unit must be used by that unit's grammar. Pending review: Migration and citizenship, and Emergency medicine and first aid, are not used by the grammar in their units.
+
+## My study and accounts (2026-12-27)
+
+- My study shows one list at a time (Levels, Saved, Completed). Levels shows completed lessons per level and module, from the route inventory and published lessons.
+- New account page at `/?sn_tool=account` (`inc/account-access.php`): Google through Nextend, or email. Email registration sends a link to choose the password.
+- Guests can still use My study in their browser. After signing in they can add those lessons to the account.
+- Checked offline with rendered pages and tests. Real sign-in, email delivery and Google in WordPress remain unverified.
+- Header actions: Donate (heart), My study, Classes, then Sign in, or the learner's initial with Sign out. Registration is reached from Sign in. Contact moved to the footer links.
+- Each published lesson ends with a donation invitation after the previous/next links.

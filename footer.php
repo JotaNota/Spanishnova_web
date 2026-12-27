@@ -8,6 +8,7 @@
   <div class="footer-links">
     <a href="<?php echo esc_url(spanishnova_tool('level-test')); ?>">Level test</a>
     <a href="<?php echo esc_url(home_url('/about/')); ?>">About</a>
+    <a href="<?php echo esc_url(home_url('/contact/')); ?>">Contact</a>
     <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>">Privacy policy and cookies</a>
     <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>">Terms and conditions</a>
   </div>
@@ -45,4 +46,4 @@
 <?php endif; ?>
 <?php wp_footer(); ?>
 </body>
-</html>
+</html>

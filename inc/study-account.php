@@ -22,7 +22,7 @@ add_action('admin_init',function(){
 });
 /** Account payloads must not be cached or shared between signed-in users. */
 add_action('template_redirect',function(){
-    if(sn_study_accounts_enabled() && (is_user_logged_in() || spanishnova_active_tool()==='my-study')){
+    if(sn_study_accounts_enabled() && (is_user_logged_in() || in_array(spanishnova_active_tool(),['my-study','account'],true))){
         if(!defined('DONOTCACHEPAGE'))define('DONOTCACHEPAGE',true);
         nocache_headers();
     }
@@ -58,6 +58,23 @@ add_action('wp_ajax_sn_study_update',function(){
         foreach($state as $id=>$record){
             if(!is_array($record)||(empty($record['saved'])&&empty($record['completed'])))unset($state[$id]);
             else unset($state[$id]['visited']);
+        }
+    }
+    elseif($kind==='import'){
+        // Lessons kept in this browser before signing in. Only adds; never unmarks account data.
+        $items=json_decode(spanishnova_form_value('items'),true);
+        if(!is_array($items))wp_send_json_error(['message'=>'Invalid data.'],400);
+        $items=array_slice($items,0,500,true);
+        _prime_post_caches(array_filter(array_map('absint',array_keys($items))),false,false);
+        foreach($items as $id=>$item){
+            $id=absint($id);$post=$id?get_post($id):null;
+            if(!is_array($item)||(empty($item['saved'])&&empty($item['completed']))||!$post||$post->post_status!=='publish'||$post->post_password||!in_array($post->post_type,spanishnova_lesson_types(),true))continue;
+            $record=is_array($state[$id]??null)?$state[$id]:[];
+            foreach(['saved','completed'] as $field)if(!empty($item[$field]))$record[$field]=true;
+            $visited=is_numeric($item['visited']??null)?(int)$item['visited']:0;
+            $visited=max((int)($record['visited']??0),min($visited,(int)round(microtime(true)*1000)));
+            if($visited>0)$record['visited']=$visited;
+            $state[$id]=$record;
         }
     }
     else{

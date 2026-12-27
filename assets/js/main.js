@@ -140,3 +140,11 @@ document.addEventListener('click', function (event) {
   if(small.addEventListener)small.addEventListener('change',applyViewport);else small.addListener(applyViewport);
   applyViewport();
 })();
+
+/* Account menu in the header: close it on Escape or a click outside. */
+(function(){
+  const menu=document.querySelector('[data-sn-user-menu]');
+  if(!menu)return;
+  document.addEventListener('click',event=>{if(!menu.contains(event.target))menu.open=false;});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus();}});
+})();

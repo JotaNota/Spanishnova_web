@@ -262,3 +262,57 @@
 .sn-tools-panel .sn-study-auth .sn-study-note{margin:0;flex:1 1 240px}
 .sn-tools-panel .sn-study-auth-button{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--sn-border,#e2d3c1);border-radius:8px;color:var(--sn-ink,#28231f);text-decoration:none;font-size:14px;font-weight:600}
 .sn-tools-panel .sn-study-auth-button:hover{border-color:var(--sn-action);color:var(--sn-action)}
+
+/* My study shows one list at a time: levels (modules inside), saved or completed. */
+.sn-study-tabs{display:flex;gap:4px 24px;margin:0 0 6px;border-bottom:1px solid var(--sn-border,#e2d3c1)}
+.sn-tools-panel [data-sn-study] .sn-study-tabs button:not([data-sn-clear-study]):not([data-sn-clear-history]){min-height:44px;margin-bottom:-1px;padding:8px 2px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--sn-muted,#6b635b);font-weight:650;text-decoration:none}
+.sn-tools-panel [data-sn-study] .sn-study-tabs button[aria-selected=true]:not([data-sn-clear-study]):not([data-sn-clear-history]){color:var(--sn-ink,#28231f);border-bottom-color:var(--sn-action,#b94f21)}
+.sn-tools-panel .sn-study-dashboard .sn-study-panel.sn-study-card{border:0;padding:0;background:transparent}
+.sn-study-panel.sn-study-card li:first-child{border-top:0}
+.sn-study-footer{justify-content:flex-start;gap:8px 18px;font-size:13px;color:var(--sn-muted,#6b635b)}
+.sn-tools-panel .sn-study-footer a{color:var(--sn-muted,#6b635b)}
+.sn-tools-panel .sn-study-dashboard .sn-study-footer [data-sn-clear-history]{margin-left:auto;border:0;text-decoration:underline}
+.sn-study-level + .sn-study-level{border-top:1px solid var(--sn-border,#e2d3c1)}
+.sn-study-level summary,.sn-study-level li{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,220px);align-items:center;gap:12px}
+.sn-study-level summary{cursor:pointer;padding:14px 0;list-style:none}
+.sn-study-level summary::-webkit-details-marker{display:none}
+.sn-study-level summary strong::before{content:'›';display:inline-block;width:18px;color:var(--sn-action,#b94f21);transition:transform .15s;transform-origin:4px 55%}
+.sn-study-level[open] summary strong::before{transform:rotate(90deg)}
+.sn-tools-panel .sn-study-level ul{list-style:none;margin:0;padding:0 0 8px 18px;gap:0}
+.sn-tools-panel [data-sn-study] .sn-study-level li{display:grid;padding:10px 0;border-top:1px solid var(--sn-border,#e2d3c1)}
+.sn-tools-panel .sn-study-level a{color:var(--sn-ink,#28231f);text-decoration:none;overflow-wrap:anywhere}
+.sn-tools-panel .sn-study-level a:hover{color:var(--sn-action,#b94f21);text-decoration:underline}
+.sn-progress{display:grid;gap:5px;font-size:13px;color:var(--sn-muted,#6b635b);text-align:right}
+.sn-progress-bar{display:block;height:5px;border-radius:30px;background:#e8dccf;overflow:hidden}
+.sn-progress-bar span{display:block;width:0;height:100%;background:#e66b34;border-radius:30px}
+.sn-tools-panel .sn-study-card ul{max-height:380px;overflow:auto}
+.sn-study-import{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 20px;padding:12px 18px;border:1px solid var(--sn-action,#b94f21);border-radius:var(--sn-radius-card,12px);background:#fff8f1}
+.sn-study-import p{margin:0}
+@media(max-width:480px){.sn-study-level summary,.sn-study-level li{grid-template-columns:minmax(0,1fr) 100px}}
+
+/* Account page */
+.sn-account{max-width:420px;margin:0 auto}
+.sn-account-form{display:grid;gap:14px}
+.sn-account-form p{margin:0}
+.sn-account-form label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.sn-account-form input:not([type=checkbox]){width:100%;box-sizing:border-box;min-height:44px;padding:9px 12px;border:1px solid var(--sn-border,#e2d3c1);border-radius:8px;font:inherit}
+.sn-account-form input:focus-visible{outline:2px solid #c25420;outline-offset:1px}
+.sn-account-form .sn-account-remember{display:flex;align-items:center;gap:8px;font-weight:400}
+.sn-tools-panel .sn-account-form button{background:#b94f21;border-color:#b94f21;color:#fff;min-height:44px;font-weight:650}
+.sn-account-message{padding:12px 14px;border:1px solid #b9d3b4;border-radius:8px;background:#f2f9f0}
+.sn-account-message.is-error{border-color:#e0a58a;background:#fff4ee}
+.sn-account-or{display:flex;align-items:center;gap:12px;margin:16px 0;color:var(--sn-muted,#6b635b);font-size:13px}
+.sn-account-or::before,.sn-account-or::after{content:'';flex:1;border-top:1px solid var(--sn-border,#e2d3c1)}
+.sn-account-switch{margin:20px 0 0;text-align:center}
+.sn-tools-panel .sn-study-panel ul{background:transparent}
+.sn-tools-panel .sn-study-card li{grid-template-columns:minmax(0,1fr) auto auto}
+.sn-tools-panel .sn-study-dashboard .sn-study-card li > button{background:transparent;border:0;text-decoration:underline}
+.sn-tools-panel h1 + .sn-study-import,.sn-tools-panel h1 + .sn-study-auth{margin-top:14px}
+.sn-resume-place{display:block;margin-top:4px;color:var(--sn-muted,#6b635b)}
+
+/* Donation invitation after the lesson navigation. */
+.sn-lesson-donate{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:20px 0;padding:16px 18px;border:1px solid #ecc6cd;border-radius:var(--sn-radius-card,12px);background:#fff6f7}
+.sn-lesson-donate p{margin:0;flex:1 1 260px}
+.sn-engagement .sn-lesson-donate a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 16px;border-radius:8px;background:#a83250;color:#fff;font-weight:650;text-decoration:none}
+.sn-engagement .sn-lesson-donate a:hover{background:#8a2841}
+@media print{.sn-lesson-donate{display:none}}

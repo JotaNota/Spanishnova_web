@@ -15,8 +15,9 @@
   const DIRECTORY_TTL = 60 * 1000;
   let directory=null,directoryPromise=null,directoryError=false,directoryFetchedAt=0;
   let refreshStudy=()=>{};
-  async function accountUpdate(kind,id,value){
+  async function accountUpdate(kind,id,value,items){
     try{const body=new URLSearchParams({action:'sn_study_update',nonce:account.nonce,kind,id:String(id||''),value:value?'1':'0'});
+    if(items)body.set('items',JSON.stringify(items));
     const response=await fetch(account.endpoint,{method:'POST',body,credentials:'same-origin'});const result=await response.json();
     if(!response.ok||!result.success)return false;remote=result.data;refreshProgress();return true;}catch(_){return false;}
   }
@@ -249,9 +250,65 @@
       catch (_) { status.textContent = 'Unable to clear study data.'; }
     });
     window.addEventListener('storage', e => { if (e.key === KEY) renderStudy(); });
+    // One list at a time: levels, saved or completed.
+    const tabs = [...document.querySelectorAll('.sn-study-tabs [role=tab]')];
+    function selectTab(tab) {
+      for (const other of tabs) {
+        const active = other === tab;
+        other.setAttribute('aria-selected', String(active));
+        other.tabIndex = active ? 0 : -1;
+        document.getElementById(other.getAttribute('aria-controls')).hidden = !active;
+      }
+    }
+    tabs.forEach((tab, i) => {
+      tab.tabIndex = tab.getAttribute('aria-selected') === 'true' ? 0 : -1;
+      tab.addEventListener('click', () => selectTab(tab));
+      tab.addEventListener('keydown', event => {
+        const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        const target = tabs[(i + step + tabs.length) % tabs.length];
+        selectTab(target); target.focus(); event.preventDefault();
+      });
+    });
+    // Offer lessons kept in this browser before signing in. Never move them without asking: the browser may be shared.
+    const importer = account && document.querySelector('[data-sn-import]');
+    if (importer) {
+      let guest = {};
+      try { guest = JSON.parse(localStorage.getItem(KEY) || 'null')?.lessons || {}; } catch (_) {}
+      const items = Object.fromEntries(Object.entries(guest)
+        .filter(([id, item]) => /^\d+$/.test(id) && item && (item.saved || item.completed)).slice(0, 500)
+        .map(([id, item]) => [id, {saved: Boolean(item.saved), completed: Boolean(item.completed), visited: Number(item.visited) || 0}]));
+      const total = Object.keys(items).length;
+      const button = importer.querySelector('[data-sn-import-button]');
+      importer.querySelector('[data-sn-import-text]').textContent = 'This browser has ' + total + (total === 1 ? ' lesson' : ' lessons') + ' saved or completed without an account.';
+      importer.hidden = !total;
+      button.addEventListener('click', async () => {
+        button.disabled = true;
+        const ok = await accountUpdate('import', 0, false, items);
+        button.disabled = false;
+        if (!ok) { status.textContent = 'Unable to add the lessons to your account.'; return; }
+        try { localStorage.removeItem(KEY); } catch (_) {}
+        importer.hidden = true;
+        renderStudy();
+        status.textContent = 'Lessons added to your account.';
+      });
+    }
   }
+  let levelOpened=false;
   function refreshProgress(){
     const records=load().lessons;
+    for(const block of document.querySelectorAll('[data-sn-progress-ids]')){
+      const ids=block.dataset.snProgressIds.split(','),count=ids.filter(id=>records[id]?.completed).length;
+      block.querySelector('[data-sn-progress-count]').textContent=count+' of '+ids.length;
+      const bar=block.querySelector('[role=progressbar]');bar.setAttribute('aria-valuenow',String(count));bar.firstElementChild.style.width=(100*count/ids.length)+'%';
+    }
+    const levels=[...document.querySelectorAll('.sn-study-level')];
+    if(levels.length&&!levelOpened){
+      // Start with the level of the most recent lesson, or the first one.
+      const recent=Object.entries(records).filter(([,v])=>v&&v.visited).sort((a,b)=>b[1].visited-a[1].visited);
+      const found=recent.map(([id])=>levels.find(l=>l.querySelector('[data-sn-progress-ids]').dataset.snProgressIds.split(',').includes(id))).find(Boolean);
+      (found||levels[0]).open=true;levelOpened=true;
+    }
     for(const row of document.querySelectorAll('[data-sn-lesson-id]')){
       const state=records[row.dataset.snLessonId]||{},label=row.querySelector('[data-sn-completion]');
       if(label){label.hidden=!state.completed;label.textContent=state.completed?'Completed ✓':'';}
@@ -268,11 +325,14 @@
       const candidates = Object.entries(records).filter(([id, v]) => /^\d+$/.test(id) && v && !v.completed && v.visited)
         .sort((a,b) => b[1].visited-a[1].visited);
       if (candidates.length) ensureDirectory();
-      const recent = candidates.map(([id, item]) => resolveLesson(id,item)).find(Boolean);
+      const recent = candidates.map(([id, item]) => { const found = resolveLesson(id,item); return found && {...found, id}; }).find(Boolean);
       resume.hidden = !recent;
       if (recent) {
         const a = resume.querySelector('[data-sn-resume-link]');
         a.href = recent.url;
+        const place = resume.querySelector('[data-sn-resume-place]');
+        const module = place && [...document.querySelectorAll('.sn-study-level li')].find(row => row.querySelector('[data-sn-progress-ids]').dataset.snProgressIds.split(',').includes(recent.id));
+        if (place) place.textContent = module ? module.closest('.sn-study-level').querySelector('summary strong').textContent + ' · Module ' + module.querySelector('a').textContent : '';
         a.textContent = recent.title + ' →';
       }
     }

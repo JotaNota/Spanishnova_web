@@ -9,6 +9,7 @@ require_once get_template_directory() . '/inc/engagement.php';
 require_once get_template_directory() . '/inc/seo.php';
 require_once get_template_directory() . '/inc/lesson-navigation.php';
 require_once get_template_directory() . '/inc/study-account.php';
+require_once get_template_directory() . '/inc/account-access.php';
 require_once get_template_directory() . '/inc/newsletter.php';
 require_once get_template_directory() . '/inc/newsletter-campaign.php';
 require_once get_template_directory() . '/inc/level-test.php';
