@@ -348,3 +348,8 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 - Questions are in `inc/level-test-questions.json` (39, at least one per module). Types: choose (the first option is the correct one), write, order and mistake. Modules come from `route-inventory.csv` through the lesson slug, so reordering the route does not require editing the test; a removed or renamed lesson does.
 - The result lists each mistake with a short explanation and links only to published lessons.
 - Checked offline in a browser with stubbed WordPress data. LocalWP remains unverified.
+
+## Publishing without a full import (2026-12-28)
+
+- Tools > Publicar SpanishNova (`inc/publish-tool.php`) downloads the theme and the lessons from one site and updates the lessons of another in place, keeping post IDs, users, progress, comments and settings. Steps: `docs/deploy/publicar-sin-perder-usuarios.md`.
+- Checked offline with stubbed WordPress functions. LocalWP and production remain unverified.
