@@ -31,7 +31,7 @@ Learn the names of professions in Spanish and say what someone does.
 - **los policías / las policías** – the police officers
 - **los estudiantes / las estudiantes** – the students
 
-## Frases comunes
+## Frases comunes – Common phrases
 
 - **Yo soy profesor de español.** – I am a Spanish teacher.
 - **¿Eres estudiante?** – Are you a student?
@@ -51,7 +51,7 @@ Learn the names of professions in Spanish and say what someone does.
 - **Él es profesor.** – He is a teacher.
 - **Él es un profesor paciente.** – He is a patient teacher.
 
-## Ejercicios
+## Ejercicios – Exercises
 
 ### Elegir – Choose
 

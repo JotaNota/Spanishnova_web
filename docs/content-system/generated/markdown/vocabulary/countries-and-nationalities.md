@@ -111,7 +111,7 @@ Yo soy canadiense. – I am Canadian.
 - **Él es español. / Ella es española.** – Spanish
 - **Él es canadiense. / Ella es canadiense.** – Canadian
 
-## Frases comunes
+## Frases comunes – Common phrases
 
 - **¿De dónde eres?** – Where are you from?
 - **¿De qué país eres?** – What country are you from?
@@ -124,13 +124,13 @@ Yo soy canadiense. – I am Canadian.
 - **Ellos son de Japón.** – They are from Japan.
 - **Ellas son argentinas.** – They are Argentinian. (all women)
 
-### Frase divertida
+### Frase divertida – Fun phrase
 
 **¡Yo soy de México, pero el gato es canadiense!** – I am from Mexico, but the cat is Canadian!
 
-## Ejercicios
+## Ejercicios – Exercises
 
-### Translate into Spanish
+### Traducir – Translate
 
 1. Where are you from?
    - Respuesta: ¿De dónde eres?
@@ -153,7 +153,7 @@ Yo soy canadiense. – I am Canadian.
 10. She is Peruvian.
    - Respuesta: Ella es peruana.
 
-### Complete with the nationality
+### Completar con la nacionalidad – Complete with the nationality
 
 1. Ella es de Francia. Ella es ___.
    - Respuesta: francesa
@@ -180,7 +180,7 @@ Yo soy canadiense. – I am Canadian.
 12. Ellos son de Rusia. Ellos son ___.
    - Respuesta: rusos
 
-### Complete with the country
+### Completar con el país – Complete with the country
 
 1. Yo soy estadounidense. Yo soy de ___.
    - Respuesta: Estados Unidos
@@ -199,7 +199,7 @@ Yo soy canadiense. – I am Canadian.
 8. ¿Eres egipcio, Omar? ¿Eres de ___?
    - Respuesta: Egipto
 
-### Vocabulario por categoría
+### Ahora tú – Your turn
 
 - **América:** Write three countries and their nationalities in Spanish.
 - **Europa:** Write a nationality that changes from -és to -esa, and one that changes from -o to -a.

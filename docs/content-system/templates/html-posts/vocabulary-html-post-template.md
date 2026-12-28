@@ -2,30 +2,30 @@
 
 Output only the lesson body. WordPress owns the title, navigation and layout. Use one divider at most; do not include inline styles, scripts, wrappers or metadata.
 
-Use `sn-vocab-grid-list` for long vocabulary lists and `exercise-list` for responsive exercise columns. Use a standard list when it better serves the content.
+Every word group uses the same plain list; the theme turns it into the Spanish/English table. Use `exercise-list` for responsive exercise columns and an even number of items.
 
 ```html
 <p class="sn-intro">{{intro}}</p>
 <hr>
 <section class="sn-vocab-section" id="{{category_id}}">
-  <h2>{{category_title}}</h2>
-  <ul class="sn-vocab-grid-list">
+  <h2>{{category_title_es}} – {{category_title_en}}</h2>
+  <ul>
     <li><strong>{{term_es}}</strong> – {{term_en}}</li>
   </ul>
 </section>
 <section class="sn-vocab-section" id="common-phrases">
-  <h2>Frases comunes</h2>
+  <h2>Frases comunes – Common phrases</h2>
   <ul><li><strong>{{phrase_es}}</strong> – {{phrase_en}}</li></ul>
 </section>
-<section class="sn-vocab-section" id="exercises">
-  <h2>Ejercicios</h2>
-  <h3>Selección simple</h3>
+<section class="sn-vocab-grid-exercises" id="exercises">
+  <h2>Ejercicios – Exercises</h2>
+  <h3>Elegir – Choose</h3>
   <ol class="exercise-list">
     <li><p>{{prompt}}</p><ol type="a"><li>{{option}}</li></ol><details><summary>Respuesta</summary><p>{{answer}}</p></details></li>
   </ol>
-  <h3>Traducir</h3>
+  <h3>Traducir – Translate</h3>
   <ol class="exercise-list">
-    <li><details><summary>{{prompt}}</summary><p>{{answer}}</p></details></li>
+    <li><p>{{prompt}}</p><details><summary>Respuesta</summary><p>{{answer}}</p></details></li>
   </ol>
 </section>
 ```

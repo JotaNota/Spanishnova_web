@@ -47,7 +47,7 @@ def pair_markdown(item):
     spanish = item_spanish(item)
     english = item_english(item)
     if english:
-        return f"- **{spanish}** -> {english}"
+        return f"- **{spanish}** – {english}"
     return f"- **{spanish}**"
 
 
@@ -55,7 +55,7 @@ def pair_html(item):
     spanish = escape(item_spanish(item))
     english = escape(item_english(item))
     if english:
-        return f"    <li><strong>{spanish}</strong> &#8594; <em>{english}</em></li>"
+        return f"    <li><strong>{spanish}</strong> – {english}</li>"
     return f"    <li><strong>{spanish}</strong></li>"
 
 
@@ -78,8 +78,13 @@ def exercise_title(key, data):
     custom_titles = data.get("exercise_titles")
     if isinstance(custom_titles, dict) and custom_titles.get(key):
         return str(custom_titles[key])
-    if data.get("layout") == "word-grid":
-        return {"select": "Choose the correct word", "translate": "Translation"}.get(key, key.replace("_", " ").title())
+    titles = {
+        "select": "Elegir – Choose",
+        "complete": "Completar – Complete",
+        "translate": "Traducir – Translate",
+    }
+    if key in titles:
+        return titles[key]
     return key.replace("_", " ").title()
 
 
@@ -89,31 +94,28 @@ def render_markdown(row, data):
         "",
         str(data["intro"]).strip(),
         "",
-        "## Vocabulary",
-        "",
     ]
 
     for section in section_groups(data):
-        lines += [f"### {section_title(section)}", ""]
+        lines += [f"## {section_title(section)}", ""]
         for item in section_items(section):
             lines.append(pair_markdown(item))
         lines.append("")
 
-    phrase_label, phrases = sentence_items(data)
+    _, phrases = sentence_items(data)
     if phrases:
-        heading = "Common Phrases" if phrase_label else "Phrases"
-        lines += [f"## {heading}", ""]
+        lines += ["## Frases comunes – Common phrases", ""]
         for item in phrases:
             lines.append(pair_markdown(item))
         lines.append("")
 
     fun_phrase = data.get("fun_phrase")
     if isinstance(fun_phrase, dict) and item_spanish(fun_phrase):
-        lines += ["## Fun Phrase", "", pair_markdown(fun_phrase).removeprefix("- "), ""]
+        lines += ["## Frase divertida – Fun phrase", "", pair_markdown(fun_phrase).removeprefix("- "), ""]
 
     groups = exercise_groups(data)
     if groups:
-        lines += ["## Exercises", ""]
+        lines += ["## Ejercicios – Exercises", ""]
         for group_name, items in groups:
             lines += [f"### {exercise_title(group_name, data)}", ""]
             for index, item in enumerate(items, start=1):
@@ -133,7 +135,7 @@ def render_markdown(row, data):
 
     questions = data.get("questions")
     if isinstance(questions, list) and questions:
-        lines += ["## Questions", ""]
+        lines += ["## Preguntas – Questions", ""]
         for index, question in enumerate(questions, start=1):
             lines.append(f"{index}. {question}")
         lines.append("")
@@ -141,42 +143,36 @@ def render_markdown(row, data):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def render_word_group(section_id, heading, items):
+    """One visual standard: the theme turns an h2 followed by a plain list into the bilingual table."""
+    return ["", f'<section class="sn-vocab-section" id="{section_id}">', f"  <h2>{escape(heading)}</h2>", "  <ul>",
+            *[pair_html(item) for item in items], "  </ul>", "</section>"]
+
+
 def render_html(row, data):
     parts = [
-        f'<p class="intro">{escape(str(data["intro"]).strip())}</p>',
-        "",
-        '<section id="vocabulary">',
-        "  <h2>Vocabulary</h2>",
+        f'<p class="sn-intro">{escape(str(data["intro"]).strip())}</p>',
     ]
-
-    for section in section_groups(data):
-        parts += [
-            f"  <h3>{escape(section_title(section))}</h3>",
-            '  <ul class="sn-vocab-grid-list">' if data.get("layout") == "word-grid" else '  <ul class="sentence-list">',
-        ]
-        parts.extend(pair_html(item) for item in section_items(section))
-        parts.append("  </ul>")
-    parts.append("</section>")
+    for index, section in enumerate(section_groups(data), start=1):
+        parts += render_word_group(f"vocabulary-{index}", section_title(section), section_items(section))
 
     _, phrases = sentence_items(data)
     if phrases:
-        parts += ["", '<section id="common-phrases">', "  <h2>Common Phrases</h2>", '  <ul class="sentence-list">']
-        parts.extend(pair_html(item) for item in phrases)
-        parts += ["  </ul>", "</section>"]
+        parts += render_word_group("common-phrases", "Frases comunes – Common phrases", phrases)
 
     fun_phrase = data.get("fun_phrase")
     if isinstance(fun_phrase, dict) and item_spanish(fun_phrase):
         parts += [
             "",
             '<section id="fun-phrase">',
-            "  <h2>Fun Phrase</h2>",
+            "  <h2>Frase divertida – Fun phrase</h2>",
             f"  <p>{pair_html(fun_phrase).strip()[4:-5]}</p>",
             "</section>",
         ]
 
     groups = exercise_groups(data)
     if groups:
-        parts += ["", '<section id="exercises" class="sn-vocab-grid-exercises">' if data.get("layout") == "word-grid" else '<section id="exercises">', "  <h2>Exercises</h2>"]
+        parts += ["", '<section id="exercises" class="sn-vocab-grid-exercises">', "  <h2>Ejercicios – Exercises</h2>"]
         for group_name, items in groups:
             parts += [f"  <h3>{escape(exercise_title(group_name, data))}</h3>", '  <ol class="exercise-list">']
             for item in items:
@@ -195,7 +191,7 @@ def render_html(row, data):
 
     questions = data.get("questions")
     if isinstance(questions, list) and questions:
-        parts += ["", '<section id="questions">', "  <h2>Questions</h2>", '  <ol class="question-list">']
+        parts += ["", '<section id="questions">', "  <h2>Preguntas – Questions</h2>", '  <ol class="question-list">']
         for question in questions:
             parts.append(f"    <li>{escape(str(question))}</li>")
         parts += ["  </ol>", "</section>"]

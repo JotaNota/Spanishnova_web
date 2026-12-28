@@ -1,8 +1,8 @@
-## Overview – Resumen
+## Resumen – Overview
 
 Use question words to ask what, who, when, where, why, which, and how much.
 
-## Forms – Formas
+## Formas – Forms
 
 Question words carry accent marks.
 
@@ -30,7 +30,7 @@ Question words carry accent marks.
 | Masculine | ¿cuánto papel? | ¿cuántos libros? |
 | Feminine | ¿cuánta agua? | ¿cuántas mochilas? |
 
-## Questions – Preguntas
+## Preguntas – Questions
 
 ### Qué, quién, cuándo, dónde
 
@@ -60,9 +60,9 @@ Question words carry accent marks.
 | ¿Cuántos libros son? | How many books are there? |
 | ¿Cuántas mochilas son? | How many backpacks are there? |
 
-## Exercises – Ejercicios
+## Ejercicios – Exercises
 
-### Choose – Elegir
+### Elegir – Choose
 
 1. ¿_____ es él? — Él es Carlos.
    - a) Quién
@@ -120,7 +120,7 @@ Question words carry accent marks.
 
    ¿Cuántos libros son?
 
-### Translate – Traducir
+### Traducir – Translate
 
 1. Who is he?
 

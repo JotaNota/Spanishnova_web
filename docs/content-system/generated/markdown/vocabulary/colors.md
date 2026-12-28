@@ -43,9 +43,9 @@ Learn to name colors and describe everyday objects in Spanish.
 - **la pared verde claro** – the light green wall
 - **las paredes verde claro** – the light green walls
 
-## Ejercicios
+## Ejercicios – Exercises
 
-### Traducir
+### Traducir – Translate
 
 1. the red T-shirt
 
@@ -87,7 +87,7 @@ Learn to name colors and describe everyday objects in Spanish.
 
    la mochila morada
 
-### Complete these tasks.
+### Ahora tú – Your turn
 
 - **Colores:** Name five colors you can see.
 - **Objetos:** Write three objects with their colors, for example: la mochila negra.

@@ -2,42 +2,41 @@
 
 Use estar with feelings and states to say how you or someone else feels.
 
-## Vocabulary
+## Emociones – Emotions
 
-### Emotions
+- **feliz** – happy
+- **triste** – sad
+- **enojado / enojada** – angry
+- **nervioso / nerviosa** – nervous
+- **tranquilo / tranquila** – calm
+- **preocupado / preocupada** – worried
+- **aburrido / aburrida** – bored
+- **emocionado / emocionada** – excited
+- **orgulloso / orgullosa** – proud
+- **sorprendido / sorprendida** – surprised
+- **confundido / confundida** – confused
 
-- **feliz** -> happy
-- **triste** -> sad
-- **enojado / enojada** -> angry
-- **nervioso / nerviosa** -> nervous
-- **tranquilo / tranquila** -> calm
-- **preocupado / preocupada** -> worried
-- **aburrido / aburrida** -> bored
-- **emocionado / emocionada** -> excited
-- **orgulloso / orgullosa** -> proud
-- **sorprendido / sorprendida** -> surprised
-- **confundido / confundida** -> confused
+## Estados – States
 
-### States
+- **cansado / cansada** – tired
+- **enfermo / enferma** – sick
+- **ocupado / ocupada** – busy
+- **libre** – free / available
+- **bien** – well
+- **mal** – unwell
 
-- **cansado / cansada** -> tired
-- **enfermo / enferma** -> sick
-- **ocupado / ocupada** -> busy
-- **libre** -> free / available
-- **bien** -> well
-- **mal** -> unwell
+## Frases comunes – Common phrases
 
-## Common Phrases
+- **Yo estoy feliz.** – I am happy.
+- **Ella está preocupada.** – She is worried.
+- **¿Estás bien?** – Are you well?
+- **Los profesores están cansados.** – The teachers are tired.
+- **Nosotras no estamos nerviosas.** – We are not nervous. (all women)
+- **Ellos están bien.** – They are well.
 
-- **Estoy feliz.** -> I am happy.
-- **Ella está preocupada.** -> She is worried.
-- **¿Estás bien?** -> Are you well?
-- **Los profesores están cansados.** -> The teachers are tired.
-- **No estamos nerviosas.** -> We are not nervous (female group).
+## Ejercicios – Exercises
 
-## Exercises
-
-### Choose the correct translation
+### Elegir la traducción – Choose the translation
 
 1. Ana is tired.
    - a) Ana está cansada.
@@ -68,11 +67,11 @@ Use estar with feelings and states to say how you or someone else feels.
    Laura está preocupada.
 
 5. We are happy.
-   - a) Estamos tristes.
-   - b) Estamos felices.
-   - c) Estamos mal.
+   - a) Nosotros estamos tristes.
+   - b) Nosotros estamos felices.
+   - c) Nosotros estamos mal.
 
-   Estamos felices.
+   Nosotros estamos felices.
 
 6. Luis is sick.
    - a) Luis está confundido.
@@ -82,11 +81,11 @@ Use estar with feelings and states to say how you or someone else feels.
    Luis está enfermo.
 
 7. I am not well.
-   - a) No estoy bien.
-   - b) Estoy bien.
-   - c) Estoy feliz.
+   - a) Yo no estoy bien.
+   - b) Yo estoy bien.
+   - c) Yo estoy feliz.
 
-   No estoy bien.
+   Yo no estoy bien.
 
 8. Ana and Marta are calm.
    - a) Ana y Marta están nerviosas.
@@ -95,18 +94,25 @@ Use estar with feelings and states to say how you or someone else feels.
 
    Ana y Marta están tranquilas.
 
-9. The teacher is proud (female).
+9. The teacher is proud. (a woman)
    - a) La profesora está triste.
    - b) La profesora está aburrida.
    - c) La profesora está orgullosa.
 
    La profesora está orgullosa.
 
-### Translate into Spanish
+10. They are free today.
+   - a) Ellos están libres hoy.
+   - b) Ellos están ocupados hoy.
+   - c) Ellos están enfermos hoy.
+
+   Ellos están libres hoy.
+
+### Traducir – Translate
 
 1. I am sad.
 
-   Estoy triste.
+   Yo estoy triste.
 
 2. Carlos is tired.
 
@@ -120,15 +126,15 @@ Use estar with feelings and states to say how you or someone else feels.
 
    Carlos y Eva están felices.
 
-5. We are not busy (male group).
+5. We are not busy. (all men)
 
-   No estamos ocupados.
+   Nosotros no estamos ocupados.
 
-6. The doctor is worried (female).
+6. The doctor is worried. (a woman)
 
    La médica está preocupada.
 
-7. Are you well? (singular, informal)
+7. Are you well? (to a friend)
 
    ¿Estás bien?
 

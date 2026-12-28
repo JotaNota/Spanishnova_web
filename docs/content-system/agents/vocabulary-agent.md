@@ -48,8 +48,10 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - Do not include `sn-breadcrumb`, `sn-meta-row`, or `sn-pill`.
 - WordPress renders navigation and the page layout. Do not add layout wrappers around the body.
 - Use one divider at most. Group terms with semantic sections and lists.
-- Use `sn-vocab-grid-list` for long lists and `exercise-list` for exercises; the theme handles responsive columns.
-- Visible headings should be in Spanish, with English translation only when it helps learners.
+- One visual standard for every vocabulary lesson: each word group is an `h2` followed directly by a plain `<ul>` of `<li><strong>español</strong> – English</li>`. The theme turns it into the Spanish/English table. Do not use `sn-vocab-grid-list`, arrows, `h3` word groups or a lesson-specific design.
+- Use `exercise-list` inside a section with class `sn-vocab-grid-exercises` for exercises; the theme handles responsive columns.
+- A lesson may add something extra only when its content needs it, as the country and nationality pairs do.
+- Headings and subheadings are bilingual, Spanish first: `Frases comunes – Common phrases`.
 - Use the HTML fragment template as the structural target.
 
 ## Metadata Flow
@@ -72,7 +74,8 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - Group terms by meaning; use Spanish and English pairs. Do not repeat the list in a second forms section.
 - Common phrases are optional. Include only useful phrases using taught structures, or clearly translated fixed expressions for recognition. Do not test grammar that appears later in the roadmap.
 - Use simple selection and translation of words or phrases already presented. The question must have one correct answer; rotate its position.
-- An exercise practises only what its heading says. "Elegir – Choose" is a sentence with one gap and three options; never choosing between translations, and never conjugating a verb in a vocabulary lesson.
+- An exercise practises only what its heading says. "Elegir – Choose" is a sentence with one gap and three options, never conjugating a verb in a vocabulary lesson.
+- Choosing between translations is a separate exercise with its own heading, "Elegir la traducción – Choose the translation". It is on trial in Feelings and states.
 - Exactly one option may be possible, decided by gender and number: `Ella es ___` with profesor / abogado / dentista. Check every option in the sentence; if two fit, change them.
 - Give every exercise block an even number of items, so both columns end level.
 - In A1, write the subject pronoun in sentences, except in questions.

@@ -8,7 +8,7 @@ ANSWER_GROUP_LABELS = {
 }
 
 
-COMPACT_GROUP_LABELS = {"select": "Choose – Elegir", "translate": "Translate – Traducir"}
+COMPACT_GROUP_LABELS = {"select": "Elegir – Choose", "translate": "Traducir – Translate"}
 
 
 def should_render_structure(lesson_type):
@@ -65,7 +65,7 @@ def render_question_words_markdown(data):
             if table["heading"]:
                 lines += [f"### {table['heading']}", ""]
             lines += [*render_markdown_table(table["headers"], table["rows"]), ""]
-    lines += ["## Exercises – Ejercicios", ""]
+    lines += ["## Ejercicios – Exercises", ""]
     for group in ("select", "translate"):
         lines += [f"### {COMPACT_GROUP_LABELS[group]}", ""]
         for index, item in enumerate(data["exercises"][group], start=1):
@@ -238,7 +238,7 @@ def render_exercises(data):
     labels = COMPACT_GROUP_LABELS if compact else ANSWER_GROUP_LABELS
     parts = [
         '<section id="ejercicios" class="sn-question-word-exercises">' if compact else '<section id="ejercicios">',
-        "  <h2>Exercises – Ejercicios</h2>" if compact else "  <h2>Ejercicios</h2>",
+        "  <h2>Ejercicios – Exercises</h2>" if compact else "  <h2>Ejercicios</h2>",
     ]
     if data["exercises"].get("select"):
         parts += [

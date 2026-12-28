@@ -5,7 +5,10 @@
     "wp_slug": "nationalities",
     "previous_sha256": "34205a35e86afa21be36c33e4835ae2568fc08e46eaff340884a6fae7c572da8",
     "html": "docs/content-system/generated/html/vocabulary/countries-and-nationalities.html",
-    "previous_text_sha256": "e772e0714f5a2a5a243f87371961414c5864689d199924f315b2bf61cf8d74ee"
+    "previous_text_sha256": "e772e0714f5a2a5a243f87371961414c5864689d199924f315b2bf61cf8d74ee",
+    "previous_text_sha256_alternates": [
+      "6dc4b15ec427e27bcea979da683fd86fe5a2530fd77c6ffde1ac24c521f983b1"
+    ]
   },
   "adjectives-descriptions": {
     "cpt": "grammar",
@@ -24,7 +27,8 @@
     "html": "docs/content-system/generated/html/grammar/pronombres-interrogativos.html",
     "previous_text_sha256": "253a8c4b79c2683d6072aa3218c2d4ce9cee33541e03ed72291bc16f3ba11bdf",
     "previous_text_sha256_alternates": [
-      "3b1ec650d90b64c2d7e7c987ba12c95ca9b1c7d37ca64cd14ccf02afa921f4f3"
+      "3b1ec650d90b64c2d7e7c987ba12c95ca9b1c7d37ca64cd14ccf02afa921f4f3",
+      "d54c84daa60ed4865820a173cdab29a489ac3c0cb33d75e9c0023cc0e07793ab"
     ]
   },
   "feelings": {
@@ -35,6 +39,10 @@
     "html": "docs/content-system/generated/html/vocabulary/feelings.html",
     "previous_sha256_alternates": [
       "0e3f9ad7ce9bb7492407f1184625e22027dd7be77e2d9bcb5415d55ed7676747"
+    ],
+    "previous_text_sha256": "60d0ba3b8ac897190191151fe719e76c38273c8116ef8df2e9e75f318a0a34f7",
+    "previous_text_sha256_alternates": [
+      "60d0ba3b8ac897190191151fe719e76c38273c8116ef8df2e9e75f318a0a34f7"
     ]
   },
   "places": {
@@ -72,7 +80,10 @@
     "wp_post_id": 8747,
     "wp_slug": "colors",
     "previous_text_sha256": "a8ce7b6f213712c8a00d780898c9107f9576bbcb5cc740bd835353fb78467cdf",
-    "html": "docs/content-system/generated/html/vocabulary/colors.html"
+    "html": "docs/content-system/generated/html/vocabulary/colors.html",
+    "previous_text_sha256_alternates": [
+      "e75386210bda98cfa8ca7448272b448b4c6acd4cc61030d7db9cfaeede1e2cc3"
+    ]
   },
   "professions": {
     "cpt": "vocabulary",
@@ -81,7 +92,8 @@
     "previous_text_sha256": "2ef45e4ba122a5c782665d95caf34918ebd7c3d17aa0c0555e513e128ae4107b",
     "html": "docs/content-system/generated/html/vocabulary/professions.html",
     "previous_text_sha256_alternates": [
-      "97e67262eebacd51b4b06c10d57406834e99022653e618aae6ce85173108c8c0"
+      "97e67262eebacd51b4b06c10d57406834e99022653e618aae6ce85173108c8c0",
+      "60fa712d5ab810ceff019a1b07536dbeb8bc90ae87e9f1c19aeeaa6a5b97937d"
     ]
   },
   "ser-estar": {
@@ -90,7 +102,8 @@
     "wp_slug": "ser-estar",
     "previous_text_sha256": "c15b0eb116f1570784872795000cc7a6ed66b0e9706891f297979344f979b341",
     "previous_text_sha256_alternates": [
-      "e24f98387be2ee8c281443901e5196e33a48f4c56a5b9242a200d7af766d10df"
+      "e24f98387be2ee8c281443901e5196e33a48f4c56a5b9242a200d7af766d10df",
+      "291f55dd3286794c6f2481e7f4a0a8d80eb61da8a1b2f5021241355d5c2b85e8"
     ],
     "html": "docs/content-system/generated/html/practice/de-donde-es-como-es-donde-esta-a1.html"
   }

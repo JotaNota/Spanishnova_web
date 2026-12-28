@@ -16,7 +16,7 @@ class EditorialRevisions(unittest.TestCase):
         self.assertEqual(len(words), 17)
         forbidden = r"\b(?:hambre|sed|sueño|frío|calor|miedo|tener|tengo|tienes|tiene|tenemos|tienen)\b"
         selection, translation = data["exercises"]["select"], data["exercises"]["translate"]
-        self.assertEqual((len(selection), len(translation)), (9, 8))
+        self.assertEqual((len(selection), len(translation)), (10, 8))
         for index, item in enumerate(selection):
             self.assertEqual(len(set(item["options"])), 3)
             self.assertEqual(item["options"].index(item["answer"]), index % 3)
@@ -26,10 +26,10 @@ class EditorialRevisions(unittest.TestCase):
             self.assertRegex(item["answer"], r"(?i)\b(?:estoy|estás|está|estamos|están)\b")
         html = (GEN / "html/vocabulary/feelings.html").read_text(encoding="utf-8")
         self.assertEqual(html, render_html({}, data))
-        self.assertEqual(html.count("<details>"), 17)
-        self.assertEqual(html.count('class="sn-vocab-grid-list"'), 2)
+        self.assertEqual(html.count("<details>"), 18)
+        self.assertEqual(html.count('class="sn-vocab-section"'), 3)
         self.assertNotRegex(html, forbidden)
-        self.assertIn("Translate into Spanish", html)
+        self.assertIn("Traducir – Translate", html)
         self.assertEqual((GEN / "markdown/vocabulary/feelings.md").read_text(encoding="utf-8"), render_markdown({}, data))
         self.assertNotIn("est?", html)
         self.assertNotIn("�", html)

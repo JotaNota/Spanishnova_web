@@ -3,13 +3,13 @@
   "sections": [
     {
       "id": "overview",
-      "heading": "Overview – Resumen",
+      "heading": "Resumen – Overview",
       "body": "Use question words to ask what, who, when, where, why, which, and how much.",
       "tables": []
     },
     {
       "id": "formas",
-      "heading": "Forms – Formas",
+      "heading": "Formas – Forms",
       "body": "Question words carry accent marks.",
       "tables": [
         {
@@ -90,7 +90,7 @@
     },
     {
       "id": "preguntas",
-      "heading": "Questions – Preguntas",
+      "heading": "Preguntas – Questions",
       "body": "",
       "tables": [
         {

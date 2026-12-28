@@ -1,10 +1,9 @@
 {
   "title": "🔤 Feelings and states in Spanish",
-  "layout": "word-grid",
   "intro": "Use estar with feelings and states to say how you or someone else feels.",
   "vocabulary": [
     {
-      "heading": "Emotions",
+      "heading": "Emociones – Emotions",
       "items": [
         {
           "spanish": "feliz",
@@ -53,7 +52,7 @@
       ]
     },
     {
-      "heading": "States",
+      "heading": "Estados – States",
       "items": [
         {
           "spanish": "cansado / cansada",
@@ -84,7 +83,7 @@
   ],
   "phrases": [
     {
-      "spanish": "Estoy feliz.",
+      "spanish": "Yo estoy feliz.",
       "english": "I am happy."
     },
     {
@@ -100,8 +99,12 @@
       "english": "The teachers are tired."
     },
     {
-      "spanish": "No estamos nerviosas.",
-      "english": "We are not nervous (female group)."
+      "spanish": "Nosotras no estamos nerviosas.",
+      "english": "We are not nervous. (all women)"
+    },
+    {
+      "spanish": "Ellos están bien.",
+      "english": "They are well."
     }
   ],
   "exercises": {
@@ -145,11 +148,11 @@
       {
         "prompt": "We are happy.",
         "options": [
-          "Estamos tristes.",
-          "Estamos felices.",
-          "Estamos mal."
+          "Nosotros estamos tristes.",
+          "Nosotros estamos felices.",
+          "Nosotros estamos mal."
         ],
-        "answer": "Estamos felices."
+        "answer": "Nosotros estamos felices."
       },
       {
         "prompt": "Luis is sick.",
@@ -163,11 +166,11 @@
       {
         "prompt": "I am not well.",
         "options": [
-          "No estoy bien.",
-          "Estoy bien.",
-          "Estoy feliz."
+          "Yo no estoy bien.",
+          "Yo estoy bien.",
+          "Yo estoy feliz."
         ],
-        "answer": "No estoy bien."
+        "answer": "Yo no estoy bien."
       },
       {
         "prompt": "Ana and Marta are calm.",
@@ -179,19 +182,28 @@
         "answer": "Ana y Marta están tranquilas."
       },
       {
-        "prompt": "The teacher is proud (female).",
+        "prompt": "The teacher is proud. (a woman)",
         "options": [
           "La profesora está triste.",
           "La profesora está aburrida.",
           "La profesora está orgullosa."
         ],
         "answer": "La profesora está orgullosa."
+      },
+      {
+        "prompt": "They are free today.",
+        "options": [
+          "Ellos están libres hoy.",
+          "Ellos están ocupados hoy.",
+          "Ellos están enfermos hoy."
+        ],
+        "answer": "Ellos están libres hoy."
       }
     ],
     "translate": [
       {
         "prompt": "I am sad.",
-        "answer": "Estoy triste."
+        "answer": "Yo estoy triste."
       },
       {
         "prompt": "Carlos is tired.",
@@ -206,15 +218,15 @@
         "answer": "Carlos y Eva están felices."
       },
       {
-        "prompt": "We are not busy (male group).",
-        "answer": "No estamos ocupados."
+        "prompt": "We are not busy. (all men)",
+        "answer": "Nosotros no estamos ocupados."
       },
       {
-        "prompt": "The doctor is worried (female).",
+        "prompt": "The doctor is worried. (a woman)",
         "answer": "La médica está preocupada."
       },
       {
-        "prompt": "Are you well? (singular, informal)",
+        "prompt": "Are you well? (to a friend)",
         "answer": "¿Estás bien?"
       },
       {
@@ -224,7 +236,6 @@
     ]
   },
   "exercise_titles": {
-    "select": "Choose the correct translation",
-    "translate": "Translate into Spanish"
+    "select": "Elegir la traducción – Choose the translation"
   }
 }

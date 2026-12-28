@@ -70,10 +70,10 @@ Examples must stay on one line:
 
 Set by the site owner on 2026-12-28. It takes precedence over the standard layout for A1 lessons that are written or revised.
 
-- One order in every lesson: `Overview – Resumen`, `Forms – Formas`, how it is used (for example `Questions – Preguntas`), `Exercises – Ejercicios`.
-- Headings are bilingual, English first.
+- One order in every lesson: `Resumen – Overview`, `Formas – Forms`, how it is used (for example `Preguntas – Questions`), `Ejercicios – Exercises`.
+- Headings are bilingual, Spanish first.
 - Show, do not tell: replace a rule in words with a small table. Never print the same table twice, and omit `Oraciones.` and `Wrap Up`.
-- Exercises are only `Choose – Elegir` (8 items) and `Translate – Traducir`. In each choice item exactly one option is possible.
+- Exercises are only `Elegir – Choose` (8 items) and `Traducir – Translate`. In each choice item exactly one option is possible.
 - Give every exercise block an even number of items, so both columns end level.
 - Use verbs already taught. Simple regular verbs (estudiar, trabajar, vivir) are allowed in fixed questions; avoid venir, esperar, preferir, necesitar and costar.
 
