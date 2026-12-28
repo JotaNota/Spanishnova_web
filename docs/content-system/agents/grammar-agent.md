@@ -75,6 +75,8 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 - Show first, explain after: put the table before the sentence that states its rule. Replace a rule in words with a small table. Never print the same table twice, and omit `Wrap Up`.
 - Include `Oraciones – Sentences` only when affirmative, negative and question sentences all help; print them as `Español` / `English` tables, never with the translation below.
 - Exercises are `Elegir – Choose` (8 items), `Traducir – Translate` and, when it helps, `Completar – Complete` (6 or 8). In each choice item exactly one option is possible.
+- Number every exercise: each block is an ordered list (`<ol class="exercise-list">`).
+- Keep set expressions (`No hay tiempo`) out of the example sentences; put them in their own table. Do not use adverbs of place or weekdays before they are taught.
 - Give every exercise block an even number of items, so both columns end level.
 - Use only verbs and vocabulary already taught in the route, in short sentences: `Aquella casa es muy grande`, not `tiene un jardín enorme`. Prefer Latin American words: `computadora`, not `ordenador`.
 - Use verbs already taught. Simple regular verbs (estudiar, trabajar, vivir) are allowed in fixed questions; avoid venir, esperar, preferir, necesitar and costar.

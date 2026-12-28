@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-28: Hay opens with its two meanings and one forms table, keeps set expressions apart from the sentences, and numbers its exercises.
 - 2026-12-28: Furniture and household objects comes after HAY in the route; it practises hay and estar, without tener, and keeps its questions at the owner's request.
 - 2026-12-28: Demonstratives shows each table before its rule, prints sentences beside their translation, and practises only words and verbs already taught.
 - 2026-12-28: Classroom objects shows nouns with article and capital letter in both languages, practises them with ser, estar and adjectives, and has no imperatives or final questions.
