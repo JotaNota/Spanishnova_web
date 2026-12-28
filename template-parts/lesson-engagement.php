@@ -13,6 +13,12 @@ if (post_password_required($post_id)) return;
 </section>
 <section class="sn-engagement sn-lesson-feedback" aria-label="Continue learning and feedback">
   <?php sn_render_lesson_navigation($post_id); ?>
+  <?php if (sn_study_registration_open() && !is_user_logged_in()) : ?>
+  <aside class="sn-lesson-donate sn-lesson-join" aria-label="Create a free account">
+    <p><strong>Save your progress and get free lessons.</strong> Create your free account and continue on any device.</p>
+    <a href="<?php echo esc_url(sn_account_url(['view' => 'create'])); ?>">Create free account</a>
+  </aside>
+  <?php endif; ?>
   <aside class="sn-lesson-donate" aria-label="Support SpanishNova">
     <p><strong>Did this lesson help you?</strong> SpanishNova is free. Your support keeps it that way.</p>
     <a href="<?php echo esc_url(home_url('/donations/')); ?>"><span aria-hidden="true">♥</span> Donate</a>

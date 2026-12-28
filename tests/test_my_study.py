@@ -208,6 +208,21 @@ vm.runInNewContext(fs.readFileSync('assets/js/engagement.js','utf8'),{
         self.assertNotIn("/contact/", header)
         self.assertIn("home_url('/contact/')", (ROOT / "footer.php").read_text(encoding="utf-8").split('class="footer-links"')[1].split("</div>")[0])
 
+    def test_only_guests_are_invited_to_create_an_account_after_a_lesson(self):
+        script = r"""
+define('ABSPATH','/');[$open,$signed]=json_decode($argv[1]);$related=false;$post_id=1;
+function sn_study_registration_open(){global $open;return $open;} function is_user_logged_in(){global $signed;return $signed;}
+function sn_account_url($a){return '/?'.http_build_query(['sn_tool'=>'account']+$a);}
+foreach(['get_permalink','get_the_title','home_url','admin_url'] as $f)eval("function $f(\$v=''){return '/'.\$v;}");
+foreach(['esc_url','esc_attr','esc_html'] as $f)eval("function $f(\$v){return htmlspecialchars(\$v);}");
+foreach(['post_password_required','sn_render_lesson_navigation','comments_template','wp_nonce_field'] as $f)eval("function $f(){}");
+require 'template-parts/lesson-engagement.php';
+"""
+        for state, shown in (([True, False], True), ([True, True], False), ([False, False], False)):
+            html = subprocess.run(["php", "-r", script, "--", json.dumps(state)], cwd=ROOT, check=True, capture_output=True, text=True, encoding="utf-8").stdout
+            self.assertEqual("sn_tool=account&amp;view=create" in html, shown, state)
+            self.assertIn("/donations/", html)
+
     def test_reviewed_titles_match_roadmaps_and_are_guarded(self):
         rows = json.loads((ROOT / "scripts/spanishnova_upload/study_title_revisions.json").read_text(encoding="utf-8"))
         self.assertEqual(len(rows), 10)

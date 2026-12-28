@@ -299,6 +299,9 @@
 .sn-lesson-donate p{margin:0;flex:1 1 260px}
 .sn-engagement .sn-lesson-donate a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 16px;border-radius:8px;background:#a83250;color:#fff;font-weight:650;text-decoration:none}
 .sn-engagement .sn-lesson-donate a:hover{background:#8a2841}
+.sn-lesson-donate.sn-lesson-join{border-color:var(--sn-border,#e2d3c1);background:#fff8f1}
+.sn-engagement .sn-lesson-join a{background:#b94f21}
+.sn-engagement .sn-lesson-join a:hover{background:#993a15}
 @media print{.sn-lesson-donate{display:none}}
 
 /* Saved and Completed: filter, search and folded groups. */
