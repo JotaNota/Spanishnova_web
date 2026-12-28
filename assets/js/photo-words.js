@@ -92,15 +92,18 @@
     function draw() {
       items.forEach(function (item) {
         var covered = hidden(item);
-        item.spot.setAttribute('aria-label', covered ? 'Número ' + item.number : item.number + ': ' + item.spanish);
+        item.spot.setAttribute('aria-label', covered ? item.number + ': ' + item.english : item.number + ': ' + item.spanish);
         item.spot.classList.toggle('is-current', item === current);
         item.spot.classList.toggle('is-covered', covered);
         item.spot.classList.toggle('is-seen', memory && item.seen);
         item.word.classList.toggle('is-current', item === current);
         item.word.classList.toggle('is-covered', covered);
         item.word.textContent = '';
-        if (covered) item.word.textContent = '¿…?';
-        else {
+        if (covered) {
+          // The English stays as the clue; the reader recalls the Spanish.
+          item.word.appendChild(element('strong', 'sn-photo-es', '¿…?'));
+          item.word.appendChild(element('span', 'sn-photo-en', item.english));
+        } else {
           wordInto(item.word, item);
           item.word.appendChild(speaker('span'));
         }
@@ -118,7 +121,8 @@
       }
       caption.appendChild(element('span', 'sn-photo-number', String(item.number)));
       if (hidden(item)) {
-        caption.appendChild(element('strong', 'sn-photo-es', '¿Qué es?'));
+        caption.appendChild(element('strong', 'sn-photo-es', '¿…?'));
+        caption.appendChild(element('span', 'sn-photo-en', item.english));
         var reveal = element('button', 'sn-photo-reveal', 'Ver – Show');
         reveal.addEventListener('click', function () { choose(item); item.spot.focus({ preventScroll: true }); });
         caption.appendChild(reveal);

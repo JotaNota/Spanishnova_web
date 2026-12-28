@@ -46,5 +46,4 @@ span.sn-photo-speaker{font-size:13px}
   .sn-single-page .sn-post-content .sn-photo-words ol>li{margin-left:28px}
   .sn-photo-word{position:relative;flex-direction:column;align-items:flex-start;min-height:44px;padding:4px 16px 4px 4px}
   span.sn-photo-speaker{position:absolute;top:6px;right:2px;font-size:12px}
-  .sn-photo-word.is-covered{justify-content:center}
 }
