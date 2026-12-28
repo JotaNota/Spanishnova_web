@@ -68,5 +68,12 @@
     "wp_slug": "colors",
     "previous_text_sha256": "a8ce7b6f213712c8a00d780898c9107f9576bbcb5cc740bd835353fb78467cdf",
     "html": "docs/content-system/generated/html/vocabulary/colors.html"
+  },
+  "professions": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8653,
+    "wp_slug": "professions",
+    "previous_text_sha256": "2ef45e4ba122a5c782665d95caf34918ebd7c3d17aa0c0555e513e128ae4107b",
+    "html": "docs/content-system/generated/html/vocabulary/professions.html"
   }
 }

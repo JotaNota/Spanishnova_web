@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-28: Professions uses the standard vocabulary cards and two-column exercises with a/b/c choices; it only needs SER, articles and adjectives.
 - 2026-12-28: Colors, which comes before SER, now uses only noun phrases (la mochila roja); objects are taught with their color and the final questions are removed.
 - 2026-12-28: Greetings and introductions rewritten without verbs that are taught later; tú/usted shown side by side; choice exercises added. Applied to LocalWP with `scripts/apply_lesson_revision.py greetings-and-introductions`, which stops if the local text was edited.
 
