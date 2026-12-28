@@ -42,7 +42,8 @@
     var caption = element('div', 'sn-photo-caption');
     caption.setAttribute('role', 'status');
 
-    var memory = false;
+    // Lessons open with the Spanish covered, so the reader practises before seeing the answers.
+    var memory = true;
     var current = null;
 
     var items = rows.map(function (row, index) {
@@ -59,9 +60,9 @@
       item.word = element('button', 'sn-photo-word');
       row.textContent = '';
       row.appendChild(item.word);
-      [item.spot, item.word].forEach(function (button) {
-        button.addEventListener('click', function () { choose(item); });
-      });
+      item.spot.addEventListener('click', function () { choose(item); });
+      // The row already shows the English clue, so one tap uncovers the word.
+      item.word.addEventListener('click', function () { item.seen = true; choose(item); });
       return item;
     });
     // Above the picture and sticky, so the word stays in view without covering another number.
@@ -70,8 +71,13 @@
     var bar = element('div', 'sn-photo-bar');
     var toggle = element('button', 'sn-photo-mode');
     var count = element('span', 'sn-photo-count');
-    bar.appendChild(toggle);
+    var prompt = element('div', 'sn-photo-prompt');
+    prompt.appendChild(element('strong', '', '¿Te acuerdas? – Do you remember?'));
+    var hint = element('span', '');
+    prompt.appendChild(hint);
+    bar.appendChild(prompt);
     bar.appendChild(count);
+    bar.appendChild(toggle);
     figure.appendChild(bar);
 
     function hidden(item) { return memory && !item.seen; }
@@ -103,18 +109,20 @@
           // The English stays as the clue; the reader recalls the Spanish.
           item.word.appendChild(element('strong', 'sn-photo-es', '¿…?'));
           item.word.appendChild(element('span', 'sn-photo-en', item.english));
+          item.word.appendChild(element('span', 'sn-photo-check', 'Ver'));
         } else {
           wordInto(item.word, item);
           item.word.appendChild(speaker('span'));
         }
       });
-      toggle.textContent = memory ? 'Mostrar todo – Show all' : '¿Te acuerdas? – Do you remember?';
-      toggle.setAttribute('aria-pressed', String(memory));
+      hint.textContent = memory ? 'Say each word in Spanish, then tap it to check.' : 'Tap a word to listen, or hide the words and practice.';
+      toggle.textContent = memory ? 'Mostrar todo – Show all' : 'Practicar – Hide and practice';
       count.textContent = memory ? items.filter(function (item) { return item.seen; }).length + ' / ' + items.length : '';
     }
 
     function show(item) {
       caption.textContent = '';
+      caption.classList.toggle('is-empty', !item);
       if (!item) {
         caption.textContent = 'Toca un número – Tap a number';
         return;
