@@ -15,6 +15,7 @@ function sn_account_messages() {
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
         'wait' => 'Please wait a minute before trying again.',
         'invalid' => 'Please enter your name and a valid email address.',
+        'terms' => 'Please accept the Terms and Privacy Policy to create your account.',
         'mail-error' => 'We could not send the email, so the account was not created. Please try again later.',
         'error' => 'We could not process your request. Please try again.',
     ];
@@ -63,6 +64,7 @@ function sn_account_handle_register() {
     $name = trim(sanitize_text_field(spanishnova_form_value('name')));
     $email = sanitize_email(spanishnova_form_value('email'));
     if ($name === '' || strlen($name) > 200 || !is_email($email)) sn_account_redirect('invalid', 'create');
+    if (spanishnova_form_value('terms') !== '1') sn_account_redirect('terms', 'create');
     if (!spanishnova_public_rate_limit('register')) sn_account_redirect('wait', 'create');
     // Same answer as a new address: never reveal who has an account.
     if (email_exists($email)) sn_account_redirect('check-email');
@@ -89,8 +91,15 @@ function sn_account_handle_register() {
         sn_account_redirect('mail-error', 'create');
     }
     wp_update_user(['ID' => $id, 'nickname' => wp_slash($name)]);
+    update_user_meta($id, '_sn_terms_accepted_at', current_time('mysql', true));
+    // Joins the newsletter once the learner opens the emailed link, which proves the address is theirs.
+    if (spanishnova_form_value('newsletter') === '1') update_user_meta($id, '_sn_newsletter_optin', current_time('mysql', true));
     sn_account_redirect('check-email');
 }
+add_action('after_password_reset', function ($user) {
+    if (!$user instanceof WP_User || !get_user_meta($user->ID, '_sn_newsletter_optin', true)) return;
+    if (spanishnova_newsletter_add_confirmed($user->user_email)) delete_user_meta($user->ID, '_sn_newsletter_optin');
+});
 add_action('admin_post_nopriv_sn_account_register', 'sn_account_handle_register');
 add_action('admin_post_sn_account_register', 'sn_account_handle_register');
 
@@ -112,7 +121,6 @@ function sn_render_account_page() {
     $open = sn_study_registration_open();
     $create = $view === 'create' && $open;
     $message = sn_account_messages()[$status] ?? '';
-    $privacy = get_privacy_policy_url();
     ?>
     <div class="sn-account">
       <h1><?php echo $create ? 'Create your account' : 'Sign in'; ?></h1>
@@ -132,9 +140,10 @@ function sn_render_account_page() {
           <div class="sn-engagement-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
           <label>Name <input name="name" autocomplete="name" maxlength="50" required></label>
           <label>Email <input type="email" name="email" autocomplete="email" required></label>
+          <label class="sn-account-check"><input type="checkbox" name="terms" value="1" required> <span>I accept the <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>" target="_blank">Terms</a> and <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>" target="_blank">Privacy Policy</a></span></label>
+          <label class="sn-account-check"><input type="checkbox" name="newsletter" value="1" checked> <span>Yes, send me free Spanish lessons and tips by email</span></label>
           <p class="sn-study-note">We will email you a link to choose your password.</p>
           <button type="submit">Create account</button>
-          <?php if ($privacy) : ?><p class="sn-study-note"><a href="<?php echo esc_url($privacy); ?>">Privacy policy</a></p><?php endif; ?>
         <?php else : ?>
           <input type="hidden" name="action" value="sn_account_signin">
           <?php wp_nonce_field('sn_account_signin', 'sn_account_nonce'); ?>

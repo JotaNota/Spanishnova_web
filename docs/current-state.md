@@ -333,3 +333,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## Home carousel (2026-12-27)
 
 - Featured lessons use left-aligned copy, a smaller title without emoji or the "Spanish practice" suffix, and one short line per content type (or the editor's own excerpt). Lesson titles and posts are unchanged.
+
+## Registration checkboxes (2026-12-28)
+
+- Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list after they open the emailed password link. Google sign-ups through Nextend do not show these boxes.

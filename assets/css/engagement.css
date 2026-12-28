@@ -337,3 +337,5 @@
 @media(max-width:600px){.sn-tools-panel .sn-list-tools input[type=search]{flex:1 1 100%}}
 .sn-account h2{margin:32px 0 14px;padding-top:24px;border-top:1px solid var(--sn-border,#e2d3c1)}
 .sn-account-form input[readonly]{background:#f6f1ea;color:var(--sn-muted,#6b635b)}
+.sn-account-form .sn-account-check{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.45}
+.sn-account-check input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:#b94f21}
