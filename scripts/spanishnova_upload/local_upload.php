@@ -210,6 +210,14 @@ if (!empty($input['editorial_revision'])) {
             }
         } elseif ($transform === '') {
             $updated = $normalize((string) ($revision['content'] ?? ''));
+            // Optional approved title; the slug, and so the address, never changes.
+            if (isset($revision['new_title'])) {
+                $new_title = (string) $revision['new_title'];
+                if ($new_title === ''
+                    || !in_array($post->post_title, [(string) ($revision['expected_title'] ?? ''), $new_title], true)) {
+                    throw new RuntimeException('Local lesson title differs from the approved inventory.');
+                }
+            }
         } else {
             throw new RuntimeException('Unknown or mismatched editorial transform.');
         }

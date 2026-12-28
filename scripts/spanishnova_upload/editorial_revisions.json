@@ -143,7 +143,10 @@
     "html": "docs/content-system/generated/html/practice/que-hay-en-la-habitacion.html",
     "previous_text_sha256_alternates": [
       "3dd68681d2c7a7071f2b272bad3dbc9abb781845c91b915ceb4945395e03e092",
-      "fbc49fcf0642a3e790c1373096c9d0c0fe6c86bcf669b0e2a729e68cd2b862f6"
-    ]
+      "fbc49fcf0642a3e790c1373096c9d0c0fe6c86bcf669b0e2a729e68cd2b862f6",
+      "42ce91bb3719866a97554b8a2d600fc9e8b6c39c2bd84a0bb3217c049c97b380"
+    ],
+    "expected_title": "🎯 Hay: Describing a room – Spanish practice",
+    "new_title": "🎯 Hay: Describing a room – Spanish practice with audio"
   }
 }

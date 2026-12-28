@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 class PhotoWordsTests(unittest.TestCase):
     def setUp(self):
         revisions = json.loads((ROOT / "scripts/spanishnova_upload/editorial_revisions.json").read_text(encoding="utf-8"))
-        self.html = (ROOT / revisions["hay-habitacion"]["html"]).read_text(encoding="utf-8")
+        self.revision = revisions["hay-habitacion"]
+        self.html = (ROOT / self.revision["html"]).read_text(encoding="utf-8")
 
     def test_every_word_has_a_point_and_a_translation(self):
         words = re.findall(r'<li data-x="([\d.]+)" data-y="([\d.]+)"><strong>(?:El|La|Los|Las) .+?</strong> – The .+?</li>', self.html)
@@ -28,7 +29,8 @@ class PhotoWordsTests(unittest.TestCase):
             "¿Hay una alfombra?": "yes", "¿Hay un espejo?": "no", "¿Hay dos cuadros?": "no"})
 
     def test_lesson_announces_its_audio(self):
-        self.assertIn("Con audio – With audio.", self.html)
+        self.assertIn("🔊 <strong>Listen and learn:</strong>", self.html.split("<section")[0])
+        self.assertEqual(self.revision["new_title"], self.revision["expected_title"] + " with audio")
 
     def test_assets_load_only_with_the_markup(self):
         enqueue = (ROOT / "inc/enqueue.php").read_text(encoding="utf-8")

@@ -3,7 +3,6 @@
 A picture with tappable numbers. The theme adds the numbers, the voice, the "¿Te acuerdas?" mode and the two-column list; the lesson only holds the picture and the words.
 
 ```html
-<p class="sn-photo-audio">🔊 <strong>Con audio – With audio.</strong> Tap a number, say the word in Spanish and listen.</p>
 <div class="sn-photo-words">
 <figure><img class="wp-image-{{media_id}}" src="/wp-content/uploads/{{path}}" alt="{{what the picture shows}}" width="{{width}}" height="{{height}}" /></figure>
 <ol>
@@ -12,6 +11,7 @@ A picture with tappable numbers. The theme adds the numbers, the voice, the "¿T
 </div>
 ```
 
+- End the lesson title with "with audio" and open the lesson with: `🔊 <strong>Listen and learn:</strong> tap the numbers in the picture to hear each word.`
 - `data-x` and `data-y` are the centre of the thing, as a percentage of the picture's width and height from its top left corner.
 - Keep points at least 7% of the width apart, so they can be tapped on a phone.
 - Use 10 to 16 words, article and capital letter in both languages. The list order is the numbering.
