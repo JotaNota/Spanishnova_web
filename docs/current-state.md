@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-28: Ser and estar practice shows English beside every Spanish sentence and has six questions per profile.
 - 2026-12-28: Question words follows the A1 lesson format (Overview, Forms, Questions, Exercises; bilingual headings), recorded in `docs/content-system/agents/grammar-agent.md`.
 - 2026-12-28: Countries and nationalities uses subject pronouns, regroups Europe, removes possessives and practises nationality and country in both directions.
 - 2026-12-28: Professions uses the standard vocabulary cards and two-column exercises with a/b/c choices; it only needs SER, articles and adjectives.

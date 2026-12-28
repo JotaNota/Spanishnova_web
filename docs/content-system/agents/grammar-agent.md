@@ -74,6 +74,7 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 - Headings are bilingual, English first.
 - Show, do not tell: replace a rule in words with a small table. Never print the same table twice, and omit `Oraciones.` and `Wrap Up`.
 - Exercises are only `Choose – Elegir` (8 items) and `Translate – Traducir`. In each choice item exactly one option is possible.
+- Give every exercise block an even number of items, so both columns end level.
 - Use verbs already taught. Simple regular verbs (estudiar, trabajar, vivir) are allowed in fixed questions; avoid venir, esperar, preferir, necesitar and costar.
 
 ## Metadata Flow

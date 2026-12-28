@@ -74,6 +74,7 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - Use simple selection and translation of words or phrases already presented. The question must have one correct answer; rotate its position.
 - An exercise practises only what its heading says. "Elegir – Choose" is a sentence with one gap and three options; never choosing between translations, and never conjugating a verb in a vocabulary lesson.
 - Exactly one option may be possible, decided by gender and number: `Ella es ___` with profesor / abogado / dentista. Check every option in the sentence; if two fit, change them.
+- Give every exercise block an even number of items, so both columns end level.
 - In A1, write the subject pronoun in sentences, except in questions.
 - Do not add a funny phrase, dialogue, scenes, open questions, or a category activity by default. Move communicative production to Practice and dialogues to Conversation or Reading.
 - Use 10 selection and 8 translation items for introductory word-list lessons unless the brief specifies otherwise.

@@ -29,3 +29,8 @@ Practice types:
 - `multiple-choice`
 - `rewrite`
 - `mixed-review`
+
+## A1 Exercise Layout
+
+- Give every exercise block an even number of items, so both columns end level. Use six questions per profile.
+- In A1 practice, print each Spanish sentence, question and answer with its English: `Keanu es de Canadá. – <em>Keanu is from Canada.</em>`
