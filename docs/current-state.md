@@ -318,7 +318,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## My study and accounts (2026-12-27)
 
 - My study shows one list at a time (Levels, Saved, Completed). Levels shows completed lessons per level and module, from the route inventory and published lessons.
-- New account page at `/?sn_tool=account` (`inc/account-access.php`): Google through Nextend, or email. Email registration sends a link to choose the password.
+- New account page at `/?sn_tool=account` (`inc/account-access.php`): Google through Nextend, or email. Email registration asks for the password on the page (see Registration below).
 - Guests can still use My study in their browser. After signing in they can add those lessons to the account.
 - Checked offline with rendered pages and tests. Real sign-in, email delivery and Google in WordPress remain unverified.
 - Header actions: Donate (heart), Classes, My study, then Sign in, or the learner's initial with Sign out. Registration is reached from Sign in. Contact moved to the footer links.
@@ -336,7 +336,11 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 ## Registration checkboxes (2026-12-28)
 
-- Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list after they open the emailed password link. Google sign-ups through Nextend do not show these boxes.
+- Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list only after they press the button in the welcome email. Google sign-ups through Nextend do not show these boxes.
+- Registration has two steps on the same page: name and email, then password, repeat password and the boxes. The learner is signed in at once and receives a welcome email; a failed email does not block the account. Up to 10 attempts per IP every 15 minutes.
+- An address that already has an account gets a message pointing to sign-in and password reset. Email addresses are not verified at registration.
+- Checked offline with stubbed WordPress functions and a browser. LocalWP remains unverified.
+
 ## Placement test (2026-12-27)
 
 - `/?sn_tool=level-test` adapts: one block of questions per level, one level up with at most one error, one level down otherwise. The result is the first level not mastered and its first module with an error.

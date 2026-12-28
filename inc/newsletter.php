@@ -31,6 +31,36 @@ function spanishnova_newsletter_redirect($status) {
 function spanishnova_newsletter_link($id, $mode, $token) {
     return spanishnova_tool('newsletter', ['mode'=>$mode,'id'=>$id]) . '#sn_token=' . rawurlencode($token);
 }
+/**
+ * Keep an address as pending until its owner confirms it from an email.
+ * Returns the id and token for the links, null when there is nothing to confirm, or false on failure.
+ */
+function spanishnova_newsletter_request($email, $valid_for) {
+    $email = strtolower(sanitize_email($email));
+    if (!is_email($email) || strlen($email)>254) return false;
+    $key = hash_hmac('sha256', $email, wp_salt('auth'));
+    // A unique option lock avoids simultaneous duplicate subscription records.
+    $lock = 'sn_nl_lock_' . substr($key, 0, 40);
+    if (!add_option($lock, time(), '', false)) {
+        if ((int)get_option($lock) < time()-600) delete_option($lock);
+        return null;
+    }
+    $found = get_posts(['post_type'=>'sn_subscriber','post_status'=>['pending','publish'],'posts_per_page'=>1,'fields'=>'ids','meta_key'=>'_sn_email_key','meta_value'=>$key]);
+    $id = $found ? (int)$found[0] : 0;
+    // Keep existing confirmed subscribers and their unsubscribe token intact.
+    if ($id && get_post_status($id)==='publish') {
+        delete_option($lock); return null;
+    }
+    if (!$id) {
+        $id = wp_insert_post(['post_type'=>'sn_subscriber','post_status'=>'pending','post_title'=>$email,'post_name'=>'subscriber-' . substr($key,0,32),'meta_input'=>['_sn_email_key'=>$key]], true);
+        if (is_wp_error($id) || !$id) { delete_option($lock); return false; }
+    }
+    $token = wp_generate_password(48, false, false);
+    update_post_meta($id, '_sn_token_hash', hash('sha256', $token));
+    update_post_meta($id, '_sn_token_expiry', time()+$valid_for);
+    delete_option($lock);
+    return ['id'=>$id, 'token'=>$token];
+}
 function spanishnova_subscribe() {
     if (!wp_verify_nonce(spanishnova_form_value('sn_subscribe_nonce'), 'sn_subscribe') || spanishnova_form_value('website')
         || spanishnova_form_value('consent') !== '1') spanishnova_newsletter_redirect('error');
@@ -41,50 +71,17 @@ function spanishnova_subscribe() {
     $rate_key = 'sn_nl_' . substr($key, 0, 40);
     if (get_transient($rate_key)) spanishnova_newsletter_redirect('check-email');
     set_transient($rate_key, 1, 300);
-    // A unique option lock avoids simultaneous duplicate subscription records.
-    $lock = 'sn_nl_lock_' . substr($key, 0, 40);
-    if (!add_option($lock, time(), '', false)) {
-        if ((int)get_option($lock) < time()-600) delete_option($lock);
-        spanishnova_newsletter_redirect('check-email');
-    }
-    $found = get_posts(['post_type'=>'sn_subscriber','post_status'=>['pending','publish'],'posts_per_page'=>1,'fields'=>'ids','meta_key'=>'_sn_email_key','meta_value'=>$key]);
-    $id = $found ? (int)$found[0] : 0;
-    // Keep existing confirmed subscribers and their unsubscribe token intact.
-    if ($id && get_post_status($id)==='publish') {
-        delete_option($lock); spanishnova_newsletter_redirect('check-email');
-    }
-    if (!$id) {
-        $id = wp_insert_post(['post_type'=>'sn_subscriber','post_status'=>'pending','post_title'=>$email,'post_name'=>'subscriber-' . substr($key,0,32),'meta_input'=>['_sn_email_key'=>$key]], true);
-        if (is_wp_error($id) || !$id) { delete_option($lock); spanishnova_newsletter_redirect('error'); }
-    }
-    $token = wp_generate_password(48, false, false);
-    update_post_meta($id, '_sn_token_hash', hash('sha256', $token));
-    update_post_meta($id, '_sn_token_expiry', time()+2*DAY_IN_SECONDS);
+    $request = spanishnova_newsletter_request($email, 2*DAY_IN_SECONDS);
+    if (!$request) spanishnova_newsletter_redirect($request === null ? 'check-email' : 'error');
+    ['id'=>$id, 'token'=>$token] = $request;
     $confirm = spanishnova_newsletter_link($id, 'confirm', $token);
     $unsubscribe = spanishnova_newsletter_link($id, 'unsubscribe', $token);
     $sent = wp_mail($email, 'Confirm your SpanishNova newsletter subscription',
         "Confirm your subscription to SpanishNova updates:\n" . $confirm . "\n\nThis link expires in 48 hours.\nCancel or unsubscribe at any time:\n" . $unsubscribe . "\n\nIf you did not request this, ignore this email.");
-    delete_option($lock);
     spanishnova_newsletter_redirect($sent ? 'check-email' : 'error');
 }
 add_action('admin_post_sn_subscribe', 'spanishnova_subscribe');
 add_action('admin_post_nopriv_sn_subscribe', 'spanishnova_subscribe');
-/** Add an address its owner has already verified, such as a new account after its emailed link. */
-function spanishnova_newsletter_add_confirmed($email) {
-    $email = strtolower(sanitize_email($email));
-    if (!is_email($email)) return false;
-    $key = hash_hmac('sha256', $email, wp_salt('auth'));
-    $found = get_posts(['post_type'=>'sn_subscriber','post_status'=>['pending','publish'],'posts_per_page'=>1,'fields'=>'ids','meta_key'=>'_sn_email_key','meta_value'=>$key]);
-    $id = $found ? (int)$found[0] : 0;
-    if ($id && get_post_status($id)==='publish') return true;
-    $id = $id ? wp_update_post(['ID'=>$id,'post_status'=>'publish'], true)
-        : wp_insert_post(['post_type'=>'sn_subscriber','post_status'=>'publish','post_title'=>$email,'post_name'=>'subscriber-' . substr($key,0,32),'meta_input'=>['_sn_email_key'=>$key]], true);
-    if (is_wp_error($id) || !$id) return false;
-    // Campaigns build each unsubscribe link from this hash.
-    if (!get_post_meta($id, '_sn_token_hash', true)) update_post_meta($id, '_sn_token_hash', hash('sha256', wp_generate_password(48, false, false)));
-    update_post_meta($id, '_sn_confirmed_at', current_time('mysql', true));
-    return true;
-}
 function spanishnova_newsletter_valid_token($id, $mode, $token) {
     if (!$id || !in_array($mode, ['confirm','unsubscribe'], true) || !preg_match('/^[a-zA-Z0-9]{48}$/D', $token)) return false;
     $post = get_post($id);

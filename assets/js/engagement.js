@@ -8,6 +8,30 @@
     if (label) label.hidden = true;
     delete window.snNewsletterToken;
   }
+  // Registration in two steps. Without JavaScript both steps show together as one form.
+  const register = document.querySelector('[data-sn-register]');
+  if (register) {
+    const [first, second] = register.querySelectorAll('[data-sn-step]');
+    const next = register.querySelector('[data-sn-step-next]');
+    const back = register.querySelector('[data-sn-step-back]');
+    const password = register.elements.password, repeat = register.elements.password_repeat;
+    const show = (step, direction) => {
+      first.hidden = step !== first; second.hidden = step !== second;
+      step.classList.remove('from-right', 'from-left');
+      if (direction) { step.classList.add(direction); step.querySelector('input').focus({preventScroll: true}); }
+    };
+    const advance = () => {
+      if ([...first.querySelectorAll('input')].every(input => input.reportValidity())) show(second, 'from-right');
+    };
+    const compare = () => repeat.setCustomValidity(repeat.value && repeat.value !== password.value ? 'The two passwords are not the same.' : '');
+    next.hidden = back.hidden = false;
+    next.addEventListener('click', advance);
+    back.addEventListener('click', () => show(first, 'from-left'));
+    first.addEventListener('keydown', event => { if (event.key === 'Enter' && event.target !== next) { event.preventDefault(); advance(); } });
+    password.addEventListener('input', compare);
+    repeat.addEventListener('input', compare);
+    show(first);
+  }
   const KEY = 'spanishnova.study.v1';
   // Account synchronization remains disabled unless explicitly enabled server-side.
   const account=window.snStudyAccount||null;let remote=account?.initial||{lessons:{}};

@@ -58,6 +58,23 @@ add_action('phpmailer_init', function ($mailer) {
     if ($plain && $mailer->Body === $plain['html']) $mailer->AltBody = $plain['text'];
     elseif ($plain && $mailer->AltBody === $plain['text']) $mailer->AltBody = '';
 });
+/** Welcome after registering on the account page. With a link, its button confirms the newsletter. */
+function sn_email_send_welcome($to, $confirm_url = '') {
+    // The name is left out: anyone can type any text there and send it to somebody else's address.
+    $email = $confirm_url !== ''
+        ? sn_email_branded([], 'Welcome to SpanishNova: confirm your free lessons', 'Welcome to SpanishNova!',
+            ['Your account is ready. You can save your lessons and progress, and continue on any device.',
+             'You also asked for free Spanish lessons and tips by email. Press the button to confirm that you want them.'],
+            'Yes, send me free lessons', $confirm_url,
+            ['This button works for 7 days. If you do not press it, we will not send you lessons by email, and your account will work the same.',
+             'If you did not create this account, write to us at info@spanishnova.com and we will delete it.'])
+        : sn_email_branded([], 'Welcome to SpanishNova', 'Welcome to SpanishNova!',
+            ['Your account is ready. You can save your lessons and progress, and continue on any device.'],
+            'Go to My study', spanishnova_tool('my-study'),
+            ['If you did not create this account, write to us at info@spanishnova.com and we will delete it.']);
+    return wp_mail($to, $email['subject'], $email['message'], $email['headers']);
+}
+/** Accounts created by an administrator still choose their password from the emailed link. */
 add_filter('wp_new_user_notification_email', function ($email) {
     $link = sn_study_accounts_enabled() ? sn_email_password_link($email['message'] ?? '') : '';
     if ($link === '') return $email;

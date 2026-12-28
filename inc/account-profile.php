@@ -39,7 +39,7 @@ function sn_profile_handle() {
     if (spanishnova_form_value('part') !== 'password') sn_profile_redirect('error');
     // WordPress stores and checks passwords as submitted, still slashed.
     $current = is_string($_POST['current'] ?? null) ? $_POST['current'] : '';
-    $new = is_string($_POST['new'] ?? null) ? trim($_POST['new']) : '';
+    $new = sn_account_new_password('new');
     $key = 'sn_profile_pw_' . $user->ID;
     $failures = (int) get_transient($key);
     if ($failures >= 10) sn_profile_redirect('too-many');
@@ -48,7 +48,7 @@ function sn_profile_handle() {
         sn_profile_redirect('password-wrong');
     }
     delete_transient($key);
-    if (strlen(wp_unslash($new)) < 8 || strpos(wp_unslash($new), '\\') !== false) sn_profile_redirect('password-short');
+    if ($new === '') sn_profile_redirect('password-short');
     // Keeps this browser signed in and closes the sessions that used the old password.
     $saved = wp_update_user(['ID' => $user->ID, 'user_pass' => $new]);
     sn_profile_redirect(is_wp_error($saved) ? 'error' : 'password-saved');

@@ -322,3 +322,12 @@
 .sn-account-form input[readonly]{background:#f6f1ea;color:var(--sn-muted,#6b635b)}
 .sn-account-form .sn-account-check{display:flex;align-items:flex-start;gap:10px;font-weight:400;line-height:1.45}
 .sn-account-check input{flex:none;width:18px;height:18px;margin:1px 0 0;accent-color:#b94f21}
+.sn-account-form{overflow-x:clip;margin:0 -4px;padding:0 4px}
+.sn-account-step{display:grid;gap:14px}
+.sn-account-step[hidden],.sn-account-step button[hidden]{display:none}
+.sn-account-step.from-right{animation:sn-step-right .28s ease-out}
+.sn-account-step.from-left{animation:sn-step-left .28s ease-out}
+.sn-tools-panel .sn-account-form .sn-account-back{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--sn-action,#b94f21)}
+@keyframes sn-step-right{from{transform:translateX(100%)}}
+@keyframes sn-step-left{from{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.sn-account-step{animation:none!important}}

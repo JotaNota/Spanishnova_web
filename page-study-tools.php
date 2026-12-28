@@ -23,6 +23,11 @@ get_header();
     <?php elseif ($tool === 'my-study') : ?>
       <h1>My study</h1>
       <?php $signed_in = sn_study_accounts_enabled() && is_user_logged_in(); ?>
+      <?php
+      $study_status = is_string($_GET['status'] ?? null) ? sanitize_key(wp_unslash($_GET['status'])) : '';
+      if ($signed_in && in_array($study_status, ['welcome', 'welcome-confirm'], true)) : ?>
+        <p class="sn-account-message" role="status">Your account is ready.<?php if ($study_status === 'welcome-confirm') echo ' To receive the free lessons, press the button in the email we sent you.'; ?></p>
+      <?php endif; ?>
       <?php if ($signed_in) : ?>
         <div class="sn-study-import" data-sn-import hidden>
           <p data-sn-import-text></p>

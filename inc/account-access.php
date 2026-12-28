@@ -4,21 +4,27 @@ if (!defined('ABSPATH')) exit;
 function sn_account_url($args = []) {
     return spanishnova_tool('account', $args);
 }
-function sn_account_ip_key() {
+function sn_account_ip_key($action = 'signin') {
     $ip = is_string($_SERVER['REMOTE_ADDR'] ?? null) ? $_SERVER['REMOTE_ADDR'] : '';
-    return 'sn_signin_' . substr(hash_hmac('sha256', $ip, wp_salt('nonce')), 0, 40);
+    return 'sn_' . $action . '_' . substr(hash_hmac('sha256', $ip, wp_salt('nonce')), 0, 40);
 }
 function sn_account_messages() {
     return [
-        'check-email' => 'Check your email. If the address is new, we sent a link to choose your password. If you already have an account, sign in or reset your password.',
+        'email-used' => 'We cannot create a new account with this email. If it is yours, sign in here or use “Forgot your password?”.',
         'signin-error' => 'The email or password is not correct. If you are new, create an account first.',
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
-        'wait' => 'Please wait a minute before trying again.',
         'invalid' => 'Please enter your name and a valid email address.',
         'terms' => 'Please accept the Terms and Privacy Policy to create your account.',
-        'mail-error' => 'We could not send the email, so the account was not created. Please try again later.',
+        'password' => 'The password needs at least 8 characters and no backslash (\\).',
+        'password-match' => 'The two passwords are not the same. Please type them again.',
         'error' => 'We could not process your request. Please try again.',
     ];
+}
+/** A new password as WordPress expects it (trimmed, still slashed), or '' when it is not acceptable. */
+function sn_account_new_password($field) {
+    $password = is_string($_POST[$field] ?? null) ? trim($_POST[$field]) : '';
+    $plain = wp_unslash($password);
+    return strlen($plain) < 8 || strlen($plain) > 4096 || strpos($plain, '\\') !== false ? '' : $password;
 }
 function sn_account_redirect($status, $view = '') {
     wp_safe_redirect(sn_account_url(array_filter(['view' => $view, 'status' => $status])));
@@ -65,41 +71,44 @@ function sn_account_handle_register() {
     $email = sanitize_email(spanishnova_form_value('email'));
     if ($name === '' || strlen($name) > 200 || !is_email($email)) sn_account_redirect('invalid', 'create');
     if (spanishnova_form_value('terms') !== '1') sn_account_redirect('terms', 'create');
-    if (!spanishnova_public_rate_limit('register')) sn_account_redirect('wait', 'create');
-    // Same answer as a new address: never reveal who has an account.
-    if (email_exists($email)) sn_account_redirect('check-email');
+    $password = sn_account_new_password('password');
+    if ($password === '') sn_account_redirect('password', 'create');
+    if ($password !== trim(is_string($_POST['password_repeat'] ?? null) ? $_POST['password_repeat'] : '')) sn_account_redirect('password-match', 'create');
+    // Counts every attempt, so nobody can test long lists of addresses or send welcome emails in bulk.
+    $key = sn_account_ip_key('register');
+    $attempts = (int) get_transient($key);
+    if ($attempts >= 10) sn_account_redirect('too-many', 'create');
+    set_transient($key, $attempts + 1, 15 * MINUTE_IN_SECONDS);
+    if (email_exists($email)) sn_account_redirect('email-used');
 
-    $mail_failed = false;
-    $watch = static function () use (&$mail_failed) { $mail_failed = true; };
-    // Set the public name before anything can show the generated username.
-    $public_name = static function ($data) use ($name) { $data['display_name'] = $name; return $data; };
     // Learners are always Subscribers, whatever the site's default role is.
-    $role = static function () { return 'subscriber'; };
-    add_filter('pre_option_default_role', $role);
-    add_action('wp_mail_failed', $watch);
-    add_filter('wp_pre_insert_user_data', $public_name);
-    // Core creates the user and emails the link to choose a password.
-    $id = register_new_user('learner-' . strtolower(wp_generate_password(12, false)), $email);
-    remove_filter('wp_pre_insert_user_data', $public_name);
-    remove_action('wp_mail_failed', $watch);
-    remove_filter('pre_option_default_role', $role);
-    if (is_wp_error($id)) sn_account_redirect('error', 'create');
-    if ($mail_failed) {
-        // Without the email nobody can use this new account, and it would block a second try.
-        require_once ABSPATH . 'wp-admin/includes/user.php';
-        wp_delete_user($id);
-        sn_account_redirect('mail-error', 'create');
+    $id = wp_insert_user([
+        'user_login' => 'learner-' . strtolower(wp_generate_password(12, false)),
+        'user_email' => wp_slash($email),
+        'user_pass' => $password,
+        'display_name' => wp_slash($name),
+        'nickname' => wp_slash($name),
+        'role' => 'subscriber',
+    ]);
+    if (is_wp_error($id)) {
+        if ($id->get_error_code() === 'existing_user_email') sn_account_redirect('email-used');
+        sn_account_redirect('error', 'create');
     }
-    wp_update_user(['ID' => $id, 'nickname' => wp_slash($name)]);
     update_user_meta($id, '_sn_terms_accepted_at', current_time('mysql', true));
-    // Joins the newsletter once the learner opens the emailed link, which proves the address is theirs.
-    if (spanishnova_form_value('newsletter') === '1') update_user_meta($id, '_sn_newsletter_optin', current_time('mysql', true));
-    sn_account_redirect('check-email');
+
+    // The address is not verified yet: it joins the newsletter only through the button in the welcome email.
+    $request = spanishnova_form_value('newsletter') === '1' ? spanishnova_newsletter_request($email, WEEK_IN_SECONDS) : null;
+    $sent = sn_email_send_welcome($email, $request ? spanishnova_newsletter_link($request['id'], 'confirm', $request['token']) : '');
+    wp_new_user_notification($id, null, 'admin');
+
+    // The account works even if the welcome email fails.
+    $user = get_user_by('id', $id);
+    wp_set_current_user($id);
+    wp_set_auth_cookie($id, true);
+    do_action('wp_login', $user->user_login, $user);
+    wp_safe_redirect(spanishnova_tool('my-study', ['status' => $request && $sent ? 'welcome-confirm' : 'welcome']));
+    exit;
 }
-add_action('after_password_reset', function ($user) {
-    if (!$user instanceof WP_User || !get_user_meta($user->ID, '_sn_newsletter_optin', true)) return;
-    if (spanishnova_newsletter_add_confirmed($user->user_email)) delete_user_meta($user->ID, '_sn_newsletter_optin');
-});
 add_action('admin_post_nopriv_sn_account_register', 'sn_account_handle_register');
 add_action('admin_post_sn_account_register', 'sn_account_handle_register');
 
@@ -131,19 +140,27 @@ function sn_render_account_page() {
         </nav>
       <?php endif; ?>
       <p class="sn-study-note">Save your lessons and progress, and continue on any device.</p>
-      <?php if ($message) : ?><p class="sn-account-message<?php echo $status === 'check-email' ? '' : ' is-error'; ?>" role="status"><?php echo esc_html($message); ?></p><?php endif; ?>
+      <?php if ($message) : ?><p class="sn-account-message is-error" role="status"><?php echo esc_html($message); ?></p><?php endif; ?>
       <?php sn_render_google_button(); ?>
-      <form class="sn-account-form" method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
+      <form class="sn-account-form"<?php if ($create) echo ' data-sn-register'; ?> method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
         <?php if ($create) : ?>
           <input type="hidden" name="action" value="sn_account_register">
           <?php wp_nonce_field('sn_account_register', 'sn_account_nonce'); ?>
           <div class="sn-engagement-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="sn-account-step" data-sn-step>
           <label>Name <input name="name" autocomplete="name" maxlength="50" required></label>
           <label>Email <input type="email" name="email" autocomplete="email" required></label>
+          <button type="button" data-sn-step-next hidden>Continue</button>
+          </div>
+          <div class="sn-account-step" data-sn-step>
+          <button type="button" class="sn-account-back" data-sn-step-back hidden>&larr; Back</button>
+          <label>Password <input type="password" name="password" autocomplete="new-password" minlength="8" pattern="[^\\]+" title="At least 8 characters and no backslash" aria-describedby="sn-password-help" required></label>
+          <p class="sn-study-note" id="sn-password-help">At least 8 characters.</p>
+          <label>Repeat password <input type="password" name="password_repeat" autocomplete="new-password" minlength="8" required></label>
           <label class="sn-account-check"><input type="checkbox" name="terms" value="1" required> <span>I accept the <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>" target="_blank">Terms</a> and <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>" target="_blank">Privacy Policy</a></span></label>
           <label class="sn-account-check"><input type="checkbox" name="newsletter" value="1" checked> <span>Yes, send me free Spanish lessons and tips by email</span></label>
-          <p class="sn-study-note">We will email you a link to choose your password.</p>
           <button type="submit">Create account</button>
+          </div>
         <?php else : ?>
           <input type="hidden" name="action" value="sn_account_signin">
           <?php wp_nonce_field('sn_account_signin', 'sn_account_nonce'); ?>
