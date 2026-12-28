@@ -30,7 +30,7 @@ The editable source of a grammar lesson is the content-data JSON. Markdown and H
 ## Content Data
 
 - Follow `docs/content-system/schemas/grammar-content-data.schema.json`.
-- Standard grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`. Use `layout: question-words` for an introductory direct-question lesson: intro, one forms table, selection and translation only.
+- Standard grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`. Use `layout: question-words` for a compact lesson: titled `sections` with tables, then selection and translation only.
 - Add lesson-type fields from the `Lesson Types` section below. Do not add `conjugation` just to satisfy an old template.
 - Keep content corrections in JSON and rerender.
 - Use `TBD` only for unknown content that needs human review.
@@ -65,6 +65,16 @@ Use simple sections only:
 Examples must stay on one line:
 
 `Español -> English`
+
+## A1 Lesson Format
+
+Set by the site owner on 2026-12-28. It takes precedence over the standard layout for A1 lessons that are written or revised.
+
+- One order in every lesson: `Overview – Resumen`, `Forms – Formas`, how it is used (for example `Questions – Preguntas`), `Exercises – Ejercicios`.
+- Headings are bilingual, English first.
+- Show, do not tell: replace a rule in words with a small table. Never print the same table twice, and omit `Oraciones.` and `Wrap Up`.
+- Exercises are only `Choose – Elegir` (8 items) and `Translate – Traducir`. In each choice item exactly one option is possible.
+- Use verbs already taught. Simple regular verbs (estudiar, trabajar, vivir) are allowed in fixed questions; avoid venir, esperar, preferir, necesitar and costar.
 
 ## Metadata Flow
 
@@ -138,7 +148,7 @@ For `comparison`, use overview, usage, comparison, sentences, exercises, and wra
 
 Required lesson-type field: `comparison` or `structure`. Do not force `conjugation`.
 
-For standard `particle-set` lessons, use forms, usage and exercises that contribute to the objective. For `layout: question-words`, use a forms table with direct questions and translations, followed by selection and translation.
+For standard `particle-set` lessons, use forms, usage and exercises that contribute to the objective. For `layout: question-words`, follow the A1 lesson format below.
 
 Do not duplicate forms in a list and table. Do not force `conjugation` or `structure`.
 

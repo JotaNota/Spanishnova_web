@@ -8,6 +8,9 @@ ANSWER_GROUP_LABELS = {
 }
 
 
+COMPACT_GROUP_LABELS = {"select": "Choose – Elegir", "translate": "Translate – Traducir"}
+
+
 def should_render_structure(lesson_type):
     return lesson_type in {"structure", "comparison"}
 
@@ -53,11 +56,18 @@ def render_markdown_table(headers, rows):
 
 
 def render_question_words_markdown(data):
-    table = data["forms_table"]
-    lines = [data["intro"], "", "## Question words", "",
-             *render_markdown_table(table["headers"], table["rows"]), "", "## Ejercicios", ""]
+    lines = []
+    for section in data["sections"]:
+        lines += [f"## {section['heading']}", ""]
+        if section["body"]:
+            lines += [section["body"], ""]
+        for table in section["tables"]:
+            if table["heading"]:
+                lines += [f"### {table['heading']}", ""]
+            lines += [*render_markdown_table(table["headers"], table["rows"]), ""]
+    lines += ["## Exercises – Ejercicios", ""]
     for group in ("select", "translate"):
-        lines += [f"### {ANSWER_GROUP_LABELS[group]}", ""]
+        lines += [f"### {COMPACT_GROUP_LABELS[group]}", ""]
         for index, item in enumerate(data["exercises"][group], start=1):
             lines.append(f"{index}. {item['prompt']}")
             for option_index, option in zip(["a", "b", "c", "d"], item.get("options", [])):
@@ -224,14 +234,16 @@ def render_notes(items):
 
 
 def render_exercises(data):
+    compact = data.get("layout") == "question-words"
+    labels = COMPACT_GROUP_LABELS if compact else ANSWER_GROUP_LABELS
     parts = [
-        '<section id="ejercicios" class="sn-question-word-exercises">' if data.get("layout") == "question-words" else '<section id="ejercicios">',
-        "  <h2>Ejercicios</h2>",
+        '<section id="ejercicios" class="sn-question-word-exercises">' if compact else '<section id="ejercicios">',
+        "  <h2>Exercises – Ejercicios</h2>" if compact else "  <h2>Ejercicios</h2>",
     ]
     if data["exercises"].get("select"):
         parts += [
             '  <div class="exercise-block">',
-            '    <h3 class="exercise-title">Selección simple</h3>',
+            f'    <h3 class="exercise-title">{labels["select"]}</h3>',
             '    <ol class="exercise-list">',
         ]
         for item in data["exercises"]["select"]:
@@ -253,7 +265,7 @@ def render_exercises(data):
 
     parts += [
         '  <div class="exercise-block">',
-        '    <h3 class="exercise-title">Traducción</h3>',
+        f'    <h3 class="exercise-title">{labels["translate"]}</h3>',
         '    <ol class="exercise-list">',
     ]
     for item in data["exercises"]["translate"]:
@@ -264,11 +276,17 @@ def render_exercises(data):
 
 def render_html(row, data):
     if data.get("layout") == "question-words":
-        table = data["forms_table"]
-        parts = [f'<p class="intro">{escape(data["intro"])}</p>', "",
-                 '<section id="question-words">', "  <h2>Question words</h2>",
-                 render_table(table["headers"], table["rows"]), "</section>", "",
-                 *render_exercises(data)]
+        parts = []
+        for section in data["sections"]:
+            parts += [f'<section id="{escape(section["id"])}">', f"  <h2>{escape(section['heading'])}</h2>"]
+            if section["body"]:
+                parts.append(f"  <p>{escape(section['body'])}</p>")
+            for table in section["tables"]:
+                if table["heading"]:
+                    parts.append(f"  <h3>{escape(table['heading'])}</h3>")
+                parts.append(render_table(table["headers"], table["rows"], table["headers"][-1] == "English"))
+            parts += ["</section>", ""]
+        parts += render_exercises(data)
         return "\n".join(parts).rstrip() + "\n"
     lesson_type = row.get("lesson_type", "").strip()
     parts = [

@@ -1,63 +1,155 @@
-Question words carry an accent mark in Spanish questions.
+## Overview – Resumen
 
-## Question words
+Use question words to ask what, who, when, where, why, which, and how much.
 
-| Question word | Meaning | Example | Translation |
-| --- | --- | --- | --- |
-| qué | what | ¿Qué estudias? | What do you study? |
-| quién / quiénes | who | ¿Quién es tu profesor? | Who is your teacher? |
-| cuándo | when | ¿Cuándo trabajas? | When do you work? |
-| dónde | where | ¿Dónde vives? | Where do you live? |
-| por qué | why | ¿Por qué estudias español? | Why do you study Spanish? |
-| cuál / cuáles | which / what | ¿Cuál prefieres? | Which one do you prefer? |
-| cuánto / cuánta / cuántos / cuántas | how much / how many | ¿Cuánto cuesta? | How much does it cost? |
+## Forms – Formas
 
-## Ejercicios
+Question words carry accent marks.
 
-### Selección simple
+| Español | English |
+| --- | --- |
+| qué | what |
+| quién / quiénes | who |
+| cuándo | when |
+| dónde | where |
+| por qué | why |
+| cuál / cuáles | which / what |
+| cuánto / cuánta / cuántos / cuántas | how much / how many |
 
-1. ¿_____ estudias? (What do you study?)
-   - a) Qué
-   - b) Quién
-   - c) Dónde
+### Quién, cuál
 
-   ¿Qué estudias?
+| Singular | Plural |
+| --- | --- |
+| ¿Quién es él? | ¿Quiénes son ellos? |
+| ¿Cuál es el libro? | ¿Cuáles son los libros? |
 
-2. ¿_____ vives? (Where do you live?)
-   - a) Cuándo
+### Cuánto
+
+|  | Singular | Plural |
+| --- | --- | --- |
+| Masculine | ¿cuánto papel? | ¿cuántos libros? |
+| Feminine | ¿cuánta agua? | ¿cuántas mochilas? |
+
+## Questions – Preguntas
+
+### Qué, quién, cuándo, dónde
+
+| Español | English |
+| --- | --- |
+| ¿Qué estudias? | What do you study? |
+| ¿Quién es Obama? | Who is Obama? |
+| ¿Cuándo es la clase? | When is the class? |
+| ¿De dónde es Ana? | Where is Ana from? |
+| ¿Dónde estás? | Where are you? |
+| ¿Dónde vives? | Where do you live? |
+
+### Por qué, cuál
+
+| Español | English |
+| --- | --- |
+| ¿Por qué estudias español? | Why do you study Spanish? |
+| ¿Cuál es la mochila roja? | Which one is the red backpack? |
+| ¿Cuáles son los zapatos negros? | Which ones are the black shoes? |
+
+### Cuánto
+
+| Español | English |
+| --- | --- |
+| ¿Cuánto es? | How much is it? |
+| ¿Cuánta agua? | How much water? |
+| ¿Cuántos libros son? | How many books are there? |
+| ¿Cuántas mochilas son? | How many backpacks are there? |
+
+## Exercises – Ejercicios
+
+### Choose – Elegir
+
+1. ¿_____ es él? — Él es Carlos.
+   - a) Quién
    - b) Dónde
-   - c) Cuál
+   - c) Cuándo
+
+   ¿Quién es él?
+
+2. ¿De _____ eres? — Yo soy de Chile.
+   - a) qué
+   - b) dónde
+   - c) quién
+
+   ¿De dónde eres?
+
+3. ¿_____ es la clase? — Es el lunes.
+   - a) Quién
+   - b) Dónde
+   - c) Cuándo
+
+   ¿Cuándo es la clase?
+
+4. ¿_____ son ellas? — Ellas son Ana y Laura.
+   - a) Quiénes
+   - b) Quién
+   - c) Cuánto
+
+   ¿Quiénes son ellas?
+
+5. ¿_____ vives? — Yo vivo en Canadá.
+   - a) Quién
+   - b) Dónde
+   - c) Qué
 
    ¿Dónde vives?
 
-3. ¿_____ es tu profesor? (Who is your teacher?)
-   - a) Qué
-   - b) Cuánto
-   - c) Quién
-
-   ¿Quién es tu profesor?
-
-4. ¿_____ cuesta? (How much does it cost?)
-   - a) Cuánto
-   - b) Quiénes
-   - c) Dónde
-
-   ¿Cuánto cuesta?
-
-### Traducción
-
-1. What do you study?
-
-   ¿Qué estudias?
-
-2. Where do you live?
-
-   ¿Dónde vives?
-
-3. Who is your teacher?
-
-   ¿Quién es tu profesor?
-
-4. Why do you study Spanish?
+6. ¿_____ estudias español?
+   - a) Quién
+   - b) Cuál
+   - c) Por qué
 
    ¿Por qué estudias español?
+
+7. ¿_____ son los zapatos negros?
+   - a) Cuáles
+   - b) Cuál
+   - c) Cuánta
+
+   ¿Cuáles son los zapatos negros?
+
+8. ¿_____ libros son?
+   - a) Cuánto
+   - b) Cuántos
+   - c) Cuántas
+
+   ¿Cuántos libros son?
+
+### Translate – Traducir
+
+1. Who is he?
+
+   ¿Quién es él?
+
+2. Where are you from?
+
+   ¿De dónde eres?
+
+3. Where do you live?
+
+   ¿Dónde vives?
+
+4. What do you study?
+
+   ¿Qué estudias?
+
+5. When is the class?
+
+   ¿Cuándo es la clase?
+
+6. Why do you study Spanish?
+
+   ¿Por qué estudias español?
+
+7. Who are they? (all women)
+
+   ¿Quiénes son ellas?
+
+8. How much is it?
+
+   ¿Cuánto es?

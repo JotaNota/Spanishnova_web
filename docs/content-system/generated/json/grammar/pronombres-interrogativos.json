@@ -1,128 +1,310 @@
 {
   "layout": "question-words",
-  "intro": "Question words carry an accent mark in Spanish questions.",
-  "forms_table": {
-    "headers": [
-      "Question word",
-      "Meaning",
-      "Example",
-      "Translation"
-    ],
-    "rows": [
-      [
-        "qué",
-        "what",
-        "¿Qué estudias?",
-        "What do you study?"
-      ],
-      [
-        "quién / quiénes",
-        "who",
-        "¿Quién es tu profesor?",
-        "Who is your teacher?"
-      ],
-      [
-        "cuándo",
-        "when",
-        "¿Cuándo trabajas?",
-        "When do you work?"
-      ],
-      [
-        "dónde",
-        "where",
-        "¿Dónde vives?",
-        "Where do you live?"
-      ],
-      [
-        "por qué",
-        "why",
-        "¿Por qué estudias español?",
-        "Why do you study Spanish?"
-      ],
-      [
-        "cuál / cuáles",
-        "which / what",
-        "¿Cuál prefieres?",
-        "Which one do you prefer?"
-      ],
-      [
-        "cuánto / cuánta / cuántos / cuántas",
-        "how much / how many",
-        "¿Cuánto cuesta?",
-        "How much does it cost?"
+  "sections": [
+    {
+      "id": "overview",
+      "heading": "Overview – Resumen",
+      "body": "Use question words to ask what, who, when, where, why, which, and how much.",
+      "tables": []
+    },
+    {
+      "id": "formas",
+      "heading": "Forms – Formas",
+      "body": "Question words carry accent marks.",
+      "tables": [
+        {
+          "heading": "",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "qué",
+              "what"
+            ],
+            [
+              "quién / quiénes",
+              "who"
+            ],
+            [
+              "cuándo",
+              "when"
+            ],
+            [
+              "dónde",
+              "where"
+            ],
+            [
+              "por qué",
+              "why"
+            ],
+            [
+              "cuál / cuáles",
+              "which / what"
+            ],
+            [
+              "cuánto / cuánta / cuántos / cuántas",
+              "how much / how many"
+            ]
+          ]
+        },
+        {
+          "heading": "Quién, cuál",
+          "headers": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "¿Quién es él?",
+              "¿Quiénes son ellos?"
+            ],
+            [
+              "¿Cuál es el libro?",
+              "¿Cuáles son los libros?"
+            ]
+          ]
+        },
+        {
+          "heading": "Cuánto",
+          "headers": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Masculine",
+              "¿cuánto papel?",
+              "¿cuántos libros?"
+            ],
+            [
+              "Feminine",
+              "¿cuánta agua?",
+              "¿cuántas mochilas?"
+            ]
+          ]
+        }
       ]
-    ]
-  },
+    },
+    {
+      "id": "preguntas",
+      "heading": "Questions – Preguntas",
+      "body": "",
+      "tables": [
+        {
+          "heading": "Qué, quién, cuándo, dónde",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "¿Qué estudias?",
+              "What do you study?"
+            ],
+            [
+              "¿Quién es Obama?",
+              "Who is Obama?"
+            ],
+            [
+              "¿Cuándo es la clase?",
+              "When is the class?"
+            ],
+            [
+              "¿De dónde es Ana?",
+              "Where is Ana from?"
+            ],
+            [
+              "¿Dónde estás?",
+              "Where are you?"
+            ],
+            [
+              "¿Dónde vives?",
+              "Where do you live?"
+            ]
+          ]
+        },
+        {
+          "heading": "Por qué, cuál",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "¿Por qué estudias español?",
+              "Why do you study Spanish?"
+            ],
+            [
+              "¿Cuál es la mochila roja?",
+              "Which one is the red backpack?"
+            ],
+            [
+              "¿Cuáles son los zapatos negros?",
+              "Which ones are the black shoes?"
+            ]
+          ]
+        },
+        {
+          "heading": "Cuánto",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "¿Cuánto es?",
+              "How much is it?"
+            ],
+            [
+              "¿Cuánta agua?",
+              "How much water?"
+            ],
+            [
+              "¿Cuántos libros son?",
+              "How many books are there?"
+            ],
+            [
+              "¿Cuántas mochilas son?",
+              "How many backpacks are there?"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
   "exercises": {
     "select": [
       {
-        "prompt": "¿_____ estudias? (What do you study?)",
+        "prompt": "¿_____ es él? — Él es Carlos.",
         "options": [
-          "Qué",
           "Quién",
-          "Dónde"
+          "Dónde",
+          "Cuándo"
         ],
-        "answer": "¿Qué estudias?"
+        "answer": "¿Quién es él?"
       },
       {
-        "prompt": "¿_____ vives? (Where do you live?)",
+        "prompt": "¿De _____ eres? — Yo soy de Chile.",
         "options": [
-          "Cuándo",
+          "qué",
+          "dónde",
+          "quién"
+        ],
+        "answer": "¿De dónde eres?"
+      },
+      {
+        "prompt": "¿_____ es la clase? — Es el lunes.",
+        "options": [
+          "Quién",
           "Dónde",
-          "Cuál"
+          "Cuándo"
+        ],
+        "answer": "¿Cuándo es la clase?"
+      },
+      {
+        "prompt": "¿_____ son ellas? — Ellas son Ana y Laura.",
+        "options": [
+          "Quiénes",
+          "Quién",
+          "Cuánto"
+        ],
+        "answer": "¿Quiénes son ellas?"
+      },
+      {
+        "prompt": "¿_____ vives? — Yo vivo en Canadá.",
+        "options": [
+          "Quién",
+          "Dónde",
+          "Qué"
         ],
         "answer": "¿Dónde vives?"
       },
       {
-        "prompt": "¿_____ es tu profesor? (Who is your teacher?)",
+        "prompt": "¿_____ estudias español?",
         "options": [
-          "Qué",
-          "Cuánto",
-          "Quién"
+          "Quién",
+          "Cuál",
+          "Por qué"
         ],
-        "answer": "¿Quién es tu profesor?"
+        "answer": "¿Por qué estudias español?"
       },
       {
-        "prompt": "¿_____ cuesta? (How much does it cost?)",
+        "prompt": "¿_____ son los zapatos negros?",
+        "options": [
+          "Cuáles",
+          "Cuál",
+          "Cuánta"
+        ],
+        "answer": "¿Cuáles son los zapatos negros?"
+      },
+      {
+        "prompt": "¿_____ libros son?",
         "options": [
           "Cuánto",
-          "Quiénes",
-          "Dónde"
+          "Cuántos",
+          "Cuántas"
         ],
-        "answer": "¿Cuánto cuesta?"
+        "answer": "¿Cuántos libros son?"
       }
     ],
     "translate": [
       {
-        "prompt": "What do you study?",
-        "answer": "¿Qué estudias?"
+        "prompt": "Who is he?",
+        "answer": "¿Quién es él?"
+      },
+      {
+        "prompt": "Where are you from?",
+        "answer": "¿De dónde eres?"
       },
       {
         "prompt": "Where do you live?",
         "answer": "¿Dónde vives?"
       },
       {
-        "prompt": "Who is your teacher?",
-        "answer": "¿Quién es tu profesor?"
+        "prompt": "What do you study?",
+        "answer": "¿Qué estudias?"
+      },
+      {
+        "prompt": "When is the class?",
+        "answer": "¿Cuándo es la clase?"
       },
       {
         "prompt": "Why do you study Spanish?",
         "answer": "¿Por qué estudias español?"
+      },
+      {
+        "prompt": "Who are they? (all women)",
+        "answer": "¿Quiénes son ellas?"
+      },
+      {
+        "prompt": "How much is it?",
+        "answer": "¿Cuánto es?"
       }
     ]
   },
   "answers": {
     "select": [
-      "¿Qué estudias?",
+      "¿Quién es él?",
+      "¿De dónde eres?",
+      "¿Cuándo es la clase?",
+      "¿Quiénes son ellas?",
       "¿Dónde vives?",
-      "¿Quién es tu profesor?",
-      "¿Cuánto cuesta?"
+      "¿Por qué estudias español?",
+      "¿Cuáles son los zapatos negros?",
+      "¿Cuántos libros son?"
     ],
     "translate": [
-      "¿Qué estudias?",
+      "¿Quién es él?",
+      "¿De dónde eres?",
       "¿Dónde vives?",
-      "¿Quién es tu profesor?",
-      "¿Por qué estudias español?"
+      "¿Qué estudias?",
+      "¿Cuándo es la clase?",
+      "¿Por qué estudias español?",
+      "¿Quiénes son ellas?",
+      "¿Cuánto es?"
     ]
   }
 }

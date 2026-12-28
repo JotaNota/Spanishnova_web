@@ -95,14 +95,14 @@ def validate_no_broken_spanish_text(value, path):
 
 
 def validate_question_words(data):
-    require_fields(data, ["intro", "forms_table", "exercises", "answers"], "question words")
-    if not isinstance(data["intro"], str) or not data["intro"].strip():
-        raise SystemExit("Question words intro is required")
-    table = require_dict(data, "forms_table", "question words")
-    headers = require_exact_list(table, "headers", 4, "question words table")
-    for row in require_list(table, "rows", "question words table"):
-        if not isinstance(row, list) or len(row) != len(headers):
-            raise SystemExit("Question words table row does not match its headers")
+    require_fields(data, ["sections", "exercises", "answers"], "question words")
+    for section in require_list(data, "sections", "question words"):
+        require_fields(section, ["id", "heading", "body", "tables"], "question words section")
+        for table in section["tables"]:
+            require_fields(table, ["heading", "headers", "rows"], "question words table")
+            for row in require_list(table, "rows", "question words table"):
+                if not isinstance(row, list) or len(row) != len(table["headers"]):
+                    raise SystemExit("Question words table row does not match its headers")
     exercises = require_dict(data, "exercises", "question words")
     answers = require_dict(data, "answers", "question words")
     if set(exercises) != {"select", "translate"} or set(answers) != {"select", "translate"}:

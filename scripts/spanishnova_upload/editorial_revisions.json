@@ -21,7 +21,11 @@
     "wp_post_id": 7937,
     "wp_slug": "pronombres-interrogativos",
     "previous_sha256": "a418a056f63b94a623310a06a5bbd555f5739c81039f0a12098299fd6676cbf1",
-    "html": "docs/content-system/generated/html/grammar/pronombres-interrogativos.html"
+    "html": "docs/content-system/generated/html/grammar/pronombres-interrogativos.html",
+    "previous_text_sha256": "253a8c4b79c2683d6072aa3218c2d4ce9cee33541e03ed72291bc16f3ba11bdf",
+    "previous_text_sha256_alternates": [
+      "3b1ec650d90b64c2d7e7c987ba12c95ca9b1c7d37ca64cd14ccf02afa921f4f3"
+    ]
   },
   "feelings": {
     "cpt": "vocabulary",
