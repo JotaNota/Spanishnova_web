@@ -61,5 +61,12 @@
     "wp_slug": "a1-vocabulary-greetings-and-introductions",
     "previous_text_sha256": "e5b66dcf63e1fa9b92ce5d9f13178261c2f88ae911439f13e1b39c2f4636ce05",
     "html": "docs/content-system/generated/html/vocabulary/greetings-and-introductions.html"
+  },
+  "colors": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8747,
+    "wp_slug": "colors",
+    "previous_text_sha256": "a8ce7b6f213712c8a00d780898c9107f9576bbcb5cc740bd835353fb78467cdf",
+    "html": "docs/content-system/generated/html/vocabulary/colors.html"
   }
 }
