@@ -11,6 +11,7 @@ function sn_account_ip_key($action = 'signin') {
 function sn_account_messages() {
     return [
         'email-used' => 'We cannot create a new account with this email. If it is yours, sign in here or use “Forgot your password?”.',
+        'google-exists' => 'You already have an account with this email. Sign in with your password. To use Google from now on, choose a new password first with “Forgot your password?”.',
         'signin-error' => 'The email or password is not correct. If you are new, create an account first.',
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
         'invalid' => 'Please enter your name and a valid email address.',
@@ -40,6 +41,7 @@ function sn_account_redirect($status, $view = '') {
 /** The account page is for guests; signed-in learners belong in My study. */
 add_action('template_redirect', function () {
     if (spanishnova_active_tool() !== 'account') return;
+    if (sn_account_needs_terms()) return;
     if (!sn_study_accounts_enabled() || is_user_logged_in()) {
         wp_safe_redirect(spanishnova_tool('my-study'));
         exit;
@@ -68,6 +70,21 @@ function sn_account_handle_signin() {
 }
 add_action('admin_post_nopriv_sn_account_signin', 'sn_account_handle_signin');
 add_action('admin_post_sn_account_signin', 'sn_account_handle_signin');
+
+/** Record the accepted Terms, send the welcome email and return the My study status. */
+function sn_account_accept($id, $email) {
+    update_user_meta($id, '_sn_terms_accepted_at', current_time('mysql', true));
+    // Everybody joins the newsletter only through the button in the welcome email.
+    $request = spanishnova_form_value('newsletter') === '1' ? spanishnova_newsletter_request($email, WEEK_IN_SECONDS) : null;
+    $sent = sn_email_send_welcome($email, $request ? spanishnova_newsletter_link($request['id'], 'confirm', $request['token']) : '');
+    return $request && $sent ? 'welcome-confirm' : 'welcome';
+}
+function sn_render_account_consent() {
+    ?>
+          <label class="sn-account-check"><input type="checkbox" name="terms" value="1" required> <span>I accept the <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>" target="_blank">Terms</a> and <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>" target="_blank">Privacy Policy</a></span></label>
+          <label class="sn-account-check"><input type="checkbox" name="newsletter" value="1" checked> <span>Yes, send me free Spanish lessons and tips by email</span></label>
+    <?php
+}
 
 function sn_account_handle_register() {
     if (!sn_study_registration_open() || is_user_logged_in()) { wp_safe_redirect(spanishnova_tool('my-study')); exit; }
@@ -100,11 +117,7 @@ function sn_account_handle_register() {
         if ($id->get_error_code() === 'existing_user_email') sn_account_redirect('email-used');
         sn_account_redirect('error', 'create');
     }
-    update_user_meta($id, '_sn_terms_accepted_at', current_time('mysql', true));
-
-    // The address is not verified yet: it joins the newsletter only through the button in the welcome email.
-    $request = spanishnova_form_value('newsletter') === '1' ? spanishnova_newsletter_request($email, WEEK_IN_SECONDS) : null;
-    $sent = sn_email_send_welcome($email, $request ? spanishnova_newsletter_link($request['id'], 'confirm', $request['token']) : '');
+    $status = sn_account_accept($id, $email);
     wp_new_user_notification($id, null, 'admin');
 
     // The account works even if the welcome email fails.
@@ -112,7 +125,7 @@ function sn_account_handle_register() {
     wp_set_current_user($id);
     wp_set_auth_cookie($id, true);
     do_action('wp_login', $user->user_login, $user);
-    wp_safe_redirect(spanishnova_tool('my-study', ['status' => $request && $sent ? 'welcome-confirm' : 'welcome']));
+    wp_safe_redirect(spanishnova_tool('my-study', ['status' => $status]));
     exit;
 }
 add_action('admin_post_nopriv_sn_account_register', 'sn_account_handle_register');
@@ -133,6 +146,7 @@ function sn_render_google_button() {
 function sn_render_account_page() {
     $view = is_string($_GET['view'] ?? null) ? sanitize_key(wp_unslash($_GET['view'])) : '';
     $status = is_string($_GET['status'] ?? null) ? sanitize_key(wp_unslash($_GET['status'])) : '';
+    if (sn_account_needs_terms()) { sn_render_account_finish($status); return; }
     $open = sn_study_registration_open();
     $create = $view === 'create' && $open;
     $message = sn_account_messages()[$status] ?? '';
@@ -164,8 +178,7 @@ function sn_render_account_page() {
           <p class="sn-password-hint" id="sn-password-help" data-sn-password-hint role="status">At least 8 characters, with letters and a number.</p>
           <label>Repeat password <input type="password" name="password_repeat" autocomplete="new-password" aria-describedby="sn-repeat-help" required></label>
           <p class="sn-password-hint" id="sn-repeat-help" data-sn-repeat-hint role="status"></p>
-          <label class="sn-account-check"><input type="checkbox" name="terms" value="1" required> <span>I accept the <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>" target="_blank">Terms</a> and <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>" target="_blank">Privacy Policy</a></span></label>
-          <label class="sn-account-check"><input type="checkbox" name="newsletter" value="1" checked> <span>Yes, send me free Spanish lessons and tips by email</span></label>
+          <?php sn_render_account_consent(); ?>
           <button type="submit">Create account</button>
           </div>
         <?php else : ?>

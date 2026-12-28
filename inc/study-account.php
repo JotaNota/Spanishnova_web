@@ -16,7 +16,7 @@ add_action('admin_init',function(){
     add_settings_field('spanishnova_study_accounts_enabled','SpanishNova study accounts',function(){
         echo '<input type="hidden" name="spanishnova_study_accounts_enabled" value="0">';
         echo '<label><input type="checkbox" name="spanishnova_study_accounts_enabled" value="1" '.checked((bool)get_option('spanishnova_study_accounts_enabled'),true,false).'> Let learners create an account and save their progress</label>';
-        echo '<p class="description">New learners register by email on the SpanishNova sign-in page, always as Subscriber. Google registration through Nextend Social Login also needs Membership enabled, with Subscriber as the default role.</p>';
+        echo '<p class="description">New learners register by email on the SpanishNova sign-in page, always as Subscriber. Google registration through Nextend Social Login follows the same setting.</p>';
         if(defined('SPANISHNOVA_STUDY_ACCOUNTS'))echo '<p class="description">The wp-config.php constant overrides this setting.</p>';
     },'general');
 });

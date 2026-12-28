@@ -336,11 +336,12 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 ## Registration checkboxes (2026-12-28)
 
-- Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list only after they press the button in the welcome email. Google sign-ups through Nextend do not show these boxes.
+- Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list only after they press the button in the welcome email. Google sign-ups see the same boxes in a last step right after their first sign-in.
 - Registration has two steps on the same page: name and email, then password, repeat password and the boxes. The learner is signed in at once and receives a welcome email; a failed email does not block the account. Up to 10 attempts per IP every 15 minutes.
 - New passwords (registration and Profile) need at least 8 characters, with letters and a number. The registration form says what is missing and whether both passwords match while typing. The WordPress password reset screen keeps its own rules.
 - An address that already has an account gets a message pointing to sign-in and password reset. Email addresses are not verified at registration.
 - Checked offline with stubbed WordPress functions and a browser. LocalWP remains unverified.
+- Google rules are in `inc/account-google.php`: a signed-in learner without accepted Terms can only open the last step and the two legal pages. Google joins an existing account by itself only after its password was chosen from an emailed link, and never an account that can edit the site; otherwise the sign-in page explains what to do. Hooks checked against the source of Nextend Social Login 3.1.27, not yet with a real Google sign-in.
 
 ## Placement test (2026-12-27)
 
