@@ -30,7 +30,7 @@ The editable source of a grammar lesson is the content-data JSON. Markdown and H
 ## Content Data
 
 - Follow `docs/content-system/schemas/grammar-content-data.schema.json`.
-- Standard grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`. Use `layout: question-words` for a compact lesson: titled `sections` with tables, then selection and translation only.
+- Standard grammar lessons use `intro`, `overview`, `examples`, `uses`, `sentences`, `exercises`, and `answers`. Use `layout: question-words` for a compact lesson: titled `sections` with tables, then selection, optional completion, and translation. In a table, `body` prints before it and `note` after it.
 - Add lesson-type fields from the `Lesson Types` section below. Do not add `conjugation` just to satisfy an old template.
 - Keep content corrections in JSON and rerender.
 - Use `TBD` only for unknown content that needs human review.
@@ -72,9 +72,11 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 
 - One order in every lesson: `Resumen – Overview`, `Formas – Forms`, how it is used (for example `Preguntas – Questions`), `Ejercicios – Exercises`.
 - Headings are bilingual, Spanish first.
-- Show, do not tell: replace a rule in words with a small table. Never print the same table twice, and omit `Oraciones.` and `Wrap Up`.
-- Exercises are only `Elegir – Choose` (8 items) and `Traducir – Translate`. In each choice item exactly one option is possible.
+- Show first, explain after: put the table before the sentence that states its rule. Replace a rule in words with a small table. Never print the same table twice, and omit `Wrap Up`.
+- Include `Oraciones – Sentences` only when affirmative, negative and question sentences all help; print them as `Español` / `English` tables, never with the translation below.
+- Exercises are `Elegir – Choose` (8 items), `Traducir – Translate` and, when it helps, `Completar – Complete` (6 or 8). In each choice item exactly one option is possible.
 - Give every exercise block an even number of items, so both columns end level.
+- Use only verbs and vocabulary already taught in the route, in short sentences: `Aquella casa es muy grande`, not `tiene un jardín enorme`. Prefer Latin American words: `computadora`, not `ordenador`.
 - Use verbs already taught. Simple regular verbs (estudiar, trabajar, vivir) are allowed in fixed questions; avoid venir, esperar, preferir, necesitar and costar.
 
 ## Metadata Flow
@@ -89,7 +91,7 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 
 - Use `Afirmativas`, `Negativas`, and `Forma de pregunta` only when they teach the lesson's objective. Do not force indirect questions into a direct-question lesson.
 - Use only `select`, `complete`, and `translate` exercise groups.
-- Use all three groups and 10 items per group for the standard grammar layout. The `question-words` layout uses only `select` and `translate`; follow the requested count and omit unsupported groups.
+- Use all three groups and 10 items per group for the standard grammar layout. The `question-words` layout uses `select` and `translate`, plus `complete` when it helps; follow the requested count and omit unsupported groups.
 - `answers` must match the rendered exercise groups and counts.
 - Use `Selección simple`, `Completar`, and `Traducción` as exercise subsection headings.
 - Every exercise item must include a `<details><summary>Respuesta</summary>...</details>` answer block.

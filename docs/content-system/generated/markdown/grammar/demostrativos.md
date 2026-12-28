@@ -1,152 +1,183 @@
-Demonstratives point to people or things. In Spanish, este, ese, and aquel help you say this, that, and that over there.
+## Resumen – Overview
 
-## Overview
+In Spanish, este, ese, and aquel help you say this, that, and that over there. These are demonstratives.
 
-Spanish demonstratives agree with the noun in gender and number. Este is close to the speaker, ese is farther away or near the listener, and aquel points to something more distant.
+## Formas – Forms
 
-- Este libro es mío. -> This book is mine.
-- Esa casa es bonita. -> That house is pretty.
-- Aquellos estudiantes son nuevos. -> Those students over there are new.
+### Cerca: este – Close
 
-## Formas
+Use these forms for people or things close to the speaker.
 
-- este / esta / estos / estas -> this / these
-- ese / esa / esos / esas -> that / those
-- aquel / aquella / aquellos / aquellas -> that over there / those over there
+|  | Singular | Plural |
+| --- | --- | --- |
+| Masculine | este libro – this book | estos libros – these books |
+| Feminine | esta pizza – this pizza | estas pizzas – these pizzas |
 
-### Notas
+Spanish demonstratives agree with the noun in gender and number.
 
-- Demonstratives agree with the noun in gender and number.
-- Este points to something close, ese points to something farther away, and aquel points to something more distant.
+### Lejos: ese – Far
 
-## Conjugación
+Use these forms for things farther away or close to the listener.
 
-| Subject | Forma | Example | Translation |
-| --- | --- | --- | --- |
-| Close masculine | este / estos | este libro / estos libros | this book / these books |
-| Close feminine | esta / estas | esta mesa / estas mesas | this table / these tables |
-| Farther masculine | ese / esos | ese coche / esos coches | that car / those cars |
-| Farther feminine | esa / esas | esa casa / esas casas | that house / those houses |
-| Distant | aquel / aquella / aquellos / aquellas | aquellos edificios | those buildings over there |
+|  | Singular | Plural |
+| --- | --- | --- |
+| Masculine | ese libro – that book | esos libros – those books |
+| Feminine | esa pizza – that pizza | esas pizzas – those pizzas |
 
-## Cómo/cuándo lo usamos
+### Más lejos: aquel – Distant
 
-### Close Things
+Use these forms for things more distant than “ese”.
 
-Use este, esta, estos, and estas for things close to the speaker.
+|  | Singular | Plural |
+| --- | --- | --- |
+| Masculine | aquel libro – that book | aquellos libros – those books |
+| Feminine | aquella pizza – that pizza | aquellas pizzas – those pizzas |
 
-- Esta silla es cómoda. -> This chair is comfortable.
-- Estos zapatos son nuevos. -> These shoes are new.
+## Oraciones – Sentences
 
-### Farther Things
+### Afirmativas – Affirmative
 
-Use ese, esa, esos, and esas for things farther away or near the listener.
+| Español | English |
+| --- | --- |
+| Este café está frío. | This coffee is cold. |
+| Esta clase es interesante. | This class is interesting. |
+| Esos libros son caros. | Those books are expensive. |
+| Aquella ciudad es famosa. | That city is famous. |
 
-- Ese restaurante es bueno. -> That restaurant is good.
-- Esas preguntas son fáciles. -> Those questions are easy.
+### Negativas – Negative
 
-### Distant Things
+| Español | English |
+| --- | --- |
+| Este teléfono no es nuevo. | This phone is not new. |
+| Esas sillas no son grandes. | Those chairs are not big. |
+| Aquel hotel no es barato. | That hotel is not cheap. |
+| Estos ejercicios no son difíciles. | These exercises are not difficult. |
 
-Use aquel forms for things that feel farther away in space, time, or context.
+### Preguntas – Questions
 
-- Aquel edificio es antiguo. -> That building over there is old.
-- Aquellas vacaciones fueron perfectas. -> Those vacations back then were perfect.
+| Español | English |
+| --- | --- |
+| ¿Este libro es de Ana? | Is this Ana's book? |
+| ¿Esa mochila es de Ana? | Is that Ana's backpack? |
+| ¿Dónde están esos cuadernos? | Where are those notebooks? |
+| ¿Aquel edificio es el museo? | Is that building the museum? |
 
-## Oraciones.
+## Ejercicios – Exercises
 
-### Afirmativas
+### Elegir – Choose
 
-- Este café está frío. -> This coffee is cold.
-- Esta clase es interesante. -> This class is interesting.
-- Esos libros son caros. -> Those books are expensive.
-- Aquella ciudad es famosa. -> That city over there is famous.
-
-### Negativas
-
-- Este teléfono no funciona. -> This phone does not work.
-- Esas ventanas no están abiertas. -> Those windows are not open.
-- Aquel hotel no es barato. -> That hotel over there is not cheap.
-- Estos ejercicios no son difíciles. -> These exercises are not difficult.
-
-### Forma de pregunta
-
-- ¿Este libro es tuyo? -> Is this book yours?
-- ¿Esa mochila es de Ana? -> Is that backpack Ana's?
-- ¿Aquellos hombres son profesores? -> Are those men over there teachers?
-- ¿Estas llaves son tuyas? -> Are these keys yours?
-
-## Ejercicios
-
-### Selección simple
-
-1. _____ libro es interesante.
-   - a) Este
-   - b) Esta
+1. _____ cuaderno es de Marta.
+   - a) Esta
+   - b) Este
    - c) Estos
 
-   Este libro es interesante.
+   Este cuaderno es de Marta.
 
-2. _____ casa es grande.
-   - a) Ese
-   - b) Esa
-   - c) Esos
+2. _____ películas son interesantes.
+   - a) Esas
+   - b) Ese
+   - c) Esa
 
-   Esa casa es grande.
+   Esas películas son interesantes.
 
-3. _____ estudiantes son nuevos.
+3. _____ montaña es muy grande.
+   - a) Aquellos
+   - b) Aquel
+   - c) Aquella
+
+   Aquella montaña es muy grande.
+
+4. _____ sillas son pequeñas.
+   - a) Este
+   - b) Estas
+   - c) Estos
+
+   Estas sillas son pequeñas.
+
+5. ¿Quién es _____ chico?
+   - a) ese
+   - b) esas
+   - c) esos
+
+   ¿Quién es ese chico?
+
+6. _____ edificios son muy antiguos.
    - a) Aquel
    - b) Aquella
    - c) Aquellos
 
-   Aquellos estudiantes son nuevos.
+   Aquellos edificios son muy antiguos.
 
-4. _____ preguntas son fáciles.
-   - a) Estas
-   - b) Este
+7. _____ es un libro.
+   - a) Esos
+   - b) Ese
+   - c) Esa
+
+   Ese es un libro.
+
+8. _____ pollo está caliente.
+   - a) Este
+   - b) Estas
    - c) Esta
 
-   Estas preguntas son fáciles.
+   Este pollo está caliente.
 
-### Completar
+### Completar – Complete
 
-1. ___ libro es mío.
+1. (close) ___ galletas están deliciosas.
 
-   Este libro es mío.
+   Estas galletas están deliciosas.
 
-2. ___ mesa está limpia.
+2. (far) ___ computadora es nueva.
 
-   Esta mesa está limpia.
+   Esa computadora es nueva.
 
-3. ___ casas son bonitas.
+3. (distant) ___ casa es muy grande.
 
-   Esas casas son bonitas.
+   Aquella casa es muy grande.
 
-4. ___ edificio es antiguo.
+4. (close) ___ café está caliente.
 
-   Aquel edificio es antiguo.
+   Este café está caliente.
 
-### Traducción
+5. (far) ___ lápices son azules.
 
-1. This book is mine.
+   Esos lápices son azules.
 
-   Este libro es mío.
+6. (distant) ___ restaurante es mexicano.
 
-2. That house is pretty.
+   Aquel restaurante es mexicano.
 
-   Esa casa es bonita.
+### Traducir – Translate
 
-3. These questions are easy.
+1. (close) This restaurant is expensive.
 
-   Estas preguntas son fáciles.
+   Este restaurante es caro.
 
-4. That building over there is old.
+2. (far) Those shoes are black.
 
-   Aquel edificio es antiguo.
+   Esos zapatos son negros.
 
-## Wrap Up
+3. (distant) That woman is a doctor.
 
-| Use | Example | Translation |
-| --- | --- | --- |
-| Close | este / esta / estos / estas | this / these |
-| Farther away | ese / esa / esos / esas | that / those |
-| Distant | aquel / aquella / aquellos / aquellas | that over there / those over there |
+   Aquella mujer es doctora.
+
+4. (close) This meat is cold.
+
+   Esta carne está fría.
+
+5. (far) Is that backpack red?
+
+   ¿Esa mochila es roja?
+
+6. (distant) Those houses are small.
+
+   Aquellas casas son pequeñas.
+
+7. (close) These books are new.
+
+   Estos libros son nuevos.
+
+8. (far) That student is Canadian.
+
+   Ese estudiante es canadiense.

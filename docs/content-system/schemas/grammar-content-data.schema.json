@@ -357,7 +357,7 @@
       "enum": [
         "question-words"
       ],
-      "description": "Compact lesson: titled sections with tables, then selection and translation."
+      "description": "Compact lesson: titled sections with tables, then selection, optional completion, and translation."
     },
     "sections": {
       "type": "array",
@@ -379,8 +379,10 @@
               "required": ["heading", "headers", "rows"],
               "properties": {
                 "heading": {"type": "string"},
+                "body": {"type": "string", "description": "Text shown before the table."},
+                "note": {"type": "string", "description": "Text shown after the table."},
                 "headers": {"type": "array", "minItems": 2, "items": {"type": "string"}},
-                "rows": {"type": "array", "minItems": 1, "items": {"type": "array", "items": {"type": "string"}}}
+                "rows": {"type": "array", "minItems": 1, "description": "A line break in a cell separates Spanish from English.", "items": {"type": "array", "items": {"type": "string"}}}
               }
             }
           }
@@ -468,23 +470,7 @@
       "then": {
         "required": [
           "sections"
-        ],
-        "properties": {
-          "exercises": {
-            "not": {
-              "required": [
-                "complete"
-              ]
-            }
-          },
-          "answers": {
-            "not": {
-              "required": [
-                "complete"
-              ]
-            }
-          }
-        }
+        ]
       },
       "else": {
         "required": [

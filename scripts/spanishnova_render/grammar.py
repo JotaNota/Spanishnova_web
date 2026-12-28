@@ -8,7 +8,7 @@ ANSWER_GROUP_LABELS = {
 }
 
 
-COMPACT_GROUP_LABELS = {"select": "Elegir – Choose", "translate": "Traducir – Translate"}
+COMPACT_GROUP_LABELS = {"select": "Elegir – Choose", "complete": "Completar – Complete", "translate": "Traducir – Translate"}
 
 
 def should_render_structure(lesson_type):
@@ -64,9 +64,16 @@ def render_question_words_markdown(data):
         for table in section["tables"]:
             if table["heading"]:
                 lines += [f"### {table['heading']}", ""]
-            lines += [*render_markdown_table(table["headers"], table["rows"]), ""]
+            if table.get("body"):
+                lines += [table["body"], ""]
+            rows = [[" – ".join(cell.split("\n")) for cell in row] for row in table["rows"]]
+            lines += [*render_markdown_table(table["headers"], rows), ""]
+            if table.get("note"):
+                lines += [table["note"], ""]
     lines += ["## Ejercicios – Exercises", ""]
-    for group in ("select", "translate"):
+    for group in ("select", "complete", "translate"):
+        if group not in data["exercises"]:
+            continue
         lines += [f"### {COMPACT_GROUP_LABELS[group]}", ""]
         for index, item in enumerate(data["exercises"][group], start=1):
             lines.append(f"{index}. {item['prompt']}")
@@ -178,6 +185,14 @@ def render_markdown(row, data):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def render_cell(cell):
+    """A line break inside a cell separates the Spanish from its English translation."""
+    spanish, separator, english = cell.partition("\n")
+    if not separator:
+        return escape(cell)
+    return f"<strong>{escape(spanish)}</strong><br /><em>{escape(english)}</em>"
+
+
 def render_table(headers, rows, mark_last_column_as_translation=True):
     lines = [
         '  <table class="compact-table">',
@@ -195,7 +210,7 @@ def render_table(headers, rows, mark_last_column_as_translation=True):
         lines.append("      <tr>")
         for index, cell in enumerate(row):
             class_attr = ' class="translation"' if mark_last_column_as_translation and index == len(row) - 1 else ""
-            lines.append(f"        <td{class_attr}>{escape(cell)}</td>")
+            lines.append(f"        <td{class_attr}>{render_cell(cell)}</td>")
         lines.append("      </tr>")
     lines += [
         "    </tbody>",
@@ -256,7 +271,7 @@ def render_exercises(data):
     if data["exercises"].get("complete"):
         parts += [
             '  <div class="exercise-block">',
-            '    <h3 class="exercise-title">Completar</h3>',
+            f'    <h3 class="exercise-title">{labels["complete"]}</h3>',
             '    <ol class="exercise-list">',
         ]
         for item in data["exercises"]["complete"]:
@@ -284,7 +299,11 @@ def render_html(row, data):
             for table in section["tables"]:
                 if table["heading"]:
                     parts.append(f"  <h3>{escape(table['heading'])}</h3>")
+                if table.get("body"):
+                    parts.append(f"  <p>{escape(table['body'])}</p>")
                 parts.append(render_table(table["headers"], table["rows"], table["headers"][-1] == "English"))
+                if table.get("note"):
+                    parts.append(f"  <p>{escape(table['note'])}</p>")
             parts += ["</section>", ""]
         parts += render_exercises(data)
         return "\n".join(parts).rstrip() + "\n"

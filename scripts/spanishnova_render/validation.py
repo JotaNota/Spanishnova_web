@@ -105,9 +105,10 @@ def validate_question_words(data):
                     raise SystemExit("Question words table row does not match its headers")
     exercises = require_dict(data, "exercises", "question words")
     answers = require_dict(data, "answers", "question words")
-    if set(exercises) != {"select", "translate"} or set(answers) != {"select", "translate"}:
-        raise SystemExit("Question words uses selection and translation only")
-    for group in ("select", "translate"):
+    groups = set(exercises)
+    if not {"select", "translate"} <= groups <= {"select", "complete", "translate"} or set(answers) != groups:
+        raise SystemExit("Question words uses selection and translation, and optionally completion")
+    for group in exercises:
         items = require_list(exercises, group, "question words exercises")
         for item in items:
             require_fields(item, ["prompt", "answer"], "question words exercise")

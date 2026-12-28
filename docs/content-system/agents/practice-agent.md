@@ -33,4 +33,5 @@ Practice types:
 ## A1 Exercise Layout
 
 - Give every exercise block an even number of items, so both columns end level. Use six questions per profile.
+- Use only verbs and vocabulary already taught in the route, in short sentences: `Aquella casa es muy grande`, not `tiene un jardín enorme`. Prefer Latin American words: `computadora`, not `ordenador`.
 - In A1 practice, print each Spanish sentence, question and answer with its English: `Keanu es de Canadá. – <em>Keanu is from Canada.</em>`

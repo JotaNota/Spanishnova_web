@@ -1,285 +1,330 @@
 {
-  "intro": "Demonstratives point to people or things. In Spanish, este, ese, and aquel help you say this, that, and that over there.",
-  "overview": {
-    "body": "Spanish demonstratives agree with the noun in gender and number. Este is close to the speaker, ese is farther away or near the listener, and aquel points to something more distant.",
-    "use_note": "this, that, and that over there"
-  },
-  "examples": [
+  "layout": "question-words",
+  "sections": [
     {
-      "spanish": "Este libro es mío.",
-      "english": "This book is mine."
+      "id": "overview",
+      "heading": "Resumen – Overview",
+      "body": "In Spanish, este, ese, and aquel help you say this, that, and that over there. These are demonstratives.",
+      "tables": []
     },
     {
-      "spanish": "Esa casa es bonita.",
-      "english": "That house is pretty."
-    },
-    {
-      "spanish": "Aquellos estudiantes son nuevos.",
-      "english": "Those students over there are new."
-    }
-  ],
-  "forms": [
-    {
-      "label": "este / esta / estos / estas",
-      "meaning": "this / these"
-    },
-    {
-      "label": "ese / esa / esos / esas",
-      "meaning": "that / those"
-    },
-    {
-      "label": "aquel / aquella / aquellos / aquellas",
-      "meaning": "that over there / those over there"
-    }
-  ],
-  "notes": [
-    "Demonstratives agree with the noun in gender and number.",
-    "Este points to something close, ese points to something farther away, and aquel points to something more distant."
-  ],
-  "structure": [
-    {
-      "pattern": "este / esta + singular noun",
-      "example": "esta mesa",
-      "translation": "this table"
-    },
-    {
-      "pattern": "ese / esa + singular noun",
-      "example": "ese coche",
-      "translation": "that car"
-    },
-    {
-      "pattern": "aquel / aquella + singular noun",
-      "example": "aquella escuela",
-      "translation": "that school over there"
-    }
-  ],
-  "conjugation": [
-    {
-      "subject": "Close masculine",
-      "form": "este / estos",
-      "example": "este libro / estos libros",
-      "translation": "this book / these books"
-    },
-    {
-      "subject": "Close feminine",
-      "form": "esta / estas",
-      "example": "esta mesa / estas mesas",
-      "translation": "this table / these tables"
-    },
-    {
-      "subject": "Farther masculine",
-      "form": "ese / esos",
-      "example": "ese coche / esos coches",
-      "translation": "that car / those cars"
-    },
-    {
-      "subject": "Farther feminine",
-      "form": "esa / esas",
-      "example": "esa casa / esas casas",
-      "translation": "that house / those houses"
-    },
-    {
-      "subject": "Distant",
-      "form": "aquel / aquella / aquellos / aquellas",
-      "example": "aquellos edificios",
-      "translation": "those buildings over there"
-    }
-  ],
-  "uses": [
-    {
-      "heading": "Close Things",
-      "body": "Use este, esta, estos, and estas for things close to the speaker.",
-      "examples": [
+      "id": "formas",
+      "heading": "Formas – Forms",
+      "body": "",
+      "tables": [
         {
-          "spanish": "Esta silla es cómoda.",
-          "english": "This chair is comfortable."
+          "heading": "Cerca: este – Close",
+          "headers": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Masculine",
+              "este libro\nthis book",
+              "estos libros\nthese books"
+            ],
+            [
+              "Feminine",
+              "esta pizza\nthis pizza",
+              "estas pizzas\nthese pizzas"
+            ]
+          ],
+          "body": "Use these forms for people or things close to the speaker.",
+          "note": "Spanish demonstratives agree with the noun in gender and number."
         },
         {
-          "spanish": "Estos zapatos son nuevos.",
-          "english": "These shoes are new."
+          "heading": "Lejos: ese – Far",
+          "headers": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Masculine",
+              "ese libro\nthat book",
+              "esos libros\nthose books"
+            ],
+            [
+              "Feminine",
+              "esa pizza\nthat pizza",
+              "esas pizzas\nthose pizzas"
+            ]
+          ],
+          "body": "Use these forms for things farther away or close to the listener."
+        },
+        {
+          "heading": "Más lejos: aquel – Distant",
+          "headers": [
+            "",
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Masculine",
+              "aquel libro\nthat book",
+              "aquellos libros\nthose books"
+            ],
+            [
+              "Feminine",
+              "aquella pizza\nthat pizza",
+              "aquellas pizzas\nthose pizzas"
+            ]
+          ],
+          "body": "Use these forms for things more distant than “ese”."
         }
       ]
     },
     {
-      "heading": "Farther Things",
-      "body": "Use ese, esa, esos, and esas for things farther away or near the listener.",
-      "examples": [
+      "id": "oraciones",
+      "heading": "Oraciones – Sentences",
+      "body": "",
+      "tables": [
         {
-          "spanish": "Ese restaurante es bueno.",
-          "english": "That restaurant is good."
+          "heading": "Afirmativas – Affirmative",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "Este café está frío.",
+              "This coffee is cold."
+            ],
+            [
+              "Esta clase es interesante.",
+              "This class is interesting."
+            ],
+            [
+              "Esos libros son caros.",
+              "Those books are expensive."
+            ],
+            [
+              "Aquella ciudad es famosa.",
+              "That city is famous."
+            ]
+          ]
         },
         {
-          "spanish": "Esas preguntas son fáciles.",
-          "english": "Those questions are easy."
-        }
-      ]
-    },
-    {
-      "heading": "Distant Things",
-      "body": "Use aquel forms for things that feel farther away in space, time, or context.",
-      "examples": [
-        {
-          "spanish": "Aquel edificio es antiguo.",
-          "english": "That building over there is old."
+          "heading": "Negativas – Negative",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "Este teléfono no es nuevo.",
+              "This phone is not new."
+            ],
+            [
+              "Esas sillas no son grandes.",
+              "Those chairs are not big."
+            ],
+            [
+              "Aquel hotel no es barato.",
+              "That hotel is not cheap."
+            ],
+            [
+              "Estos ejercicios no son difíciles.",
+              "These exercises are not difficult."
+            ]
+          ]
         },
         {
-          "spanish": "Aquellas vacaciones fueron perfectas.",
-          "english": "Those vacations back then were perfect."
+          "heading": "Preguntas – Questions",
+          "headers": [
+            "Español",
+            "English"
+          ],
+          "rows": [
+            [
+              "¿Este libro es de Ana?",
+              "Is this Ana's book?"
+            ],
+            [
+              "¿Esa mochila es de Ana?",
+              "Is that Ana's backpack?"
+            ],
+            [
+              "¿Dónde están esos cuadernos?",
+              "Where are those notebooks?"
+            ],
+            [
+              "¿Aquel edificio es el museo?",
+              "Is that building the museum?"
+            ]
+          ]
         }
       ]
     }
   ],
-  "sentences": {
-    "affirmative": [
-      {
-        "spanish": "Este café está frío.",
-        "english": "This coffee is cold."
-      },
-      {
-        "spanish": "Esta clase es interesante.",
-        "english": "This class is interesting."
-      },
-      {
-        "spanish": "Esos libros son caros.",
-        "english": "Those books are expensive."
-      },
-      {
-        "spanish": "Aquella ciudad es famosa.",
-        "english": "That city over there is famous."
-      }
-    ],
-    "negative": [
-      {
-        "spanish": "Este teléfono no funciona.",
-        "english": "This phone does not work."
-      },
-      {
-        "spanish": "Esas ventanas no están abiertas.",
-        "english": "Those windows are not open."
-      },
-      {
-        "spanish": "Aquel hotel no es barato.",
-        "english": "That hotel over there is not cheap."
-      },
-      {
-        "spanish": "Estos ejercicios no son difíciles.",
-        "english": "These exercises are not difficult."
-      }
-    ],
-    "questions": [
-      {
-        "spanish": "¿Este libro es tuyo?",
-        "english": "Is this book yours?"
-      },
-      {
-        "spanish": "¿Esa mochila es de Ana?",
-        "english": "Is that backpack Ana's?"
-      },
-      {
-        "spanish": "¿Aquellos hombres son profesores?",
-        "english": "Are those men over there teachers?"
-      },
-      {
-        "spanish": "¿Estas llaves son tuyas?",
-        "english": "Are these keys yours?"
-      }
-    ]
-  },
   "exercises": {
     "select": [
       {
-        "prompt": "_____ libro es interesante.",
-        "options": ["Este", "Esta", "Estos"],
-        "answer": "Este libro es interesante."
+        "prompt": "_____ cuaderno es de Marta.",
+        "options": [
+          "Esta",
+          "Este",
+          "Estos"
+        ],
+        "answer": "Este cuaderno es de Marta."
       },
       {
-        "prompt": "_____ casa es grande.",
-        "options": ["Ese", "Esa", "Esos"],
-        "answer": "Esa casa es grande."
+        "prompt": "_____ películas son interesantes.",
+        "options": [
+          "Esas",
+          "Ese",
+          "Esa"
+        ],
+        "answer": "Esas películas son interesantes."
       },
       {
-        "prompt": "_____ estudiantes son nuevos.",
-        "options": ["Aquel", "Aquella", "Aquellos"],
-        "answer": "Aquellos estudiantes son nuevos."
+        "prompt": "_____ montaña es muy grande.",
+        "options": [
+          "Aquellos",
+          "Aquel",
+          "Aquella"
+        ],
+        "answer": "Aquella montaña es muy grande."
       },
       {
-        "prompt": "_____ preguntas son fáciles.",
-        "options": ["Estas", "Este", "Esta"],
-        "answer": "Estas preguntas son fáciles."
+        "prompt": "_____ sillas son pequeñas.",
+        "options": [
+          "Este",
+          "Estas",
+          "Estos"
+        ],
+        "answer": "Estas sillas son pequeñas."
+      },
+      {
+        "prompt": "¿Quién es _____ chico?",
+        "options": [
+          "ese",
+          "esas",
+          "esos"
+        ],
+        "answer": "¿Quién es ese chico?"
+      },
+      {
+        "prompt": "_____ edificios son muy antiguos.",
+        "options": [
+          "Aquel",
+          "Aquella",
+          "Aquellos"
+        ],
+        "answer": "Aquellos edificios son muy antiguos."
+      },
+      {
+        "prompt": "_____ es un libro.",
+        "options": [
+          "Esos",
+          "Ese",
+          "Esa"
+        ],
+        "answer": "Ese es un libro."
+      },
+      {
+        "prompt": "_____ pollo está caliente.",
+        "options": [
+          "Este",
+          "Estas",
+          "Esta"
+        ],
+        "answer": "Este pollo está caliente."
       }
     ],
     "complete": [
       {
-        "prompt": "___ libro es mío.",
-        "answer": "Este libro es mío."
+        "prompt": "(close) ___ galletas están deliciosas.",
+        "answer": "Estas galletas están deliciosas."
       },
       {
-        "prompt": "___ mesa está limpia.",
-        "answer": "Esta mesa está limpia."
+        "prompt": "(far) ___ computadora es nueva.",
+        "answer": "Esa computadora es nueva."
       },
       {
-        "prompt": "___ casas son bonitas.",
-        "answer": "Esas casas son bonitas."
+        "prompt": "(distant) ___ casa es muy grande.",
+        "answer": "Aquella casa es muy grande."
       },
       {
-        "prompt": "___ edificio es antiguo.",
-        "answer": "Aquel edificio es antiguo."
+        "prompt": "(close) ___ café está caliente.",
+        "answer": "Este café está caliente."
+      },
+      {
+        "prompt": "(far) ___ lápices son azules.",
+        "answer": "Esos lápices son azules."
+      },
+      {
+        "prompt": "(distant) ___ restaurante es mexicano.",
+        "answer": "Aquel restaurante es mexicano."
       }
     ],
     "translate": [
       {
-        "prompt": "This book is mine.",
-        "answer": "Este libro es mío."
+        "prompt": "(close) This restaurant is expensive.",
+        "answer": "Este restaurante es caro."
       },
       {
-        "prompt": "That house is pretty.",
-        "answer": "Esa casa es bonita."
+        "prompt": "(far) Those shoes are black.",
+        "answer": "Esos zapatos son negros."
       },
       {
-        "prompt": "These questions are easy.",
-        "answer": "Estas preguntas son fáciles."
+        "prompt": "(distant) That woman is a doctor.",
+        "answer": "Aquella mujer es doctora."
       },
       {
-        "prompt": "That building over there is old.",
-        "answer": "Aquel edificio es antiguo."
+        "prompt": "(close) This meat is cold.",
+        "answer": "Esta carne está fría."
+      },
+      {
+        "prompt": "(far) Is that backpack red?",
+        "answer": "¿Esa mochila es roja?"
+      },
+      {
+        "prompt": "(distant) Those houses are small.",
+        "answer": "Aquellas casas son pequeñas."
+      },
+      {
+        "prompt": "(close) These books are new.",
+        "answer": "Estos libros son nuevos."
+      },
+      {
+        "prompt": "(far) That student is Canadian.",
+        "answer": "Ese estudiante es canadiense."
       }
     ]
   },
   "answers": {
     "select": [
-      "Este libro es interesante.",
-      "Esa casa es grande.",
-      "Aquellos estudiantes son nuevos.",
-      "Estas preguntas son fáciles."
+      "Este cuaderno es de Marta.",
+      "Esas películas son interesantes.",
+      "Aquella montaña es muy grande.",
+      "Estas sillas son pequeñas.",
+      "¿Quién es ese chico?",
+      "Aquellos edificios son muy antiguos.",
+      "Ese es un libro.",
+      "Este pollo está caliente."
     ],
     "complete": [
-      "Este libro es mío.",
-      "Esta mesa está limpia.",
-      "Esas casas son bonitas.",
-      "Aquel edificio es antiguo."
+      "Estas galletas están deliciosas.",
+      "Esa computadora es nueva.",
+      "Aquella casa es muy grande.",
+      "Este café está caliente.",
+      "Esos lápices son azules.",
+      "Aquel restaurante es mexicano."
     ],
     "translate": [
-      "Este libro es mío.",
-      "Esa casa es bonita.",
-      "Estas preguntas son fáciles.",
-      "Aquel edificio es antiguo."
+      "Este restaurante es caro.",
+      "Esos zapatos son negros.",
+      "Aquella mujer es doctora.",
+      "Esta carne está fría.",
+      "¿Esa mochila es roja?",
+      "Aquellas casas son pequeñas.",
+      "Estos libros son nuevos.",
+      "Ese estudiante es canadiense."
     ]
-  },
-  "wrap_up": [
-    {
-      "use": "Close",
-      "example": "este / esta / estos / estas",
-      "translation": "this / these"
-    },
-    {
-      "use": "Farther away",
-      "example": "ese / esa / esos / esas",
-      "translation": "that / those"
-    },
-    {
-      "use": "Distant",
-      "example": "aquel / aquella / aquellos / aquellas",
-      "translation": "that over there / those over there"
-    }
-  ]
+  }
 }
