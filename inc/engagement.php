@@ -40,6 +40,10 @@ add_action('wp_enqueue_scripts', function () {
     $uri = get_template_directory_uri();
     wp_enqueue_style('spanishnova-engagement', $uri . '/assets/css/engagement.css', ['spanishnova-main','spanishnova-footer'], filemtime($base . '/assets/css/engagement.css'));
     wp_enqueue_script('spanishnova-engagement', $uri . '/assets/js/engagement.js', [], filemtime($base . '/assets/js/engagement.js'), true);
+    if (spanishnova_active_tool() === 'level-test') {
+        wp_enqueue_style('spanishnova-level-test', $uri . '/assets/css/level-test.css', ['spanishnova-engagement'], filemtime($base . '/assets/css/level-test.css'));
+        wp_enqueue_script('spanishnova-level-test', $uri . '/assets/js/level-test.js', [], filemtime($base . '/assets/js/level-test.js'), true);
+    }
     if (is_singular(spanishnova_lesson_types()) && get_option('thread_comments')) wp_enqueue_script('comment-reply');
 });
 

@@ -11,37 +11,11 @@ get_header();
   <section class="sn-tools-panel">
     <?php if ($tool === 'level-test') : ?>
       <h1>Free Spanish level test</h1>
-      <p>Answer 24 questions from basic to advanced written Spanish. Your result suggests a starting level; it does not certify CEFR proficiency or assess speaking and listening.</p>
-      <form data-sn-level-test>
-        <?php foreach (spanishnova_level_test_questions() as $level=>$questions) : ?>
-          <fieldset class="sn-test-group" tabindex="-1" data-level="<?php echo esc_attr($level); ?>">
-            <legend><?php echo esc_html($level); ?></legend>
-            <?php foreach ($questions as $index=>$question) : ?>
-              <fieldset class="sn-test-question" data-answer="<?php echo esc_attr($question[2]); ?>">
-                <legend><?php echo esc_html($question[0]); ?></legend>
-                <?php foreach ($question[1] as $number=>$option) : ?>
-                  <label><input type="radio" name="<?php echo esc_attr($level.'_'.$index); ?>" value="<?php echo esc_attr($number); ?>" required> <?php echo esc_html($option); ?></label>
-                <?php endforeach; ?>
-              </fieldset>
-            <?php endforeach; ?>
-          </fieldset>
-        <?php endforeach; ?>
-        <div class="sn-test-nav" data-sn-test-nav hidden>
-          <span data-sn-test-progress role="status"></span>
-          <button type="button" data-sn-test-back hidden>Previous</button>
-          <button type="button" data-sn-test-next>Continue</button>
-          <button type="submit" data-sn-test-submit hidden>See my result</button>
-        </div>
-        <noscript><p>Enable JavaScript to calculate the result.</p></noscript>
-        <section data-sn-test-result hidden tabindex="-1" aria-live="polite">
-          <h2 data-sn-test-heading></h2>
-          <p data-sn-test-score></p>
-          <p data-sn-test-detail></p>
-          <a data-sn-test-link href="<?php echo esc_url(home_url('/grammar/')); ?>">Browse recommended lessons →</a>
-          <button type="reset">Try again</button>
-        </section>
-        <script type="application/json" data-sn-level-urls><?php echo wp_json_encode(spanishnova_level_test_urls(), JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT); ?></script>
-      </form>
+      <p>Choose, write, put words in order and find mistakes. The test adapts to your answers and tells you which level and module to start with.</p>
+      <p class="sn-study-note">It covers written grammar and reading. It is a guide, not an official certificate.</p>
+      <div class="sn-level-test" data-sn-level-test tabindex="-1"></div>
+      <noscript><p>Enable JavaScript to take the test.</p></noscript>
+      <script type="application/json" data-sn-level-test-data><?php echo wp_json_encode(spanishnova_level_test_data(), JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT); ?></script>
     <?php elseif ($tool === 'account') : ?>
       <?php sn_render_account_page(); ?>
     <?php elseif ($tool === 'profile') : ?>

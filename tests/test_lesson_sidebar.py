@@ -12,7 +12,7 @@ class LessonSidebarTests(unittest.TestCase):
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const full=fs.readFileSync('assets/js/engagement.js','utf8');
 const start=full.indexOf("  const content=document.querySelector('.sn-single-page .sn-post-content');");
-const end=full.indexOf("  const test = document.querySelector('[data-sn-level-test]');",start);
+const end=full.lastIndexOf('})();');
 assert(start>=0&&end>start);
 const source=full.slice(start,end);
 function scenario(hasVideo,number,hadSidebar=true){

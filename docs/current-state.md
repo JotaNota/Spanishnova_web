@@ -229,7 +229,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 - Navigation: fixed Grammar category redirects; created a 404 recovery template, corrected Resource CPT templates, added archive pagination and taxonomy/level-based alternatives. Existing curriculum sequencing and roadmap files unchanged. The known donation placeholder now links to Contact; the actual payment URL remains TBD. Contact source and imported placeholder now use mailto.
 - Published lesson templates provide native moderated WordPress comments, per-lesson comment disabling, nonce-protected error reports by email, share/copy and print, saved lessons, completed lessons and recent history. Guest study data remains in the browser; optional account synchronization is available.
-- Free 24-item written diagnostic at `/?sn_tool=level-test`, with an approximate A1–C2 starting recommendation (not certification). Study history at `/?sn_tool=my-study`.
+- Free written diagnostic (adaptive since 2026-12-27, see Placement test) at `/?sn_tool=level-test`, with an approximate A1–C2 starting recommendation (not certification). Study history at `/?sn_tool=my-study`.
 - Newsletter at `/?sn_tool=newsletter`: consent, confirmation link, unsubscribe, rate limiting, private administrator-only `sn_subscriber` records. Pending addresses must confirm before becoming published subscriber records. No automated email campaign or external marketing service included. WordPress mail delivery and privacy notice content require local verification.
 - JS behavior passed simulated DOM tests for history, saving, completion, list removal/clearing, scoring and result reset, and email-token entry. PHP CLI and executable Chromium were unavailable; real browser layout, PHP lint, WordPress comment moderation, mail delivery and URL checks in LocalWP pending. No database edits or production deployment performed. WhatsApp and the real donation URL need site-owner configuration; no guessed URLs added.
 
@@ -337,3 +337,9 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 ## Registration checkboxes (2026-12-28)
 
 - Creating an account requires accepting the Terms and Privacy Policy (unticked; the acceptance time is stored). A pre-ticked, optional box adds the learner to the existing newsletter list after they open the emailed password link. Google sign-ups through Nextend do not show these boxes.
+## Placement test (2026-12-27)
+
+- `/?sn_tool=level-test` adapts: one block of questions per level, one level up with at most one error, one level down otherwise. The result is the first level not mastered and its first module with an error.
+- Questions are in `inc/level-test-questions.json` (39, at least one per module). Types: choose (the first option is the correct one), write, order and mistake. Modules come from `route-inventory.csv` through the lesson slug, so reordering the route does not require editing the test; a removed or renamed lesson does.
+- The result lists each mistake with a short explanation and links only to published lessons.
+- Checked offline in a browser with stubbed WordPress data. LocalWP remains unverified.
