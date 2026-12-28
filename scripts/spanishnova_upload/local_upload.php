@@ -221,7 +221,10 @@ if (!empty($input['editorial_revision'])) {
         if ($transform === '') {
             $approved_hashes = array_merge([(string) ($revision['previous_sha256'] ?? '')],
                 (array) ($revision['previous_sha256_alternates'] ?? []));
-            if (!in_array(hash('sha256', $existing), $approved_hashes, true)) {
+            require_once __DIR__ . '/lesson_text.php';
+            $approved_text = (string) ($revision['previous_text_sha256'] ?? '');
+            $same_text = $approved_text !== '' && hash_equals($approved_text, sn_lesson_text_sha256($existing));
+            if (!$same_text && !in_array(hash('sha256', $existing), $approved_hashes, true)) {
                 throw new RuntimeException('Local publication differs from the previous repository HTML; no change made.');
             }
         }

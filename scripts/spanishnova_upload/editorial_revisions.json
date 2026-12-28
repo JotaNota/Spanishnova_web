@@ -54,5 +54,12 @@
     "transform": "a1-noun-phrases",
     "expected_title": "🧩 Spanish nouns and indefinite articles",
     "html": "docs/content-system/generated/html/grammar/nouns-indefinite-articles.html"
+  },
+  "greetings-and-introductions": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8743,
+    "wp_slug": "a1-vocabulary-greetings-and-introductions",
+    "previous_text_sha256": "e5b66dcf63e1fa9b92ce5d9f13178261c2f88ae911439f13e1b39c2f4636ce05",
+    "html": "docs/content-system/generated/html/vocabulary/greetings-and-introductions.html"
   }
 }
