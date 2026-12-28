@@ -1,0 +1,271 @@
+{
+  "title": "🔤 Furniture and household objects in Spanish",
+  "intro": "Learn to name furniture and objects in the rooms of a home, and say what there is and where it is.",
+  "vocabulary": [
+    {
+      "heading": "Sala y comedor – Living and dining rooms",
+      "items": [
+        {
+          "spanish": "El sofá",
+          "english": "The sofa"
+        },
+        {
+          "spanish": "La silla",
+          "english": "The chair"
+        },
+        {
+          "spanish": "La mesa",
+          "english": "The table"
+        },
+        {
+          "spanish": "La lámpara",
+          "english": "The lamp"
+        },
+        {
+          "spanish": "La televisión",
+          "english": "The TV"
+        },
+        {
+          "spanish": "La alfombra",
+          "english": "The rug"
+        },
+        {
+          "spanish": "El estante",
+          "english": "The shelf"
+        }
+      ]
+    },
+    {
+      "heading": "Dormitorio – Bedroom",
+      "items": [
+        {
+          "spanish": "La cama",
+          "english": "The bed"
+        },
+        {
+          "spanish": "El armario",
+          "english": "The wardrobe"
+        },
+        {
+          "spanish": "La almohada",
+          "english": "The pillow"
+        },
+        {
+          "spanish": "La manta",
+          "english": "The blanket"
+        },
+        {
+          "spanish": "El espejo",
+          "english": "The mirror"
+        },
+        {
+          "spanish": "El reloj",
+          "english": "The clock"
+        },
+        {
+          "spanish": "El escritorio",
+          "english": "The desk"
+        }
+      ]
+    },
+    {
+      "heading": "Cocina y otros objetos – Kitchen and other objects",
+      "items": [
+        {
+          "spanish": "La nevera / El refrigerador",
+          "english": "The refrigerator"
+        },
+        {
+          "spanish": "La cocina",
+          "english": "The stove"
+        },
+        {
+          "spanish": "El horno",
+          "english": "The oven"
+        },
+        {
+          "spanish": "El microondas",
+          "english": "The microwave"
+        },
+        {
+          "spanish": "La llave",
+          "english": "The key"
+        },
+        {
+          "spanish": "La cortina",
+          "english": "The curtain"
+        },
+        {
+          "spanish": "La puerta",
+          "english": "The door"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "spanish": "Hay un sofá en la sala.",
+      "english": "There is a sofa in the living room."
+    },
+    {
+      "spanish": "La lámpara está en la mesa.",
+      "english": "The lamp is on the table."
+    },
+    {
+      "spanish": "Hay una cama grande en el dormitorio.",
+      "english": "There is a large bed in the bedroom."
+    },
+    {
+      "spanish": "El espejo está en el dormitorio.",
+      "english": "The mirror is in the bedroom."
+    },
+    {
+      "spanish": "Hay sillas en el comedor.",
+      "english": "There are chairs in the dining room."
+    },
+    {
+      "spanish": "La nevera está en la cocina.",
+      "english": "The refrigerator is in the kitchen."
+    },
+    {
+      "spanish": "Las llaves están en el escritorio.",
+      "english": "The keys are on the desk."
+    },
+    {
+      "spanish": "No hay microondas en la cocina.",
+      "english": "There is no microwave in the kitchen."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "___ un sofá en la sala.",
+        "options": [
+          "Está",
+          "Hay",
+          "Están"
+        ],
+        "answer": "Hay un sofá en la sala."
+      },
+      {
+        "prompt": "Hay una ___ en el dormitorio.",
+        "options": [
+          "cama",
+          "espejo",
+          "reloj"
+        ],
+        "answer": "Hay una cama en el dormitorio."
+      },
+      {
+        "prompt": "La nevera ___ en la cocina.",
+        "options": [
+          "hay",
+          "están",
+          "está"
+        ],
+        "answer": "La nevera está en la cocina."
+      },
+      {
+        "prompt": "La alfombra es ___.",
+        "options": [
+          "rojo",
+          "roja",
+          "rojas"
+        ],
+        "answer": "La alfombra es roja."
+      },
+      {
+        "prompt": "Las llaves ___ en el escritorio.",
+        "options": [
+          "están",
+          "está",
+          "hay"
+        ],
+        "answer": "Las llaves están en el escritorio."
+      },
+      {
+        "prompt": "Hay un ___ en la sala.",
+        "options": [
+          "lámpara",
+          "mesa",
+          "espejo"
+        ],
+        "answer": "Hay un espejo en la sala."
+      },
+      {
+        "prompt": "No ___ microondas en la cocina.",
+        "options": [
+          "están",
+          "hay",
+          "está"
+        ],
+        "answer": "No hay microondas en la cocina."
+      },
+      {
+        "prompt": "Las cortinas son ___.",
+        "options": [
+          "blancas",
+          "blanco",
+          "blanca"
+        ],
+        "answer": "Las cortinas son blancas."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "There is a lamp in the living room.",
+        "answer": "Hay una lámpara en la sala."
+      },
+      {
+        "prompt": "The bed is in the bedroom.",
+        "answer": "La cama está en el dormitorio."
+      },
+      {
+        "prompt": "There is no TV in the bedroom.",
+        "answer": "No hay televisión en el dormitorio."
+      },
+      {
+        "prompt": "The keys are on the table.",
+        "answer": "Las llaves están en la mesa."
+      },
+      {
+        "prompt": "Is there a clock in the kitchen?",
+        "answer": "¿Hay un reloj en la cocina?"
+      },
+      {
+        "prompt": "Where is the mirror?",
+        "answer": "¿Dónde está el espejo?"
+      },
+      {
+        "prompt": "There is a rug in the dining room.",
+        "answer": "Hay una alfombra en el comedor."
+      },
+      {
+        "prompt": "The sofa is big.",
+        "answer": "El sofá es grande."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "label": "Sala",
+      "text": "Name the furniture in your living room."
+    },
+    {
+      "label": "Dormitorio",
+      "text": "Describe your bedroom using hay."
+    },
+    {
+      "label": "Cocina",
+      "text": "Say where three objects are using estar."
+    }
+  ],
+  "questions": [
+    "¿Qué muebles hay en la sala?",
+    "¿Hay una televisión en tu casa?",
+    "¿Cómo es tu cama?",
+    "¿Dónde está tu escritorio?",
+    "¿Hay microondas en la cocina?",
+    "¿Qué hay en tu dormitorio?"
+  ]
+}

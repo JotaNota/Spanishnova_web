@@ -42,6 +42,10 @@ class A1ModuleSequence(unittest.TestCase):
                       ["ir-lugar", "ir-presente"]):
             self.assertEqual(len({module[slug] for slug in group}), 1, group)
 
+    def test_furniture_follows_hay(self):
+        slugs = [r["Slug"] for r in lessons()]
+        self.assertEqual(slugs.index("a1-vocabulary-furniture-and-household-objects"), slugs.index("hay") + 1)
+
     def test_progressive_is_taught_in_a2_before_the_contrast(self):
         a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
         start = a2.index(PROGRESSIVE[0])

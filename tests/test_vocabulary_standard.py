@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings",
-           "classroom-objects"]
+           "classroom-objects", "furniture-and-household-objects"]
 
 
 class VocabularyStandardTests(unittest.TestCase):
@@ -39,6 +39,16 @@ class VocabularyStandardTests(unittest.TestCase):
             self.assertRegex(spanish, r"^(El|La|Los|Las) ")
             self.assertRegex(english, r"^The ")
         self.assertNotRegex(html, r"(?i)\b(abre|escribe|necesito|uso|usas|tienes)\b")
+
+    def test_furniture_practises_hay_and_estar_without_tener(self):
+        html = self.lessons["furniture-and-household-objects"]
+        pairs = re.findall(r"<li><strong>(.*?)</strong> – (.*?)</li>", html.split('id="common-phrases"')[0])
+        self.assertEqual(len(pairs), 21)
+        for spanish, english in pairs:
+            self.assertRegex(spanish, r"^(El|La) ")
+            self.assertRegex(english, r"^The ")
+        self.assertNotRegex(html, r"(?i)\b(tengo|tienes|tiene|tener)\b")
+        self.assertIn("¿Qué muebles hay en la sala?", html)
 
 
 if __name__ == "__main__":

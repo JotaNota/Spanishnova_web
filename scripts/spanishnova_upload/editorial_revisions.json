@@ -120,5 +120,12 @@
     "wp_slug": "demostrativos-este-ese",
     "previous_text_sha256": "e216762e6c1bde3f2d96c3a8f6e1613bedf41a8f0a9d578ace96bc3662d8f4ed",
     "html": "docs/content-system/generated/html/grammar/demostrativos.html"
+  },
+  "furniture-and-household-objects": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8751,
+    "wp_slug": "a1-vocabulary-furniture-and-household-objects",
+    "previous_text_sha256": "1731b6fb0ad4b6af91f3db87ada95efb6bfa19955cad562016179e36034cb7fb",
+    "html": "docs/content-system/generated/html/vocabulary/furniture-and-household-objects.html"
   }
 }
