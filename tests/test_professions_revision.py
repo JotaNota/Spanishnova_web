@@ -20,7 +20,27 @@ class ProfessionsRevisionTests(unittest.TestCase):
         for options, answer in choices:
             forms = re.findall(r"<li>(.*?)</li>", options)
             self.assertEqual(len(set(forms)), 3)
-            self.assertIn(answer, forms)
+            self.assertEqual(sum(form in answer.rstrip(".").split() for form in forms), 1)
+
+
+    def test_only_one_option_agrees(self):
+        """Work out gender and number from the sentence and check that a single option fits."""
+        html = (CONTENT / "html/vocabulary/professions.html").read_text(encoding="utf-8")
+        subjects = {"Ella": "fs", "La": "fs", "Él": "ms", "El": "ms", "Carlos": "ms", "Ellos": "mp",
+                    "Ellas": "fp", "Las": "fp", "Nosotras": "fp", "Laura": "fp"}
+        forms = {}
+        for masculine, feminine in re.findall(r"<strong>el (\w+) / la (\w+)</strong>", html):
+            for word, gender in ((masculine, "m"), (feminine, "f")):
+                plural = word + ("s" if word[-1] in "aeiou" else "es")
+                forms.setdefault(word, set()).add(gender + "s")
+                forms.setdefault(plural, set()).add(gender + "p")
+        items = re.findall(r'<li><p>([^<]*___[^<]*)</p><ol type="a">(.*?)</ol>.*?<p>(.*?)</p>', html)
+        self.assertEqual(len(items), 10)
+        for sentence, options, answer in items:
+            wanted = subjects[sentence.split()[0]]
+            fits = [o for o in re.findall(r"<li>(.*?)</li>", options) if wanted in forms[o]]
+            self.assertEqual(len(fits), 1, sentence)
+            self.assertEqual(sentence.replace("___", fits[0]), answer)
 
 
 if __name__ == "__main__":

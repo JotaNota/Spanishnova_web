@@ -33,13 +33,13 @@ Learn the names of professions in Spanish and say what someone does.
 
 ## Frases comunes
 
-- **Soy profesor de español.** – I am a Spanish teacher.
+- **Yo soy profesor de español.** – I am a Spanish teacher.
 - **¿Eres estudiante?** – Are you a student?
-- **Sí, soy estudiante de medicina.** – Yes, I am a medical student.
+- **Sí, yo soy estudiante de medicina.** – Yes, I am a medical student.
 - **Ella es médica.** – She is a doctor.
 - **Él es cocinero.** – He is a cook.
 - **Lucía es periodista.** – Lucía is a journalist.
-- **Somos arquitectos.** – We are architects.
+- **Nosotros somos arquitectos.** – We are architects.
 - **Ellos son bomberos.** – They are firefighters.
 - **Ellas son ingenieras.** – They are engineers. (all women)
 - **Ana y Sofía son dentistas.** – Ana and Sofía are dentists.
@@ -53,60 +53,60 @@ Learn the names of professions in Spanish and say what someone does.
 
 ## Ejercicios
 
-### Choose a, b or c
+### Elegir – Choose
 
-1. She is a nurse.
-   a) Ella es enfermera.
-   b) Ella es cocinera.
-   c) Ella es abogada.
-   - Respuesta: Ella es enfermera.
-2. He is a lawyer.
-   a) Él es camarero.
-   b) Él es abogado.
-   c) Él es bombero.
-   - Respuesta: Él es abogado.
-3. They are teachers. (all women)
-   a) Ellos son profesores.
-   b) Ella es profesora.
-   c) Ellas son profesoras.
-   - Respuesta: Ellas son profesoras.
-4. Yo ___ periodista.
-   a) soy
-   b) eres
-   c) es
-   - Respuesta: soy
-5. ¿Tú ___ dentista?
-   a) es
-   b) eres
-   c) somos
-   - Respuesta: eres
-6. Nosotros ___ estudiantes.
-   a) son
-   b) soy
-   c) somos
-   - Respuesta: somos
-7. Elena y Marta ___ arquitectas.
-   a) son
-   b) es
-   c) somos
-   - Respuesta: son
-8. ___ ingeniera
-   a) el
-   b) la
-   c) los
-   - Respuesta: la
-9. ___ bomberos
-   a) la
-   b) el
-   c) los
-   - Respuesta: los
-10. Ella es ___.
-   a) policía
+1. Ella es ___.
+   a) profesor
+   b) abogado
+   c) dentista
+   - Respuesta: Ella es dentista.
+2. La ___ es inteligente.
+   a) abogado
+   b) profesores
+   c) enfermera
+   - Respuesta: La enfermera es inteligente.
+3. Él es ___.
+   a) cocinera
    b) bombero
-   c) médico
-   - Respuesta: policía
+   c) médicas
+   - Respuesta: Él es bombero.
+4. Ellos son ___.
+   a) ingenieras
+   b) arquitecto
+   c) camareros
+   - Respuesta: Ellos son camareros.
+5. Ellas son ___.
+   a) periodistas
+   b) médicos
+   c) abogada
+   - Respuesta: Ellas son periodistas.
+6. El ___ es paciente.
+   a) veterinaria
+   b) cantante
+   c) policías
+   - Respuesta: El cantante es paciente.
+7. Nosotras somos ___.
+   a) cocineras
+   b) bomberos
+   c) enfermero
+   - Respuesta: Nosotras somos cocineras.
+8. Las ___ son amables.
+   a) profesor
+   b) artistas
+   c) ingenieros
+   - Respuesta: Las artistas son amables.
+9. Carlos es ___.
+   a) profesora
+   b) abogadas
+   c) estudiante
+   - Respuesta: Carlos es estudiante.
+10. Laura y Ana son ___.
+   a) arquitectas
+   b) veterinarios
+   c) médica
+   - Respuesta: Laura y Ana son arquitectas.
 
-### Translate into Spanish
+### Traducir – Translate
 
 1. She is a veterinarian.
    - Respuesta: Ella es veterinaria.
@@ -117,7 +117,7 @@ Learn the names of professions in Spanish and say what someone does.
 4. Carlos is a doctor.
    - Respuesta: Carlos es médico.
 5. We are teachers. (men and women)
-   - Respuesta: Somos profesores.
+   - Respuesta: Nosotros somos profesores.
 6. Ana and Sofía are dentists.
    - Respuesta: Ana y Sofía son dentistas.
 7. Laura is a lawyer.

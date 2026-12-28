@@ -72,6 +72,9 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - Group terms by meaning; use Spanish and English pairs. Do not repeat the list in a second forms section.
 - Common phrases are optional. Include only useful phrases using taught structures, or clearly translated fixed expressions for recognition. Do not test grammar that appears later in the roadmap.
 - Use simple selection and translation of words or phrases already presented. The question must have one correct answer; rotate its position.
+- An exercise practises only what its heading says. "Elegir – Choose" is a sentence with one gap and three options; never choosing between translations, and never conjugating a verb in a vocabulary lesson.
+- Exactly one option may be possible, decided by gender and number: `Ella es ___` with profesor / abogado / dentista. Check every option in the sentence; if two fit, change them.
+- In A1, write the subject pronoun in sentences, except in questions.
 - Do not add a funny phrase, dialogue, scenes, open questions, or a category activity by default. Move communicative production to Practice and dialogues to Conversation or Reading.
 - Use 10 selection and 8 translation items for introductory word-list lessons unless the brief specifies otherwise.
 - End after the relevant exercises. Do not add a summary that repeats the vocabulary.

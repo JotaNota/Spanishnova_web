@@ -75,6 +75,9 @@
     "wp_post_id": 8653,
     "wp_slug": "professions",
     "previous_text_sha256": "2ef45e4ba122a5c782665d95caf34918ebd7c3d17aa0c0555e513e128ae4107b",
-    "html": "docs/content-system/generated/html/vocabulary/professions.html"
+    "html": "docs/content-system/generated/html/vocabulary/professions.html",
+    "previous_text_sha256_alternates": [
+      "97e67262eebacd51b4b06c10d57406834e99022653e618aae6ce85173108c8c0"
+    ]
   }
 }
