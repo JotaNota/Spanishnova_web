@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-28: The home carousel shows each lesson's own description (`inc/lesson-description.php`): its written excerpt or its opening paragraph.
 - 2026-12-28: The practice "Hay: Describing a room" has tappable numbers with voice and a memory mode (`assets/js/photo-words.js`, `assets/css/photo-words.css`), reusable for any numbered picture. Three wrong answer keys were corrected.
 - 2026-12-28: Hay opens with its two meanings and one forms table, keeps set expressions apart from the sentences, and numbers its exercises.
 - 2026-12-28: Furniture and household objects comes after HAY in the route; it practises hay and estar, without tener, and keeps its questions at the owner's request.

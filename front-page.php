@@ -62,6 +62,7 @@ if (!$sn_featured_posts) {
   wp_reset_postdata();
 }
 
+require_once get_template_directory() . '/inc/lesson-description.php';
 // Banner copy only: the lesson keeps its own title everywhere else.
 $sn_feature_title = static function ($id) {
   $title = sn_study_plain_title($id);
@@ -95,9 +96,8 @@ $sn_skills = [
       <?php foreach ($sn_featured_posts as $index => $sn_post) : ?>
         <?php
           $sn_id = $sn_post->ID;
-          // Only an excerpt written by the editor; automatic ones repeat the title and cut lists.
-          $sn_text = has_excerpt($sn_id) ? wp_trim_words(wp_strip_all_tags(get_the_excerpt($sn_id)), 16, '…') : '';
-          $sn_text = $sn_text ?: ($sn_feature_texts[$sn_post->post_type] ?? 'Explore this lesson and practice your Spanish.');
+          // The lesson's own description; the generic line is only for lessons without one.
+          $sn_text = spanishnova_lesson_description($sn_post) ?: ($sn_feature_texts[$sn_post->post_type] ?? 'Explore this lesson and practice your Spanish.');
           $sn_image = get_the_post_thumbnail($sn_id, 'large', [
             'loading' => $index === 0 ? 'eager' : 'lazy',
             'alt' => '',
