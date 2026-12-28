@@ -16,12 +16,12 @@ class CountriesNationalitiesTests(unittest.TestCase):
         self.assertEqual(html.count("<hr>"), 1)
         self.assertEqual(len(re.findall(r"<li>[^<]*<strong>[^<]+</strong>[^\n]*\n\s*<ul><li>", html)), 38)
         for content in (html, md):
-            self.assertLess(content.index("Soy de Canadá"), content.index("Estados Unidos"))
-            self.assertIn("Soy canadiense", content)
+            self.assertLess(content.index("Yo soy de Canadá"), content.index("Estados Unidos"))
+            self.assertIn("Yo soy canadiense", content)
             for omitted in ("Preguntas – Questions", "Escenas", "Translate into Spanish.", "mexicanos / mexicanas",
-                            "¿De dónde son tus padres?", "Vivo en Argentina, pero soy de Colombia."):
+                            "Caribe", "Mi padre", "Mi madre", "¿De dónde son tus padres?", "Vivo en Argentina, pero soy de Colombia."):
                 self.assertNotIn(omitted, content)
-        self.assertEqual(html.count("<details>"), 18)
+        self.assertEqual(html.count("<details>"), 30)
 
     def test_revision_is_scoped_to_existing_post(self):
         revisions = json.loads((ROOT / "scripts/spanishnova_upload/editorial_revisions.json").read_text())

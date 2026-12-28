@@ -4,7 +4,8 @@
     "wp_post_id": 8801,
     "wp_slug": "nationalities",
     "previous_sha256": "34205a35e86afa21be36c33e4835ae2568fc08e46eaff340884a6fae7c572da8",
-    "html": "docs/content-system/generated/html/vocabulary/countries-and-nationalities.html"
+    "html": "docs/content-system/generated/html/vocabulary/countries-and-nationalities.html",
+    "previous_text_sha256": "e772e0714f5a2a5a243f87371961414c5864689d199924f315b2bf61cf8d74ee"
   },
   "adjectives-descriptions": {
     "cpt": "grammar",

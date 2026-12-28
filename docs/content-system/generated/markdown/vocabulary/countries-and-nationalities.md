@@ -2,15 +2,15 @@
 
 Use **ser + de + country**
 
-Soy de Canadá
+Yo soy de Canadá. – I am from Canada.
 
 **ser + nationality**
 
-Soy canadiense
+Yo soy canadiense. – I am Canadian.
 
 ## Vocabulario
 
-### Norteamérica, Centroamérica y el Caribe – North America, Central America and the Caribbean
+### Norteamérica y Centroamérica – North America and Central America
 
 - 🇺🇸 **Estados Unidos** – United States
   - **estadounidense** – American
@@ -25,7 +25,7 @@ Soy canadiense
 - 🇨🇷 **Costa Rica** – Costa Rica
   - **costarricense** – Costa Rican
 
-### Sudamérica – South America
+### Sudamérica o América del Sur – South America
 
 - 🇦🇷 **Argentina** – Argentina
   - **argentino / argentina** – Argentinian
@@ -48,7 +48,7 @@ Soy canadiense
 - 🇵🇾 **Paraguay** – Paraguay
   - **paraguayo / paraguaya** – Paraguayan
 
-### Europa occidental y meridional – Western and Southern Europe
+### Europa occidental y del norte – Western and Northern Europe
 
 - 🇪🇸 **España** – Spain
   - **español / española** – Spanish
@@ -68,11 +68,11 @@ Soy canadiense
   - **neerlandés / neerlandesa** – Dutch
 - 🇨🇭 **Suiza** – Switzerland
   - **suizo / suiza** – Swiss
-
-### Europa del norte y del este – Northern and Eastern Europe
-
 - 🇸🇪 **Suecia** – Sweden
   - **sueco / sueca** – Swedish
+
+### Europa del Este – Eastern Europe
+
 - 🇵🇱 **Polonia** – Poland
   - **polaco / polaca** – Polish
 - 🇺🇦 **Ucrania** – Ukraine
@@ -104,98 +104,100 @@ Soy canadiense
 - 🇳🇿 **Nueva Zelanda** – New Zealand
   - **neozelandés / neozelandesa** – New Zealander
 
+## Masculino y femenino – Masculine and feminine
+
+- **Él es mexicano. / Ella es mexicana.** – Mexican
+- **Él es francés. / Ella es francesa.** – French
+- **Él es español. / Ella es española.** – Spanish
+- **Él es canadiense. / Ella es canadiense.** – Canadian
+
 ## Frases comunes
 
 - **¿De dónde eres?** – Where are you from?
 - **¿De qué país eres?** – What country are you from?
-- **¿Cuál es tu nacionalidad?** – What is your nationality?
-- **Mi madre es italiana.** – My mother is Italian.
-- **Mi padre es de Portugal.** – My father is from Portugal.
-- **Soy de Australia.** – I'm from Australia.
+- **¿Eres canadiense?** – Are you Canadian?
+- **Yo soy de Australia.** – I am from Australia.
+- **Tú eres de Perú.** – You are from Peru.
+- **Él es de Portugal.** – He is from Portugal.
+- **Ella es italiana.** – She is Italian.
+- **Nosotros somos mexicanos.** – We are Mexican.
+- **Ellos son de Japón.** – They are from Japan.
+- **Ellas son argentinas.** – They are Argentinian. (all women)
 
-## Frase divertida
+### Frase divertida
 
-**¡Soy de México, pero mi gato es canadiense!** – I'm from Mexico, but my cat is Canadian!
+**¡Yo soy de México, pero el gato es canadiense!** – I am from Mexico, but the cat is Canadian!
 
 ## Ejercicios
 
-### Traducir
+### Translate into Spanish
 
 1. Where are you from?
+   - Respuesta: ¿De dónde eres?
+2. He is Portuguese.
+   - Respuesta: Él es portugués.
+3. I am from Chile.
+   - Respuesta: Yo soy de Chile.
+4. She is Italian.
+   - Respuesta: Ella es italiana.
+5. She is Mexican.
+   - Respuesta: Ella es mexicana.
+6. Are you Canadian?
+   - Respuesta: ¿Eres canadiense?
+7. He is French.
+   - Respuesta: Él es francés.
+8. They are from Canada. (men and women)
+   - Respuesta: Ellos son de Canadá.
+9. I am Canadian.
+   - Respuesta: Yo soy canadiense.
+10. She is Peruvian.
+   - Respuesta: Ella es peruana.
 
-   ¿De dónde eres?
+### Complete with the nationality
 
-2. My father is Portuguese.
-
-   Mi padre es portugués.
-
-3. I'm from Chile.
-
-   Soy de Chile.
-
-4. Italian (female)
-
-   italiana
-
-5. Mexican (female)
-
-   mexicana
-
-6. What is your nationality?
-
-   ¿Cuál es tu nacionalidad?
-
-7. French (male)
-
-   francés
-
-8. Canada
-
-   Canadá
-
-9. I'm Canadian.
-
-   Soy canadiense.
-
-10. Peruvian (female)
-
-   peruana
-
-### Completar
-
-Complete each sentence with the correct nationality.
-
-1. Mi hermana es de Francia. Es ___.
-
-   francesa
-
-2. Pablo es de México. Es ___.
-
-   mexicano
-
-3. Emma es de Canadá. Es ___.
-
-   canadiense
-
-4. Hiroshi es de Japón. Es ___.
-
-   japonés
-
-5. Mi padre es de Portugal. Es ___.
-
-   portugués
-
-6. Sofía es de Alemania. Es ___.
-
-   alemana
-
-7. Soy de Estados Unidos. Soy ___.
-
-   estadounidense
-
+1. Ella es de Francia. Ella es ___.
+   - Respuesta: francesa
+2. Pablo es de México. Él es ___.
+   - Respuesta: mexicano
+3. Emma es de Canadá. Ella es ___.
+   - Respuesta: canadiense
+4. Hiroshi es de Japón. Él es ___.
+   - Respuesta: japonés
+5. Él es de Portugal. Él es ___.
+   - Respuesta: portugués
+6. Sofía es de Alemania. Ella es ___.
+   - Respuesta: alemana
+7. Yo soy de Estados Unidos. Yo soy ___.
+   - Respuesta: estadounidense
 8. ¿Eres de Brasil, Ana? ¿Eres ___?
+   - Respuesta: brasileña
+9. Nosotros somos de España. Nosotros somos ___.
+   - Respuesta: españoles
+10. Ellas son de Colombia. Ellas son ___.
+   - Respuesta: colombianas
+11. Tú eres de Marruecos. Tú eres ___.
+   - Respuesta: marroquí
+12. Ellos son de Rusia. Ellos son ___.
+   - Respuesta: rusos
 
-   brasileña
+### Complete with the country
+
+1. Yo soy estadounidense. Yo soy de ___.
+   - Respuesta: Estados Unidos
+2. Él es japonés. Él es de ___.
+   - Respuesta: Japón
+3. Ella es alemana. Ella es de ___.
+   - Respuesta: Alemania
+4. Tú eres irlandés. Tú eres de ___.
+   - Respuesta: Irlanda
+5. Nosotros somos argentinos. Nosotros somos de ___.
+   - Respuesta: Argentina
+6. Ellos son chinos. Ellos son de ___.
+   - Respuesta: China
+7. Ellas son suecas. Ellas son de ___.
+   - Respuesta: Suecia
+8. ¿Eres egipcio, Omar? ¿Eres de ___?
+   - Respuesta: Egipto
 
 ### Vocabulario por categoría
 
