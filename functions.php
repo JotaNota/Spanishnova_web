@@ -7,6 +7,7 @@ require_once get_template_directory() . '/inc/donations-page.php';
 require_once get_template_directory() . '/inc/contact-page.php';
 require_once get_template_directory() . '/inc/engagement.php';
 require_once get_template_directory() . '/inc/seo.php';
+require_once get_template_directory() . '/inc/old-addresses.php';
 require_once get_template_directory() . '/inc/lesson-navigation.php';
 require_once get_template_directory() . '/inc/study-account.php';
 require_once get_template_directory() . '/inc/account-access.php';

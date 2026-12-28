@@ -369,3 +369,8 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 - Tools > Publicar SpanishNova (`inc/publish-tool.php`) downloads the theme and the lessons from one site and updates the lessons of another in place, keeping post IDs, users, progress, comments and settings. Steps: `docs/deploy/publicar-sin-perder-usuarios.md`.
 - Checked offline with stubbed WordPress functions. LocalWP and production remain unverified.
+
+## Old addresses (2026-12-28)
+
+- `inc/old-addresses.php` sends addresses of the previous site that search engines still list to their current page with a 301, only when the address would return 404. Add new ones there as `old path => new path`.
+- Checked offline with stubbed WordPress functions; every target returned 200 on the live site. The redirects take effect online once the theme is published.
