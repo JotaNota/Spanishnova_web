@@ -30,6 +30,10 @@ Practice types:
 - `rewrite`
 - `mixed-review`
 
+## Photo Vocabulary
+
+For a picture with 10 to 16 numbered things (a room, a supermarket, a laundry), use `docs/content-system/templates/html-posts/photo-words-html-post-template.md`. The page draws the numbers, so the picture does not need them. Follow it with six yes/no questions whose answers match what the picture shows.
+
 ## A1 Exercise Layout
 
 - Give every exercise block an even number of items, so both columns end level. Use six questions per profile.

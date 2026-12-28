@@ -74,6 +74,17 @@ function spanishnova_enqueue_assets() {
         }
     }
 
+    // Tappable numbers over a picture, for any lesson that uses them.
+    if (is_singular(['grammar', 'vocabulary', 'practice', 'conversations', 'readings'])) {
+        $photo_post = get_queried_object();
+        if ($photo_post instanceof WP_Post && strpos($photo_post->post_content, 'sn-photo-words') !== false) {
+            $photo_css = '/assets/css/photo-words.css';
+            $photo_js = '/assets/js/photo-words.js';
+            wp_enqueue_style('spanishnova-photo-words', get_template_directory_uri() . $photo_css, ['spanishnova-singles'], filemtime(get_template_directory() . $photo_css));
+            wp_enqueue_script('spanishnova-photo-words', get_template_directory_uri() . $photo_js, [], filemtime(get_template_directory() . $photo_js), true);
+        }
+    }
+
     // Donations-specific styles retained alongside the shared info-page assets.
     if (spanishnova_is_donations_page()) {
         $donations_css = get_template_directory() . '/assets/css/donations.css';
