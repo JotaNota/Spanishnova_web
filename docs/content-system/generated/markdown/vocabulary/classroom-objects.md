@@ -1,97 +1,147 @@
-# School Supplies Vocabulary in Spanish
+# 🔤 Classroom objects in Spanish
 
-Learn the names of objects in a classroom and ask for school supplies.
+Learn the names of objects in a classroom and say what they are like and where they are.
 
-## Vocabulario
+## Útiles escolares – School supplies
 
-### Útiles escolares – School supplies
+- **El libro** – The book
+- **El cuaderno** – The notebook
+- **El lápiz** – The pencil
+- **El bolígrafo** – The pen
+- **La goma de borrar** – The eraser
+- **El papel** – The paper
+- **La regla** – The ruler
+- **Las tijeras** – The scissors
+- **La mochila** – The backpack
 
-- **el libro** – book
-- **el cuaderno** – notebook
-- **el lápiz** – pencil
-- **el bolígrafo** – pen
-- **la goma de borrar** – eraser
-- **el papel** – paper
-- **la regla** – ruler
-- **las tijeras** – scissors
-- **la mochila** – backpack
+## En el aula – In the classroom
 
-### En el aula – In the classroom
+- **La pizarra** – The board
+- **El borrador** – The board eraser
+- **La mesa** – The table
+- **La silla** – The chair
+- **El escritorio** – The desk
+- **La computadora / El ordenador** – The computer
+- **La pantalla** – The screen
 
-- **la pizarra** – board
-- **el borrador** – board eraser
-- **la mesa** – table
-- **la silla** – chair
-- **el escritorio** – desk
-- **la computadora / el ordenador** – computer
-- **la pantalla** – screen
+## Material de clase – Class materials
 
-### Material de clase – Class materials
+- **La página** – The page
+- **El diccionario** – The dictionary
+- **El ejercicio** – The exercise
+- **La hoja** – The sheet of paper
+- **El marcador** – The marker
+- **La carpeta** – The folder
 
-- **la página** – page
-- **el diccionario** – dictionary
-- **el ejercicio** – exercise
-- **la hoja** – sheet of paper
-- **el marcador** – marker
-- **la carpeta** – folder
+## Frases comunes – Common phrases
 
-## Frases comunes
-
-- **Necesito un lápiz.** – I need a pencil.
-- **Tengo dos cuadernos.** – I have two notebooks.
 - **El libro está en la mesa.** – The book is on the table.
-- **Escribe en la pizarra.** – Write on the board.
+- **Las tijeras están en el escritorio.** – The scissors are on the desk.
 - **¿Dónde está el borrador?** – Where is the board eraser?
-- **Abre el libro en la página diez.** – Open the book to page ten.
-- **No tengo papel.** – I do not have any paper.
-- **Uso la computadora en clase.** – I use the computer in class.
+- **La mochila negra está en la silla.** – The black backpack is on the chair.
+- **El cuaderno es azul.** – The notebook is blue.
+- **La pizarra es grande.** – The board is big.
+- **Los marcadores son rojos.** – The markers are red.
+- **El diccionario es pequeño.** – The dictionary is small.
+- **Yo tengo un lápiz.** – I have a pencil.
+- **Yo no tengo papel.** – I do not have any paper.
 
-## Ejercicios
+## Ejercicios – Exercises
 
-### Traducir
+### Elegir – Choose
 
-1. I need a pencil.
+1. La ___ es roja.
+   - a) cuaderno
+   - b) carpeta
+   - c) marcadores
 
-   Necesito un lápiz.
+   La carpeta es roja.
 
-2. I have two notebooks.
+2. El ___ es pequeño.
+   - a) diccionario
+   - b) regla
+   - c) hojas
 
-   Tengo dos cuadernos.
+   El diccionario es pequeño.
 
-3. The book is on the table.
+3. Las ___ están en la mesa.
+   - a) papel
+   - b) bolígrafo
+   - c) tijeras
+
+   Las tijeras están en la mesa.
+
+4. La pizarra es ___.
+   - a) blanco
+   - b) blanca
+   - c) blancas
+
+   La pizarra es blanca.
+
+5. Los ___ son azules.
+   - a) bolígrafos
+   - b) carpeta
+   - c) sillas
+
+   Los bolígrafos son azules.
+
+6. El borrador está en el ___.
+   - a) mesa
+   - b) mochila
+   - c) escritorio
+
+   El borrador está en el escritorio.
+
+7. La computadora es ___.
+   - a) negro
+   - b) pequeña
+   - c) blancos
+
+   La computadora es pequeña.
+
+8. Los cuadernos son ___.
+   - a) amarillos
+   - b) amarilla
+   - c) amarillo
+
+   Los cuadernos son amarillos.
+
+### Traducir – Translate
+
+1. The book is on the table.
 
    El libro está en la mesa.
 
-4. Write on the board.
-
-   Escribe en la pizarra.
-
-5. Where is the board eraser?
+2. Where is the board eraser?
 
    ¿Dónde está el borrador?
 
-6. Open the book to page ten.
+3. The notebook is blue.
 
-   Abre el libro en la página diez.
+   El cuaderno es azul.
 
-7. I do not have any paper.
+4. The scissors are on the desk.
 
-   No tengo papel.
+   Las tijeras están en el escritorio.
 
-8. I use the computer in class.
+5. The board is big.
 
-   Uso la computadora en clase.
+   La pizarra es grande.
 
-### Complete these tasks.
+6. The red folder is in the backpack.
+
+   La carpeta roja está en la mochila.
+
+7. I have a pencil.
+
+   Yo tengo un lápiz.
+
+8. The chairs are small.
+
+   Las sillas son pequeñas.
+
+### Ahora tú – Your turn
 
 - **Útiles:** Name five items in your backpack.
-- **Aula:** Describe what is in a classroom.
-- **Material:** Say which items you use to study Spanish.
-
-## Preguntas – Questions
-
-1. ¿Qué tienes en tu mochila?
-2. ¿Usas lápiz o bolígrafo?
-3. ¿Tienes un diccionario?
-4. ¿Dónde está tu cuaderno?
-5. ¿Usas una computadora para estudiar?
+- **Aula:** Say where three objects are, for example: El libro está en la mesa.
+- **Material:** Describe three objects with an adjective, for example: La carpeta es roja.

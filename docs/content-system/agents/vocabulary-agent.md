@@ -49,6 +49,7 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 - WordPress renders navigation and the page layout. Do not add layout wrappers around the body.
 - Use one divider at most. Group terms with semantic sections and lists.
 - One visual standard for every vocabulary lesson: each word group is an `h2` followed directly by a plain `<ul>` of `<li><strong>español</strong> – English</li>`. The theme turns it into the Spanish/English table. Do not use `sn-vocab-grid-list`, arrows, `h3` word groups or a lesson-specific design.
+- In the word tables start with a capital letter and give nouns their article in both languages: `El libro` – `The book`.
 - Use `exercise-list` inside a section with class `sn-vocab-grid-exercises` for exercises; the theme handles responsive columns.
 - A lesson may add something extra only when its content needs it, as the country and nationality pairs do.
 - Headings and subheadings are bilingual, Spanish first: `Frases comunes – Common phrases`.

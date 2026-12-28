@@ -106,5 +106,12 @@
       "291f55dd3286794c6f2481e7f4a0a8d80eb61da8a1b2f5021241355d5c2b85e8"
     ],
     "html": "docs/content-system/generated/html/practice/de-donde-es-como-es-donde-esta-a1.html"
+  },
+  "utiles-escolares-school-supplies": {
+    "cpt": "vocabulary",
+    "wp_post_id": 6657,
+    "wp_slug": "utiles-escolares-school-supplies",
+    "previous_text_sha256": "80da2047de24aa19a7c0c2954ae6c7a3b0f6c26f402bbe0a993dafe869ae6e08",
+    "html": "docs/content-system/generated/html/vocabulary/classroom-objects.html"
   }
 }

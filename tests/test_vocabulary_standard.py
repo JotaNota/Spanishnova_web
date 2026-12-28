@@ -5,7 +5,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings"]
+REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings",
+           "utiles-escolares-school-supplies"]
 
 
 class VocabularyStandardTests(unittest.TestCase):
@@ -28,6 +29,16 @@ class VocabularyStandardTests(unittest.TestCase):
         for slug, html in self.lessons.items():
             for block in re.split(r"<h3", html)[1:]:
                 self.assertEqual(block.count("<details>") % 2, 0, slug)
+
+    def test_classroom_objects_use_articles_and_taught_grammar(self):
+        html = self.lessons["utiles-escolares-school-supplies"]
+        words = html.split('id="common-phrases"')[0]
+        pairs = re.findall(r"<li><strong>(.*?)</strong> – (.*?)</li>", words)
+        self.assertEqual(len(pairs), 22)
+        for spanish, english in pairs:
+            self.assertRegex(spanish, r"^(El|La|Los|Las) ")
+            self.assertRegex(english, r"^The ")
+        self.assertNotRegex(html, r"(?i)\b(abre|escribe|necesito|uso|usas|tienes)\b")
 
 
 if __name__ == "__main__":

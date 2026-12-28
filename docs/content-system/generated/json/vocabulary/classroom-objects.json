@@ -1,0 +1,275 @@
+{
+  "title": "🔤 Classroom objects in Spanish",
+  "intro": "Learn the names of objects in a classroom and say what they are like and where they are.",
+  "vocabulary": [
+    {
+      "heading": "Útiles escolares – School supplies",
+      "items": [
+        {
+          "spanish": "El libro",
+          "english": "The book"
+        },
+        {
+          "spanish": "El cuaderno",
+          "english": "The notebook"
+        },
+        {
+          "spanish": "El lápiz",
+          "english": "The pencil"
+        },
+        {
+          "spanish": "El bolígrafo",
+          "english": "The pen"
+        },
+        {
+          "spanish": "La goma de borrar",
+          "english": "The eraser"
+        },
+        {
+          "spanish": "El papel",
+          "english": "The paper"
+        },
+        {
+          "spanish": "La regla",
+          "english": "The ruler"
+        },
+        {
+          "spanish": "Las tijeras",
+          "english": "The scissors"
+        },
+        {
+          "spanish": "La mochila",
+          "english": "The backpack"
+        }
+      ]
+    },
+    {
+      "heading": "En el aula – In the classroom",
+      "items": [
+        {
+          "spanish": "La pizarra",
+          "english": "The board"
+        },
+        {
+          "spanish": "El borrador",
+          "english": "The board eraser"
+        },
+        {
+          "spanish": "La mesa",
+          "english": "The table"
+        },
+        {
+          "spanish": "La silla",
+          "english": "The chair"
+        },
+        {
+          "spanish": "El escritorio",
+          "english": "The desk"
+        },
+        {
+          "spanish": "La computadora / El ordenador",
+          "english": "The computer"
+        },
+        {
+          "spanish": "La pantalla",
+          "english": "The screen"
+        }
+      ]
+    },
+    {
+      "heading": "Material de clase – Class materials",
+      "items": [
+        {
+          "spanish": "La página",
+          "english": "The page"
+        },
+        {
+          "spanish": "El diccionario",
+          "english": "The dictionary"
+        },
+        {
+          "spanish": "El ejercicio",
+          "english": "The exercise"
+        },
+        {
+          "spanish": "La hoja",
+          "english": "The sheet of paper"
+        },
+        {
+          "spanish": "El marcador",
+          "english": "The marker"
+        },
+        {
+          "spanish": "La carpeta",
+          "english": "The folder"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "spanish": "El libro está en la mesa.",
+      "english": "The book is on the table."
+    },
+    {
+      "spanish": "Las tijeras están en el escritorio.",
+      "english": "The scissors are on the desk."
+    },
+    {
+      "spanish": "¿Dónde está el borrador?",
+      "english": "Where is the board eraser?"
+    },
+    {
+      "spanish": "La mochila negra está en la silla.",
+      "english": "The black backpack is on the chair."
+    },
+    {
+      "spanish": "El cuaderno es azul.",
+      "english": "The notebook is blue."
+    },
+    {
+      "spanish": "La pizarra es grande.",
+      "english": "The board is big."
+    },
+    {
+      "spanish": "Los marcadores son rojos.",
+      "english": "The markers are red."
+    },
+    {
+      "spanish": "El diccionario es pequeño.",
+      "english": "The dictionary is small."
+    },
+    {
+      "spanish": "Yo tengo un lápiz.",
+      "english": "I have a pencil."
+    },
+    {
+      "spanish": "Yo no tengo papel.",
+      "english": "I do not have any paper."
+    }
+  ],
+  "exercises": {
+    "select": [
+      {
+        "prompt": "La ___ es roja.",
+        "options": [
+          "cuaderno",
+          "carpeta",
+          "marcadores"
+        ],
+        "answer": "La carpeta es roja."
+      },
+      {
+        "prompt": "El ___ es pequeño.",
+        "options": [
+          "diccionario",
+          "regla",
+          "hojas"
+        ],
+        "answer": "El diccionario es pequeño."
+      },
+      {
+        "prompt": "Las ___ están en la mesa.",
+        "options": [
+          "papel",
+          "bolígrafo",
+          "tijeras"
+        ],
+        "answer": "Las tijeras están en la mesa."
+      },
+      {
+        "prompt": "La pizarra es ___.",
+        "options": [
+          "blanco",
+          "blanca",
+          "blancas"
+        ],
+        "answer": "La pizarra es blanca."
+      },
+      {
+        "prompt": "Los ___ son azules.",
+        "options": [
+          "bolígrafos",
+          "carpeta",
+          "sillas"
+        ],
+        "answer": "Los bolígrafos son azules."
+      },
+      {
+        "prompt": "El borrador está en el ___.",
+        "options": [
+          "mesa",
+          "mochila",
+          "escritorio"
+        ],
+        "answer": "El borrador está en el escritorio."
+      },
+      {
+        "prompt": "La computadora es ___.",
+        "options": [
+          "negro",
+          "pequeña",
+          "blancos"
+        ],
+        "answer": "La computadora es pequeña."
+      },
+      {
+        "prompt": "Los cuadernos son ___.",
+        "options": [
+          "amarillos",
+          "amarilla",
+          "amarillo"
+        ],
+        "answer": "Los cuadernos son amarillos."
+      }
+    ],
+    "translate": [
+      {
+        "prompt": "The book is on the table.",
+        "answer": "El libro está en la mesa."
+      },
+      {
+        "prompt": "Where is the board eraser?",
+        "answer": "¿Dónde está el borrador?"
+      },
+      {
+        "prompt": "The notebook is blue.",
+        "answer": "El cuaderno es azul."
+      },
+      {
+        "prompt": "The scissors are on the desk.",
+        "answer": "Las tijeras están en el escritorio."
+      },
+      {
+        "prompt": "The board is big.",
+        "answer": "La pizarra es grande."
+      },
+      {
+        "prompt": "The red folder is in the backpack.",
+        "answer": "La carpeta roja está en la mochila."
+      },
+      {
+        "prompt": "I have a pencil.",
+        "answer": "Yo tengo un lápiz."
+      },
+      {
+        "prompt": "The chairs are small.",
+        "answer": "Las sillas son pequeñas."
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "label": "Útiles",
+      "text": "Name five items in your backpack."
+    },
+    {
+      "label": "Aula",
+      "text": "Say where three objects are, for example: El libro está en la mesa."
+    },
+    {
+      "label": "Material",
+      "text": "Describe three objects with an adjective, for example: La carpeta es roja."
+    }
+  ]
+}

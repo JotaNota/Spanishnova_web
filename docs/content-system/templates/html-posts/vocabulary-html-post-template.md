@@ -10,7 +10,7 @@ Every word group uses the same plain list; the theme turns it into the Spanish/E
 <section class="sn-vocab-section" id="{{category_id}}">
   <h2>{{category_title_es}} – {{category_title_en}}</h2>
   <ul>
-    <li><strong>{{term_es}}</strong> – {{term_en}}</li>
+    <li><strong>{{El libro}}</strong> – {{The book}}</li>
   </ul>
 </section>
 <section class="sn-vocab-section" id="common-phrases">

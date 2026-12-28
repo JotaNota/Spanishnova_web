@@ -133,6 +133,12 @@ def render_markdown(row, data):
                 if answer:
                     lines += [f"   {answer}", ""]
 
+    tasks = data.get("tasks")
+    if isinstance(tasks, list) and tasks:
+        lines += ["### Ahora tú – Your turn", ""]
+        lines += [f"- **{task['label']}:** {task['text']}" for task in tasks]
+        lines.append("")
+
     questions = data.get("questions")
     if isinstance(questions, list) and questions:
         lines += ["## Preguntas – Questions", ""]
@@ -187,6 +193,11 @@ def render_html(row, data):
                 choices = '<ol type="a">' + "".join(f"<li>{escape(str(option))}</li>" for option in options) + "</ol>" if options else ""
                 parts.append(f"    <li><p>{prompt}</p>{choices}{details}</li>")
             parts.append("  </ol>")
+        tasks = data.get("tasks")
+        if isinstance(tasks, list) and tasks:
+            parts += ["  <h3>Ahora tú – Your turn</h3>", "  <ul>"]
+            parts += [f"    <li><strong>{escape(task['label'])}:</strong> {escape(task['text'])}</li>" for task in tasks]
+            parts.append("  </ul>")
         parts.append("</section>")
 
     questions = data.get("questions")
