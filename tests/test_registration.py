@@ -39,8 +39,8 @@ echo json_encode($log);
 
 class RegistrationTests(unittest.TestCase):
     def register(self, post=None, **options):
-        fields = {"sn_account_nonce": "ok", "name": "Ana O'Neil", "email": "ana@example.com", "password": "it's a secret",
-                  "password_repeat": "it's a secret", "terms": "1", "newsletter": "1", **(post or {})}
+        fields = {"sn_account_nonce": "ok", "name": "Ana O'Neil", "email": "ana@example.com", "password": "it's 1 secret",
+                  "password_repeat": "it's 1 secret", "terms": "1", "newsletter": "1", **(post or {})}
         result = subprocess.run(["php", "-r", HARNESS, "--", json.dumps({"post": fields, **options})], cwd=ROOT,
                                 check=True, capture_output=True, text=True)
         return json.loads(result.stdout)
@@ -49,7 +49,7 @@ class RegistrationTests(unittest.TestCase):
         log = self.register()
         user = log["users"][0]
         self.assertEqual(user["role"], "subscriber")
-        self.assertEqual(user["user_pass"], "it\\'s a secret")  # Slashed, like sign-in.
+        self.assertEqual(user["user_pass"], "it\\'s 1 secret")  # Slashed, like sign-in.
         self.assertEqual(log["signed"], 7)
         self.assertEqual(log["posts"], ["pending"])
         self.assertIn("status=welcome-confirm", log["url"])
@@ -70,7 +70,8 @@ class RegistrationTests(unittest.TestCase):
 
     def test_rejected_registrations_create_nothing(self):
         cases = [({"email": "used@example.com"}, {}, "email-used"), ({"password_repeat": "other one"}, {}, "password-match"),
-                 ({"password": "short", "password_repeat": "short"}, {}, "status=password"), ({"terms": ""}, {}, "terms"),
+                 ({"password": "short", "password_repeat": "short"}, {}, "status=password"), ({"password": "estaesmiclave", "password_repeat": "estaesmiclave"}, {}, "status=password"),
+                 ({"password": "123456789", "password_repeat": "123456789"}, {}, "status=password"), ({"terms": ""}, {}, "terms"),
                  ({"password": "back\\slash1", "password_repeat": "back\\slash1"}, {}, "status=password"),
                  ({"sn_account_nonce": "bad"}, {}, "error"), ({"website": "x"}, {}, "error"), ({}, {"attempts": 10}, "too-many")]
         for post, options, status in cases:

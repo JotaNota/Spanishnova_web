@@ -15,7 +15,9 @@
     const next = register.querySelector('[data-sn-step-next]');
     const back = register.querySelector('[data-sn-step-back]');
     const password = register.elements.password, repeat = register.elements.password_repeat;
+    const intro = document.querySelector('[data-sn-account-intro]');
     const show = (step, direction) => {
+      if (intro) intro.hidden = step === second;
       first.hidden = step !== first; second.hidden = step !== second;
       step.classList.remove('from-right', 'from-left');
       if (direction) { step.classList.add(direction); step.querySelector('input').focus({preventScroll: true}); }
@@ -23,13 +25,31 @@
     const advance = () => {
       if ([...first.querySelectorAll('input')].every(input => input.reportValidity())) show(second, 'from-right');
     };
-    const compare = () => repeat.setCustomValidity(repeat.value && repeat.value !== password.value ? 'The two passwords are not the same.' : '');
+    const hint = register.querySelector('[data-sn-password-hint]'), repeatHint = register.querySelector('[data-sn-repeat-hint]');
+    const rule = hint.textContent;
+    const say = (node, text, ok) => {
+      node.textContent = text;
+      node.classList.toggle('is-ok', ok === true); node.classList.toggle('is-missing', ok === false);
+    };
+    // The server checks the same rule and trims outer spaces.
+    const check = () => {
+      const value = password.value.trim(), missing = [], left = 8 - value.length;
+      if (left > 0) missing.push(left + (left === 1 ? ' more character' : ' more characters'));
+      if (!/\p{L}/u.test(value)) missing.push('a letter');
+      if (!/[0-9]/.test(value)) missing.push('a number');
+      const problem = missing.length ? 'Missing: ' + missing.join(', ') + '.' : value.includes('\\') ? 'Remove the backslash (\\).' : '';
+      password.setCustomValidity(password.value ? problem : '');
+      say(hint, password.value ? problem || '✓ Good password' : rule, password.value ? !problem : undefined);
+      const same = repeat.value.trim() === value;
+      repeat.setCustomValidity(repeat.value && !same ? 'The passwords do not match.' : '');
+      say(repeatHint, !repeat.value ? '' : same ? '✓ The passwords match' : 'The passwords do not match.', repeat.value ? same : undefined);
+    };
     next.hidden = back.hidden = false;
     next.addEventListener('click', advance);
     back.addEventListener('click', () => show(first, 'from-left'));
     first.addEventListener('keydown', event => { if (event.key === 'Enter' && event.target !== next) { event.preventDefault(); advance(); } });
-    password.addEventListener('input', compare);
-    repeat.addEventListener('input', compare);
+    password.addEventListener('input', check);
+    repeat.addEventListener('input', check);
     show(first);
   }
   const KEY = 'spanishnova.study.v1';

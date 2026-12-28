@@ -327,7 +327,11 @@
 .sn-account-step[hidden],.sn-account-step button[hidden]{display:none}
 .sn-account-step.from-right{animation:sn-step-right .28s ease-out}
 .sn-account-step.from-left{animation:sn-step-left .28s ease-out}
-.sn-tools-panel .sn-account-form .sn-account-back{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--sn-action,#b94f21)}
+.sn-tools-panel .sn-account-form .sn-account-back{justify-self:start;margin:-14px 0;min-height:44px;padding:0;border:0;background:none;color:var(--sn-action,#b94f21)}
 @keyframes sn-step-right{from{transform:translateX(100%)}}
 @keyframes sn-step-left{from{transform:translateX(-100%)}}
 @media(prefers-reduced-motion:reduce){.sn-account-step{animation:none!important}}
+.sn-tools-panel .sn-password-hint{margin:-6px 0 0;color:var(--sn-muted,#6b635b);font-size:14px}
+.sn-tools-panel .sn-password-hint:empty{display:none}
+.sn-tools-panel .sn-password-hint.is-ok{color:#2f6b2a}
+.sn-tools-panel .sn-password-hint.is-missing{color:#a3290f}

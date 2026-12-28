@@ -15,7 +15,7 @@ function sn_profile_messages() {
         'password-saved' => 'Your password was changed.',
         'name-error' => 'Please enter your name.',
         'password-wrong' => 'The current password is not correct.',
-        'password-short' => 'The new password needs at least 8 characters and no backslash (\\).',
+        'password-short' => 'The new password needs at least 8 characters, with letters and a number, and no backslash (\\).',
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
         'error' => 'We could not save the change. Please try again.',
     ];
@@ -78,7 +78,7 @@ function sn_render_profile_page() {
         <input type="hidden" name="action" value="sn_profile"><input type="hidden" name="part" value="password">
         <?php wp_nonce_field('sn_profile', 'sn_profile_nonce', true); ?>
         <label>Current password <input type="password" name="current" autocomplete="current-password" required></label>
-        <label>New password <input type="password" name="new" autocomplete="new-password" minlength="8" required></label>
+        <label>New password <input name="new" <?php echo sn_account_new_password_attributes(); ?>></label>
         <button type="submit">Change password</button>
         <p class="sn-study-note">Signed up with Google or forgot it? <a href="<?php echo esc_url(wp_lostpassword_url()); ?>">Get a link by email</a></p>
       </form>

@@ -15,7 +15,7 @@ function sn_account_messages() {
         'too-many' => 'Too many attempts. Please wait 15 minutes and try again.',
         'invalid' => 'Please enter your name and a valid email address.',
         'terms' => 'Please accept the Terms and Privacy Policy to create your account.',
-        'password' => 'The password needs at least 8 characters and no backslash (\\).',
+        'password' => 'The password needs at least 8 characters, with letters and a number, and no backslash (\\).',
         'password-match' => 'The two passwords are not the same. Please type them again.',
         'error' => 'We could not process your request. Please try again.',
     ];
@@ -24,7 +24,13 @@ function sn_account_messages() {
 function sn_account_new_password($field) {
     $password = is_string($_POST[$field] ?? null) ? trim($_POST[$field]) : '';
     $plain = wp_unslash($password);
-    return strlen($plain) < 8 || strlen($plain) > 4096 || strpos($plain, '\\') !== false ? '' : $password;
+    $valid = strlen($plain) >= 8 && strlen($plain) <= 4096 && strpos($plain, '\\') === false
+        && preg_match('/\p{L}/u', $plain) && preg_match('/[0-9]/', $plain);
+    return $valid ? $password : '';
+}
+/** The same rule for the browser, in every field that sets a new password. */
+function sn_account_new_password_attributes() {
+    return 'type="password" autocomplete="new-password" minlength="8" pattern="(?=.*\p{L})(?=.*[0-9])[^\\\\]+" title="At least 8 characters, with letters and a number, and no backslash" required';
 }
 function sn_account_redirect($status, $view = '') {
     wp_safe_redirect(sn_account_url(array_filter(['view' => $view, 'status' => $status])));
@@ -139,7 +145,7 @@ function sn_render_account_page() {
           <a href="<?php echo esc_url(sn_account_url(['view' => 'create'])); ?>"<?php if ($create) echo ' aria-current="page"'; ?>>I'm new: create account</a>
         </nav>
       <?php endif; ?>
-      <p class="sn-study-note">Save your lessons and progress, and continue on any device.</p>
+      <p class="sn-study-note" data-sn-account-intro>Save your lessons and progress, and continue on any device.</p>
       <?php if ($message) : ?><p class="sn-account-message is-error" role="status"><?php echo esc_html($message); ?></p><?php endif; ?>
       <?php sn_render_google_button(); ?>
       <form class="sn-account-form"<?php if ($create) echo ' data-sn-register'; ?> method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
@@ -154,9 +160,10 @@ function sn_render_account_page() {
           </div>
           <div class="sn-account-step" data-sn-step>
           <button type="button" class="sn-account-back" data-sn-step-back hidden>&larr; Back</button>
-          <label>Password <input type="password" name="password" autocomplete="new-password" minlength="8" pattern="[^\\]+" title="At least 8 characters and no backslash" aria-describedby="sn-password-help" required></label>
-          <p class="sn-study-note" id="sn-password-help">At least 8 characters.</p>
-          <label>Repeat password <input type="password" name="password_repeat" autocomplete="new-password" minlength="8" required></label>
+          <label>Password <input name="password" <?php echo sn_account_new_password_attributes(); ?> aria-describedby="sn-password-help"></label>
+          <p class="sn-password-hint" id="sn-password-help" data-sn-password-hint role="status">At least 8 characters, with letters and a number.</p>
+          <label>Repeat password <input type="password" name="password_repeat" autocomplete="new-password" aria-describedby="sn-repeat-help" required></label>
+          <p class="sn-password-hint" id="sn-repeat-help" data-sn-repeat-hint role="status"></p>
           <label class="sn-account-check"><input type="checkbox" name="terms" value="1" required> <span>I accept the <a href="<?php echo esc_url(home_url('/terms-of-use/')); ?>" target="_blank">Terms</a> and <a href="<?php echo esc_url(home_url('/privacy-and-cookies/')); ?>" target="_blank">Privacy Policy</a></span></label>
           <label class="sn-account-check"><input type="checkbox" name="newsletter" value="1" checked> <span>Yes, send me free Spanish lessons and tips by email</span></label>
           <button type="submit">Create account</button>
