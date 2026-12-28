@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings",
-           "utiles-escolares-school-supplies"]
+           "classroom-objects"]
 
 
 class VocabularyStandardTests(unittest.TestCase):
@@ -31,7 +31,7 @@ class VocabularyStandardTests(unittest.TestCase):
                 self.assertEqual(block.count("<details>") % 2, 0, slug)
 
     def test_classroom_objects_use_articles_and_taught_grammar(self):
-        html = self.lessons["utiles-escolares-school-supplies"]
+        html = self.lessons["classroom-objects"]
         words = html.split('id="common-phrases"')[0]
         pairs = re.findall(r"<li><strong>(.*?)</strong> – (.*?)</li>", words)
         self.assertEqual(len(pairs), 22)
