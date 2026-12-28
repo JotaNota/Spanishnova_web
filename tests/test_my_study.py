@@ -221,7 +221,7 @@ require 'template-parts/lesson-engagement.php';
         for state, shown in (([True, False], True), ([True, True], False), ([False, False], False)):
             html = subprocess.run(["php", "-r", script, "--", json.dumps(state)], cwd=ROOT, check=True, capture_output=True, text=True, encoding="utf-8").stdout
             self.assertEqual("sn_tool=account&amp;view=create" in html, shown, state)
-            self.assertIn("/donations/", html)
+            self.assertEqual("/donations/" in html, not shown, state)
 
     def test_reviewed_titles_match_roadmaps_and_are_guarded(self):
         rows = json.loads((ROOT / "scripts/spanishnova_upload/study_title_revisions.json").read_text(encoding="utf-8"))

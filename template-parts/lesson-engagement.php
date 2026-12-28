@@ -18,11 +18,12 @@ if (post_password_required($post_id)) return;
     <p><strong>Save your progress and get free lessons.</strong> Create your free account and continue on any device.</p>
     <a href="<?php echo esc_url(sn_account_url(['view' => 'create'])); ?>">Create free account</a>
   </aside>
-  <?php endif; ?>
+  <?php else : ?>
   <aside class="sn-lesson-donate" aria-label="Support SpanishNova">
     <p><strong>Did this lesson help you?</strong> SpanishNova is free. Your support keeps it that way.</p>
     <a href="<?php echo esc_url(home_url('/donations/')); ?>"><span aria-hidden="true">♥</span> Donate</a>
   </aside>
+  <?php endif; ?>
   <?php if ($related) : $route=sn_lesson_route($post_id); $suggestions=spanishnova_related_lessons($post_id,3,array_filter([$route['previous'],$route['next']])); ?>
     <?php if ($suggestions) : ?>
       <nav class="sn-engagement-related" aria-label="Related lessons">
