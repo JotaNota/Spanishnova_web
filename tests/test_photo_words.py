@@ -27,6 +27,9 @@ class PhotoWordsTests(unittest.TestCase):
             "¿Hay una cama en la habitación?": "yes", "¿Hay dos televisiones?": "no", "¿Hay tres ventanas?": "no",
             "¿Hay una alfombra?": "yes", "¿Hay un espejo?": "no", "¿Hay dos cuadros?": "no"})
 
+    def test_lesson_announces_its_audio(self):
+        self.assertIn("Con audio – With audio.", self.html)
+
     def test_assets_load_only_with_the_markup(self):
         enqueue = (ROOT / "inc/enqueue.php").read_text(encoding="utf-8")
         self.assertIn("'sn-photo-words') !== false", enqueue)

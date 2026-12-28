@@ -1,6 +1,6 @@
 /* Photo vocabulary: tappable numbers over a picture. Loaded only by lessons that use .sn-photo-words. */
 .sn-photo-words{--sn-photo-line:#e2d3c1;--sn-photo-soft:#fff3eb;max-width:760px}
-.sn-photo-words figure{margin:0 0 18px}
+.sn-single-page .sn-post-content .sn-photo-words figure{margin:0 0 18px;overflow:visible}
 .sn-photo-words figure img{display:block;width:100%;max-width:100%;height:auto;margin:0;border-radius:12px}
 .sn-photo-stage{position:relative}
 .sn-photo-words button{font-family:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
@@ -8,15 +8,24 @@
 
 /* Slightly larger than a number printed on the picture, so it covers it. */
 .sn-photo-spot{position:absolute;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:max(24px,4.1%);aspect-ratio:1;margin:0;padding:0;transform:translate(-50%,-50%);border:2px solid var(--sn-action);border-radius:50%;background:#fff;color:#1f1b18;font-size:13px;font-weight:700;line-height:1}
-.sn-photo-spot:hover,.sn-photo-spot.is-seen{background:var(--sn-photo-soft)}
+.sn-photo-spot.is-seen{background:var(--sn-photo-soft)}
 .sn-photo-spot.is-current{background:var(--sn-action);color:#fff;z-index:1}
+/* Hover or keyboard focus: the number fills with colour, grows and shows a speaker. */
+@media(hover:hover){.sn-photo-spot{transition:transform .15s}.sn-photo-spot:hover{background:var(--sn-action);color:#fff;transform:translate(-50%,-50%) scale(1.25);z-index:2}}
+.has-voice .sn-photo-spot:not(.is-covered)::after{content:"🔊";position:absolute;top:-10px;right:-12px;display:none;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);font-size:11px}
+@media(hover:hover){.has-voice .sn-photo-spot:hover::after{display:flex}}
+.has-voice .sn-photo-spot:focus-visible::after,.has-voice .sn-photo-spot.is-current::after{display:flex}
 
-/* The word sits below the picture, so it never covers another number. */
-.sn-photo-caption{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;box-sizing:border-box;min-height:56px;margin-top:10px;padding:8px 14px;border-radius:10px;background:#1f1b18;color:#fff;font-size:16px;line-height:1.35}
+/* The word sits above the picture and follows the reader while the picture is on screen. */
+.sn-photo-caption{position:sticky;top:8px;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;box-sizing:border-box;min-height:56px;margin-bottom:10px;padding:8px 14px;border-radius:10px;background:#1f1b18;color:#fff;font-size:16px;line-height:1.35}
 .sn-photo-caption .sn-photo-es{color:#fff;font-size:18px}
 .sn-photo-caption .sn-photo-en{color:#eadfd5}
 .sn-photo-number{display:flex;align-items:center;justify-content:center;flex:0 0 28px;height:28px;border-radius:50%;background:var(--sn-action);font-size:14px;font-weight:700}
 .sn-photo-reveal{min-height:40px;margin-left:auto;padding:5px 16px;border:0;border-radius:7px;background:#fff;color:#1f1b18;font-size:15px;font-weight:700}
+
+button.sn-photo-speaker{min-width:44px;min-height:40px;margin-left:auto;padding:0;border:0;border-radius:7px;background:#fff;font-size:20px;line-height:1}
+span.sn-photo-speaker{font-size:13px}
+.sn-photo-audio{margin:0 0 12px}
 
 .sn-photo-bar{display:flex;align-items:center;gap:14px;margin-top:12px}
 .sn-photo-mode{min-height:44px;padding:8px 16px;border:1px solid var(--sn-action);border-radius:8px;background:#fff;color:var(--sn-action);font-size:15px;font-weight:700}
@@ -35,6 +44,7 @@
   .sn-photo-spot{font-size:12px}
   .sn-single-page .sn-post-content .sn-photo-words ol{column-gap:8px}
   .sn-single-page .sn-post-content .sn-photo-words ol>li{margin-left:28px}
-  .sn-photo-word{flex-direction:column;align-items:flex-start;min-height:44px;padding:4px 6px}
+  .sn-photo-word{position:relative;flex-direction:column;align-items:flex-start;min-height:44px;padding:4px 16px 4px 4px}
+  span.sn-photo-speaker{position:absolute;top:6px;right:2px;font-size:12px}
   .sn-photo-word.is-covered{justify-content:center}
 }

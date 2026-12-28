@@ -3,6 +3,7 @@
 A picture with tappable numbers. The theme adds the numbers, the voice, the "¿Te acuerdas?" mode and the two-column list; the lesson only holds the picture and the words.
 
 ```html
+<p class="sn-photo-audio">🔊 <strong>Con audio – With audio.</strong> Tap a number to hear the word.</p>
 <div class="sn-photo-words">
 <figure><img class="wp-image-{{media_id}}" src="/wp-content/uploads/{{path}}" alt="{{what the picture shows}}" width="{{width}}" height="{{height}}" /></figure>
 <ol>

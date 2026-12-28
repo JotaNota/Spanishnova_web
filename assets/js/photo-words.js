@@ -64,8 +64,8 @@
       });
       return item;
     });
-    // Below the picture, so it never covers another number.
-    figure.appendChild(caption);
+    // Above the picture and sticky, so the word stays in view without covering another number.
+    figure.insertBefore(caption, figure.firstChild);
 
     var bar = element('div', 'sn-photo-bar');
     var toggle = element('button', 'sn-photo-mode');
@@ -83,17 +83,27 @@
       target.appendChild(element('span', 'sn-photo-en', item.english));
     }
 
+    function speaker(tag) {
+      var icon = element(tag, 'sn-photo-speaker', speech ? '🔊' : '');
+      if (tag === 'span') icon.setAttribute('aria-hidden', 'true');
+      return icon;
+    }
+
     function draw() {
       items.forEach(function (item) {
         var covered = hidden(item);
         item.spot.setAttribute('aria-label', covered ? 'Número ' + item.number : item.number + ': ' + item.spanish);
         item.spot.classList.toggle('is-current', item === current);
+        item.spot.classList.toggle('is-covered', covered);
         item.spot.classList.toggle('is-seen', memory && item.seen);
         item.word.classList.toggle('is-current', item === current);
         item.word.classList.toggle('is-covered', covered);
         item.word.textContent = '';
         if (covered) item.word.textContent = '¿…?';
-        else wordInto(item.word, item);
+        else {
+          wordInto(item.word, item);
+          item.word.appendChild(speaker('span'));
+        }
       });
       toggle.textContent = memory ? 'Mostrar todo – Show all' : '¿Te acuerdas? – Do you remember?';
       toggle.setAttribute('aria-pressed', String(memory));
@@ -114,6 +124,12 @@
         caption.appendChild(reveal);
       } else {
         wordInto(caption, item);
+        var again = speaker('button');
+        if (speech) {
+          again.setAttribute('aria-label', 'Escuchar otra vez – Listen again');
+          again.addEventListener('click', function () { speak(item.spanish); });
+          caption.appendChild(again);
+        }
       }
     }
 
@@ -141,7 +157,7 @@
     image.addEventListener('click', close);
     box.addEventListener('keydown', function (event) { if (event.key === 'Escape') close(); });
 
-    box.classList.add('is-ready');
+    box.classList.toggle('has-voice', Boolean(speech));
     close();
   }
 
