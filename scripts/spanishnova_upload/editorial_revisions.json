@@ -159,5 +159,16 @@
       "image": "docs/content-system/media/ropa-numeros.jpg",
       "image_alt": "Clothes and accessories with seventeen numbers"
     }
+  },
+  "hay-lavanderia": {
+    "cpt": "practice",
+    "wp_slug": "hay-lavanderia",
+    "html": "docs/content-system/generated/html/practice/hay-lavanderia.html",
+    "create": {
+      "title": "🎯 Hay: The laundry room – Spanish practice with audio",
+      "level": "starter",
+      "image": "docs/content-system/media/lavanderia-numeros.jpg",
+      "image_alt": "Laundry room with sixteen numbered objects"
+    }
   }
 }

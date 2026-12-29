@@ -43,11 +43,17 @@ class ClothesPracticeTests(unittest.TestCase):
         self.html = (ROOT / self.revision["html"]).read_text(encoding="utf-8")
 
     def test_words_and_exercises(self):
-        words = re.findall(r'<li data-x="([\d.]+)" data-y="([\d.]+)"><strong>(?:El|La|Los|Las) .+?</strong> – The .+?</li>', self.html)
-        self.assertEqual(len(words), 17)
-        blocks = self.html.split('<ol class="exercise-list">')[1:]
+        laundry = (ROOT / "docs/content-system/generated/html/practice/hay-lavanderia.html").read_text(encoding="utf-8")
+        for html, total in ((self.html, 17), (laundry, 16)):
+            with self.subTest(total=total):
+                self.check_lesson(html, total)
+
+    def check_lesson(self, html, total):
+        words = re.findall(r'<li data-x="([\d.]+)" data-y="([\d.]+)"><strong>(?:El|La|Los|Las) .+?</strong> – The .+?</li>', html)
+        self.assertEqual(len(words), total)
+        blocks = html.split('<ol class="exercise-list">')[1:]
         self.assertEqual([block.split("</section>")[0].count("<details>") for block in blocks], [8, 8])
-        for prompt, options, answer in re.findall(r'<li><p>([^<]*___[^<]*)</p><ol type="a">(.*?)</ol>.*?<p>(.*?)</p></details>', self.html):
+        for prompt, options, answer in re.findall(r'<li><p>([^<]*___[^<]*)</p><ol type="a">(.*?)</ol>.*?<p>(.*?)</p></details>', html):
             filled = [prompt.replace("___", option) for option in re.findall(r"<li>(.*?)</li>", options)]
             self.assertEqual((len(filled), filled.count(answer)), (3, 1), prompt)
 
