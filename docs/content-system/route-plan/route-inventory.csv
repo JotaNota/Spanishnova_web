@@ -25,18 +25,21 @@ route-353,021,A1 · Starter,2,Places and objects,,Lección,Classroom objects,Voc
 route-026,85,A1 · Starter,2,Places and objects,,Lección,Demonstratives,Grammar,demostrativos-este-ese,Existe
 route-028,5,A1 · Starter,2,Places and objects,,Lección,Hay - No hay,Grammar,hay,Existe
 route-357,062,A1 · Starter,2,Places and objects,,Lección,"Rooms, furniture and household objects",Vocabulary,a1-vocabulary-furniture-and-household-objects,Existe
-route-349,,A1 · Starter,3,Family and duties,My family,Unidad,,,,Agrupador
-route-021,7,A1 · Starter,3,Family and duties,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
-route-346,125,A1 · Starter,3,Family and duties,,Lección,Personal belongings,Vocabulary,a1-vocabulary-personal-belongings,Existe
-route-023,86,A1 · Starter,3,Family and duties,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe
-route-608,140,A1 · Starter,3,Family and duties,,Lección,Possession with DE,Grammar,posesion-con-de,Existe
-route-024,004,A1 · Starter,3,Family and duties,,Lección,Family members,Vocabulary,familia-family,Existe
-route-354,demonstratives-possessives,A1 · Starter,3,Family and duties,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe
-route-359,,A1 · Starter,3,Family and duties,My duties,Unidad,,,,Agrupador
-route-606,basic-verbs,A1 · Starter,3,Family and duties,,Lección,Basic Spanish verbs,Practice,basic-verbs,Existe
-route-031,8,A1 · Starter,3,Family and duties,,Lección,TENER QUE / DEBER,Grammar,tener-que-deber,Existe
-route-360,068,A1 · Starter,3,Family and duties,,Lección,Work and workplaces,Vocabulary,a1-vocabulary-work-and-workplaces,Existe
-route-379,128,A1 · Starter,3,Family and duties,,Lección,Personal information,Vocabulary,a1-vocabulary-personal-information,Existe
+route-387,,A1 · Starter,3,Family and daily life,Right now,Unidad,,,,Agrupador
+route-606,basic-verbs,A1 · Starter,3,Family and daily life,,Lección,Basic Spanish verbs,Practice,basic-verbs,Existe
+route-017,87,A1 · Starter,3,Family and daily life,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe
+route-018,present-progressive-practice,A1 · Starter,3,Family and daily life,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Existe
+route-349,,A1 · Starter,3,Family and daily life,My family,Unidad,,,,Agrupador
+route-021,7,A1 · Starter,3,Family and daily life,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
+route-346,125,A1 · Starter,3,Family and daily life,,Lección,Personal belongings,Vocabulary,a1-vocabulary-personal-belongings,Existe
+route-023,86,A1 · Starter,3,Family and daily life,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe
+route-608,140,A1 · Starter,3,Family and daily life,,Lección,Possession with DE,Grammar,posesion-con-de,Existe
+route-024,004,A1 · Starter,3,Family and daily life,,Lección,Family members,Vocabulary,familia-family,Existe
+route-354,demonstratives-possessives,A1 · Starter,3,Family and daily life,,Lección,"Choose, identify and say whose objects they are",Practice,demonstratives-possessives,Existe
+route-359,,A1 · Starter,3,Family and daily life,My duties,Unidad,,,,Agrupador
+route-031,8,A1 · Starter,3,Family and daily life,,Lección,TENER QUE / DEBER,Grammar,tener-que-deber,Existe
+route-360,068,A1 · Starter,3,Family and daily life,,Lección,Work and workplaces,Vocabulary,a1-vocabulary-work-and-workplaces,Existe
+route-379,128,A1 · Starter,3,Family and daily life,,Lección,Personal information,Vocabulary,a1-vocabulary-personal-information,Existe
 route-362,,A1 · Starter,4,Likes and abilities,Likes,Unidad,,,,Agrupador
 route-037,94,A1 · Starter,4,Likes and abilities,,Lección,GUSTAR,Grammar,gustar-presente,Existe
 route-034,13,A1 · Starter,4,Likes and abilities,,Lección,QUERER / NECESITAR,Grammar,querer-preferir-necesitar,Existe
@@ -57,11 +60,8 @@ route-384,129,A2 · Beginner,1,Daily actions,,Lección,Work schedules and activi
 route-063,82,A2 · Beginner,1,Daily actions,,Lección,Regular present tense,Grammar,presente-indicativo-regulares,Existe
 route-369,127,A2 · Beginner,1,Daily actions,,Lección,Household activities,Vocabulary,a1-vocabulary-household-activities,Existe
 route-070,81,A2 · Beginner,1,Daily actions,,Lección,Frequency adverbs,Grammar,adverbios-frecuencia,Existe
-route-387,,A2 · Beginner,1,Daily actions,Right now,Unidad,,,,Agrupador
 route-066,23,A2 · Beginner,1,Daily actions,,Lección,Irregular present tense,Grammar,presente-indicativo-irregulares,Existe
 route-339,124,A2 · Beginner,1,Daily actions,,Lección,Everyday activities,Vocabulary,a1-vocabulary-everyday-activities,Existe
-route-017,87,A2 · Beginner,1,Daily actions,,Lección,Present progressive - ESTAR + gerund,Grammar,present-progressive,Existe
-route-018,present-progressive-practice,A2 · Beginner,1,Daily actions,,Lección,¿Qué están haciendo? - What are they doing?,Practice,present-progressive-practice,Existe
 route-068,presente-vs-progressive,A2 · Beginner,1,Daily actions,,Lección,Present vs. progressive,Practice,presente-vs-progressive,Existe
 route-390,,A2 · Beginner,2,Routines,Personal care,Unidad,,,,Agrupador
 route-394,130,A2 · Beginner,2,Routines,,Lección,Personal care and grooming,Vocabulary,a2-vocabulary-personal-care-and-grooming,Existe

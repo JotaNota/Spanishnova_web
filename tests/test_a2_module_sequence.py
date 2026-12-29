@@ -14,7 +14,7 @@ class A2ModuleSequence(unittest.TestCase):
     def test_modules_and_units(self):
         units = [(r["Módulo"], r["Nombre del módulo"], r["Unidad"]) for r in self.rows if r["Tipo"] == "Unidad"]
         self.assertEqual(units, [
-            ("1", "Daily actions", "Every day"), ("1", "Daily actions", "Right now"),
+            ("1", "Daily actions", "Every day"),
             ("2", "Routines", "Personal care"), ("2", "Routines", "My day"),
             ("3", "Likes and health", "Affective verbs"), ("3", "Likes and health", "Health"),
             ("4", "Plans and problems", "Decisions"),

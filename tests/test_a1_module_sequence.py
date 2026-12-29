@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from sync_lesson_levels import assignments  # noqa: E402
 
-PROGRESSIVE = ["a1-vocabulary-everyday-activities", "present-progressive", "present-progressive-practice"]
+PROGRESSIVE = ["present-progressive", "present-progressive-practice"]
 
 
 def lessons():
@@ -25,13 +25,13 @@ class A1ModuleSequence(unittest.TestCase):
     def test_modules(self):
         names = dict.fromkeys((r["Módulo"], r["Nombre del módulo"]) for r in lessons() if r["Nivel"].startswith("A1"))
         self.assertEqual(list(names), [
-            ("1", "Identity"), ("2", "Places and objects"), ("3", "Family and duties"),
+            ("1", "Identity"), ("2", "Places and objects"), ("3", "Family and daily life"),
             ("4", "Likes and abilities"), ("5", "Plans and places")])
 
     def test_units(self):
         with (ROOT / "docs/content-system/route-plan/route-inventory.csv").open(encoding="utf-8-sig", newline="") as handle:
             units = [r["Unidad"] for r in csv.DictReader(handle) if r["Nivel"].startswith("A1") and r["Tipo"] == "Unidad"]
-        self.assertEqual(units, ["Introductions", "Describing people", "Numbers and time", "Where and how", "Around me", "My family",
+        self.assertEqual(units, ["Introductions", "Describing people", "Numbers and time", "Where and how", "Around me", "Right now", "My family",
                                  "My duties", "Likes", "Abilities", "Going places"])
 
     def test_related_grammar_shares_a_module(self):
@@ -50,12 +50,12 @@ class A1ModuleSequence(unittest.TestCase):
         slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "1"]
         self.assertEqual(slugs[-3:], ["numbers", "meses-dias", "time-and-dates"])
 
-    def test_tener_opens_family_and_duties(self):
+    def test_tener_opens_my_family(self):
         slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
-        self.assertEqual(slugs[:5], ["tener-presente", "a1-vocabulary-personal-belongings",
+        self.assertEqual(slugs[3:8], ["tener-presente", "a1-vocabulary-personal-belongings",
                                      "adjetivos-posesivos", "posesion-con-de", "familia-family"])
 
-    def test_personal_information_closes_family_and_duties(self):
+    def test_personal_information_closes_module_three(self):
         slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
         self.assertEqual(slugs[-3:], ["tener-que-deber", "a1-vocabulary-work-and-workplaces",
                                       "a1-vocabulary-personal-information"])
@@ -75,12 +75,12 @@ class A1ModuleSequence(unittest.TestCase):
         self.assertEqual(a2.index(household), a2.index("presente-indicativo-regulares") + 1)
         self.assertEqual({row["level"] for row in assignments([household])}, {"beginner"})
 
-    def test_progressive_is_taught_in_a2_before_the_contrast(self):
-        a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
-        start = a2.index(PROGRESSIVE[0])
-        self.assertEqual(a2[start:start + 4], [*PROGRESSIVE, "presente-vs-progressive"])
-        self.assertGreater(start, a2.index("presente-indicativo-regulares"))
-        self.assertEqual({row["level"] for row in assignments(PROGRESSIVE)}, {"beginner"})
+    def test_right_now_opens_module_three(self):
+        a1 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
+        self.assertEqual(a1[:3], ["basic-verbs", *PROGRESSIVE])
+        a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2") and r["Módulo"] == "1"]
+        self.assertEqual(a2[-3:], ["presente-indicativo-irregulares", "a1-vocabulary-everyday-activities", "presente-vs-progressive"])
+        self.assertEqual({row["level"] for row in assignments(PROGRESSIVE)}, {"starter"})
 
     @unittest.skipUnless(shutil.which("php"), "PHP CLI unavailable")
     def test_level_assignment_with_wordpress_stubs(self):

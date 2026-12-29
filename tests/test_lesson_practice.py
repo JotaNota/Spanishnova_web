@@ -33,7 +33,7 @@ class LessonPracticeTests(unittest.TestCase):
         verbs = [r for r in rows if r["Slug"] == "basic-verbs"]
         self.assertEqual(len(verbs), 1)
         self.assertEqual(verbs[0]["Módulo"], "3")
-        self.assertEqual(verbs[0]["Nombre del módulo"], "Family and duties")
+        self.assertEqual(verbs[0]["Nombre del módulo"], "Family and daily life")
         self.assertEqual(verbs[0]["CPT"], "Practice")
         self.assertLess(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "tener-que-deber"))
         self.assertGreater(rows.index(verbs[0]), next(i for i, r in enumerate(rows) if r["Slug"] == "ser-presente"))
