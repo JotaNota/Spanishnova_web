@@ -20,9 +20,9 @@ Carlos has a first date today, and he is very nervous! Read the story and practi
 
 ## Conversación – Conversation
 
-### En casa – At home
-
 Él es Carlos. Tiene 25 años. Carlos tiene una cita hoy. ¡Y tiene muchos nervios! La cita es con Laura, a las ocho. Ahora son las seis. *He is Carlos. He is 25 years old. Carlos has a date today. And he is very nervous! The date is with Laura, at eight. It is six o’clock now.*
+
+### En casa – At home
 
 - José: Hola, Carlos. ¿Cómo estás? *Hi, Carlos. How are you?*
 - Carlos: José, necesito ayuda. *José, I need help.*
@@ -43,8 +43,6 @@ Carlos has a first date today, and he is very nervous! Read the story and practi
 - José: Carlos, no Axe. ¡Nada de Axe! Tienes que comprar un perfume. *Carlos, no Axe. No Axe at all! You have to buy a cologne.*
 - Carlos: ¿Y qué tengo que decir? *And what do I have to say?*
 - José: Tienes que preguntar: ¿Tienes hermanos? ¿Tienes mascota? *You have to ask: Do you have siblings? Do you have a pet?*
-
-### En la parada – At the bus stop
 
 Son las siete y media. Carlos está esperando el bus. El bus no está llegando. ¡Carlos tiene prisa! *It is seven thirty. Carlos is waiting for the bus. The bus is not coming. Carlos is in a hurry!*
 
