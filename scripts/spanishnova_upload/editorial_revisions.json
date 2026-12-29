@@ -265,5 +265,12 @@
     "previous_text_sha256_alternates": [
       "8c36fd2bf819f3601da7b2224419e4fe5cc5cb208ff5073d11756ba9ead49471"
     ]
+  },
+  "querer-preferir-necesitar": {
+    "cpt": "grammar",
+    "wp_post_id": 5606,
+    "wp_slug": "querer-preferir-necesitar",
+    "previous_text_sha256": "d8c113cb3823ceb5348ed088f972e91fd2cbccb1c38202c735373e07e726a749",
+    "html": "docs/content-system/generated/html/grammar/querer-preferir-necesitar.html"
   }
 }

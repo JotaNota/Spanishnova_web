@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: Querer / preferir / necesitar: each verb opens with `h2.sn-verb-heading` and keeps its explanation, conjugation and examples in one section. The conjugation buttons sit side by side in every grammar lesson.
 - 2026-12-29: Food and drinks comes after GUSTAR and QUERER / NECESITAR; no present progressive, words in two columns, three exercise sets.
 - 2026-12-29: Work and workplaces comes after TENER QUE / DEBER and practises both; no present-tense verbs except trabajar.
 - 2026-12-29: Personal information closes unit "My duties". Practice `basic-verbs`: bilingual headings, verbs and examples in two columns.

@@ -265,3 +265,16 @@
   .sn-grammar-page .sn-reading-pair > div { padding: 0; }
   .sn-grammar-page .sn-reading-pair > div + div { border-left: 0; }
 }
+
+/* The two buttons of a conjugation table go side by side in every lesson. */
+.sn-grammar-page :has(> [data-grammar-check]) { display: flex; flex-wrap: wrap; gap: 10px; }
+.sn-grammar-page :has(> [data-grammar-check]) > br { display: none; }
+
+/* Start of each verb in a lesson with several verbs. */
+.sn-grammar-page .sn-post-content .sn-grammar-verb-lesson h2.sn-verb-heading {
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border-left: 5px solid var(--sn-action);
+  border-radius: 8px;
+  background: #fff3ea;
+}

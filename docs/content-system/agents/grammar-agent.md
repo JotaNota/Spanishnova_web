@@ -75,6 +75,7 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 - Show first, explain after: put the table before the sentence that states its rule. Replace a rule in words with a small table. Never print the same table twice, and omit `Wrap Up`.
 - Include `Oraciones – Sentences` only when affirmative, negative and question sentences all help; print them as `<ul class="sentence-list">` lists with the translation beside each sentence, not as tables. The overview examples are also a list.
 - Print the sentence that states a rule after its examples as `<p class="sn-note">`; the theme adds the 💡 and the yellow background. This works in every lesson type. A plain `<p>` right after a table gets the same look by itself (`assets/js/lesson-notes.js`).
+- Lessons with several verbs: each verb opens with `<h2 class="sn-verb-heading">Querer – To want</h2>` and keeps its explanation, conjugation and examples in the same `grammar-lesson-module` section, so no line separates them. In "Elegir", the options must fit only one subject.
 - Exercises are `Elegir – Choose` (8 items), `Traducir – Translate` and, when it helps, `Completar – Complete` (6 or 8). In each choice item exactly one option is possible.
 - Number every exercise: each block is an ordered list (`<ol class="exercise-list">`).
 - Keep set expressions (`No hay tiempo`) out of the example sentences; put them in their own table. Do not use adverbs of place or weekdays before they are taught.
