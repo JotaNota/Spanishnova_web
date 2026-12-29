@@ -255,5 +255,15 @@
     "wp_slug": "a1-vocabulary-work-and-workplaces",
     "previous_text_sha256": "f7217d2d4420093288db896da93dc49d6a90830010963d421df4b74a4ca9684c",
     "html": "docs/content-system/generated/html/vocabulary/work-and-workplaces.html"
+  },
+  "food-and-drinks": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8697,
+    "wp_slug": "food-drinks-comida-bebida",
+    "previous_text_sha256": "a730a43f36c96f443beb2c0825c9d1776c9899741493ddb09db393e739a78a85",
+    "html": "docs/content-system/generated/html/vocabulary/food-and-drinks.html",
+    "previous_text_sha256_alternates": [
+      "8c36fd2bf819f3601da7b2224419e4fe5cc5cb208ff5073d11756ba9ead49471"
+    ]
   }
 }

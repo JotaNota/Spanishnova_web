@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: Food and drinks comes after GUSTAR and QUERER / NECESITAR; no present progressive, words in two columns, three exercise sets.
 - 2026-12-29: Work and workplaces comes after TENER QUE / DEBER and practises both; no present-tense verbs except trabajar.
 - 2026-12-29: Personal information closes unit "My duties". Practice `basic-verbs`: bilingual headings, verbs and examples in two columns.
 - 2026-12-29: `assets/js/lesson-notes.js` turns the explanation right after any table into a yellow note, in every grammar, vocabulary and practice lesson, without editing posts.

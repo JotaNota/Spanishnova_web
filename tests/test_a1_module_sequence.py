@@ -60,6 +60,11 @@ class A1ModuleSequence(unittest.TestCase):
         self.assertEqual(slugs[-3:], ["tener-que-deber", "a1-vocabulary-work-and-workplaces",
                                       "a1-vocabulary-personal-information"])
 
+    def test_likes_opens_with_grammar(self):
+        slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "4"]
+        self.assertEqual(slugs[:4], ["gustar-presente", "querer-preferir-necesitar",
+                                     "food-drinks-comida-bebida", "ordering-food"])
+
     def test_progressive_is_taught_in_a2_before_the_contrast(self):
         a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
         start = a2.index(PROGRESSIVE[0])

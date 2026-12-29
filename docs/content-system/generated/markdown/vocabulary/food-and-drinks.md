@@ -1,67 +1,148 @@
 # Food and drinks
 
-Name foods and drinks, say what you want or need and order something to eat.
+Food and drinks – Comida y bebidas. Aprende palabras para hablar de comida y bebidas.
 
-## Vocabulario
+## Comidas – *Food*
 
-### Comidas – Food
+- **El pan** – The bread
+- **El arroz** – The rice
+- **La pasta** – The pasta
+- **La sopa** – The soup
+- **El pollo** – The chicken
+- **El pescado** – The fish
+- **El huevo** – The egg
+- **La ensalada** – The salad
 
-- **El pan** – Bread
-- **El arroz** – Rice
-- **La pasta** – Pasta
-- **La sopa** – Soup
-- **El pollo** – Chicken
-- **El pescado** – Fish
-- **El huevo** – Egg
-- **La ensalada** – Salad
+## Frutas y verduras – *Fruit and vegetables*
 
-### Frutas y verduras – Fruit and vegetables
+- **La manzana** – The apple
+- **El plátano** – The banana
+- **La naranja** – The orange
+- **El tomate** – The tomato
+- **La papa** – The potato
+- **La zanahoria** – The carrot
 
-- **La manzana** – Apple
-- **El plátano** – Banana
-- **La naranja** – Orange
-- **El tomate** – Tomato
-- **La papa** – Potato
-- **La zanahoria** – Carrot
+## Bebidas – *Drinks*
 
-### Bebidas – Drinks
+- **El agua** – The water
+- **El café** – The coffee
+- **El té** – The tea
+- **El jugo** – The juice
+- **La leche** – The milk
+- **El refresco** – The soda
 
-- **El agua** – Water
-- **El café** – Coffee
-- **El té** – Tea
-- **El jugo** – Juice
-- **La leche** – Milk
+## Frases comunes – *Common phrases*
 
-## Frases comunes
-
-- **Quiero un café.** – I want a coffee.
+- **Yo quiero un café.** – I want a coffee.
 - **¿Quieres agua?** – Do you want water?
 - **Ella quiere una ensalada.** – She wants a salad.
-- **Queremos comer pollo.** – We want to eat chicken.
-- **Necesito agua.** – I need water.
-- **¿Necesitas leche?** – Do you need milk?
+- **Nosotros queremos comer pollo.** – We want to eat chicken.
+- **Yo necesito agua.** – I need water.
 - **Él necesita comprar arroz.** – He needs to buy rice.
-- **Necesitamos pan y huevos.** – We need bread and eggs.
+- **Nosotros necesitamos pan y huevos.** – We need bread and eggs.
+- **Yo prefiero el té.** – I prefer tea.
 - **Me gusta el pescado.** – I like fish.
-- **No me gusta la leche.** – I don't like milk.
-- **Queremos comprar pan.** – We want to buy bread.
-- **Ella necesita leche.** – She needs milk.
-- **Quiero una sopa.** – I want a soup.
-- **Estoy tomando café.** – I am drinking coffee.
-- **Ella está bebiendo agua.** – She is drinking water.
-- **Estamos comprando frutas.** – We are buying fruit.
-- **Él está comiendo arroz.** – He is eating rice.
-- **Están comprando arroz.** – They're buying rice.
+- **¿Te gustan las naranjas?** – Do you like oranges?
 
-Use **querer / necesitar + noun or infinitive**: Quiero agua. Necesito comprar leche.
+## Ejercicios – *Exercises*
 
-## Ejercicios
+### Elegir – *Choose*
 
-### Traducir
+1. Yo ___ una sopa.
+   - a) quiere
+   - b) quiero
+   - c) quieres
+
+   Yo quiero una sopa.
+
+2. Me gustan las ___.
+   - a) manzanas
+   - b) manzana
+   - c) arroz
+
+   Me gustan las manzanas.
+
+3. Ella necesita ___ leche.
+   - a) compra
+   - b) ensalada
+   - c) comprar
+
+   Ella necesita comprar leche.
+
+4. Nosotros ___ beber agua.
+   - a) quieren
+   - b) queremos
+   - c) quiero
+
+   Nosotros queremos beber agua.
+
+5. Me ___ el jugo de naranja.
+   - a) gusta
+   - b) gustan
+   - c) gusto
+
+   Me gusta el jugo de naranja.
+
+6. Ellos quieren comer ___.
+   - a) café
+   - b) leche
+   - c) pescado
+
+   Ellos quieren comer pescado.
+
+7. Yo quiero beber ___.
+   - a) pan
+   - b) té
+   - c) pollo
+
+   Yo quiero beber té.
+
+8. Él ___ dos huevos.
+   - a) necesito
+   - b) necesitas
+   - c) necesita
+
+   Él necesita dos huevos.
+
+### Completar – *Complete*
+
+1. Yo ___ (querer) un té.
+
+   Yo quiero un té.
+
+2. Ella ___ (necesitar) pan.
+
+   Ella necesita pan.
+
+3. Nosotros ___ (querer) comer pasta.
+
+   Nosotros queremos comer pasta.
+
+4. Me ___ (gustar) los tomates.
+
+   Me gustan los tomates.
+
+5. Tú ___ (querer) una ensalada.
+
+   Tú quieres una ensalada.
+
+6. Ellos ___ (necesitar) comprar papas.
+
+   Ellos necesitan comprar papas.
+
+7. Yo ___ (preferir) el café con leche.
+
+   Yo prefiero el café con leche.
+
+8. Me ___ (gustar) la sopa de pollo.
+
+   Me gusta la sopa de pollo.
+
+### Traducir – *Translate*
 
 1. I want a soup.
 
-   Quiero una sopa.
+   Yo quiero una sopa.
 
 2. Do you need water?
 
@@ -69,30 +150,24 @@ Use **querer / necesitar + noun or infinitive**: Quiero agua. Necesito comprar l
 
 3. We want to buy bread.
 
-   Queremos comprar pan.
+   Nosotros queremos comprar pan.
 
 4. She needs milk.
 
    Ella necesita leche.
 
-5. I am drinking coffee.
+5. I like apples.
 
-   Estoy tomando café.
+   Me gustan las manzanas.
 
-6. They are buying rice.
+6. He wants to eat rice and chicken.
 
-   Están comprando arroz.
+   Él quiere comer arroz y pollo.
 
-### Complete these tasks.
+7. I prefer juice.
 
-- **Bebidas:** Order a drink for yourself and ask a friend what they want.
-- **Comidas:** Choose a meal with three foods and say what you want.
-- **Gustos:** Name two foods you like and a drink you don't like.
+   Yo prefiero el jugo.
 
-## Preguntas – Questions
+8. Do you like coffee?
 
-1. ¿Qué quieres comer?
-2. ¿Quieres café o té?
-3. ¿Te gusta el pescado?
-4. ¿Qué necesitas comprar?
-5. ¿Qué estás bebiendo?
+   ¿Te gusta el café?
