@@ -64,6 +64,9 @@ class VocabularyStandardTests(unittest.TestCase):
         folder = ROOT / "docs/content-system/generated/html"
         months = (folder / "vocabulary/meses-y-dias-de-la-semana.html").read_text(encoding="utf-8")
         self.assertNotRegex(months, r"\b(voy|descanso|estoy|Estamos)\b")
+        self.assertNotRegex(months, r"A1–A2|lowercase")
+        self.assertIn('Months of the year</h2>\n<ul class="sn-vocab-two-columns">', months)
+        self.assertIn("sn-vocab-two-columns", (ROOT / "assets/js/vocabulary-lesson.js").read_text(encoding="utf-8"))
         self.assertIn("Partes del día – Parts of the day", (folder / "grammar/time-and-dates.html").read_text(encoding="utf-8"))
 
     def test_personal_belongings_use_tener_and_no_untaught_verbs(self):

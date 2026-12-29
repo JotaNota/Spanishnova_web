@@ -37,9 +37,13 @@
     card.className = 'sn-vocab-card';
     if (/frases comunes/i.test(heading.textContent)) card.classList.add('sn-vocab-card--sentences');
 
+    // Short words: two Spanish/English pairs side by side, so half the rows are enough.
+    var twoColumns = list.classList.contains('sn-vocab-two-columns');
+    if (twoColumns) card.classList.add('sn-vocab-card--two-columns');
+
     var header = document.createElement('div');
     header.className = 'sn-vocab-headers';
-    ['ESPAÑOL', 'ENGLISH'].forEach(function (language) {
+    (twoColumns ? ['ESPAÑOL', 'ENGLISH', 'ESPAÑOL', 'ENGLISH'] : ['ESPAÑOL', 'ENGLISH']).forEach(function (language) {
       var label = document.createElement('span');
       label.textContent = language;
       header.appendChild(label);
@@ -47,9 +51,11 @@
 
     var rows = document.createElement('div');
     rows.className = 'sn-vocab-rows';
-    pairs.forEach(function (pair) {
+    if (twoColumns) rows.style.setProperty('--sn-rows', Math.ceil(pairs.length / 2));
+    pairs.forEach(function (pair, index) {
       var row = document.createElement('div');
       row.className = 'sn-vocab-row';
+      if (twoColumns && index >= Math.ceil(pairs.length / 2)) row.classList.add('sn-vocab-row--second');
       pair.forEach(function (phrase) {
         var column = document.createElement('span');
         column.textContent = phrase;
