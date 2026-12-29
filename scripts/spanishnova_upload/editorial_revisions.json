@@ -272,5 +272,12 @@
     "wp_slug": "querer-preferir-necesitar",
     "previous_text_sha256": "d8c113cb3823ceb5348ed088f972e91fd2cbccb1c38202c735373e07e726a749",
     "html": "docs/content-system/generated/html/grammar/querer-preferir-necesitar.html"
+  },
+  "ordering-food": {
+    "cpt": "conversations",
+    "wp_post_id": 8816,
+    "wp_slug": "ordering-food",
+    "previous_text_sha256": "06c0a11c7c5970ed5b70ca737cefb79b3a5c67eaa8207a3697c2a87c33d656ce",
+    "html": "docs/content-system/generated/html/conversations/ordering-food.html"
   }
 }

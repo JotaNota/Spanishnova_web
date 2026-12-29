@@ -91,6 +91,14 @@ function spanishnova_enqueue_assets() {
         }
     }
 
+    // Conversations: chat format, voice, translation and role practice.
+    if (is_singular('conversations')) {
+        $chat_css = '/assets/css/conversation-lesson.css';
+        $chat_js = '/assets/js/conversation-lesson.js';
+        wp_enqueue_style('spanishnova-conversation-lesson', get_template_directory_uri() . $chat_css, ['spanishnova-singles'], filemtime(get_template_directory() . $chat_css));
+        wp_enqueue_script('spanishnova-conversation-lesson', get_template_directory_uri() . $chat_js, [], filemtime(get_template_directory() . $chat_js), true);
+    }
+
     // Donations-specific styles retained alongside the shared info-page assets.
     if (spanishnova_is_donations_page()) {
         $donations_css = get_template_directory() . '/assets/css/donations.css';

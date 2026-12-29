@@ -1,0 +1,72 @@
+/* Shared look of every conversation lesson. */
+.sn-conversations-page .sn-intro + .sn-conversation-section { padding-top: 0; border-top: 0; }
+.sn-conversations-page .sn-conversation-section h3 { margin: 18px 0 12px; }
+
+/* Vocabulary: words in two columns with thin lines. */
+.sn-conversations-page .sn-post-content .sn-conversation-vocab-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sn-conversations-page .sn-post-content .sn-conversation-vocab-list > li {
+  margin: 0;
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--sn-border);
+}
+
+/* Chat */
+.sn-chat { gap: 0; }
+.sn-chat h3 { justify-self: center; padding: 5px 14px; border-radius: 99px; background: #f4ebe3; font-size: 14px !important; text-align: center; }
+.sn-chat .sn-chat-line { display: flex; align-items: flex-end; gap: 9px; max-width: 86%; margin: 14px 0 0; line-height: 1.5; }
+.sn-chat .sn-chat-line.is-reply { flex-direction: row-reverse; justify-self: end; margin-left: auto; }
+.sn-chat-avatar {
+  display: grid;
+  flex: 0 0 34px;
+  place-items: center;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--chat-strong);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+}
+.sn-chat-line--0 { --chat-strong: #486d5d; --chat-soft: #eaf3ee; }
+.sn-chat-line--1 { --chat-strong: #b94f21; --chat-soft: #fff0e6; }
+.sn-chat-line--2 { --chat-strong: #3f5f8a; --chat-soft: #eaf0f8; }
+.sn-chat-line--3 { --chat-strong: #7a4f86; --chat-soft: #f5edf7; }
+.sn-chat-bubble { display: block; min-width: 0; padding: 10px 15px 11px; border-radius: 16px 16px 16px 4px; background: var(--chat-soft); overflow-wrap: anywhere; }
+.is-reply .sn-chat-bubble { border-radius: 16px 16px 4px 16px; }
+.sn-chat-bubble > * { display: block; }
+.sn-chat-bubble > [hidden], .sn-chat-line > [hidden], .sn-chat-option[hidden] { display: none; }
+.sn-chat .sn-chat-name { color: var(--chat-strong); font-size: 13px; font-weight: 800; }
+.sn-chat-translation { margin-top: 3px; color: var(--sn-muted); font-size: 14.5px; font-style: italic; }
+.sn-chat-reveal { margin-top: 5px; padding: 8px 12px; border: 1px dashed var(--chat-strong); border-radius: 9px; background: #fff; color: var(--chat-strong); font: inherit; font-size: 14px; font-weight: 700; text-align: left; cursor: pointer; }
+.sn-chat-listen { flex: 0 0 36px; height: 36px; padding: 0; border: 1px solid var(--sn-border); border-radius: 50%; background: #fff; font-size: 15px; cursor: pointer; }
+.sn-chat-bar { display: grid; gap: 12px; margin-bottom: 6px; padding: 14px 16px; border: 1px solid var(--sn-border); border-radius: 12px; background: #fff; }
+.sn-chat-bar > .sn-chat-option { justify-self: start; }
+.sn-chat-roles { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sn-chat-label { font-size: 15px; font-weight: 700; }
+.sn-chat-option { min-height: 38px; padding: 7px 14px; border: 1px solid var(--sn-action); border-radius: 99px; background: #fff; color: var(--sn-action); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.sn-chat-option[aria-pressed="true"] { background: var(--sn-action); color: #fff; }
+.sn-chat button:focus-visible { outline: 3px solid var(--sn-action); outline-offset: 2px; }
+
+/* Short exercises side by side. */
+.sn-conversations-page .sn-post-content ol.sn-conversation-list:has(> li > details) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 34px;
+}
+.sn-conversations-page .sn-conversation-list > li > details { margin: 0; }
+
+/* Questions to talk about. */
+.sn-conversations-page .sn-post-content #para-conversar .sn-conversation-list { gap: 10px; margin: 0; padding: 0; list-style: none; }
+.sn-conversations-page .sn-post-content #para-conversar .sn-conversation-list > li { margin: 0; padding: 12px 16px; border-radius: 12px; background: #fff0e6; font-weight: 650; }
+.sn-conversations-page .sn-post-content #para-conversar .sn-conversation-list > li::before { content: "💬"; margin-right: 10px; }
+
+@media (max-width: 560px) {
+  .sn-conversations-page .sn-post-content .sn-conversation-vocab-list,
+  .sn-conversations-page .sn-post-content ol.sn-conversation-list:has(> li > details) { grid-template-columns: minmax(0, 1fr); }
+  .sn-chat .sn-chat-line { max-width: 100%; }
+}
