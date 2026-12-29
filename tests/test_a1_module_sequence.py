@@ -75,6 +75,10 @@ class A1ModuleSequence(unittest.TestCase):
         self.assertEqual(a2.index(household), a2.index("presente-indicativo-regulares") + 1)
         self.assertEqual({row["level"] for row in assignments([household])}, {"beginner"})
 
+    def test_ir_opens_module_five(self):
+        slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "5"]
+        self.assertEqual(slugs, ["ir-lugar", "directions-and-locations", "a1-vocabulary-transportation", "ir-presente"])
+
     def test_right_now_opens_module_three(self):
         a1 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
         self.assertEqual(a1[:3], ["basic-verbs", *PROGRESSIVE])

@@ -1,98 +1,183 @@
 # Directions and locations
 
-Ask where a place is, identify places in a city and understand short directions.
+Learn the names of places in the city, and say where you want to go and where you have to go.
 
-## Vocabulario
+## Lugares de la ciudad – Places in the city
 
-### Lugares de la ciudad – Places in the city
+- **La farmacia** – The pharmacy
+- **La biblioteca** – The library
+- **La librería** – The bookstore
+- **La panadería** – The bakery
+- **El mercado** – The market
+- **El museo** – The museum
+- **La plaza** – The square
+- **La iglesia** – The church
+- **El centro** – Downtown
+- **La estación de tren** – The train station
+- **El aeropuerto** – The airport
+- **La playa** – The beach
 
-- **la calle** – street
-- **la avenida** – avenue
-- **la plaza** – square
-- **el banco** – bank
-- **la farmacia** – pharmacy
-- **el supermercado** – supermarket
-- **la biblioteca** – library
-- **la estación** – station
-- **el parque** – park
-- **el museo** – museum
+## Direcciones – Directions
 
-### Ubicación – Location
+- **La calle** – The street
+- **La avenida** – The avenue
+- **La esquina** – The corner
+- **La cuadra** – The block
+- **A la derecha** – To the right
+- **A la izquierda** – To the left
+- **Todo derecho** – Straight ahead
+- **Cerca** – Near
 
-- **aquí** – here
-- **ahí** – there
-- **allí** – over there
-- **cerca de** – near
-- **lejos de** – far from
-- **al lado de** – next to
-- **delante de** – in front of
-- **detrás de** – behind
-- **enfrente de** – across from
-- **entre** – between
+## Frases comunes – Common phrases
 
-### Direcciones – Directions
+- **Yo tengo que ir a la farmacia.** – I have to go to the pharmacy.
+- **Yo quiero ir al museo.** – I want to go to the museum.
+- **Ella va a la biblioteca.** – She goes to the library.
+- **Nosotros vamos al centro.** – We go downtown.
+- **Él necesita ir al aeropuerto.** – He needs to go to the airport.
+- **¿Quieres ir a la playa?** – Do you want to go to the beach?
+- **¿Dónde está la estación de tren?** – Where is the train station?
+- **El museo está en la avenida Bolívar.** – The museum is on Bolívar Avenue.
+- **Hay una panadería en la esquina.** – There is a bakery on the corner.
+- **La farmacia está cerca.** – The pharmacy is near.
 
-- **a la derecha** – to the right
-- **a la izquierda** – to the left
-- **todo recto** – straight ahead
-- **la esquina** – corner
-- **la cuadra** – block
-- **el cruce** – intersection
-- **la entrada** – entrance
+## Ejercicios – Exercises
 
-## Frases comunes
+### Elegir – Choose
 
-- **¿Dónde está la farmacia?** – Where is the pharmacy?
-- **Está al lado del banco.** – It’s next to the bank.
-- **La estación está lejos del parque.** – The station is far from the park.
-- **El museo está enfrente de la plaza.** – The museum is across from the square.
-- **La biblioteca está entre el banco y la farmacia.** – The library is between the bank and the pharmacy.
-- **¿Está cerca de aquí?** – Is it near here?
-- **A la derecha, en la esquina.** – On the right, at the corner.
-- **Voy a la estación.** – I’m going to the station.
+1. Yo tengo que ir ___ farmacia.
+   - a) al
+   - b) a la
+   - c) a los
 
-## Ejercicios
+   Yo tengo que ir a la farmacia.
 
-### Traducir
+2. Ella quiere ir ___ museo.
+   - a) al
+   - b) a la
+   - c) a las
 
-1. Where is the pharmacy?
+   Ella quiere ir al museo.
+
+3. Nosotros ___ a la playa.
+   - a) van
+   - b) voy
+   - c) vamos
+
+   Nosotros vamos a la playa.
+
+4. Yo necesito pan. Yo voy a la ___.
+   - a) biblioteca
+   - b) panadería
+   - c) iglesia
+
+   Yo necesito pan. Yo voy a la panadería.
+
+5. Ellos tienen que ___ al centro.
+   - a) ir
+   - b) van
+   - c) vamos
+
+   Ellos tienen que ir al centro.
+
+6. Yo quiero comprar un libro. Yo voy a la ___.
+   - a) farmacia
+   - b) playa
+   - c) librería
+
+   Yo quiero comprar un libro. Yo voy a la librería.
+
+7. ¿Dónde ___ la estación de tren?
+   - a) hay
+   - b) está
+   - c) van
+
+   ¿Dónde está la estación de tren?
+
+8. Hay un mercado en la ___.
+   - a) esquina
+   - b) derecho
+   - c) cerca
+
+   Hay un mercado en la esquina.
+
+### Completar – Complete
+
+1. Yo ___ (ir) a la plaza.
+
+   Yo voy a la plaza.
+
+2. Ella ___ (tener) que ir al aeropuerto.
+
+   Ella tiene que ir al aeropuerto.
+
+3. Nosotros ___ (querer) ir a la playa.
+
+   Nosotros queremos ir a la playa.
+
+4. Ellos ___ (ir) al mercado los sábados.
+
+   Ellos van al mercado los sábados.
+
+5. Tú ___ (necesitar) ir a la farmacia.
+
+   Tú necesitas ir a la farmacia.
+
+6. Él ___ (poder) ir al museo hoy.
+
+   Él puede ir al museo hoy.
+
+7. Me ___ (gustar) ir al centro.
+
+   Me gusta ir al centro.
+
+8. Yo ___ (preferir) ir a la biblioteca.
+
+   Yo prefiero ir a la biblioteca.
+
+### Traducir – Translate
+
+1. I have to go to the library.
+
+   Yo tengo que ir a la biblioteca.
+
+2. We want to go to the beach.
+
+   Nosotros queremos ir a la playa.
+
+3. She goes to the market.
+
+   Ella va al mercado.
+
+4. Where is the pharmacy?
 
    ¿Dónde está la farmacia?
 
-2. It’s next to the bank.
+5. Do you want to go downtown?
 
-   Está al lado del banco.
+   ¿Quieres ir al centro?
 
-3. The museum is across from the square.
+6. They have to go to the airport.
 
-   El museo está enfrente de la plaza.
+   Ellos tienen que ir al aeropuerto.
 
-4. Is it near here?
+7. There is a church on the square.
 
-   ¿Está cerca de aquí?
+   Hay una iglesia en la plaza.
 
-5. On the right, at the corner.
+8. I cannot go to the museum today.
 
-   A la derecha, en la esquina.
+   Yo no puedo ir al museo hoy.
 
-6. The station is far from the park.
+### Ahora tú – Your turn
 
-   La estación está lejos del parque.
-
-7. I’m going to the station.
-
-   Voy a la estación.
-
-### Complete these tasks.
-
-- **Ciudad:** Draw a street with a bank, pharmacy, park and library. Describe where each one is.
-- **Ubicación:** Ask where three places are and answer according to your map.
-- **Direcciones:** Give the location of two places using izquierda, derecha or esquina.
+- **Lugares:** Say three places you like in your city.
+- **Tengo que ir:** Say two places you have to go to this week.
+- **Quiero ir:** Say two places you want to go to on Saturday.
 
 ## Preguntas – Questions
 
-1. ¿Dónde está el supermercado?
-2. ¿Hay una farmacia cerca de tu casa?
-3. ¿Qué hay al lado de la biblioteca?
-4. ¿La estación está cerca o lejos?
-5. ¿Adónde vas hoy?
+1. ¿Adónde tienes que ir hoy?
+2. ¿Adónde quieres ir el sábado?
+3. ¿Te gusta ir a la playa?
+4. ¿Hay una farmacia en tu calle?
