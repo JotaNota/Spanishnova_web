@@ -20,7 +20,7 @@ function spanishnovaFormatVerbExamples() {
       const nextSpanish = sentences[i + 1] ? (sentences[i + 1].textContent || '') : '';
       const nextStart = nextSpanish ? wholeText.indexOf(nextSpanish, end) : wholeText.length;
       if (nextStart < end) return;
-      const english = wholeText.slice(end, nextStart).trim();
+      const english = wholeText.slice(end, nextStart).trim().replace(/^[→—–-]\s*/, ''); // The row adds its own dash.
       if (!english) return;
       pairs.push({ spanishNode: sentences[i].cloneNode(true), english: english });
       cursor = nextStart;

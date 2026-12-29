@@ -1,31 +1,46 @@
+# Time and dates
+
 Learn to use ser for telling time, giving dates and saying when events take place.
 
-## Overview
+## Resumen – Overview
 
-Use ser to ask and tell the time, identify the day and give the date.
+Use **es** with **la una**, days and dates.
 
-- Es la una. -> It is one o'clock.
-- Son las cuatro. -> It is four o'clock.
-- Hoy es lunes. -> Today is Monday.
+- **Es la una.** → *It is one o’clock.*
+- **Hoy es lunes.** → *Today is Monday.*
 
-## Formas
+Use **son** with **las** + every other number.
 
-Use es with la una, days and dates. Use son with las + a number from two to twelve.
+- **Son las ocho.** → *It is eight o’clock.*
 
-- Es la una y media. -> It is half past one.
-- Son las dos y cuarto. -> It is a quarter past two.
-- Son las nueve menos cuarto. -> It is a quarter to nine.
+### Los minutos – Minutes
 
-## Cómo/cuándo lo usamos
+| Español | English |
+| --- | --- |
+| **Son las dos y cuarto.** | It is a quarter past two. (2:15) |
+| **Es la una y media.** | It is half past one. (1:30) |
+| **Son las nueve menos cuarto.** | It is a quarter to nine. (8:45) |
 
-Ask ¿Qué hora es? for the current time. Use a la una or a las + hour to say when an event takes place. Ask ¿Qué día es hoy? or ¿Qué fecha es hoy? for the day or date. Say the day number + de + month; for the first day, primero or uno are both used.
+## Cómo lo usamos – How we use it
 
-- La clase es a las diez. -> The class is at ten.
-- Es la una de la tarde. -> It is one in the afternoon.
-- Son las siete de la mañana. -> It is seven in the morning.
-- Hoy es martes. -> Today is Tuesday.
-- Hoy es el cinco de mayo. -> Today is May fifth.
-- Mi cumpleaños es el primero de junio. -> My birthday is June first.
+### La hora – The time
+
+- Ask: **¿Qué hora es?** – *What time is it?*
+- Use **a las 8** to say when an event takes place. → **a las + hour**
+- Use **a la 1** just for 1 p.m. or 1 a.m. → **a la + una**
+
+- **La clase es a las diez.** → *The class is at ten.*
+- **El almuerzo es a la una.** → *Lunch is at one.*
+
+### La fecha – The date
+
+- Ask: **¿Qué día es hoy?** or **¿Qué fecha es hoy?** – *What day / date is today?*
+- Say: **Hoy es 10 de agosto.** – *Today is August 10.*
+- Say the **day number + de + month**.
+- For the first day, use **primero** or **uno**: **primero de julio** – *July first*
+
+- **La fiesta es el cinco de mayo.** → *The party is on May fifth.*
+- **Mi cumpleaños es el primero de junio.** → *My birthday is June first.*
 
 ## Partes del día – Parts of the day
 
@@ -37,39 +52,32 @@ Ask ¿Qué hora es? for the current time. Use a la una or a las + hour to say wh
 | **La noche** | The evening / The night |
 | **La medianoche** | Midnight |
 
-| Español | English |
-| --- | --- |
-| **Son las ocho de la mañana.** | It is eight in the morning. |
-| **Son las tres de la tarde.** | It is three in the afternoon. |
-| **Son las nueve de la noche.** | It is nine at night. |
-| **La clase es en la mañana.** | The class is in the morning. |
-| **La fiesta es en la noche.** | The party is at night. |
-
 With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en**: **en** la mañana.
 
-## Oraciones.
+## Oraciones – Sentences
 
-### Afirmativas
+### Afirmativas – Affirmative
 
-- La reunión es a las cuatro. -> The meeting is at four.
-- Hoy es viernes. -> Today is Friday.
-- Son las once y veinte. -> It is eleven twenty.
+- **La reunión es a las cuatro.** → *The meeting is at four.*
+- **Son las siete de la mañana.** → *It is seven in the morning.*
+- **La fiesta es en la noche.** → *The party is at night.*
 
-### Negativas
+### Negativas – Negative
 
-- No es lunes. -> It is not Monday.
-- No son las cinco. -> It is not five o'clock.
-- La clase no es a la una. -> The class is not at one.
+- **No es lunes.** → *It is not Monday.*
+- **No son las cinco.** → *It is not five o’clock.*
+- **La clase no es a la una.** → *The class is not at one.*
 
-### Forma de pregunta
+### Preguntas – Questions
 
-- ¿Qué hora es? -> What time is it?
-- ¿A qué hora es la clase? -> What time is the class?
-- ¿Qué fecha es hoy? -> What is today's date?
+- **¿A qué hora es la clase?** → *What time is the class?*
+- **¿La fiesta es en la tarde?** → *Is the party in the afternoon?*
+- **¿Cuándo es la reunión?** → *When is the meeting?*
 
-## Ejercicios
 
-### Selección simple
+## Ejercicios – Exercises
+
+### Elegir – Choose
 
 1. ___ la una.
    - a) Es
@@ -127,7 +135,7 @@ With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en*
 
    La clase es en la tarde.
 
-### Completar
+### Completar – Complete
 
 1. ___ las tres y media. (3:30)
 
@@ -153,7 +161,7 @@ With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en*
 
    ¿A qué hora es la reunión?
 
-### Traducción
+### Traducir – Translate
 
 1. It is a quarter to seven.
 
@@ -178,12 +186,3 @@ With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en*
 6. My birthday is on May 20.
 
    Mi cumpleaños es el veinte de mayo.
-
-## Wrap Up
-
-| Use | Example | Translation |
-| --- | --- | --- |
-| One o'clock | Es la una. | It is one o'clock. |
-| Other hours | Son las dos. | It is two o'clock. |
-| Event time | La clase es a las tres. | The class is at three. |
-| Day/date | Hoy es el diez de julio. | Today is July tenth. |

@@ -177,7 +177,13 @@ body.single-conversations {
   line-height: 1.7;
 }
 
-.sn-grammar-page .sn-post-content li em,
+/* Example lists: a short translation stays beside its sentence; one that does not fit moves below as a whole. */
+.sn-grammar-page .sn-post-content li em {
+  display: inline-block;
+  max-width: 100%;
+  color: var(--sn-muted);
+}
+
 .sn-grammar-page .sn-post-content .translation,
 .sn-grammar-page .sn-post-content .sn-translation {
   display: block;

@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: In every grammar lesson, a translation in an example list stays beside its sentence and moves below only when it does not fit (`singles.css`). Time and dates: overview and forms merged, use split into time and date.
 - 2026-12-29: Short vocabulary lists can use `<ul class="sn-vocab-two-columns">` (two Spanish/English pairs per row on wider screens); the months use it.
 - 2026-12-29: A1 has ten units. New unit "Numbers and time" closes module 1: Numbers (no verbs), Months and days (only verbs taught by then) and Time and dates, which now teaches the parts of the day.
 - 2026-12-29: Possessive adjectives uses ser for class times; the practice "Demonstratives and possessives" adds Choose and Complete, in two columns.

@@ -67,7 +67,14 @@ class VocabularyStandardTests(unittest.TestCase):
         self.assertNotRegex(months, r"A1–A2|lowercase")
         self.assertIn('Months of the year</h2>\n<ul class="sn-vocab-two-columns">', months)
         self.assertIn("sn-vocab-two-columns", (ROOT / "assets/js/vocabulary-lesson.js").read_text(encoding="utf-8"))
-        self.assertIn("Partes del día – Parts of the day", (folder / "grammar/time-and-dates.html").read_text(encoding="utf-8"))
+        time = (folder / "grammar/time-and-dates.html").read_text(encoding="utf-8")
+        self.assertIn("Partes del día – Parts of the day", time)
+        self.assertNotRegex(time, r"<h2>Formas|Wrap Up")
+
+    def test_short_translations_stay_beside_the_sentence(self):
+        styles = (ROOT / "assets/css/singles.css").read_text(encoding="utf-8")
+        rule = re.search(r"\.sn-grammar-page \.sn-post-content li em \{(.*?)\}", styles, re.S).group(1)
+        self.assertIn("display: inline-block", rule)
 
     def test_personal_belongings_use_tener_and_no_untaught_verbs(self):
         html = self.lessons["personal-belongings"]
