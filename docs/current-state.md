@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: Work and workplaces comes after TENER QUE / DEBER and practises both; no present-tense verbs except trabajar.
 - 2026-12-29: Personal information closes unit "My duties". Practice `basic-verbs`: bilingual headings, verbs and examples in two columns.
 - 2026-12-29: `assets/js/lesson-notes.js` turns the explanation right after any table into a yellow note, in every grammar, vocabulary and practice lesson, without editing posts.
 - 2026-12-29: `<p class="sn-note">` gives a rule its own look (💡, yellow background) in any lesson. Overview examples and sentences are lists, not tables; "Possession with de" is the first to use both.

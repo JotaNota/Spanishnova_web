@@ -248,5 +248,12 @@
     "wp_slug": "basic-verbs",
     "previous_text_sha256": "efdb0a6ef86a29944ded5be14d8ec73cc4ef7ab1b29508ee92dccdaa8c81718f",
     "html": "docs/content-system/generated/html/practice/basic-verbs.html"
+  },
+  "work-and-workplaces": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8752,
+    "wp_slug": "a1-vocabulary-work-and-workplaces",
+    "previous_text_sha256": "f7217d2d4420093288db896da93dc49d6a90830010963d421df4b74a4ca9684c",
+    "html": "docs/content-system/generated/html/vocabulary/work-and-workplaces.html"
   }
 }
