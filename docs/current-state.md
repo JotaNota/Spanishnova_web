@@ -382,3 +382,7 @@ Use `docs/content/content_clasification.md` as the source of truth for the conte
 
 - `inc/old-addresses.php` sends addresses of the previous site that search engines still list to their current page with a 301, only when the address would return 404. Add new ones there as `old path => new path`.
 - Checked offline with stubbed WordPress functions; every target returned 200 on the live site. The redirects take effect online once the theme is published.
+
+## Sign in as the main header button (2026-12-29)
+
+- For guests, Sign in is the orange button. Classes left the top row: it is now "Private classes", a plain link after Practice and in the footer, so visitors don't think the lessons are paid. The home page says "All lessons are free." under its title.

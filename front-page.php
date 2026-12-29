@@ -91,6 +91,7 @@ $sn_skills = [
 ?>
 <main class="sn-home">
   <h1>Learn Spanish with SpanishNova</h1>
+  <p class="sn-home-free">All lessons are free.</p>
   <section class="sn-home-feature" aria-label="Featured Spanish lessons" data-sn-carousel>
     <?php if ($sn_featured_posts) : ?>
       <?php foreach ($sn_featured_posts as $index => $sn_post) : ?>

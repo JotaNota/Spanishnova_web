@@ -84,3 +84,4 @@
 @media(max-width:600px){.sn-home .sn-home-skill{min-height:0}}
 
 .sn-home-feature-controls[hidden]{display:none!important}
+.sn-home .sn-home-free{margin:-10px 0 18px;color:#5f5148;font-size:17px;font-weight:600}

@@ -33,8 +33,8 @@
 .sn-main-menu .submenu .has-submenu>a{padding-right:24px}
 .sn-main-menu .submenu .has-submenu>a::after{content:"›";position:absolute;right:9px;color:#ffc09e}
 .sn-main-menu .submenu .submenu{top:0;left:100%;min-width:190px}
-.sn-main-menu>.has-submenu:last-child>.submenu{left:auto;right:0}
-.sn-main-menu>.has-submenu:last-child .submenu .submenu{left:auto;right:100%}
+.sn-main-menu>.has-submenu:nth-last-child(2)>.submenu{left:auto;right:0}
+.sn-main-menu>.has-submenu:nth-last-child(2) .submenu .submenu{left:auto;right:100%}
 .header-search-item{grid-area:search;min-width:0;justify-self:end;width:clamp(180px,22vw,250px)}
 .header-search-form{position:relative;width:100%}
 .header-search-form input{display:block;width:100%;height:42px;border:1px solid #89766a;border-radius:var(--sn-radius-control);background:var(--dark-soft);padding:0 46px 0 12px;color:#fff;font:inherit;font-size:14px}
@@ -64,3 +64,4 @@
  .sn-main-menu .submenu .has-submenu>a::after{content:none}
 }
 @media(max-width:360px){.top-actions{gap:4px 10px}.top-actions a{font-size:12px}}
+@media(min-width:981px) and (max-width:1080px){.sn-main-menu{column-gap:16px}}
