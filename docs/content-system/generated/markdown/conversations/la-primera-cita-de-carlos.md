@@ -24,15 +24,25 @@ Carlos has a first date today, and he is very nervous! Read the story and practi
 
 Él es Carlos. Tiene 25 años. Carlos tiene una cita hoy. ¡Y tiene muchos nervios! La cita es con Laura, a las ocho. Ahora son las seis. *He is Carlos. He is 25 years old. Carlos has a date today. And he is very nervous! The date is with Laura, at eight. It is six o’clock now.*
 
-- Marta: Carlos, ¿qué tienes? *Carlos, what’s wrong?*
+- José: Hola, Carlos. ¿Cómo estás? *Hi, Carlos. How are you?*
+- Carlos: José, necesito ayuda. *José, I need help.*
+- José: ¿Por qué? ¿Qué tienes? *Why? What’s wrong?*
 - Carlos: Tengo una cita. ¡Tengo miedo! *I have a date. I’m scared!*
-- Marta: Tranquilo. Primero, tienes que tomar una ducha. *Relax. First, you have to take a shower.*
+- José: Tranquilo. Primero, tienes que prepararte. *Relax. First, you have to get ready.*
+- Carlos: Ajá. ¿Qué hago? *Uh-huh. What do I do?*
+- José: Lo normal: tienes que tomar una ducha, tienes que usar ropa limpia. *The usual: you have to take a shower, you have to wear clean clothes.*
 - Carlos: ¿Y la ropa? Tengo una camisa azul y una camisa negra. *And the clothes? I have a blue shirt and a black shirt.*
-- Marta: Tienes que usar la azul. *You have to wear the blue one.*
+- José: ¿Es todo? *Is that all?*
+- Carlos: Ehm… sí. *Um… yes.*
+- José: Bueno, después de la cita necesitas comprar ropa, ¿ok? Tienes que usar la azul. *Well, after the date you need to buy clothes, OK? You have to wear the blue one.*
 - Carlos: ¿Tengo que llevar flores? *Do I have to bring flowers?*
-- Marta: No tienes que llevar flores, pero tienes que llegar a tiempo. *You don’t have to bring flowers, but you have to arrive on time.*
+- José: No tienes que llevar flores, pero tienes que llegar a tiempo. Y tienes que usar perfume. *You don’t have to bring flowers, but you have to arrive on time. And you have to wear cologne.*
+- Carlos: ¿Perfume? *Cologne?*
+- José: Sí, tienes perfume, ¿no? *Yes, you have cologne, don’t you?*
+- Carlos: Tengo Axe. *I have Axe.*
+- José: Carlos, no Axe. ¡Nada de Axe! Tienes que comprar un perfume. *Carlos, no Axe. No Axe at all! You have to buy a cologne.*
 - Carlos: ¿Y qué tengo que decir? *And what do I have to say?*
-- Marta: Tienes que preguntar: ¿Tienes hermanos? ¿Tienes mascota? *You have to ask: Do you have siblings? Do you have a pet?*
+- José: Tienes que preguntar: ¿Tienes hermanos? ¿Tienes mascota? *You have to ask: Do you have siblings? Do you have a pet?*
 
 ### En la parada – At the bus stop
 
@@ -41,12 +51,21 @@ Son las siete y media. Carlos está esperando el bus. El bus no está llegando. 
 
 ### En la cita – On the date
 
-- Laura: Hola, Carlos. ¿Tienes calor? *Hi, Carlos. Are you hot?*
-- Carlos: Sí, y tengo sed. *Yes, and I’m thirsty.*
-- Laura: Yo tengo hambre. *I’m hungry.*
-- Carlos: ¡Oh, no! No tengo mi billetera. *Oh, no! I don’t have my wallet.*
+- Laura: Hola, Carlos. ¿Cómo estás? ¿Tienes calor? Estás sudando mucho. *Hi, Carlos. How are you? Are you hot? You’re sweating a lot.*
+- Carlos: Ah, sí. Sí, y tengo sed. *Oh, yes. Yes, and I’m thirsty.*
+- Laura: ¿Sed? Bueno, yo tengo hambre. *Thirsty? Well, I’m hungry.*
+- Carlos: ¡Ah, sí! Jajaja. ¿Tienes mascotas? *Oh, yes! Hahaha. Do you have pets?*
+- Laura: ¿Qué? *What?*
+- Carlos: Eh… *Uh…*
+- Laura: ¿Estás nervioso? *Are you nervous?*
+- Carlos: Un poco. *A little.*
+- Laura: Está bien. Yo también estoy nerviosa. *It’s OK. I’m nervous too.*
+- Carlos: ¿En serio? *Really?*
+- Laura: Sí. Cuando tengo nervios, tengo mucha hambre… ¡Y ahora tengo mucha hambre! Vamos a comer pizza, ¿sí? *Yes. When I’m nervous, I get very hungry… And now I’m very hungry! Let’s eat pizza, OK?*
+- Carlos: Sí, sí, es una buena idea. Este lugar es genial y… ¡Oh, no! No tengo mi billetera. *Yes, yes, it’s a good idea. This place is great and… Oh, no! I don’t have my wallet.*
 - Laura: Tranquilo, yo tengo dinero. Pero en la próxima cita, tú tienes que pagar. *Relax, I have money. But on the next date, you have to pay.*
 - Carlos: ¿Hay una próxima cita? *There’s a next date?*
+- Laura: Pues, espero que sí. *Well, I hope so.*
 
 ## Práctica – Practice
 
@@ -66,12 +85,12 @@ Son las siete y media. Carlos está esperando el bus. El bus no está llegando. 
 
    Carlos tiene miedo de la cita.
 
-3. Primero, Carlos tiene que tomar ___.
+3. Carlos tiene que tomar ___.
    - a) un café
    - b) un taxi
    - c) una ducha
 
-   Primero, Carlos tiene que tomar una ducha.
+   Carlos tiene que tomar una ducha.
 
 4. Carlos tiene que usar la camisa ___.
    - a) azul
@@ -83,7 +102,7 @@ Son las siete y media. Carlos está esperando el bus. El bus no está llegando. 
 5. Carlos está esperando ___.
    - a) el tren
    - b) el bus
-   - c) a Marta
+   - c) a José
 
    Carlos está esperando el bus.
 

@@ -305,6 +305,9 @@
     "cpt": "conversations",
     "wp_slug": "la-primera-cita-de-carlos",
     "previous_text_sha256": "944fd959f133d921545e9bbd644fe7ec17d5480c7fa6f486722883493941dafd",
+    "previous_text_sha256_alternates": [
+      "3539a0b50b7e23b685c0496547a7e38af2d92afbbb25436bb8f5ed80c01d667a"
+    ],
     "html": "docs/content-system/generated/html/conversations/la-primera-cita-de-carlos.html",
     "create": {
       "title": "💬 La primera cita de Carlos – Spanish conversation",

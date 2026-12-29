@@ -45,7 +45,7 @@ class FirstDateStory(unittest.TestCase):
     def test_story(self):
         dialogue = HTML.split('id="conversacion"')[1].split("</section>")[0]
         lines = re.findall(r"<p>(.*?)</p>", dialogue)
-        self.assertEqual(len([l for l in lines if l.startswith("<strong>")]), 15)
+        self.assertEqual(len([l for l in lines if l.startswith("<strong>")]), 34)
         self.assertEqual(len([l for l in lines if not l.startswith("<strong>")]), 2)
         self.assertTrue(all(l.endswith("</em>") for l in lines))
         self.assertIn("sn-chat-silent", HTML)
