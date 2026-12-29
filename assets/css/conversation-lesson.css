@@ -2,20 +2,27 @@
 .sn-conversations-page .sn-intro + .sn-conversation-section { padding-top: 0; border-top: 0; }
 .sn-conversations-page .sn-conversation-section h3 { margin: 18px 0 12px; }
 
-/* Vocabulary: words in two columns with thin lines. */
-.sn-conversations-page .sn-post-content .sn-conversation-vocab-list {
+/* Space, not lines, separates the sections. */
+.sn-conversations-page .sn-post-content .sn-intro { margin-bottom: 30px; }
+.sn-conversations-page .sn-post-content .sn-conversation-section { margin-bottom: 44px; padding-top: 0; border-top: 0; }
+.sn-conversations-page .sn-post-content .sn-conversation-section > h2:first-child { margin-top: 0 !important; padding-top: 0 !important; border-top: 0 !important; }
+
+/* Vocabulary and phrases: Spanish first and large, English small underneath. */
+.sn-conversations-page .sn-post-content .sn-conversation-vocab-list,
+.sn-conversations-page .sn-post-content #frases-utiles .sn-conversation-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 28px;
+  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
-.sn-conversations-page .sn-post-content .sn-conversation-vocab-list > li {
-  margin: 0;
-  padding: 10px 2px;
-  border-bottom: 1px solid var(--sn-border);
-}
+.sn-conversations-page .sn-post-content .sn-conversation-vocab-list { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+.sn-conversations-page .sn-post-content #frases-utiles .sn-conversation-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; }
+.sn-conversations-page .sn-post-content .sn-conversation-vocab-list > li { margin: 0; padding: 15px 18px; border: 0; border-radius: 14px; background: #fff0e6; }
+.sn-conversations-page .sn-post-content #frases-utiles .sn-conversation-list > li { margin: 0; padding: 0; }
+.sn-conversations-page .sn-word-pair > strong { display: block; color: var(--sn-ink); font-size: 18px; font-weight: 800; line-height: 1.35; }
+.sn-conversations-page #frases-utiles .sn-word-pair > strong { font-size: 17px; font-weight: 700; }
+.sn-conversations-page .sn-word-pair > .sn-word-english { display: block; margin-top: 3px; color: #665f59; font-size: 15px; font-style: normal; line-height: 1.45; }
 
 /* Chat */
 .sn-chat { gap: 0; }
@@ -69,7 +76,10 @@
 .sn-conversations-page .sn-post-content #para-conversar .sn-conversation-list > li::before { content: "💬"; margin-right: 10px; }
 
 @media (max-width: 560px) {
-  .sn-conversations-page .sn-post-content .sn-conversation-vocab-list,
+  .sn-conversations-page .sn-post-content .sn-conversation-vocab-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sn-conversations-page .sn-post-content .sn-conversation-vocab-list > li { padding: 13px 14px; overflow-wrap: anywhere; }
+  .sn-conversations-page .sn-word-pair > strong { font-size: 17px; }
+  .sn-conversations-page .sn-post-content #frases-utiles .sn-conversation-list,
   .sn-conversations-page .sn-post-content ol.sn-conversation-list:has(> li > details) { grid-template-columns: minmax(0, 1fr); }
   .sn-chat .sn-chat-line { max-width: 100%; }
 }

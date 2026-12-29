@@ -142,6 +142,17 @@
 
   document.querySelectorAll('.sn-conversation-dialogue').forEach(setUp);
 
+  // Words and phrases: "<strong>Spanish</strong> – English" becomes two lines, without the dash.
+  document.querySelectorAll('.sn-conversation-vocab-list > li, #frases-utiles .sn-conversation-list > li').forEach(function (item) {
+    var spanish = item.firstElementChild;
+    if (!spanish || spanish.tagName !== 'STRONG' || item.firstChild !== spanish) return;
+    var english = item.textContent.slice(spanish.textContent.length).replace(/^\s*[–—-]?\s*/, '').trim();
+    if (!english) return;
+    while (spanish.nextSibling) spanish.nextSibling.remove();
+    item.classList.add('sn-word-pair');
+    item.appendChild(element('span', 'sn-word-english', english));
+  });
+
   // The useful phrases prepare the conversation, so they always come first.
   var phrases = document.getElementById('frases-utiles');
   var conversation = document.getElementById('conversacion');
