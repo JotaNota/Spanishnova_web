@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: Transportation closes "Plans and places" and uses ir a + infinitive and the present progressive; no present forms of untaught verbs and no final questions.
 - 2026-12-29: IR + lugar opens "Plans and places"; Directions and locations now practises tener que ir / querer ir, with "cerca" as the only adverb of place.
 - 2026-12-29: A1 module 3 is now "Family and daily life" with units Right now (Basic verbs, Present progressive and its practice, moved from A2), My family and My duties. A2 module 1 has one unit, "Every day". A1 has 11 units.
 - 2026-12-29: "Abilities" is HACER, PODER, Sports, Saber. Household activities moved to A2 "Every day", after the regular present. Sports rewritten without IR or untaught present forms.

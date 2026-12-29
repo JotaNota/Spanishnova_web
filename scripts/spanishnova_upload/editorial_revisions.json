@@ -293,5 +293,12 @@
     "wp_slug": "directions-and-locations",
     "previous_text_sha256": "9488fb26b2c04e6e89ab770fc0fb0096fade93f5fdc283b5e20f1b5844fd510f",
     "html": "docs/content-system/generated/html/vocabulary/directions-and-locations.html"
+  },
+  "transportation": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8755,
+    "wp_slug": "a1-vocabulary-transportation",
+    "previous_text_sha256": "1f9d3ff88c8e120ef53443c4e3dd5df8b3c9b0f2841b64138cea301e0e33b6b6",
+    "html": "docs/content-system/generated/html/vocabulary/transportation.html"
   }
 }

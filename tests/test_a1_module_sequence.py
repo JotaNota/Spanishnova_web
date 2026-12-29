@@ -77,7 +77,7 @@ class A1ModuleSequence(unittest.TestCase):
 
     def test_ir_opens_module_five(self):
         slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "5"]
-        self.assertEqual(slugs, ["ir-lugar", "directions-and-locations", "a1-vocabulary-transportation", "ir-presente"])
+        self.assertEqual(slugs, ["ir-lugar", "directions-and-locations", "ir-presente", "a1-vocabulary-transportation"])
 
     def test_right_now_opens_module_three(self):
         a1 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]

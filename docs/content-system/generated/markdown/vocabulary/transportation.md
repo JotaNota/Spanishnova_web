@@ -1,99 +1,187 @@
 # Transportation
 
-Learn to name means of transport and talk about how you get around.
+Learn to name means of transport and talk about your trips.
 
-## Vocabulario
+## Medios de transporte – Means of transport
 
-### Medios de transporte – Means of transport
+- **El carro** – The car
+- **El autobús / El bus** – The bus
+- **El tren** – The train
+- **El metro** – The subway
+- **El taxi** – The taxi
+- **La moto** – The motorcycle
+- **El avión** – The airplane
+- **El barco** – The boat
 
-- **el coche / el carro** – car
-- **el autobús** – bus
-- **el tren** – train
-- **el metro** – subway
-- **el taxi** – taxi
-- **la bicicleta** – bicycle
-- **la moto** – motorcycle
-- **el avión** – airplane
+Use **en** with a vehicle: **en carro**, **en tren**. “On foot” is **a pie**.
 
-### Lugares y billetes – Places and tickets
+## Lugares y boletos – Places and tickets
 
-- **la parada** – stop
-- **la estación** – station
-- **el aeropuerto** – airport
-- **el billete / el boleto** – ticket
-- **la tarjeta de transporte** – transit card
-- **el andén** – platform
+- **La parada** – The stop
+- **La terminal** – The terminal
+- **El andén** – The platform
+- **El boleto** – The ticket
+- **La tarjeta de transporte** – The transit card
+- **El asiento** – The seat
+- **El conductor / La conductora** – The driver
+- **El pasajero / La pasajera** – The passenger
 
-### Acciones – Actions
+## Acciones – Actions
 
-- **ir** – to go
-- **venir** – to come
-- **llegar** – to arrive
-- **salir** – to leave
-- **tomar el autobús** – to take the bus
-- **subir** – to get on
-- **bajar** – to get off
-- **ir a pie** – to walk / go on foot
+- **Entrar** – To enter
+- **Salir** – To leave
+- **Venir** – To come
+- **Llegar** – To arrive
+- **Subir** – To get on
+- **Bajar** – To get off
+- **Esperar** – To wait
+- **Pagar** – To pay
+- **Tomar el autobús** – To take the bus
+- **Viajar en avión** – To travel by plane
 
-Use en for most vehicles (en coche, en tren) and a pie when walking.
+## Frases comunes – Common phrases
 
-## Frases comunes
-
-- **Voy al trabajo en autobús.** – I go to work by bus.
-- **Vengo en metro.** – I come by subway.
-- **Voy a la escuela a pie.** – I walk to school.
-- **El tren sale a las ocho.** – The train leaves at eight.
+- **Yo voy a tomar el autobús.** – I am going to take the bus.
+- **El tren va a salir a las ocho.** – The train is going to leave at eight.
+- **El bus está llegando.** – The bus is arriving.
+- **Ella va a venir en metro.** – She is going to come by subway.
+- **Nosotros estamos esperando el taxi.** – We are waiting for the taxi.
+- **Yo necesito un boleto de tren.** – I need a train ticket.
+- **Él tiene que pagar el boleto.** – He has to pay for the ticket.
+- **Yo quiero viajar en avión.** – I want to travel by plane.
+- **Yo voy a bajar en la parada.** – I am going to get off at the stop.
 - **¿Dónde está la parada?** – Where is the stop?
-- **Necesito un billete de tren.** – I need a train ticket.
-- **Bajo del autobús aquí.** – I get off the bus here.
-- **Llego al aeropuerto a las diez.** – I arrive at the airport at ten.
 
-## Ejercicios
+## Ejercicios – Exercises
 
-### Traducir
+### Elegir – Choose
 
-1. I go to work by bus.
+1. Yo ___ a tomar el autobús.
+   - a) va
+   - b) voy
+   - c) vamos
 
-   Voy al trabajo en autobús.
+   Yo voy a tomar el autobús.
 
-2. I come by subway.
+2. El tren ___ a salir a las diez.
+   - a) va
+   - b) van
+   - c) voy
 
-   Vengo en metro.
+   El tren va a salir a las diez.
 
-3. I walk to school.
+3. Nosotros estamos ___ el taxi.
+   - a) esperar
+   - b) entrar
+   - c) esperando
 
-   Voy a la escuela a pie.
+   Nosotros estamos esperando el taxi.
 
-4. The train leaves at eight.
+4. Ella tiene que ___ el boleto.
+   - a) pagando
+   - b) pagar
+   - c) bajando
 
-   El tren sale a las ocho.
+   Ella tiene que pagar el boleto.
 
-5. Where is the stop?
+5. Yo quiero viajar en ___.
+   - a) avión
+   - b) parada
+   - c) asiento
 
-   ¿Dónde está la parada?
+   Yo quiero viajar en avión.
 
-6. I need a train ticket.
+6. Los pasajeros están en el ___.
+   - a) terminal
+   - b) tarjeta
+   - c) andén
 
-   Necesito un billete de tren.
+   Los pasajeros están en el andén.
 
-7. I get off the bus here.
+7. El autobús ___ llegando.
+   - a) están
+   - b) está
+   - c) va
 
-   Bajo del autobús aquí.
+   El autobús está llegando.
 
-8. I arrive at the airport at ten.
+8. Tú ___ una tarjeta de transporte.
+   - a) necesito
+   - b) necesitan
+   - c) necesitas
 
-   Llego al aeropuerto a las diez.
+   Tú necesitas una tarjeta de transporte.
 
-### Complete these tasks.
+### Completar – Complete
+
+1. Yo voy a ___ (llegar) a las nueve.
+
+   Yo voy a llegar a las nueve.
+
+2. El tren está ___ (salir).
+
+   El tren está saliendo.
+
+3. Ella ___ (ir) a venir en taxi.
+
+   Ella va a venir en taxi.
+
+4. Nosotros ___ (tener) que tomar el metro.
+
+   Nosotros tenemos que tomar el metro.
+
+5. Ellos están ___ (subir) al autobús.
+
+   Ellos están subiendo al autobús.
+
+6. Yo ___ (querer) viajar en barco.
+
+   Yo quiero viajar en barco.
+
+7. Los pasajeros ___ (ir) a bajar aquí.
+
+   Los pasajeros van a bajar aquí.
+
+8. Él ___ (necesitar) un boleto de avión.
+
+   Él necesita un boleto de avión.
+
+### Traducir – Translate
+
+1. I am going to take the train.
+
+   Yo voy a tomar el tren.
+
+2. The bus is going to leave at six.
+
+   El autobús va a salir a las seis.
+
+3. We are waiting for the subway.
+
+   Nosotros estamos esperando el metro.
+
+4. She needs a bus ticket.
+
+   Ella necesita un boleto de autobús.
+
+5. I have to pay for the taxi.
+
+   Yo tengo que pagar el taxi.
+
+6. They are going to arrive at ten.
+
+   Ellos van a llegar a las diez.
+
+7. Do you want to travel by train?
+
+   ¿Quieres viajar en tren?
+
+8. Where is the driver?
+
+   ¿Dónde está el conductor?
+
+### Ahora tú – Your turn
 
 - **Transporte:** Name four ways to travel.
-- **Lugares:** Say where you take a bus, train or plane.
-- **Acciones:** Describe how you get to work or school.
-
-## Preguntas – Questions
-
-1. ¿Cómo vas al trabajo o a la escuela?
-2. ¿Tienes bicicleta?
-3. ¿Usas el transporte público?
-4. ¿Viajas en avión?
-5. ¿Hay una estación de tren cerca de tu casa?
+- **Lugares:** Say where you have to take the bus, the train or the plane: “Yo tengo que tomar el autobús en…”
+- **Acciones:** Say how you are going to travel tomorrow: “Yo voy a tomar…”
