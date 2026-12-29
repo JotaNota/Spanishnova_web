@@ -173,3 +173,33 @@
   .sn-vocabulary-page .sn-post-content .sn-vocab-grid-list,
   .sn-vocabulary-page .sn-post-content .sn-vocab-grid-exercises .exercise-list { grid-template-columns: 1fr; }
 }
+
+/* Numbers: compact tiles, so many numbers fit in one view. */
+.sn-vocabulary-page .sn-post-content .sn-number-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+  list-style: none;
+  margin: 14px 0 18px;
+  padding: 0;
+}
+.sn-vocabulary-page .sn-post-content .sn-number-grid > li {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 7px 4px 9px;
+  border: 1px solid #e8d8ca;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--sn-action);
+  font-size: 21px;
+  font-weight: 750;
+  line-height: 1.25;
+  text-align: center;
+}
+.sn-vocabulary-page .sn-number-grid strong { color: var(--sn-ink); font-size: 14px; }
+@media (max-width: 620px) {
+  .sn-vocabulary-page .sn-post-content .sn-number-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings",
-           "classroom-objects", "furniture-and-household-objects"]
+           "classroom-objects", "furniture-and-household-objects", "numbers", "personal-belongings"]
 
 
 class VocabularyStandardTests(unittest.TestCase):
@@ -49,6 +49,24 @@ class VocabularyStandardTests(unittest.TestCase):
             self.assertRegex(english, r"^The ")
         self.assertNotRegex(html, r"(?i)\b(tengo|tienes|tiene|tener)\b")
         self.assertIn("¿Qué muebles hay en la sala?", html)
+
+    def test_numbers_fit_in_a_grid_and_uno_is_shown_step_by_step(self):
+        html = self.lessons["numbers"]
+        numbers = [int(n) for n in re.findall(r"</strong> <span>(\d+)</span>", html)]
+        self.assertEqual(numbers, [*range(30), *range(30, 101, 10), 31, 45, 68, 99])
+        self.assertEqual(html.count('class="sn-number-grid"'), 2)
+        self.assertIn("sn-number-grid", (ROOT / "assets/js/vocabulary-lesson.js").read_text(encoding="utf-8"))
+        self.assertLess(html.index("Uno, dos, tres"), html.index("Un libro"))
+        self.assertNotIn("¿Cuántas sillas hay?", html)
+
+    def test_personal_belongings_use_tener_and_no_untaught_verbs(self):
+        html = self.lessons["personal-belongings"]
+        pairs = re.findall(r"<li><strong>(.*?)</strong> – (.*?)</li>", html.split('id="common-phrases"')[0])
+        self.assertEqual(len(pairs), 19)
+        for spanish, english in pairs:
+            self.assertRegex(spanish, r"^(El|La|Los|Las) ")
+            self.assertRegex(english, r"^The ")
+        self.assertNotRegex(html, r"(?i)\b(mío|usas|llevas|necesito|encuentro|auriculares|peine)\b")
 
 
 if __name__ == "__main__":

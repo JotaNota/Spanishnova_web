@@ -170,5 +170,19 @@
       "image": "docs/content-system/media/lavanderia-numeros.jpg",
       "image_alt": "Laundry room with sixteen numbered objects"
     }
+  },
+  "numbers": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8806,
+    "wp_slug": "numbers",
+    "previous_text_sha256": "80d96f9212cfc7702eb2e3c830f30b3e1b4d9bd7ca6a70f7efc4b930f0d76f19",
+    "html": "docs/content-system/generated/html/vocabulary/numbers.html"
+  },
+  "personal-belongings": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8749,
+    "wp_slug": "a1-vocabulary-personal-belongings",
+    "previous_text_sha256": "e792aa88eddd9f6c13ef472da0c3a379e5f16c5dff7c58e62e342ef4351be726",
+    "html": "docs/content-system/generated/html/vocabulary/personal-belongings.html"
   }
 }

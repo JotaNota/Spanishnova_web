@@ -1,10 +1,10 @@
 # Numbers
 
-Use numbers to give your age, count objects and understand quantities.
+Use numbers with “tener” to count objects and give an age.
 
-## Vocabulario
+## Vocabulario – Vocabulary
 
-### Del 0 al 10 – From 0 to 10
+### Del 0 al 29 – From 0 to 29
 
 - **cero** – 0
 - **uno** – 1
@@ -17,9 +17,6 @@ Use numbers to give your age, count objects and understand quantities.
 - **ocho** – 8
 - **nueve** – 9
 - **diez** – 10
-
-### Del 11 al 19 – From 11 to 19
-
 - **once** – 11
 - **doce** – 12
 - **trece** – 13
@@ -29,9 +26,6 @@ Use numbers to give your age, count objects and understand quantities.
 - **diecisiete** – 17
 - **dieciocho** – 18
 - **diecinueve** – 19
-
-### Del 20 al 29 – From 20 to 29
-
 - **veinte** – 20
 - **veintiuno** – 21
 - **veintidós** – 22
@@ -43,7 +37,7 @@ Use numbers to give your age, count objects and understand quantities.
 - **veintiocho** – 28
 - **veintinueve** – 29
 
-### Decenas – Tens
+### Del 30 al 100 – From 30 to 100
 
 - **treinta** – 30
 - **cuarenta** – 40
@@ -55,59 +49,136 @@ Use numbers to give your age, count objects and understand quantities.
 - **cien** – 100
 - **treinta y uno** – 31
 - **cuarenta y cinco** – 45
+- **sesenta y ocho** – 68
+- **noventa y nueve** – 99
 
-From 31 onward, use the tens + **y** + the units. Before a masculine noun, use **un** instead of **uno**: veintiún años, treinta y un años. Use **una** before a feminine noun. Treat the sample phrases with tener and hay as models.
+From 31 to 99: the tens + **y** + the number. Treinta **y** uno, cuarenta **y** cinco.
 
-## Frases comunes
+### Uno, un, una – One
 
-- **Tengo dos libros.** – I have two books.
-- **Tengo una mochila.** – I have one backpack.
+- **Uno, dos, tres** – One, two, three
+- **Un libro** – One book
+- **Una mochila** – One backpack
+- **Yo tengo un libro.** – I have one book.
+- **Yo tengo una mochila.** – I have one backpack.
+
+Use **uno** to count, **un** before a masculine noun and **una** before a feminine noun.
+
+### Con 21 y 31 – With 21 and 31
+
+- **Veintiuno** – Twenty-one
+- **Veintiún libros** – Twenty-one books
+- **Veintiuna mochilas** – Twenty-one backpacks
+- **Treinta y un libros** – Thirty-one books
+- **Treinta y una mochilas** – Thirty-one backpacks
+
+## Frases comunes – Common phrases
+
+- **Yo tengo dos libros.** – I have two books.
 - **Hay tres sillas.** – There are three chairs.
-- **Tengo veintidós años.** – I’m twenty-two years old.
-- **Mi hermano tiene treinta y un años.** – My brother is thirty-one years old.
+- **Yo tengo veintidós años.** – I am twenty-two years old.
+- **Ella tiene treinta y un años.** – She is thirty-one years old.
 - **Hay cuarenta y cinco estudiantes.** – There are forty-five students.
 - **¿Cuántos libros tienes?** – How many books do you have?
 
-## Ejercicios
+## Ejercicios – Exercises
 
-### Traducir
+### Elegir – Choose
 
-1. six
+1. Yo tengo ___ mochila.
+   - a) un
+   - b) una
+   - c) uno
 
-   seis
+   Yo tengo una mochila.
 
-2. eighteen
+2. Ella tiene ___ libro.
+   - a) un
+   - b) uno
+   - c) una
+
+   Ella tiene un libro.
+
+3. Diez, once, ___, trece.
+   - a) dos
+   - b) veinte
+   - c) doce
+
+   Diez, once, doce, trece.
+
+4. Yo tengo ___ años.
+   - a) veintiuno
+   - b) veintiún
+   - c) veintiuna
+
+   Yo tengo veintiún años.
+
+5. Treinta ___ cinco.
+   - a) y
+   - b) un
+   - c) de
+
+   Treinta y cinco.
+
+6. Hay treinta y ___ sillas.
+   - a) uno
+   - b) un
+   - c) una
+
+   Hay treinta y una sillas.
+
+7. Veinte, treinta, ___, cincuenta.
+   - a) catorce
+   - b) cuarenta
+   - c) cuatro
+
+   Veinte, treinta, cuarenta, cincuenta.
+
+8. Él tiene dos ___.
+   - a) teléfonos
+   - b) teléfono
+   - c) un teléfono
+
+   Él tiene dos teléfonos.
+
+### Traducir – Translate
+
+1. eighteen
 
    dieciocho
 
-3. twenty-three
+2. twenty-three
 
    veintitrés
 
-4. forty-five
+3. forty-five
 
    cuarenta y cinco
 
-5. I have two books.
+4. one hundred
 
-   Tengo dos libros.
+   cien
 
-6. I’m twenty-two years old.
+5. I have one backpack.
 
-   Tengo veintidós años.
+   Yo tengo una mochila.
 
-7. How many books do you have?
+6. I have two books.
+
+   Yo tengo dos libros.
+
+7. I am twenty-two years old.
+
+   Yo tengo veintidós años.
+
+8. How many books do you have?
 
    ¿Cuántos libros tienes?
 
-8. I have one backpack.
-
-   Tengo una mochila.
-
-### Complete these tasks.
+### Ahora tú – Your turn
 
 - **Números:** Say 12, 16, 23, 37 and 89 in Spanish.
-- **Objetos:** Count three types of objects near you.
+- **Objetos:** Say how many books, chairs and backpacks you have.
 - **Edad:** Give three imaginary ages in Spanish.
 
 ## Preguntas – Questions
@@ -115,4 +186,4 @@ From 31 onward, use the tens + **y** + the units. Before a masculine noun, use *
 1. ¿Cuántos años tienes?
 2. ¿Cuántos libros tienes?
 3. ¿Tienes uno o dos teléfonos?
-4. ¿Cuántas sillas hay?
+4. ¿Cuántas mochilas tienes?
