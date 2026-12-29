@@ -55,6 +55,10 @@ class A1ModuleSequence(unittest.TestCase):
         self.assertEqual(slugs[:5], ["tener-presente", "a1-vocabulary-personal-belongings",
                                      "adjetivos-posesivos", "posesion-con-de", "familia-family"])
 
+    def test_personal_information_closes_family_and_duties(self):
+        slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
+        self.assertEqual(slugs[-2:], ["tener-que-deber", "a1-vocabulary-personal-information"])
+
     def test_progressive_is_taught_in_a2_before_the_contrast(self):
         a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
         start = a2.index(PROGRESSIVE[0])
