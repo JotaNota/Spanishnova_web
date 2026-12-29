@@ -20,7 +20,8 @@ function spanishnova_filter_public_topic_terms($terms, $taxonomies, $args, $term
     if (is_admin() || is_wp_error($terms) || !is_array($terms)) return $terms;
     if (!in_array('topic_tax', (array) $taxonomies, true)) return $terms;
     if (count((array) $taxonomies) !== 1) return $terms;
-    if (!$terms || !($terms[0] instanceof WP_Term)) return $terms;
+    // WordPress drops empty topics without renumbering, so the first key may not be 0.
+    if (!(reset($terms) instanceof WP_Term)) return $terms;
 
     $allowed = spanishnova_topic_slugs();
     return array_values(array_filter($terms, function ($term) use ($allowed) {
