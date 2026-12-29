@@ -36,6 +36,10 @@ class PossessivesPracticeTests(unittest.TestCase):
         self.assertEqual(html.count('<p class="sn-note">'), 3)
         self.assertIn(".sn-note", (ROOT / "assets/css/singles.css").read_text(encoding="utf-8"))
 
+    def test_notes_script_runs_after_the_vocabulary_tables(self):
+        enqueue = (ROOT / "inc/enqueue.php").read_text(encoding="utf-8")
+        self.assertLess(enqueue.index("vocabulary-lesson.js"), enqueue.index("lesson-notes.js"))
+
 
 if __name__ == "__main__":
     unittest.main()

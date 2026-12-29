@@ -620,3 +620,5 @@ body.single-conversations {
   top: 12px;
   left: 16px;
 }
+.sn-single-page .sn-post-content .sn-note > p { max-width: none; margin: 0; }
+.sn-single-page .sn-post-content .sn-note > p + p { margin-top: 8px; }

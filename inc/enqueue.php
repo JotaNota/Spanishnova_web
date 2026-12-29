@@ -74,6 +74,12 @@ function spanishnova_enqueue_assets() {
         }
     }
 
+    // Notes after tables. Loaded after the vocabulary script, which builds the word tables.
+    if (is_singular(['grammar', 'vocabulary', 'practice'])) {
+        $notes_js = '/assets/js/lesson-notes.js';
+        wp_enqueue_script('spanishnova-lesson-notes', get_template_directory_uri() . $notes_js, [], filemtime(get_template_directory() . $notes_js), true);
+    }
+
     // Tappable numbers over a picture, for any lesson that uses them.
     if (is_singular(['grammar', 'vocabulary', 'practice', 'conversations', 'readings'])) {
         $photo_post = get_queried_object();
