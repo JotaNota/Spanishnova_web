@@ -17,3 +17,7 @@ A picture with tappable numbers. The theme adds the numbers, the voice, the "¿T
 - Use 10 to 16 words, article and capital letter in both languages. The list order is the numbering.
 - Keep `<figure>` and each `<li>` on one line, so WordPress adds no breaks.
 - It works in any lesson type; the theme loads its files only where `sn-photo-words` appears.
+
+## New Lesson
+
+Save the picture in `docs/content-system/media/`, write `{{image_id}}` and `{{image_url}}` in the HTML, and add the lesson to `scripts/spanishnova_upload/editorial_revisions.json` with `create` (title, level, image, image_alt) and no `wp_post_id`. `python scripts/apply_lesson_revision.py <slug>` creates and publishes it in the local WordPress with its featured picture. Run again, it revises the same lesson.

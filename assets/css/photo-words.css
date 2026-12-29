@@ -12,7 +12,7 @@
 .sn-photo-spot.is-current{background:var(--sn-action);color:#fff;z-index:1}
 /* Hover or keyboard focus: the number fills with colour, grows and shows a speaker. */
 @media(hover:hover){.sn-photo-spot{transition:transform .15s}.sn-photo-spot:hover{background:var(--sn-action);color:#fff;transform:translate(-50%,-50%) scale(1.25);z-index:2}}
-.has-voice .sn-photo-spot:not(.is-covered)::after{content:"🔊";position:absolute;top:-10px;right:-12px;display:none;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);font-size:11px}
+.has-voice .sn-photo-spot::after{content:"🔊";position:absolute;top:-10px;right:-12px;display:none;align-items:center;justify-content:center;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.35);font-size:11px}
 @media(hover:hover){.has-voice .sn-photo-spot:hover::after{display:flex}}
 .has-voice .sn-photo-spot:focus-visible::after,.has-voice .sn-photo-spot.is-current::after{display:flex}
 
@@ -22,7 +22,6 @@
 .sn-photo-caption .sn-photo-es{color:#fff;font-size:18px}
 .sn-photo-caption .sn-photo-en{color:#eadfd5}
 .sn-photo-number{display:flex;align-items:center;justify-content:center;flex:0 0 28px;height:28px;border-radius:50%;background:var(--sn-action);font-size:14px;font-weight:700}
-.sn-photo-reveal{min-height:40px;margin-left:auto;padding:5px 16px;border:0;border-radius:7px;background:#fff;color:#1f1b18;font-size:15px;font-weight:700}
 
 button.sn-photo-speaker{min-width:44px;min-height:40px;margin-left:auto;padding:0;border:0;border-radius:7px;background:#fff;font-size:20px;line-height:1}
 span.sn-photo-speaker{font-size:13px}
@@ -45,10 +44,15 @@ span.sn-photo-speaker{font-size:13px}
 .sn-photo-word.is-covered .sn-photo-en{color:var(--sn-ink);font-weight:700}
 .sn-photo-check{margin-left:auto;font-size:13px;font-weight:700;text-decoration:underline}
 
+/* The way back: cover a word again and keep only its English clue. */
+.sn-single-page .sn-post-content .sn-photo-words ol>li{position:relative}
+.sn-photo-cover{position:absolute;top:0;bottom:0;right:0;min-height:36px;padding:0 9px;border:0;background:transparent;color:var(--sn-action);font-size:13px;font-weight:700;text-decoration:underline}
+.sn-photo-cover[hidden]{display:none}
+.sn-photo-word:not(.is-covered){padding-right:72px}
+
 @media(max-width:560px){
   .sn-photo-spot{font-size:12px}
-  .sn-single-page .sn-post-content .sn-photo-words ol{column-gap:8px}
-  .sn-single-page .sn-post-content .sn-photo-words ol>li{margin-left:28px}
-  .sn-photo-word{position:relative;flex-direction:column;align-items:flex-start;min-height:44px;padding:4px 16px 4px 4px}
-  span.sn-photo-speaker,.sn-photo-check{position:absolute;top:6px;right:4px;font-size:12px}
+  .sn-single-page .sn-post-content .sn-photo-words ol{columns:1}
+  .sn-photo-word,.sn-photo-cover{min-height:44px}
+  .sn-photo-word{align-items:center}
 }

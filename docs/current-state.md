@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: New A2 practice "Clothes: Tener and ponerse" with an interactive picture, created by `apply_lesson_revision.py` (`create` in the revision). In every interactive picture one tap shows and says the word, and "Ocultar" covers it again.
 - 2026-12-28: The home carousel shows each lesson's own description (`inc/lesson-description.php`): its written excerpt or its opening paragraph.
 - 2026-12-28: The practice "Hay: Describing a room" has tappable numbers with voice and a memory mode (`assets/js/photo-words.js`, `assets/css/photo-words.css`), reusable for any numbered picture. Three wrong answer keys were corrected.
 - 2026-12-28: Hay opens with its two meanings and one forms table, keeps set expressions apart from the sentences, and numbers its exercises.

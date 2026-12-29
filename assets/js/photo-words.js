@@ -42,14 +42,13 @@
     var caption = element('div', 'sn-photo-caption');
     caption.setAttribute('role', 'status');
 
-    // Lessons open with the Spanish covered, so the reader practises before seeing the answers.
-    var memory = true;
     var current = null;
 
     var items = rows.map(function (row, index) {
       var strong = row.querySelector('strong');
       var spanish = (strong || row).textContent.trim();
       var english = strong ? row.textContent.replace(strong.textContent, '').replace(/^[\s–—-]+/, '').trim() : '';
+      // Words start covered, so the reader practises before seeing the answers.
       var item = { number: index + 1, spanish: spanish, english: english, x: Number(row.dataset.x), y: Number(row.dataset.y), seen: false };
 
       item.spot = element('button', 'sn-photo-spot', String(item.number));
@@ -58,11 +57,21 @@
       stage.appendChild(item.spot);
 
       item.word = element('button', 'sn-photo-word');
+      item.cover = element('button', 'sn-photo-cover', 'Ocultar');
+      item.cover.setAttribute('aria-label', 'Ocultar ' + item.number + ' – Hide the word');
       row.textContent = '';
       row.appendChild(item.word);
-      item.spot.addEventListener('click', function () { choose(item); });
-      // The row already shows the English clue, so one tap uncovers the word.
-      item.word.addEventListener('click', function () { item.seen = true; choose(item); });
+      row.appendChild(item.cover);
+      // One tap, on the number or on the row, shows the word and says it.
+      [item.spot, item.word].forEach(function (button) {
+        button.addEventListener('click', function () { choose(item); });
+      });
+      item.cover.addEventListener('click', function () {
+        item.seen = false;
+        if (current === item) close();
+        else draw();
+        item.word.focus({ preventScroll: true });
+      });
       return item;
     });
     // Above the picture and sticky, so the word stays in view without covering another number.
@@ -80,7 +89,7 @@
     bar.appendChild(toggle);
     figure.appendChild(bar);
 
-    function hidden(item) { return memory && !item.seen; }
+    function covered() { return items.filter(function (item) { return !item.seen; }).length; }
 
     function wordInto(target, item) {
       var es = element('strong', 'sn-photo-es', item.spanish);
@@ -97,15 +106,14 @@
 
     function draw() {
       items.forEach(function (item) {
-        var covered = hidden(item);
-        item.spot.setAttribute('aria-label', covered ? item.number + ': ' + item.english : item.number + ': ' + item.spanish);
+        item.spot.setAttribute('aria-label', !item.seen ? item.number + ': ' + item.english : item.number + ': ' + item.spanish);
         item.spot.classList.toggle('is-current', item === current);
-        item.spot.classList.toggle('is-covered', covered);
-        item.spot.classList.toggle('is-seen', memory && item.seen);
+        item.spot.classList.toggle('is-seen', item.seen);
         item.word.classList.toggle('is-current', item === current);
-        item.word.classList.toggle('is-covered', covered);
+        item.word.classList.toggle('is-covered', !item.seen);
+        item.cover.hidden = !item.seen;
         item.word.textContent = '';
-        if (covered) {
+        if (!item.seen) {
           // The English stays as the clue; the reader recalls the Spanish.
           item.word.appendChild(element('strong', 'sn-photo-es', '¿…?'));
           item.word.appendChild(element('span', 'sn-photo-en', item.english));
@@ -115,9 +123,9 @@
           item.word.appendChild(speaker('span'));
         }
       });
-      hint.textContent = memory ? 'Say each word in Spanish, then tap it to check.' : 'Tap a word to listen, or hide the words and practice.';
-      toggle.textContent = memory ? 'Mostrar todo – Show all' : 'Practicar – Hide and practice';
-      count.textContent = memory ? items.filter(function (item) { return item.seen; }).length + ' / ' + items.length : '';
+      hint.textContent = covered() ? 'Say each word in Spanish, then tap it to check.' : 'Tap a word to listen, or hide the words and practice.';
+      toggle.textContent = covered() ? 'Mostrar todo – Show all' : 'Practicar – Hide and practice';
+      count.textContent = items.length - covered() + ' / ' + items.length;
     }
 
     function show(item) {
@@ -128,30 +136,21 @@
         return;
       }
       caption.appendChild(element('span', 'sn-photo-number', String(item.number)));
-      if (hidden(item)) {
-        caption.appendChild(element('strong', 'sn-photo-es', '¿…?'));
-        caption.appendChild(element('span', 'sn-photo-en', item.english));
-        var reveal = element('button', 'sn-photo-reveal', 'Ver – Show');
-        reveal.addEventListener('click', function () { choose(item); item.spot.focus({ preventScroll: true }); });
-        caption.appendChild(reveal);
-      } else {
-        wordInto(caption, item);
+      wordInto(caption, item);
+      if (speech) {
         var again = speaker('button');
-        if (speech) {
-          again.setAttribute('aria-label', 'Escuchar otra vez – Listen again');
-          again.addEventListener('click', function () { speak(item.spanish); });
-          caption.appendChild(again);
-        }
+        again.setAttribute('aria-label', 'Escuchar otra vez – Listen again');
+        again.addEventListener('click', function () { speak(item.spanish); });
+        caption.appendChild(again);
       }
     }
 
     function choose(item) {
-      // Memory mode: the first tap asks, the second one uncovers the word.
-      if (hidden(item) && current === item) item.seen = true;
+      item.seen = true;
       current = item;
       draw();
       show(item);
-      if (!hidden(item)) speak(item.spanish);
+      speak(item.spanish);
     }
 
     function close() {
@@ -161,8 +160,8 @@
     }
 
     toggle.addEventListener('click', function () {
-      memory = !memory;
-      items.forEach(function (item) { item.seen = false; });
+      var showAll = covered() > 0;
+      items.forEach(function (item) { item.seen = showAll; });
       if (speech) speech.cancel();
       close();
     });

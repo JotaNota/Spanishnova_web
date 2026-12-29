@@ -181,6 +181,20 @@ if (!empty($input['editorial_revision'])) {
         $type = (string) ($revision['cpt'] ?? '');
         $id = (int) ($revision['wp_post_id'] ?? 0);
         $slug = (string) ($revision['wp_slug'] ?? '');
+        if (!$id && !empty($revision['create'])) {
+            // A lesson that starts in the repository: the first run creates it, later runs revise it.
+            require_once __DIR__ . '/create_lesson.php';
+            if (!in_array($type, ['vocabulary', 'grammar', 'practice', 'conversations', 'readings'], true) || $slug === '') {
+                throw new RuntimeException('Invalid new lesson.');
+            }
+            $found = sn_created_lesson($type, $slug);
+            if (!$found) {
+                sn_result(['base_slug' => $base, 'action' => 'created', 'id' => sn_create_lesson($revision)]);
+                exit(0);
+            }
+            $id = (int) $found->ID;
+            $revision['content'] = sn_lesson_with_image((string) ($revision['content'] ?? ''), (int) get_post_thumbnail_id($id));
+        }
         $post = $id ? get_post($id) : null;
         if (!$post || !in_array($type, ['vocabulary', 'grammar', 'practice', 'conversations', 'readings'], true)
             || $post->post_type !== $type || $post->post_name !== $slug || $post->post_status !== 'publish'

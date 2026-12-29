@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Apply one reviewed content revision to its existing published LocalWP post."""
 import argparse
+import base64
 import json
 import subprocess
 
@@ -17,6 +18,9 @@ def main():
     revision["base_slug"] = args.slug
     if "html" in revision:
         revision["content"] = (ROOT / revision.pop("html")).read_text(encoding="utf-8")
+    if "create" in revision:
+        image = (ROOT / revision["create"]["image"]).read_bytes()
+        revision["create"] = {**revision["create"], "image_data": base64.b64encode(image).decode("ascii")}
     command, site_root, domain, port = local_runtime()
     payload = {"domain": domain, "port": port, "editorial_revision": revision,
                "backup_dir": str(site_root / "spanishnova-upload-backups")}
