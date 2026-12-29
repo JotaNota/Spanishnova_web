@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: `<p class="sn-note">` gives a rule its own look (💡, yellow background) in any lesson. Overview examples and sentences are lists, not tables; "Possession with de" is the first to use both.
 - 2026-12-29: In every grammar lesson, a translation in an example list stays beside its sentence and moves below only when it does not fit (`singles.css`). Time and dates: overview and forms merged, use split into time and date.
 - 2026-12-29: Short vocabulary lists can use `<ul class="sn-vocab-two-columns">` (two Spanish/English pairs per row on wider screens); the months use it.
 - 2026-12-29: A1 has ten units. New unit "Numbers and time" closes module 1: Numbers (no verbs), Months and days (only verbs taught by then) and Time and dates, which now teaches the parts of the day.

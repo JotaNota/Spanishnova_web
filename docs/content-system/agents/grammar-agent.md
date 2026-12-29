@@ -73,7 +73,8 @@ Set by the site owner on 2026-12-28. It takes precedence over the standard layou
 - One order in every lesson: `Resumen – Overview`, `Formas – Forms`, how it is used (for example `Preguntas – Questions`), `Ejercicios – Exercises`.
 - Headings are bilingual, Spanish first.
 - Show first, explain after: put the table before the sentence that states its rule. Replace a rule in words with a small table. Never print the same table twice, and omit `Wrap Up`.
-- Include `Oraciones – Sentences` only when affirmative, negative and question sentences all help; print them as `Español` / `English` tables, never with the translation below.
+- Include `Oraciones – Sentences` only when affirmative, negative and question sentences all help; print them as `<ul class="sentence-list">` lists with the translation beside each sentence, not as tables. The overview examples are also a list.
+- Print the sentence that states a rule after its examples as `<p class="sn-note">`; the theme adds the 💡 and the yellow background. This works in every lesson type.
 - Exercises are `Elegir – Choose` (8 items), `Traducir – Translate` and, when it helps, `Completar – Complete` (6 or 8). In each choice item exactly one option is possible.
 - Number every exercise: each block is an ordered list (`<ol class="exercise-list">`).
 - Keep set expressions (`No hay tiempo`) out of the example sentences; put them in their own table. Do not use adverbs of place or weekdays before they are taught.

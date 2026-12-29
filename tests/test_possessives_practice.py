@@ -26,6 +26,16 @@ class PossessivesPracticeTests(unittest.TestCase):
             filled = [prompt.replace("___", option) for option in re.findall(r"<li>(.*?)</li>", options)]
             self.assertEqual((len(filled), filled.count(answer)), (3, 1), prompt)
 
+    def test_possession_with_de_uses_lists_and_marked_notes(self):
+        html = (ROOT / "docs/content-system/generated/html/grammar/posesion-con-de.html").read_text(encoding="utf-8")
+        sections = {part.split('"')[0]: part for part in html.split('<section id="')[1:]}
+        for name in ("overview", "oraciones"):
+            self.assertNotIn("<table", sections[name])
+            self.assertIn('<ul class="sentence-list">', sections[name])
+        self.assertNotIn("Objeto + de + persona", html)
+        self.assertEqual(html.count('<p class="sn-note">'), 3)
+        self.assertIn(".sn-note", (ROOT / "assets/css/singles.css").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()

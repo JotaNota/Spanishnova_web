@@ -600,3 +600,23 @@ body.single-conversations {
 
 @media(max-width:700px){.sn-post-content table:not(.sn-conj-table){display:block;max-width:100%;overflow-x:auto}.sn-post-content :where(td,th){overflow-wrap:break-word}.sn-conj-table{display:block;max-width:100%;overflow-x:auto}.sn-conj-table th{width:auto;white-space:normal}.sn-conj-table input{max-width:100%;width:105px}.sn-conj-feedback{min-width:65px}}
 .sn-grammar-page .sn-meta-row .sn-pill{font-size:12px;color:var(--sn-action)}
+
+/* Notes in any lesson: the rule that explains the examples above it. */
+.sn-single-page .sn-post-content :is(.sn-note, .grammar-lesson-note) {
+  position: relative;
+  margin: 16px 0 24px;
+  max-width: none;
+  padding: 12px 16px 12px 46px;
+  border: 0;
+  border-left: 4px solid #e0a800;
+  border-radius: 8px;
+  background: #fff6d6;
+  color: var(--sn-ink);
+  line-height: 1.55;
+}
+.sn-single-page .sn-post-content :is(.sn-note, .grammar-lesson-note)::before {
+  content: "💡";
+  position: absolute;
+  top: 12px;
+  left: 16px;
+}

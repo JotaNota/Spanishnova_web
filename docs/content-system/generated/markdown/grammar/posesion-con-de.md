@@ -4,16 +4,12 @@ Learn to say whose something is with **de**: “el libro de Ana” (Ana’s book
 
 ## Resumen – Overview
 
-| Español | English |
-| --- | --- |
-| **El libro de Ana** | Ana’s book |
-| **La mochila de Luis** | Luis’s backpack |
+- **El libro de Ana** – *Ana’s book*
+- **La mochila de Luis** – *Luis’s backpack*
 
-Spanish does not use ’s. Say the object first, then **de**, then the person.
+> 💡 Spanish does not use ’s. Say the object first, then **de**, then the person.
 
 ## Formas – Forms
-
-### Objeto + de + persona – Object + de + person
 
 | Español | English |
 | --- | --- |
@@ -31,7 +27,7 @@ Spanish does not use ’s. Say the object first, then **de**, then the person.
 | **El cuaderno del estudiante** | The student’s notebook |
 | **Los cuadernos de los estudiantes** | The students’ notebooks |
 
-Only **de + el** changes to **del**. **De la**, **de los** and **de las** do not change.
+> 💡 Only **de + el** changes to **del**. **De la**, **de los** and **de las** do not change.
 
 ### Ser + de – To belong to
 
@@ -49,36 +45,30 @@ Only **de + el** changes to **del**. **De la**, **de los** and **de las** do not
 | **¿De quién son las llaves?** | Whose keys are they? |
 | **Son del profesor.** | They are the teacher’s. |
 
-Use **es** for one object and **son** for two or more.
+> 💡 Use **es** for one object and **son** for two or more.
 
 ## Oraciones – Sentences
 
 ### Afirmativas – Affirmative
 
-| Español | English |
-| --- | --- |
-| **La casa de Marta es grande.** | Marta’s house is big. |
-| **El gato de Luis es negro.** | Luis’s cat is black. |
-| **El teléfono del estudiante es nuevo.** | The student’s phone is new. |
-| **Yo tengo el libro de Ana.** | I have Ana’s book. |
+- **La casa de Marta es grande.** – *Marta’s house is big.*
+- **El gato de Luis es negro.** – *Luis’s cat is black.*
+- **El teléfono del estudiante es nuevo.** – *The student’s phone is new.*
+- **Yo tengo el libro de Ana.** – *I have Ana’s book.*
 
 ### Negativas – Negative
 
-| Español | English |
-| --- | --- |
-| **La mochila no es de Carlos.** | The backpack is not Carlos’s. |
-| **El carro del profesor no es rojo.** | The teacher’s car is not red. |
-| **Las llaves de María no están aquí.** | María’s keys are not here. |
-| **Yo no tengo el teléfono de Pedro.** | I do not have Pedro’s phone. |
+- **La mochila no es de Carlos.** – *The backpack is not Carlos’s.*
+- **El carro del profesor no es rojo.** – *The teacher’s car is not red.*
+- **Las llaves de María no están aquí.** – *María’s keys are not here.*
+- **Yo no tengo el teléfono de Pedro.** – *I do not have Pedro’s phone.*
 
 ### Preguntas – Questions
 
-| Español | English |
-| --- | --- |
-| **¿El libro es de Ana?** | Is the book Ana’s? |
-| **¿Dónde está la casa de Luis?** | Where is Luis’s house? |
-| **¿Tienes las llaves de Marta?** | Do you have Marta’s keys? |
-| **¿De quién es el reloj?** | Whose watch is it? |
+- **¿El libro es de Ana?** – *Is the book Ana’s?*
+- **¿Dónde está la casa de Luis?** – *Where is Luis’s house?*
+- **¿Tienes las llaves de Marta?** – *Do you have Marta’s keys?*
+- **¿De quién es el reloj?** – *Whose watch is it?*
 
 ## Ejercicios – Exercises
 
