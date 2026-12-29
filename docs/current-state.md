@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: "Abilities" is HACER, PODER, Sports, Saber. Household activities moved to A2 "Every day", after the regular present. Sports rewritten without IR or untaught present forms.
 - 2026-12-29: every conversation lesson is shown as a chat (`assets/js/conversation-lesson.js`, `assets/css/conversation-lesson.css`): voice per line, English on demand, play a role, useful phrases before the dialogue. Ordering food rewritten with restaurant vocabulary.
 - 2026-12-29: Querer / preferir / necesitar: each verb opens with `h2.sn-verb-heading` and keeps its explanation, conjugation and examples in one section. The conjugation buttons sit side by side in every grammar lesson.
 - 2026-12-29: Food and drinks comes after GUSTAR and QUERER / NECESITAR; no present progressive, words in two columns, three exercise sets.

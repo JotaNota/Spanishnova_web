@@ -279,5 +279,12 @@
     "wp_slug": "ordering-food",
     "previous_text_sha256": "06c0a11c7c5970ed5b70ca737cefb79b3a5c67eaa8207a3697c2a87c33d656ce",
     "html": "docs/content-system/generated/html/conversations/ordering-food.html"
+  },
+  "sports": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8753,
+    "wp_slug": "a1-vocabulary-sports",
+    "previous_text_sha256": "510338487f697ac2ffb6bf976a0607c06157d4e389c8e4b4af0ebf76306527e0",
+    "html": "docs/content-system/generated/html/vocabulary/sports.html"
   }
 }

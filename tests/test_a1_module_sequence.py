@@ -65,6 +65,16 @@ class A1ModuleSequence(unittest.TestCase):
         self.assertEqual(slugs[:4], ["gustar-presente", "querer-preferir-necesitar",
                                      "food-drinks-comida-bebida", "ordering-food"])
 
+    def test_abilities_uses_hacer_and_poder_in_sports(self):
+        slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "4"]
+        self.assertEqual(slugs[4:], ["hacer-presente", "poder-presente", "a1-vocabulary-sports", "saber-presente"])
+
+    def test_household_activities_follow_the_regular_present(self):
+        a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
+        household = "a1-vocabulary-household-activities"
+        self.assertEqual(a2.index(household), a2.index("presente-indicativo-regulares") + 1)
+        self.assertEqual({row["level"] for row in assignments([household])}, {"beginner"})
+
     def test_progressive_is_taught_in_a2_before_the_contrast(self):
         a2 = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A2")]
         start = a2.index(PROGRESSIVE[0])
