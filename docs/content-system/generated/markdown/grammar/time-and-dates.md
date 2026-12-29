@@ -4,7 +4,7 @@ Learn to use ser for telling time, giving dates and saying when events take plac
 
 ## Resumen – Overview
 
-Use **es** with **la una**, days and dates.
+Use **es** with **la 1 (una)** and dates.
 
 - **Es la una.** → *It is one o’clock.*
 - **Hoy es lunes.** → *Today is Monday.*
@@ -13,34 +13,38 @@ Use **son** with **las** + every other number.
 
 - **Son las ocho.** → *It is eight o’clock.*
 
-### Los minutos – Minutes
-
-| Español | English |
-| --- | --- |
-| **Son las dos y cuarto.** | It is a quarter past two. (2:15) |
-| **Es la una y media.** | It is half past one. (1:30) |
-| **Son las nueve menos cuarto.** | It is a quarter to nine. (8:45) |
-
 ## Cómo lo usamos – How we use it
 
-### La hora – The time
+Ask **¿Qué hora es?** – *What time is it?*
 
-- Ask: **¿Qué hora es?** – *What time is it?*
-- Use **a las 8** to say when an event takes place. → **a las + hour**
-- Use **a la 1** just for 1 p.m. or 1 a.m. → **a la + una**
+Use *a las 8* to say when an event takes place. → *a las + hour*
+
+Use *a la 1* just for 1 p.m. or a.m. → *a la + una*
 
 - **La clase es a las diez.** → *The class is at ten.*
 - **El almuerzo es a la una.** → *Lunch is at one.*
 
-### La fecha – The date
+Ask **¿Qué día es hoy?** or **¿Qué fecha es hoy?** – *What day / date is today?*
 
-- Ask: **¿Qué día es hoy?** or **¿Qué fecha es hoy?** – *What day / date is today?*
-- Say: **Hoy es 10 de agosto.** – *Today is August 10.*
-- Say the **day number + de + month**.
-- For the first day, use **primero** or **uno**: **primero de julio** – *July first*
+Say: **Hoy es 10 de agosto.**
+
+Say the *day number + de + month*.
+
+For the first day, **primero** or **uno**. **Primero de julio** – *July first*
 
 - **La fiesta es el cinco de mayo.** → *The party is on May fifth.*
 - **Mi cumpleaños es el primero de junio.** → *My birthday is June first.*
+
+## Los minutos – Minutes
+
+| Español | English |
+| --- | --- |
+| **Son las dos en punto.** | 2:00 – It is two o’clock sharp. |
+| **Son las dos y diez.** | 2:10 – It is ten past two. |
+| **Son las dos y cuarto.** | 2:15 – It is a quarter past two. |
+| **Son las dos y media.** | 2:30 – It is half past two. |
+| **Son quince para las tres. / Son las tres menos cuarto.** | 2:45 – It is a quarter to three. |
+| **Son diez para las tres.** | 2:50 – It is ten to three. |
 
 ## Partes del día – Parts of the day
 
@@ -165,7 +169,7 @@ With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en*
 
 1. It is a quarter to seven.
 
-   Son las siete menos cuarto.
+   Son quince para las siete. / Son las siete menos cuarto.
 
 2. Today is Saturday.
 
