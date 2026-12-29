@@ -48,6 +48,7 @@ class FirstDateStory(unittest.TestCase):
         self.assertEqual(len([l for l in lines if l.startswith("<strong>")]), 15)
         self.assertEqual(len([l for l in lines if not l.startswith("<strong>")]), 2)
         self.assertTrue(all(l.endswith("</em>") for l in lines))
+        self.assertIn("sn-chat-silent", HTML)
 
 
 if __name__ == "__main__":

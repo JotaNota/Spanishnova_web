@@ -29,6 +29,7 @@
   }
 
   function setUp(box) {
+    var voiced = speech && !box.classList.contains('sn-chat-silent');
     var speakers = [];
     var lines = [];
     var stories = [];
@@ -76,12 +77,12 @@
       line.reveal.addEventListener('click', function () {
         line.open = true;
         draw();
-        if (speech) speak(line.spanish);
+        if (voiced) speak(line.spanish);
       });
       bubble.appendChild(line.reveal);
       paragraph.appendChild(avatar);
       paragraph.appendChild(bubble);
-      if (speech) {
+      if (voiced) {
         line.listen = element('button', 'sn-chat-listen', '🔊');
         line.listen.setAttribute('aria-label', 'Escuchar – Listen: ' + line.spanish);
         line.listen.addEventListener('click', function () { speak(line.spanish); });

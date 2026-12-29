@@ -4,34 +4,19 @@ Carlos has a first date today, and he is very nervous! Read the story and practi
 
 ## Vocabulario – Vocabulary
 
-### Palabras – Words
-
 - **La primera cita** – The first date
-- **La próxima cita** – The next date
-- **La ducha** – The shower
-- **La camisa** – The shirt
-- **Las flores** – The flowers
 - **La billetera** – The wallet
-- **La mascota** – The pet
 - **A tiempo** – On time
-
-### Expresiones con tener – Expressions with tener
-
 - **Tener miedo** – To be afraid
 - **Tener nervios** – To be nervous
 - **Tener prisa** – To be in a hurry
-- **Tener calor** – To be hot
-- **Tener sed** – To be thirsty
-- **Tener hambre** – To be hungry
 
 ## Frases útiles – Useful phrases
 
 - **Yo tengo una cita hoy.** – *I have a date today.*
-- **¿Qué tienes?** – *What’s wrong?*
 - **¿Tienes miedo?** – *Are you afraid?*
 - **Tú tienes que llegar a tiempo.** – *You have to arrive on time.*
 - **¿Qué tengo que decir?** – *What do I have to say?*
-- **No tienes que llevar flores.** – *You do not have to bring flowers.*
 
 ## Conversación – Conversation
 
@@ -131,9 +116,9 @@ Son las siete y media. Carlos está esperando el bus. El bus no está llegando. 
 
    Tú tienes que llegar a tiempo.
 
-6. He does not have to bring flowers.
+6. He does not have to pay.
 
-   Él no tiene que llevar flores.
+   Él no tiene que pagar.
 
 7. I do not have my wallet.
 
