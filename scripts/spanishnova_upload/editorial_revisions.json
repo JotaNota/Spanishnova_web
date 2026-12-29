@@ -176,7 +176,10 @@
     "wp_post_id": 8806,
     "wp_slug": "numbers",
     "previous_text_sha256": "80d96f9212cfc7702eb2e3c830f30b3e1b4d9bd7ca6a70f7efc4b930f0d76f19",
-    "html": "docs/content-system/generated/html/vocabulary/numbers.html"
+    "html": "docs/content-system/generated/html/vocabulary/numbers.html",
+    "previous_text_sha256_alternates": [
+      "f65f6df5dd88f1e9f433a0e7cab90048587038ef8d19fb691a3fb89accccc37a"
+    ]
   },
   "personal-belongings": {
     "cpt": "vocabulary",
@@ -215,5 +218,22 @@
     "wp_slug": "demonstratives-possessives",
     "previous_text_sha256": "69fa1d3df815f15333b91cf50dd08ff224d018f3f6bea8f079779473f139887b",
     "html": "docs/content-system/generated/html/practice/demonstratives-possessives.html"
+  },
+  "meses-y-dias-de-la-semana": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8708,
+    "wp_slug": "meses-dias",
+    "previous_text_sha256": "2650fee528c152ee38e32034427b0ea712a9e08b027991363a9b03f4bee24654",
+    "previous_text_sha256_alternates": [
+      "a6453a82e6bcfe10a405a61b9f503f4b2e4f0ecf21a3d1826570838a673a8dfa"
+    ],
+    "html": "docs/content-system/generated/html/vocabulary/meses-y-dias-de-la-semana.html"
+  },
+  "time-and-dates": {
+    "cpt": "grammar",
+    "wp_post_id": 8824,
+    "wp_slug": "time-and-dates",
+    "previous_text_sha256": "75f92d855ef33ba2703c3485787946943f083c2a6edc29e4eb2d6089bde9861f",
+    "html": "docs/content-system/generated/html/grammar/time-and-dates.html"
   }
 }

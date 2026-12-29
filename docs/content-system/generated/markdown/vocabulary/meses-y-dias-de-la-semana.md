@@ -52,11 +52,11 @@ Days and months are written in lowercase. To say a date: **el + number + de + mo
 - **Mañana es martes.** – Tomorrow is Tuesday.
 - **El miércoles estudio español.** – On Wednesday I study Spanish.
 - **El jueves trabajo.** – On Thursday I work.
-- **El viernes voy al parque.** – On Friday I go to the park.
-- **El sábado descanso.** – On Saturday I rest.
-- **El domingo estoy en casa.** – On Sunday I am at home.
+- **La fiesta es el viernes.** – The party is on Friday.
+- **El concierto es el sábado.** – The concert is on Saturday.
+- **El partido es el domingo.** – The game is on Sunday.
 - **Mi cumpleaños es en abril.** – My birthday is in April.
-- **Estamos en noviembre.** – It is November.
+- **La reunión es en noviembre.** – The meeting is in November.
 - **¿Qué día es hoy?** – What day is today?
 - **¿Cuándo es Navidad?** – When is Christmas?
 - **Hoy es martes.** – Today is Tuesday.

@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: A1 has ten units. New unit "Numbers and time" closes module 1: Numbers (no verbs), Months and days (only verbs taught by then) and Time and dates, which now teaches the parts of the day.
 - 2026-12-29: Possessive adjectives uses ser for class times; the practice "Demonstratives and possessives" adds Choose and Complete, in two columns.
 - 2026-12-29: "Family and duties" now goes possessive adjectives, the new lesson "Possession with de" (`posesion-con-de`, created by `apply_lesson_revision.py`), then Family, whose exercises use both.
 - 2026-12-29: Tener opens "Family and duties" (route). Numbers shows 0 to 100 in a compact grid (`sn-number-grid`) and teaches uno, un, una step by step; Personal belongings uses articles in both languages and tener.

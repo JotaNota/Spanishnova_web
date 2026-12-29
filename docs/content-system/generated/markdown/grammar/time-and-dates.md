@@ -27,6 +27,26 @@ Ask ¿Qué hora es? for the current time. Use a la una or a las + hour to say wh
 - Hoy es el cinco de mayo. -> Today is May fifth.
 - Mi cumpleaños es el primero de junio. -> My birthday is June first.
 
+## Partes del día – Parts of the day
+
+| Español | English |
+| --- | --- |
+| **La mañana** | The morning |
+| **El mediodía** | Noon |
+| **La tarde** | The afternoon |
+| **La noche** | The evening / The night |
+| **La medianoche** | Midnight |
+
+| Español | English |
+| --- | --- |
+| **Son las ocho de la mañana.** | It is eight in the morning. |
+| **Son las tres de la tarde.** | It is three in the afternoon. |
+| **Son las nueve de la noche.** | It is nine at night. |
+| **La clase es en la mañana.** | The class is in the morning. |
+| **La fiesta es en la noche.** | The party is at night. |
+
+With an hour, use **de**: las ocho **de** la mañana. Without an hour, use **en**: **en** la mañana.
+
 ## Oraciones.
 
 ### Afirmativas
@@ -92,6 +112,20 @@ Ask ¿Qué hora es? for the current time. Use a la una or a las + hour to say wh
    - c) de
 
    Hoy es el seis de abril.
+
+7. Son las diez ___ la mañana.
+   - a) de
+   - b) en
+   - c) a
+
+   Son las diez de la mañana.
+
+8. La clase es ___ la tarde.
+   - a) son
+   - b) en
+   - c) las
+
+   La clase es en la tarde.
 
 ### Completar
 

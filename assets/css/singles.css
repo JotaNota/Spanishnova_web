@@ -184,6 +184,8 @@ body.single-conversations {
   margin-top: 3px;
   color: var(--sn-muted);
 }
+/* In a table, a translation is a normal cell. */
+.sn-grammar-page .sn-post-content td.translation { display: table-cell; margin: 0; }
 
 .sn-grammar-page .sn-post-content details {
   margin: 16px 0 18px;

@@ -31,7 +31,7 @@ class A1ModuleSequence(unittest.TestCase):
     def test_units(self):
         with (ROOT / "docs/content-system/route-plan/route-inventory.csv").open(encoding="utf-8-sig", newline="") as handle:
             units = [r["Unidad"] for r in csv.DictReader(handle) if r["Nivel"].startswith("A1") and r["Tipo"] == "Unidad"]
-        self.assertEqual(units, ["Introductions", "Describing people", "Where and how", "Around me", "My family",
+        self.assertEqual(units, ["Introductions", "Describing people", "Numbers and time", "Where and how", "Around me", "My family",
                                  "My duties", "Likes", "Abilities", "Going places"])
 
     def test_related_grammar_shares_a_module(self):
@@ -46,9 +46,13 @@ class A1ModuleSequence(unittest.TestCase):
         slugs = [r["Slug"] for r in lessons()]
         self.assertEqual(slugs.index("a1-vocabulary-furniture-and-household-objects"), slugs.index("hay") + 1)
 
+    def test_numbers_days_and_time_close_module_one(self):
+        slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "1"]
+        self.assertEqual(slugs[-3:], ["numbers", "meses-dias", "time-and-dates"])
+
     def test_tener_opens_family_and_duties(self):
         slugs = [r["Slug"] for r in lessons() if r["Nivel"].startswith("A1") and r["Módulo"] == "3"]
-        self.assertEqual(slugs[:6], ["tener-presente", "numbers", "a1-vocabulary-personal-belongings",
+        self.assertEqual(slugs[:5], ["tener-presente", "a1-vocabulary-personal-belongings",
                                      "adjetivos-posesivos", "posesion-con-de", "familia-family"])
 
     def test_progressive_is_taught_in_a2_before_the_contrast(self):

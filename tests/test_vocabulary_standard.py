@@ -58,7 +58,13 @@ class VocabularyStandardTests(unittest.TestCase):
         self.assertEqual(html.count('class="sn-number-grid"'), 2)
         self.assertIn("sn-number-grid", (ROOT / "assets/js/vocabulary-lesson.js").read_text(encoding="utf-8"))
         self.assertLess(html.index("Uno, dos, tres"), html.index("Un libro"))
-        self.assertNotIn("¿Cuántas sillas hay?", html)
+        self.assertNotRegex(html, r"(?i)\b(tengo|tienes|tiene|hay|es|son)\b")
+
+    def test_time_unit_only_uses_ser_and_teaches_parts_of_the_day(self):
+        folder = ROOT / "docs/content-system/generated/html"
+        months = (folder / "vocabulary/meses-y-dias-de-la-semana.html").read_text(encoding="utf-8")
+        self.assertNotRegex(months, r"\b(voy|descanso|estoy|Estamos)\b")
+        self.assertIn("Partes del día – Parts of the day", (folder / "grammar/time-and-dates.html").read_text(encoding="utf-8"))
 
     def test_personal_belongings_use_tener_and_no_untaught_verbs(self):
         html = self.lessons["personal-belongings"]

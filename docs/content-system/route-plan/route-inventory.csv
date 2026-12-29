@@ -11,6 +11,10 @@ route-333,067,A1 · Starter,1,Identity,,Lección,Professions,Vocabulary,professi
 route-605,193,A1 · Starter,1,Identity,,Lección,countries and nationalities,Vocabulary,nationalities,Existe
 route-098,80,A1 · Starter,1,Identity,,Lección,"Question words: qué, quién, cuándo, dónde",Grammar,pronombres-interrogativos,Existe
 route-007,practice-verb-ser,A1 · Starter,1,Identity,,Lección,Describe people,Practice,practice-verb-ser,Existe
+route-609,,A1 · Starter,1,Identity,Numbers and time,Unidad,,,,Agrupador
+route-601,192,A1 · Starter,1,Identity,,Lección,Numbers,Vocabulary,numbers,Existe
+route-100,061,A1 · Starter,1,Identity,,Lección,meses days of the week (con fechas especiales para recordar mejor),Vocabulary,meses-dias,Existe
+route-382,88,A1 · Starter,1,Identity,,Lección,Time and dates with SER,Grammar,time-and-dates,Existe
 route-335,,A1 · Starter,2,Places and objects,Where and how,Unidad,,,,Agrupador
 route-607,191,A1 · Starter,2,Places and objects,,Lección,Places,Vocabulary,places,Existe
 route-010,3,A1 · Starter,2,Places and objects,,Lección,ESTAR,Grammar,estar-presente,Existe
@@ -23,7 +27,6 @@ route-028,5,A1 · Starter,2,Places and objects,,Lección,Hay - No hay,Grammar,ha
 route-357,062,A1 · Starter,2,Places and objects,,Lección,"Rooms, furniture and household objects",Vocabulary,a1-vocabulary-furniture-and-household-objects,Existe
 route-349,,A1 · Starter,3,Family and duties,My family,Unidad,,,,Agrupador
 route-021,7,A1 · Starter,3,Family and duties,,Lección,TENER — Possession and description,Grammar,tener-presente,Existe
-route-601,192,A1 · Starter,3,Family and duties,,Lección,Numbers,Vocabulary,numbers,Existe
 route-346,125,A1 · Starter,3,Family and duties,,Lección,Personal belongings,Vocabulary,a1-vocabulary-personal-belongings,Existe
 route-023,86,A1 · Starter,3,Family and duties,,Lección,"Adjetivos posesivos: mi, tu, su",Grammar,adjetivos-posesivos,Existe
 route-608,140,A1 · Starter,3,Family and duties,,Lección,Possession with DE,Grammar,posesion-con-de,Existe
@@ -49,8 +52,6 @@ route-372,,A1 · Starter,5,Plans and places,Going places,Unidad,,,,Agrupador
 route-602,070,A1 · Starter,5,Plans and places,,Lección,Directions and locations - Places in the city (question donde),Vocabulary,directions-and-locations,Existe
 route-049,96,A1 · Starter,5,Plans and places,,Lección,IR + lugar,Grammar,ir-lugar,Existe
 route-376,071,A1 · Starter,5,Plans and places,,Lección,Transportation,Vocabulary,a1-vocabulary-transportation,Existe
-route-100,061,A1 · Starter,5,Plans and places,,Lección,meses days of the week (con fechas especiales para recordar mejor),Vocabulary,meses-dias,Existe
-route-382,88,A1 · Starter,5,Plans and places,,Lección,Time and dates with SER,Grammar,time-and-dates,Existe
 route-053,11,A1 · Starter,5,Plans and places,,Lección,IR A + infinitive,Grammar,ir-presente,Existe
 route-383,,A2 · Beginner,1,Daily actions,Every day,Unidad,,,,Agrupador
 route-384,129,A2 · Beginner,1,Daily actions,,Lección,Work schedules and activities,Vocabulary,a2-vocabulary-work-schedules-and-activities,Existe

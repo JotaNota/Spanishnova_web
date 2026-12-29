@@ -1,6 +1,6 @@
 # Numbers
 
-Use numbers with “tener” to count objects and give an age.
+Learn the numbers from 0 to 100 and count people and objects.
 
 ## Vocabulario – Vocabulary
 
@@ -58,9 +58,9 @@ From 31 to 99: the tens + **y** + the number. Treinta **y** uno, cuarenta **y** 
 
 - **Uno, dos, tres** – One, two, three
 - **Un libro** – One book
+- **Un estudiante** – One student
 - **Una mochila** – One backpack
-- **Yo tengo un libro.** – I have one book.
-- **Yo tengo una mochila.** – I have one backpack.
+- **Una casa** – One house
 
 Use **uno** to count, **un** before a masculine noun and **una** before a feminine noun.
 
@@ -72,118 +72,113 @@ Use **uno** to count, **un** before a masculine noun and **una** before a femini
 - **Treinta y un libros** – Thirty-one books
 - **Treinta y una mochilas** – Thirty-one backpacks
 
-## Frases comunes – Common phrases
+## Contar – Counting
 
-- **Yo tengo dos libros.** – I have two books.
-- **Hay tres sillas.** – There are three chairs.
-- **Yo tengo veintidós años.** – I am twenty-two years old.
-- **Ella tiene treinta y un años.** – She is thirty-one years old.
-- **Hay cuarenta y cinco estudiantes.** – There are forty-five students.
-- **¿Cuántos libros tienes?** – How many books do you have?
+- **Dos mochilas** – Two backpacks
+- **Tres casas** – Three houses
+- **Cuatro estudiantes** – Four students
+- **Diez libros** – Ten books
+- **Quince sillas** – Fifteen chairs
+- **Veintidós profesores** – Twenty-two teachers
+- **Cuarenta y cinco mesas** – Forty-five tables
+- **Cien amigos** – One hundred friends
 
 ## Ejercicios – Exercises
 
 ### Elegir – Choose
 
-1. Yo tengo ___ mochila.
-   - a) un
-   - b) una
-   - c) uno
+1. ___ mochila
+   - a) Un
+   - b) Una
+   - c) Uno
 
-   Yo tengo una mochila.
+   Una mochila
 
-2. Ella tiene ___ libro.
-   - a) un
-   - b) uno
-   - c) una
+2. ___ libro
+   - a) Un
+   - b) Uno
+   - c) Una
 
-   Ella tiene un libro.
+   Un libro
 
-3. Diez, once, ___, trece.
+3. Diez, once, ___, trece
    - a) dos
    - b) veinte
    - c) doce
 
-   Diez, once, doce, trece.
+   Diez, once, doce, trece
 
-4. Yo tengo ___ años.
-   - a) veintiuno
-   - b) veintiún
-   - c) veintiuna
+4. ___ libros (21)
+   - a) Veintiuno
+   - b) Veintiún
+   - c) Veintiuna
 
-   Yo tengo veintiún años.
+   Veintiún libros (21)
 
-5. Treinta ___ cinco.
+5. Treinta ___ cinco
    - a) y
    - b) un
    - c) de
 
-   Treinta y cinco.
+   Treinta y cinco
 
-6. Hay treinta y ___ sillas.
+6. Treinta y ___ sillas (31)
    - a) uno
    - b) un
    - c) una
 
-   Hay treinta y una sillas.
+   Treinta y una sillas (31)
 
-7. Veinte, treinta, ___, cincuenta.
+7. Veinte, treinta, ___, cincuenta
    - a) catorce
    - b) cuarenta
    - c) cuatro
 
-   Veinte, treinta, cuarenta, cincuenta.
+   Veinte, treinta, cuarenta, cincuenta
 
-8. Él tiene dos ___.
-   - a) teléfonos
-   - b) teléfono
-   - c) un teléfono
+8. Dos ___
+   - a) casas
+   - b) casa
+   - c) una casa
 
-   Él tiene dos teléfonos.
+   Dos casas
 
 ### Traducir – Translate
 
-1. eighteen
+1. Eighteen
 
-   dieciocho
+   Dieciocho
 
-2. twenty-three
+2. Twenty-three
 
-   veintitrés
+   Veintitrés
 
-3. forty-five
+3. Sixty-eight
 
-   cuarenta y cinco
+   Sesenta y ocho
 
-4. one hundred
+4. One hundred
 
-   cien
+   Cien
 
-5. I have one backpack.
+5. One backpack
 
-   Yo tengo una mochila.
+   Una mochila
 
-6. I have two books.
+6. Two books
 
-   Yo tengo dos libros.
+   Dos libros
 
-7. I am twenty-two years old.
+7. Three houses
 
-   Yo tengo veintidós años.
+   Tres casas
 
-8. How many books do you have?
+8. Thirty-one students
 
-   ¿Cuántos libros tienes?
+   Treinta y un estudiantes
 
 ### Ahora tú – Your turn
 
 - **Números:** Say 12, 16, 23, 37 and 89 in Spanish.
-- **Objetos:** Say how many books, chairs and backpacks you have.
-- **Edad:** Give three imaginary ages in Spanish.
-
-## Preguntas – Questions
-
-1. ¿Cuántos años tienes?
-2. ¿Cuántos libros tienes?
-3. ¿Tienes uno o dos teléfonos?
-4. ¿Cuántas mochilas tienes?
+- **Objetos:** Count the books, chairs and backpacks near you.
+- **Decenas:** Count from 10 to 100 by tens.
