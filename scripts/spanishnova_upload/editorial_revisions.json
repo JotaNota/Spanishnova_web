@@ -184,5 +184,22 @@
     "wp_slug": "a1-vocabulary-personal-belongings",
     "previous_text_sha256": "e792aa88eddd9f6c13ef472da0c3a379e5f16c5dff7c58e62e342ef4351be726",
     "html": "docs/content-system/generated/html/vocabulary/personal-belongings.html"
+  },
+  "family": {
+    "cpt": "vocabulary",
+    "wp_post_id": 8663,
+    "wp_slug": "familia-family",
+    "previous_text_sha256": "b5885449c6f927028d8d0552ca6ebd87fbdd68095758409d6e546173d6b83894",
+    "html": "docs/content-system/generated/html/vocabulary/family.html"
+  },
+  "posesion-con-de": {
+    "cpt": "grammar",
+    "wp_slug": "posesion-con-de",
+    "html": "docs/content-system/generated/html/grammar/posesion-con-de.html",
+    "create": {
+      "title": "🧩 Possession with de: El libro de Ana",
+      "level": "starter",
+      "grammar_term": "prepositions"
+    }
   }
 }

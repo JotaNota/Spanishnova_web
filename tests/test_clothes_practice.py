@@ -21,7 +21,7 @@ function wp_slash($v) { return $v; } function is_wp_error($v) { return false; }
 function get_post($id) { global $posts; return isset($posts[$id]) ? (object) $posts[$id] : null; }
 function get_posts($q) { global $posts; return array_values(array_map(fn($p) => (object) $p, array_filter($posts,
     fn($p) => $p['post_type'] === $q['post_type'] && $p['post_name'] === $q['name']))); }
-function get_term_by($f, $v, $t) { return $v === 'beginner' ? (object) ['term_id' => 5] : false; }
+function get_term_by($f, $v, $t) { $ids = ['starter' => 4, 'beginner' => 5, 'prepositions' => 6]; return isset($ids[$v]) ? (object) ['term_id' => $ids[$v]] : false; }
 function wp_upload_bits($n, $d, $b) { global $log; $log[] = $n . ':' . strlen($b); return ['file' => '/up/2026/12/' . $n, 'error' => false]; }
 function wp_check_filetype($f) { return ['type' => 'image/jpeg']; } function wp_delete_file($f) {}
 function wp_insert_attachment(...$a) { return 70; } function wp_delete_attachment($i, $f) { global $log; $log[] = 'undo image'; }
@@ -89,6 +89,18 @@ class ClothesPracticeTests(unittest.TestCase):
 
             again = run(first["posts"], first["thumbs"])
             self.assertEqual((again.get("action"), again["log"]), ("already-correct", []))
+
+            revisions = json.loads((UPLOAD / "editorial_revisions.json").read_text(encoding="utf-8"))
+            clothes = dict(revision)
+            revision.clear()
+            revision.update(revisions["posesion-con-de"], base_slug="posesion-con-de",
+                            content=(ROOT / revisions["posesion-con-de"]["html"]).read_text(encoding="utf-8"))
+            grammar = run()
+            self.assertEqual((grammar.get("action"), grammar["thumbs"], grammar["log"]),
+                             ("created", [], ["level_tax:4", "grammar_tax:6"]))
+            self.assertEqual(run(grammar["posts"]).get("action"), "already-correct")
+            revision.clear()
+            revision.update(clothes)
 
             failed = run(fail=True)
             self.assertEqual((failed.get("error"), failed["posts"]), ("Stopped.", []))

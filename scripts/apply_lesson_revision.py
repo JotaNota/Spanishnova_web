@@ -18,7 +18,7 @@ def main():
     revision["base_slug"] = args.slug
     if "html" in revision:
         revision["content"] = (ROOT / revision.pop("html")).read_text(encoding="utf-8")
-    if "create" in revision:
+    if "image" in revision.get("create", {}):
         image = (ROOT / revision["create"]["image"]).read_bytes()
         revision["create"] = {**revision["create"], "image_data": base64.b64encode(image).decode("ascii")}
     command, site_root, domain, port = local_runtime()

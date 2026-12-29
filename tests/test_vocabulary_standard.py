@@ -6,7 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REVISED = ["greetings-and-introductions", "colors", "professions", "countries-and-nationalities", "feelings",
-           "classroom-objects", "furniture-and-household-objects", "numbers", "personal-belongings"]
+           "classroom-objects", "furniture-and-household-objects", "numbers", "personal-belongings",
+           "family"]
 
 
 class VocabularyStandardTests(unittest.TestCase):
@@ -67,6 +68,12 @@ class VocabularyStandardTests(unittest.TestCase):
             self.assertRegex(spanish, r"^(El|La|Los|Las) ")
             self.assertRegex(english, r"^The ")
         self.assertNotRegex(html, r"(?i)\b(mío|usas|llevas|necesito|encuentro|auriculares|peine)\b")
+
+    def test_family_follows_possession_and_keeps_out_sensitive_questions(self):
+        html = self.lessons["family"]
+        self.assertIn("La mamá de tu mamá es tu abuela.", html)
+        self.assertIn("Answer hypothetically", html)
+        self.assertNotRegex(html, r"Objetivo|Clasifica|Diálogos|¿Quién es tu madre|¿Quién es la pareja")
 
 
 if __name__ == "__main__":
