@@ -1,5 +1,5 @@
-/* Conversations as a script, for every lesson with .sn-conversation-dialogue:
-   voice per line, translations that can be hidden and "play one of the speakers".
+/* Conversations as a phone chat in one column, for every lesson with .sn-conversation-dialogue:
+   voice per line, translation under each line and "play one of the speakers".
    Lesson markup: <p><strong>Eva:</strong> Spanish line. <em>English line.</em></p> (the <em> is optional). */
 (function () {
   var speech = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null;
@@ -32,17 +32,13 @@
     var voiced = speech && !box.classList.contains('sn-chat-silent');
     var speakers = [];
     var lines = [];
-    var stories = [];
     box.querySelectorAll('p').forEach(function (paragraph) {
       var name = paragraph.firstElementChild;
       var translation = paragraph.querySelector('em:last-child');
       if (!name || name.tagName !== 'STRONG' || !/:\s*$/.test(name.textContent)) {
-        // A paragraph without a speaker tells the story; its English follows the same button.
+        // A paragraph without a speaker tells the story; its English goes underneath.
         paragraph.classList.add('sn-chat-story');
-        if (translation) {
-          translation.className = 'sn-chat-translation';
-          stories.push(translation);
-        }
+        if (translation) translation.className = 'sn-chat-translation';
         return;
       }
       var line = { box: paragraph, speaker: name.textContent.replace(/:\s*$/, '').trim(), open: true };
@@ -57,15 +53,18 @@
       var index = speakers.indexOf(line.speaker);
 
       paragraph.className = 'sn-chat-line sn-chat-line--' + (index % 4);
-      paragraph.appendChild(element('strong', 'sn-chat-name', line.speaker));
+      var avatar = element('span', 'sn-chat-avatar', line.speaker.charAt(0));
+      avatar.setAttribute('aria-hidden', 'true');
+      paragraph.appendChild(avatar);
       var bubble = element('span', 'sn-chat-bubble');
+      bubble.appendChild(element('strong', 'sn-chat-name', line.speaker));
       bubble.appendChild(line.text);
       if (translation) {
         line.translation = element('span', 'sn-chat-translation', translation.textContent.trim());
         line.translation.lang = 'en';
         bubble.appendChild(line.translation);
       }
-      line.reveal = element('button', 'sn-chat-reveal', 'Tu turno: ver – Your turn: show');
+      line.reveal = element('button', 'sn-chat-reveal', 'Ver mi línea – Show my line');
       line.reveal.addEventListener('click', function () {
         line.open = true;
         draw();
@@ -83,44 +82,40 @@
     });
     if (!lines.length) return;
     box.classList.add('sn-chat');
-    // One column for the names, as wide as the longest one.
-    box.style.setProperty('--chat-names', Math.min(12, Math.max.apply(null, speakers.map(function (name) { return name.length; }))) + 1 + 'ch');
-
+    // Role practice in steps: open it, choose who you are, read what to do.
     var bar = element('div', 'sn-chat-bar');
     var role = '';
-    var translated = true;
     var practising = false;
     var hasTranslations = lines.some(function (line) { return line.translation; });
-    var toggle = element('button', 'sn-chat-option');
-    if (hasTranslations) {
-      toggle.addEventListener('click', function () { translated = !translated; draw(); });
-      bar.appendChild(toggle);
-    }
-
-    // One button opens the role practice; the names appear only then.
-    var practice = element('button', 'sn-chat-option');
-    var roles = element('div', 'sn-chat-roles');
-    roles.setAttribute('role', 'group');
-    roles.setAttribute('aria-label', 'Elige tu papel – Choose your role');
+    var start = element('button', 'sn-chat-start', '🎭 Practicar la conversación – Practice the conversation');
+    var panel = element('div', 'sn-chat-panel');
+    panel.setAttribute('role', 'group');
+    panel.setAttribute('aria-label', 'Elige quién eres – Choose who you are');
+    var question = element('strong', 'sn-chat-question', '¿Quién quieres ser? – Who do you want to be?');
+    question.tabIndex = -1;
+    panel.appendChild(question);
     function play(speaker) {
       role = speaker;
       lines.forEach(function (line) { line.open = line.speaker !== role; });
       draw();
     }
-    practice.addEventListener('click', function () {
-      practising = !practising;
-      play('');
-    });
+    start.addEventListener('click', function () { practising = true; play(''); question.focus(); });
     var buttons = speakers.map(function (speaker) {
       var button = element('button', 'sn-chat-option', speaker);
       button.addEventListener('click', function () { play(speaker); });
       button.speaker = speaker;
-      roles.appendChild(button);
+      panel.appendChild(button);
       return button;
     });
+    var help = element('p', 'sn-chat-help');
+    help.setAttribute('aria-live', 'polite');
+    panel.appendChild(help);
+    var exit = element('button', 'sn-chat-exit', 'Salir de la práctica – Exit practice');
+    exit.addEventListener('click', function () { practising = false; play(''); start.focus(); });
+    panel.appendChild(exit);
     if (speakers.length > 1) {
-      bar.appendChild(practice);
-      bar.appendChild(roles);
+      bar.appendChild(start);
+      bar.appendChild(panel);
     }
     if (bar.firstChild) {
       // The story that opens the conversation is read before the buttons.
@@ -130,26 +125,31 @@
     }
 
     function draw() {
-      toggle.textContent = translated ? 'Ocultar inglés – Hide English' : 'Ver en inglés – Show English';
-      practice.textContent = practising ? 'Leer todo – Read all' : 'Practicar un papel – Play a role';
-      practice.setAttribute('aria-expanded', String(practising));
-      roles.hidden = !practising;
+      start.hidden = practising;
+      panel.hidden = !practising;
+      help.hidden = !role;
+      help.textContent = 'You are ' + role + '. ' + (hasTranslations ? 'Your lines are in English: say them in Spanish' : 'Your lines are hidden: say them in Spanish') + ', then tap “Ver mi línea” to check.';
       buttons.forEach(function (button) {
         button.setAttribute('aria-pressed', String(button.speaker === role));
       });
-      stories.forEach(function (translation) { translation.hidden = !translated; });
       lines.forEach(function (line) {
         line.text.hidden = !line.open;
         line.reveal.hidden = line.open;
         if (line.listen) line.listen.hidden = !line.open;
-        // In the reader's turn, the English is the clue.
-        if (line.translation) line.translation.hidden = line.open && !translated;
       });
     }
     draw();
   }
 
   document.querySelectorAll('.sn-conversation-dialogue').forEach(setUp);
+
+  // Headings: Spanish large, English smaller beside it.
+  document.querySelectorAll('.sn-conversation-section h2, .sn-conversation-section h3').forEach(function (heading) {
+    var parts = heading.textContent.split(' – ');
+    if (parts.length !== 2 || heading.children.length) return;
+    heading.textContent = parts[0];
+    heading.appendChild(element('span', 'sn-heading-english', ' – ' + parts[1]));
+  });
 
   // Words and phrases: "<strong>Spanish</strong> – English" becomes two lines, without the dash.
   document.querySelectorAll('.sn-conversation-vocab-list > li, #frases-utiles .sn-conversation-list > li').forEach(function (item) {

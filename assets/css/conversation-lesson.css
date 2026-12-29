@@ -4,8 +4,13 @@
 
 /* Space, not lines, separates the sections. */
 .sn-conversations-page .sn-post-content .sn-intro { margin-bottom: 30px; }
-.sn-conversations-page .sn-post-content .sn-conversation-section { margin-bottom: 44px; padding-top: 0; border-top: 0; }
+.sn-conversations-page .sn-post-content .sn-conversation-section { margin-bottom: 56px; padding-top: 0; border-top: 0; }
 .sn-conversations-page .sn-post-content .sn-conversation-section > h2:first-child { margin-top: 0 !important; padding-top: 0 !important; border-top: 0 !important; }
+
+/* Hierarchy: large Spanish headings, the English beside them small and light. */
+.sn-conversations-page .sn-post-content .sn-conversation-section > h2:first-child { margin-bottom: 18px; font-size: 31px; }
+.sn-conversations-page .sn-post-content .sn-conversation-block h3 { font-size: 20px; }
+.sn-heading-english { color: var(--sn-muted); font-size: .68em; font-weight: 500; }
 
 /* Vocabulary and phrases: Spanish first and large, English small underneath. */
 .sn-conversations-page .sn-post-content .sn-conversation-vocab-list,
@@ -23,30 +28,35 @@
 .sn-conversations-page .sn-word-pair > strong { display: block; color: var(--sn-ink); font-size: 17px; font-weight: 700; line-height: 1.35; }
 .sn-conversations-page .sn-word-pair > .sn-word-english { display: block; margin-top: 3px; color: #665f59; font-size: 15px; font-style: normal; line-height: 1.45; }
 
-/* The conversation reads like a script: names in one column, lines in the next. */
+/* The conversation looks like a phone chat, with everybody on the same side: the eye only goes down. */
 .sn-chat { gap: 0; }
-.sn-chat h3 { margin: 26px 0 4px !important; color: var(--sn-muted); font-size: 15px !important; font-weight: 700; }
-.sn-chat .sn-chat-line { display: grid; grid-template-columns: var(--chat-names, 8ch) minmax(0, 1fr) auto; column-gap: 14px; align-items: start; max-width: none; margin: 14px 0 0; line-height: 1.5; }
-.sn-chat-line--0 { --chat-strong: #486d5d; }
-.sn-chat-line--1 { --chat-strong: #b94f21; }
-.sn-chat-line--2 { --chat-strong: #3f5f8a; }
-.sn-chat-line--3 { --chat-strong: #7a4f86; }
-.sn-chat .sn-chat-name { color: var(--chat-strong); font-size: 16px; font-weight: 800; overflow-wrap: anywhere; }
-.sn-chat-bubble { display: block; min-width: 0; font-size: 17px; overflow-wrap: anywhere; }
+.sn-chat h3 { margin: 28px 0 4px !important; font-size: 19px !important; font-weight: 800; }
+.sn-chat .sn-chat-line { display: flex; align-items: flex-start; gap: 11px; max-width: none; margin: 14px 0 0; line-height: 1.45; }
+.sn-chat-avatar { display: grid; flex: 0 0 40px; place-items: center; height: 40px; border-radius: 50%; background: var(--chat-strong); color: #fff; font-size: 17px; font-weight: 800; }
+.sn-chat-line--0 { --chat-strong: #486d5d; --chat-soft: #eaf3ee; }
+.sn-chat-line--1 { --chat-strong: #b94f21; --chat-soft: #fff0e6; }
+.sn-chat-line--2 { --chat-strong: #3f5f8a; --chat-soft: #eaf0f8; }
+.sn-chat-line--3 { --chat-strong: #7a4f86; --chat-soft: #f5edf7; }
+.sn-chat-bubble { display: block; min-width: 0; padding: 10px 17px 12px; border-radius: 4px 18px 18px 18px; background: var(--chat-soft); overflow-wrap: anywhere; }
 .sn-chat-bubble > * { display: block; }
 .sn-chat [hidden] { display: none !important; }
-.sn-chat-translation { display: block; margin-top: 1px; color: var(--sn-muted); font-size: 14.5px; }
-.sn-chat .sn-chat-translation { font-style: normal; }
-.sn-chat .sn-chat-story { max-width: none; margin: 26px 0 0; padding: 13px 18px; border-radius: 12px; background: #faf6f1; line-height: 1.6; }
+.sn-chat .sn-chat-name { color: var(--chat-strong); font-size: 14px; font-weight: 800; }
+.sn-chat-text { color: var(--sn-ink); font-size: 19px; font-weight: 600; }
+.sn-chat .sn-chat-translation { display: block; margin-top: 3px; color: #665f59; font-size: 15px; font-style: normal; font-weight: 400; }
+.sn-chat .sn-chat-story { max-width: none; margin: 28px 0 0; padding: 15px 19px; border-radius: 12px; background: #faf6f1; font-size: 17px; line-height: 1.55; }
 .sn-chat .sn-chat-story:first-child { margin-top: 0; }
-.sn-chat-reveal { min-height: 30px; padding: 2px 0; border: 0; background: none; color: var(--chat-strong); font: inherit; font-size: 14.5px; font-weight: 700; text-align: left; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
-.sn-chat-listen { width: 32px; height: 32px; padding: 0; border: 0; background: none; font-size: 15px; cursor: pointer; }
-.sn-chat-bar, .sn-chat-roles { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.sn-chat-bar { margin: 16px 0 0; }
+.sn-chat-reveal { margin-top: 8px; padding: 7px 14px; border: 0; border-radius: 99px; background: var(--chat-strong); color: #fff; font: inherit; font-size: 14px; font-weight: 700; text-align: left; cursor: pointer; }
+.sn-chat-listen { flex: 0 0 34px; height: 34px; padding: 0; border: 0; background: none; font-size: 16px; cursor: pointer; }
+.sn-chat-bar { margin: 18px 0 0; }
 .sn-chat-bar:first-child { margin-top: 0; }
-.sn-chat-roles { flex-basis: 100%; }
-.sn-chat-option { min-height: 34px; padding: 5px 13px; border: 1px solid var(--sn-border); border-radius: 99px; background: #fff; color: var(--sn-ink); font: inherit; font-size: 13.5px; font-weight: 650; cursor: pointer; }
-.sn-chat-option[aria-pressed="true"] { border-color: var(--sn-action); background: var(--sn-action); color: #fff; }
+.sn-chat-start { min-height: 44px; padding: 10px 20px; border: 0; border-radius: 99px; background: var(--sn-action); color: #fff; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.sn-chat-panel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 16px 18px; border-radius: 14px; background: #faf6f1; }
+.sn-chat-question { flex-basis: 100%; font-size: 17px; }
+.sn-chat-question:focus { outline: 0; }
+.sn-chat .sn-chat-help { flex-basis: 100%; margin: 0; font-size: 15px; line-height: 1.5; }
+.sn-chat-option { min-height: 40px; padding: 7px 18px; border: 1px solid var(--sn-action); border-radius: 99px; background: #fff; color: var(--sn-action); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.sn-chat-option[aria-pressed="true"] { background: var(--sn-action); color: #fff; }
+.sn-chat-exit { padding: 4px 0; border: 0; background: none; color: var(--sn-muted); font: inherit; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .sn-chat button:focus-visible { outline: 3px solid var(--sn-action); outline-offset: 2px; }
 
 /* Short exercises side by side. */
@@ -66,7 +76,8 @@
   .sn-conversations-page .sn-post-content .sn-conversation-vocab-list > li { overflow-wrap: anywhere; }
   .sn-conversations-page .sn-post-content #frases-utiles .sn-conversation-list,
   .sn-conversations-page .sn-post-content ol.sn-conversation-list:has(> li > details) { grid-template-columns: minmax(0, 1fr); }
-  .sn-chat .sn-chat-line { column-gap: 10px; }
-  .sn-chat-bubble { font-size: 16px; }
-  .sn-chat .sn-chat-name { font-size: 15px; }
+  .sn-conversations-page .sn-post-content .sn-conversation-section > h2:first-child { font-size: 27px; }
+  .sn-chat .sn-chat-line { gap: 8px; }
+  .sn-chat-avatar { flex-basis: 34px; height: 34px; font-size: 15px; }
+  .sn-chat-text { font-size: 18px; }
 }
