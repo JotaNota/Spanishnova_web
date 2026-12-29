@@ -58,8 +58,8 @@
       "body": "Nuestro agrees with the noun in both gender and number.",
       "examples": [
         {
-          "spanish": "Nuestra clase empieza ahora.",
-          "english": "Our class starts now."
+          "spanish": "Nuestra clase es en la noche.",
+          "english": "Our class is at night."
         },
         {
           "spanish": "Nuestros profesores trabajan aquí.",
@@ -195,8 +195,8 @@
         "english": "Are his, her, your formal, or their questions good?"
       },
       {
-        "spanish": "¿Nuestra clase empieza ahora?",
-        "english": "Does our class start now?"
+        "spanish": "¿Nuestra clase es en la noche?",
+        "english": "Is our class at night?"
       },
       {
         "spanish": "¿Nuestros libros están aquí?",
@@ -339,8 +339,8 @@
         "answer": "Mis hermanas viven en Madrid."
       },
       {
-        "prompt": "Nosotras tenemos varias clases. ___ clases empiezan temprano.",
-        "answer": "Nuestras clases empiezan temprano."
+        "prompt": "Nosotras tenemos dos clases. ___ clases son en la noche.",
+        "answer": "Nuestras clases son en la noche."
       },
       {
         "prompt": "¿Usted tiene una oficina? ¿Dónde está ___ oficina?",
@@ -412,7 +412,7 @@
       "Nuestros estudiantes son amables.",
       "Tu mochila es roja.",
       "Mis hermanas viven en Madrid.",
-      "Nuestras clases empiezan temprano.",
+      "Nuestras clases son en la noche.",
       "¿Usted tiene una oficina? ¿Dónde está su oficina?"
     ],
     "translate": [

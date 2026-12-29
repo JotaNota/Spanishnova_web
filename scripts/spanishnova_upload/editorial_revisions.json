@@ -201,5 +201,19 @@
       "level": "starter",
       "grammar_term": "prepositions"
     }
+  },
+  "adjetivos-posesivos": {
+    "cpt": "grammar",
+    "wp_post_id": 7344,
+    "wp_slug": "adjetivos-posesivos",
+    "previous_text_sha256": "8d243d3931660357f283f519fcb1cbf1fe341eb24bab026ee95658a0ae8671b4",
+    "html": "docs/content-system/generated/html/grammar/adjetivos-posesivos.html"
+  },
+  "demonstratives-possessives": {
+    "cpt": "practice",
+    "wp_post_id": 8822,
+    "wp_slug": "demonstratives-possessives",
+    "previous_text_sha256": "69fa1d3df815f15333b91cf50dd08ff224d018f3f6bea8f079779473f139887b",
+    "html": "docs/content-system/generated/html/practice/demonstratives-possessives.html"
   }
 }

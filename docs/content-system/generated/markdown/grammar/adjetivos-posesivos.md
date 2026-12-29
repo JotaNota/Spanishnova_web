@@ -34,7 +34,7 @@ Place mi, tu, su, and nuestro before the noun. The singular and plural forms des
 
 Nuestro agrees with the noun in both gender and number.
 
-- Nuestra clase empieza ahora. -> Our class starts now.
+- Nuestra clase es en la noche. -> Our class is at night.
 - Nuestros profesores trabajan aquí. -> Our teachers work here.
 
 | Pronombre | Adjetivo posesivo | Singular | Plural |
@@ -75,7 +75,7 @@ Nuestro agrees with the noun in both gender and number.
 - ¿Son tus amigos? -> Are they your friends?
 - ¿Su pregunta es importante? -> Is his, her, your formal, or their question important?
 - ¿Sus preguntas son buenas? -> Are his, her, your formal, or their questions good?
-- ¿Nuestra clase empieza ahora? -> Does our class start now?
+- ¿Nuestra clase es en la noche? -> Is our class at night?
 - ¿Nuestros libros están aquí? -> Are our books here?
 - ¿Dónde están mis llaves? -> Where are my keys?
 - ¿Dónde está su oficina? -> Where is his, her, your formal, or their office?
@@ -188,9 +188,9 @@ Nuestro agrees with the noun in both gender and number.
 
    Mis hermanas viven en Madrid.
 
-9. Nosotras tenemos varias clases. ___ clases empiezan temprano.
+9. Nosotras tenemos dos clases. ___ clases son en la noche.
 
-   Nuestras clases empiezan temprano.
+   Nuestras clases son en la noche.
 
 10. ¿Usted tiene una oficina? ¿Dónde está ___ oficina?
 

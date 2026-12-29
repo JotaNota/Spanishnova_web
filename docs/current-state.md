@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2026-12-29: Possessive adjectives uses ser for class times; the practice "Demonstratives and possessives" adds Choose and Complete, in two columns.
 - 2026-12-29: "Family and duties" now goes possessive adjectives, the new lesson "Possession with de" (`posesion-con-de`, created by `apply_lesson_revision.py`), then Family, whose exercises use both.
 - 2026-12-29: Tener opens "Family and duties" (route). Numbers shows 0 to 100 in a compact grid (`sn-number-grid`) and teaches uno, un, una step by step; Personal belongings uses articles in both languages and tener.
 - 2026-12-29: New A1 practice "Hay: The laundry room" (`hay-lavanderia`) with an interactive picture; not in the route yet.
