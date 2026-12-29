@@ -43,6 +43,9 @@
 .sn-chat-bubble > [hidden], .sn-chat-line > [hidden], .sn-chat-option[hidden] { display: none; }
 .sn-chat .sn-chat-name { color: var(--chat-strong); font-size: 13px; font-weight: 800; }
 .sn-chat-translation { margin-top: 3px; color: var(--sn-muted); font-size: 14.5px; font-style: italic; }
+.sn-chat .sn-chat-story { justify-self: stretch; max-width: none; margin: 18px 0 4px; padding: 13px 18px; border-radius: 12px; background: #faf6f1; line-height: 1.6; }
+.sn-chat-story .sn-chat-translation { display: block; }
+.sn-chat-story [hidden] { display: none; }
 .sn-chat-reveal { margin-top: 5px; padding: 8px 12px; border: 1px dashed var(--chat-strong); border-radius: 9px; background: #fff; color: var(--chat-strong); font: inherit; font-size: 14px; font-weight: 700; text-align: left; cursor: pointer; }
 .sn-chat-listen { flex: 0 0 36px; height: 36px; padding: 0; border: 1px solid var(--sn-border); border-radius: 50%; background: #fff; font-size: 15px; cursor: pointer; }
 .sn-chat-bar { display: grid; gap: 12px; margin-bottom: 6px; padding: 14px 16px; border: 1px solid var(--sn-border); border-radius: 12px; background: #fff; }

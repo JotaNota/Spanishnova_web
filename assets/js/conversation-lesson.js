@@ -31,10 +31,24 @@
   function setUp(box) {
     var speakers = [];
     var lines = [];
-    box.querySelectorAll('p').forEach(function (paragraph) {
+    var stories = [];
+    var opener = ''; // Whoever opens a scene is on the left; the others answer on the right.
+    box.querySelectorAll('p, h3').forEach(function (paragraph) {
+      if (paragraph.tagName === 'H3') {
+        opener = '';
+        return;
+      }
       var name = paragraph.firstElementChild;
-      if (!name || name.tagName !== 'STRONG' || !/:\s*$/.test(name.textContent)) return;
       var translation = paragraph.querySelector('em:last-child');
+      if (!name || name.tagName !== 'STRONG' || !/:\s*$/.test(name.textContent)) {
+        // A paragraph without a speaker tells the story; its English follows the same button.
+        paragraph.classList.add('sn-chat-story');
+        if (translation) {
+          translation.className = 'sn-chat-translation';
+          stories.push(translation);
+        }
+        return;
+      }
       var line = { box: paragraph, speaker: name.textContent.replace(/:\s*$/, '').trim(), open: true };
       name.remove();
       if (translation) translation.remove();
@@ -45,8 +59,9 @@
       line.spanish = line.text.textContent.trim();
       if (speakers.indexOf(line.speaker) < 0) speakers.push(line.speaker);
       var index = speakers.indexOf(line.speaker);
+      opener = opener || line.speaker;
 
-      paragraph.className = 'sn-chat-line sn-chat-line--' + (index % 4) + (index ? ' is-reply' : '');
+      paragraph.className = 'sn-chat-line sn-chat-line--' + (index % 4) + (line.speaker !== opener ? ' is-reply' : '');
       var avatar = element('span', 'sn-chat-avatar', line.speaker.charAt(0));
       avatar.setAttribute('aria-hidden', 'true');
       var bubble = element('span', 'sn-chat-bubble');
@@ -112,6 +127,7 @@
         button.setAttribute('aria-pressed', String(button.speaker === role));
         if (!button.speaker) button.hidden = !role;
       });
+      stories.forEach(function (translation) { translation.hidden = !translated; });
       lines.forEach(function (line) {
         line.text.hidden = !line.open;
         line.reveal.hidden = line.open;

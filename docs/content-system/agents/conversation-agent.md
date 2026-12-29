@@ -68,7 +68,7 @@ The HTML output is a fragment ready to paste or import as the body content of a 
 These rules take precedence over the variants and the template.
 
 - Order: `Vocabulario – Vocabulary`, `Frases útiles – Useful phrases`, `Conversación – Conversation`, `Práctica – Practice`, `Situación – Role-play`, `Para conversar – Let’s talk`. Every heading is bilingual, Spanish first.
-- The theme turns `.sn-conversation-dialogue` into a chat with voice, translation and role practice (`assets/js/conversation-lesson.js`). Write each line as `<p><strong>Eva:</strong> Spanish line. <em>English line.</em></p>`; the `<em>` gives the translation button and the clue in the role practice.
+- The theme turns `.sn-conversation-dialogue` into a chat with voice, translation and role practice (`assets/js/conversation-lesson.js`). Write each line as `<p><strong>Eva:</strong> Spanish line. <em>English line.</em></p>`; the `<em>` gives the translation button and the clue in the role practice. A `<p>` without a speaker is narration and gets its own box.
 - Vocabulary holds only words the student has not met in earlier lessons of the route, with capital letter and article in both languages.
 - Use only structures already taught at that point of the route.
 - `Traducir – Translate` has 8 items; `Para conversar` has about 5 specific questions.

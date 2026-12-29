@@ -42,8 +42,10 @@ function sn_create_lesson($revision) {
     $html = trim((string) ($revision['content'] ?? ''));
     $level = get_term_by('slug', (string) ($new['level'] ?? ''), 'level_tax');
     $grammar = empty($new['grammar_term']) ? null : get_term_by('slug', $new['grammar_term'], 'grammar_tax');
+    $topic = empty($new['topic_term']) ? null : get_term_by('slug', $new['topic_term'], 'topic_tax');
     $data = empty($new['image']) ? null : base64_decode((string) ($new['image_data'] ?? ''), true);
-    if ($title === '' || $html === '' || !$level || (!empty($new['image']) && !$data) || (!empty($new['grammar_term']) && !$grammar)) {
+    if ($title === '' || $html === '' || !$level || (!empty($new['image']) && !$data) || (!empty($new['grammar_term']) && !$grammar)
+        || (!empty($new['topic_term']) && !$topic)) {
         throw new RuntimeException('Lesson title, content, level, category or picture missing; nothing created.');
     }
     if (!post_type_exists($revision['cpt']) || !current_user_can('publish_posts')) {
@@ -65,6 +67,10 @@ function sn_create_lesson($revision) {
         if (is_wp_error($assigned)) throw new RuntimeException($assigned->get_error_message());
         if ($grammar) {
             $assigned = wp_set_object_terms($id, [(int) $grammar->term_id], 'grammar_tax', false);
+            if (is_wp_error($assigned)) throw new RuntimeException($assigned->get_error_message());
+        }
+        if ($topic) {
+            $assigned = wp_set_object_terms($id, [(int) $topic->term_id], 'topic_tax', false);
             if (is_wp_error($assigned)) throw new RuntimeException($assigned->get_error_message());
         }
         if ($image) set_post_thumbnail($id, $image);
