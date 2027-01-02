@@ -26,6 +26,7 @@ Track what exists, what is in progress, and what still needs work.
 
 ### A1 lesson improvements
 
+- 2027-01-02: `conversation-lesson.js` recognises any dialogue of three or more `<p><strong>Name:</strong> ...</p>` lines, so lessons without `sn-conversation-dialogue` (At the pharmacy and other older ones) get the chat without editing posts. The fixed Spanish headings also show their English.
 - 2026-12-29: new conversation `la-primera-cita-de-carlos` (A1, topic Daily Life, not in the route), created by `apply_lesson_revision.py`. New lessons can set `topic_term`; conversations can include narration.
 - 2026-12-29: Transportation closes "Plans and places" and uses ir a + infinitive and the present progressive; no present forms of untaught verbs and no final questions.
 - 2026-12-29: IR + lugar opens "Plans and places"; Directions and locations now practises tener que ir / querer ir, with "cerca" as the only adverb of place.

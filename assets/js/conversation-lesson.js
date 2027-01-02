@@ -1,4 +1,5 @@
-/* Conversations as a phone chat in one column, for every lesson with .sn-conversation-dialogue:
+/* Conversations as a phone chat in one column, for every conversation lesson. Dialogues without
+   the .sn-conversation-dialogue box are recognised by their speakers and get it here:
    voice per line, translation under each line and "play one of the speakers".
    Lesson markup: <p><strong>Eva:</strong> Spanish line. <em>English line.</em></p> (the <em> is optional). */
 (function () {
@@ -86,7 +87,7 @@
     var bar = element('div', 'sn-chat-bar');
     var role = '';
     var practising = false;
-    var hasTranslations = lines.some(function (line) { return line.translation; });
+    var hasTranslations = lines.every(function (line) { return line.translation; });
     var start = element('button', 'sn-chat-start', '🎭 Practicar la conversación – Practice the conversation');
     var panel = element('div', 'sn-chat-panel');
     panel.setAttribute('role', 'group');
@@ -141,7 +142,61 @@
     draw();
   }
 
+  function isLine(node) {
+    var name = node && node.tagName === 'P' ? node.firstElementChild : null;
+    return !!name && name.tagName === 'STRONG' && /:\s*$/.test(name.textContent) &&
+      node.textContent.trim().indexOf(name.textContent.trim()) === 0;
+  }
+
+  // A paragraph with nothing but italics under a line is that line's English.
+  function isLooseTranslation(node) {
+    return !!node && node.tagName === 'P' && node.children.length === 1 &&
+      node.firstElementChild.tagName === 'EM' && node.textContent.trim() === node.firstElementChild.textContent.trim();
+  }
+
+  // Older lessons have the same "<strong>Name:</strong> line" paragraphs without the box: add it.
+  function boxDialogue(parent) {
+    var lines = Array.prototype.filter.call(parent.children, isLine);
+    // One or two "Word:" paragraphs can be a note or an example, not a conversation.
+    if (lines.length < 3) return;
+    lines.forEach(function (line) {
+      var next = line.nextElementSibling;
+      if (!isLooseTranslation(next) || line.querySelector('em:last-child')) return;
+      line.appendChild(next.firstElementChild);
+      next.remove();
+    });
+    var first = lines[0];
+    var last = lines[lines.length - 1];
+    if (first.previousElementSibling && first.previousElementSibling.tagName === 'H3') first = first.previousElementSibling;
+    var box = element('div', 'sn-conversation-dialogue');
+    parent.insertBefore(box, first);
+    while (box.nextSibling !== last) box.appendChild(box.nextSibling);
+    box.appendChild(last);
+  }
+
+  var parents = [];
+  document.querySelectorAll('.sn-post-content p').forEach(function (paragraph) {
+    if (!isLine(paragraph) || paragraph.closest('.sn-conversation-dialogue, details, li, blockquote')) return;
+    if (parents.indexOf(paragraph.parentNode) < 0) parents.push(paragraph.parentNode);
+  });
+  parents.forEach(boxDialogue);
+
   document.querySelectorAll('.sn-conversation-dialogue').forEach(setUp);
+
+  // The fixed headings of the format always show their English, also in lessons written without it.
+  var headings = {
+    'Vocabulario': 'Vocabulario – Vocabulary',
+    'Frases útiles': 'Frases útiles – Useful phrases',
+    'Conversación': 'Conversación – Conversation',
+    'Práctica': 'Práctica – Practice',
+    'Traduce': 'Traducir – Translate',
+    'Situación': 'Situación – Role-play',
+    'Para conversar': 'Para conversar – Let’s talk'
+  };
+  document.querySelectorAll('.sn-conversation-section h2, .sn-conversation-section h3').forEach(function (heading) {
+    var complete = headings[heading.textContent.trim()];
+    if (complete && !heading.children.length) heading.textContent = complete;
+  });
 
   // Headings: Spanish large, English smaller beside it.
   document.querySelectorAll('.sn-conversation-section h2, .sn-conversation-section h3').forEach(function (heading) {
